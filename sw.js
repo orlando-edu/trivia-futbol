@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trivia-futbol-ar-v7';
+const CACHE_NAME = 'trivia-futbol-ar-v8';
 
 // Archivos esenciales que se descargan al instalar la PWA
 const CORE_ASSETS = [

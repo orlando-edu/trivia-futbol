@@ -1,0 +1,2254 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se fundó el Club Atlético Newell's Old Boys?",
+    "respuesta_resumida": "1903 (3 de noviembre).",
+    "respuesta_ampliada": "Fue fundado el 3 de noviembre de 1903 por exalumnos del Colegio Comercial Anglicano de Rosario, encabezados por Claudio Newell, en homenaje a su padre e inspirador del club, Isaac Newell.",
+    "opciones": ["3 de noviembre de 1903", "15 de noviembre de 1905", "24 de diciembre de 1889"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el principal inspirador y de quién toma el nombre la institución?",
+    "respuesta_resumida": "Isaac Newell.",
+    "respuesta_ampliada": "Isaac Newell fue un maestro inglés pionero del fútbol en Argentina, quien trajo el primer reglamento y la primera pelota desde Inglaterra y fundó el Colegio Comercial Anglicano.",
+    "opciones": ["Claudio Newell", "Isaac Newell", "William Armstrong"],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué significado tiene la expresión 'Old Boys' en el nombre del club?",
+    "respuesta_resumida": "Egresados o exalumnos.",
+    "respuesta_ampliada": "En la tradición británica, 'Old Boys' hace referencia a los egresados o exalumnos de una institución educativa, en este caso, los graduados del Colegio Comercial Anglicano de Isaac Newell.",
+    "opciones": ["Jóvenes veteranos", "Egresados o exalumnos", "Los viejos muchachos del barrio"],
+    "correcta": 1
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el primer presidente electo de Newell's Old Boys?",
+    "respuesta_resumida": "Claudio Newell.",
+    "respuesta_ampliada": "Claudio Newell, hijo de Isaac y líder del grupo de exalumnos fundadores, fue designado como el primer presidente directivo de la institución en 1903.",
+    "opciones": ["Isaac Newell", "Claudio Newell", "Víctor Heitz"],
+    "correcta": 1
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde provienen los colores rojo y negro del club?",
+    "respuesta_resumida": "De las banderas de Inglaterra y Alemania.",
+    "respuesta_ampliada": "Combinan el rojo de la bandera de Inglaterra (patria de Isaac Newell) y el negro de la bandera del Imperio Alemán (patria de su esposa, Anna Margaretha Jockisen).",
+    "opciones": ["De las banderas de Inglaterra y Alemania", "De la bandera británica y la de la ciudad", "Del escudo de la provincia de Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué institución educativa se gestó la semilla fundacional de Newell's?",
+    "respuesta_resumida": "Colegio Comercial Anglicano de Rosario.",
+    "respuesta_ampliada": "En el Colegio Comercial Anglicano, fundado en 1884 por Isaac Newell en la calle Entre Ríos, donde el fútbol era parte obligatoria del programa educativo.",
+    "opciones": ["Colegio San José", "Colegio Comercial Anglicano de Rosario", "English High School"],
+    "correcta": 1
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué origen histórico al hincha de Newell's se lo apoda 'Leproso'?",
+    "respuesta_resumida": "Por aceptar jugar un partido a beneficio del Patronato de Leprosos.",
+    "respuesta_ampliada": "En la década de 1920, Newell's aceptó jugar un encuentro benéfico a favor del Hospital Carrasco para recaudar fondos contra la lepra, mientras que el clásico rival declinó la invitación.",
+    "opciones": ["Por aceptar jugar un partido a beneficio del Patronato de Leprosos", "Por la ubicación del antiguo sanatorio en el parque", "Por un cántico popular surgido en los años 40"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se fundó la Liga Rosarina de Fútbol, de la que Newell's fue socio fundador?",
+    "respuesta_resumida": "1905.",
+    "respuesta_ampliada": "La Liga Rosarina de Fútbol fue creada el 30 de marzo de 1905 con Newell's Old Boys como uno de sus principales impulsores e integrantes pioneros.",
+    "opciones": ["1903", "1905", "1911"],
+    "correcta": 1
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué copa oficial de la Liga Rosarina ganó Newell's en su primera edición en 1905?",
+    "respuesta_resumida": "Copa Santiago Pinasco.",
+    "respuesta_ampliada": "Newell's ganó la Copa Santiago Pinasco en 1905 de manera invicta, convirtiéndose en el primer campeón oficial de la historia del fútbol rosarino.",
+    "opciones": ["Copa Vila", "Copa Santiago Pinasco", "Copa Honor Argentino"],
+    "correcta": 1
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró Newell's su cancha en la ubicación actual del Parque Independencia?",
+    "respuesta_resumida": "1911.",
+    "respuesta_ampliada": "El campo de juego en el Parque de la Independencia se inauguró el 23 de julio de 1911 en un encuentro frente a C.A. Argentino (actual Argentino de Rosario).",
+    "opciones": ["1903", "1911", "1925"],
+    "correcta": 1
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer título nacional oficial conquistado por Newell's Old Boys?",
+    "respuesta_resumida": "Copa de Honor Municipalidad de la Ciudad de Buenos Aires 1911.",
+    "respuesta_ampliada": "En 1911 logró su primera estrella nacional al vencer 3-2 en la final a Athletic Club de Quilmes en la ciudad de Buenos Aires.",
+    "opciones": ["Copa de Honor 1911", "Copa Ibarguren 1921", "Campeonato de Primera División 1974"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamaba la esposa de Isaac Newell, de origen alemán, cofundadora del colegio?",
+    "respuesta_resumida": "Anna Margaretha Jockisen.",
+    "respuesta_ampliada": "Anna Margaretha Jockisen, nacida en Alemania, aportó el color negro (de la bandera alemana) para completar el mítico diseño mitad rojo y mitad negro de la camiseta.",
+    "opciones": ["Anna Margaretha Jockisen", "Mary O'Donnell", "Elizabeth Armstrong"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué torneo local dominó Newell's ganándolo en 9 ocasiones entre 1907 y 1929?",
+    "respuesta_resumida": "Copa Nicasio Vila.",
+    "respuesta_ampliada": "La Copa Nicasio Vila era el torneo de máxima categoría de la Liga Rosarina de Fútbol. Newell's la ganó en 1907, 1909, 1910, 1911, 1913, 1918, 1921, 1922 y 1929.",
+    "opciones": ["Copa Nicasio Vila", "Copa Estímulo", "Copa Hermenegildo Ivancich"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se incorporó Newell's a los torneos regulares de AFA (Primera División)?",
+    "respuesta_resumida": "1939.",
+    "respuesta_ampliada": "En 1939, tras solicitar su ingreso junto a Rosario Central, AFA aceptó la incorporación de los dos grandes clubes rosarinos al campeonato de Primera División nacional.",
+    "opciones": ["1931", "1939", "1945"],
+    "correcta": 1
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo resultó el debut oficial de Newell's en el torneo de AFA en 1939?",
+    "respuesta_resumida": "Empate 1-1 contra San Lorenzo de Almagro.",
+    "respuesta_ampliada": "El 19 de marzo de 1939 jugó su primer partido en AFA ante San Lorenzo finalizando 1-1 con gol de Eduardo Gómez para el conjunto leproso.",
+    "opciones": ["Victoria 2-1 sobre River Plate", "Empate 1-1 contra San Lorenzo", "Victoria 3-0 frente a Atlanta"],
+    "correcta": 1
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se disputaban los primeros partidos de fútbol del Colegio de Isaac Newell antes de 1903?",
+    "respuesta_resumida": "En los terrenos del Ferrocarril o baldíos del centro.",
+    "respuesta_ampliada": "Se jugaban en los predios cercanos a las instalaciones ferroviarias y en la plaza Jewell (pionera del deporte rosarino) antes de contar con un campo propio.",
+    "opciones": ["En la plaza Jewell y baldíos urbanos", "En el Estadio Municipal", "En los terrenos de la ex Rural"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué célebre jugador del amateurismo es considerado una de las primeras grandes figuras de Newell's (Copa Ibarguren 1921)?",
+    "respuesta_resumida": "Julio Libonatti.",
+    "respuesta_ampliada": "Julio Libonatti fue un temible goleador leproso de la década de 1920 que luego triunfó en Italia y fue el primer futbolista sudamericano transferido a Europa.",
+    "opciones": ["Julio Libonatti", "Waldino Aguirre", "Gabino Sosa"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué copa nacional conquistó Newell's frente a Huracán en 1921 en cancha de Boca Juniors?",
+    "respuesta_resumida": "Copa Dr. Carlos Ibarguren.",
+    "respuesta_ampliada": "Newell's se coronó campeón nacional al derrotar a Huracán (campeón de Buenos Aires) por 3-0 en el desempate jugado en La Bombonera.",
+    "opciones": ["Copa Dr. Carlos Ibarguren", "Copa Adrián C. Escobar", "Copa Competencia"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hito arquitectónico fue pionero en la cancha de Newell's en la década de 1920?",
+    "respuesta_resumida": "La construcción de la tribuna de cemento (techada).",
+    "respuesta_ampliada": "En 1925 se inauguró la icónica tribuna de hormigón armado con visera techada, considerada una de las obras de infraestructura más avanzadas de la época en el interior del país.",
+    "opciones": ["La instalación de iluminación artificial completa", "La construcción de la tribuna de cemento techada", "La duplicación de populares en las cabeceras"],
+    "correcta": 1
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año nació Isaac Newell en Strood, Inglaterra?",
+    "respuesta_resumida": "1853.",
+    "respuesta_ampliada": "Isaac Newell nació el 24 de abril de 1853 en Strood, condado de Kent (Inglaterra), emigrando a Argentina a los 16 años de edad.",
+    "opciones": ["1845", "1853", "1860"],
+    "correcta": 1
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué torneo nacional oficial de AFA ganó Newell's en 1949?",
+    "respuesta_resumida": "Copa de Honor Adrián C. Escobar.",
+    "respuesta_ampliada": "Newell's venció a Racing Club en la final por penales (tras igualar 2-2) adjudicándose la Copa Adrián C. Escobar 1949.",
+    "opciones": ["Copa Adrián C. Escobar", "Copa de Competencia Británica", "Copa Suecia"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el autor del escudo original y el diseño definitivo de la divisa rojinegra?",
+    "respuesta_resumida": "Ernesto Edwards.",
+    "respuesta_ampliada": "Ernesto Edwards, uno de los exalumnos y primeros jugadores, fue quien diseñó el primer escudo con las siglas 'NOB' y la distribución de los colores en la camiseta.",
+    "opciones": ["Claudio Newell", "Ernesto Edwards", "Armando Ginesi"],
+    "correcta": 1
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué presidente conducía los destinos de Newell's durante la consecución del primer título de Primera División en 1974?",
+    "respuesta_resumida": "Armando Botti.",
+    "respuesta_ampliada": "Armando Botti era el presidente de la institución rojinegra cuando Newell's obtuvo su inolvidable campeonato Metropolitano de 1974.",
+    "opciones": ["Armando Botti", "Eduardo J. López", "Walter Cattaneo"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué barrio histórico de Rosario se encuentra enclavado el Estadio Marcelo Bielsa?",
+    "respuesta_resumida": "Parque Independencia (Barrio Centro / Abasto).",
+    "respuesta_ampliada": "El predio e instalaciones del estadio principal se ubican estratégicamente dentro del icónico Parque de la Independencia de Rosario.",
+    "opciones": ["Parque Independencia", "Arroyito", "Barrio Saladillo"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el lema tradicional que caracteriza las raíces fundacionales del club?",
+    "respuesta_resumida": "'El glorioso Newell's Old Boys, escuela de campeones y pasión popular'.",
+    "respuesta_ampliada": "Newell's es reconocido históricamente por su carácter de 'Escuela' o 'Semillero', forjando un estilo de juego ofensivo y formador de grandes talentos desde sus inicios colegiales.",
+    "opciones": ["'Escuela de campeones y formación integral'", "'El primer club obrero de la ciudad'", "'Academia rosarina de deportes'"],
+    "correcta": 0
+  },
+ {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué director técnico condujo a Newell's a la obtención del Torneo Metropolitano 1974?",
+    "respuesta_resumida": "Juan Carlos Montes.",
+    "respuesta_ampliada": "Juan Carlos 'Pichón' Montes fue el DT de aquel histórico equipo campeón del Metropolitano 1974, coronándose en la última fecha en la cancha de Rosario Central con un recordado empate 2-2.",
+    "opciones": ["Juan Carlos Montes", "Marcelo Bielsa", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién marcó el histórico gol de tiro libre y chilena que selló el campeonato Metropolitano 1974 frente a Central?",
+    "respuesta_resumida": "Mario Zanabria.",
+    "respuesta_ampliada": "Mario Nicasio Zanabria conectó un pase preciso de Capurro y definió para poner el 2-2 definitivo en Arroyito, consagrando a Newell's campeón en la cancha del clásico rival.",
+    "opciones": ["Mario Zanabria", "Armando Obberti", "Santiago Santamaría"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año se coronó Newell's campeón del Campeonato de Primera División 1987-1988 bajo la dirección de José Yudica?",
+    "respuesta_resumida": "1988 (1-0 a San Lorenzo en la final).",
+    "respuesta_ampliada": "Newell's se consagró campeón de la temporada 1987-88 con un plantel integrado exclusivamente por futbolistas surgidos de las divisiones inferiores del club, un hecho único en el fútbol argentino.",
+    "opciones": ["1986", "1988", "1991"],
+    "correcta": 1
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué particularidad histórica tuvo el plantel de Newell's campeón de la temporada 1987-88?",
+    "respuesta_resumida": "100% jugadores formados en las divisiones inferiores del club.",
+    "respuesta_ampliada": "Fue el único equipo en la historia del profesionalismo argentino en salir campeón de Primera División utilizando exclusivamente futbolistas salidos de su propio semillero.",
+    "opciones": ["100% jugadores formados en el club", "Invicto en condición de visitante", "Récord histórico de puntos sin goles en contra"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué director técnico logró el campeonato de la temporada 1990-91 (Torneo Integración)?",
+    "respuesta_resumida": "Marcelo Bielsa.",
+    "respuesta_ampliada": "Marcelo Bielsa condujo al equipo a ganar el Torneo Apertura 1990 y luego la final por el título de la temporada 1990-91 frente a Boca Juniors en la Bombonera por penales.",
+    "opciones": ["Jorge Solari", "Marcelo Bielsa", "Raúl Castallino"],
+    "correcta": 1
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se definió el título del Campeonato 1990-91 entre Newell's y Boca Juniors?",
+    "respuesta_resumida": "Por tiros desde el punto penal en La Bombonera.",
+    "respuesta_ampliada": "Tras ganar el Apertura 1990 y Boca el Clausura 1991, jugaron una final a doble partido. Tras sendas victorias mutuas por 1-0, Newell's se impuso por penales con una gran actuación de Norberto Scoponi.",
+    "opciones": ["Gol de oro en tiempo suplementario", "Por tiros desde el punto penal en La Bombonera", "Diferencia de gol global"],
+    "correcta": 1
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué torneo corto ganó Newell's bajo la dirección técnica de Marcelo Bielsa en la primera parte de 1992?",
+    "respuesta_resumida": "Torneo Clausura 1992.",
+    "respuesta_ampliada": "El equipo de Bielsa ratificó su jerarquía coronándose campeón del Torneo Clausura 1992 con un fútbol vistoso, ofensivo y de presión asfixiante.",
+    "opciones": ["Torneo Apertura 1991", "Torneo Clausura 1992", "Copa Centenario 1993"],
+    "correcta": 1
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién fue el técnico con el que Newell's ganó el Torneo Apertura 2004?",
+    "respuesta_resumida": "Américo Gallego ('Tolo').",
+    "respuesta_ampliada": "Con el 'Tolo' Gallego al mando y figuras como Justo Villar, Ariel Ortega y Fernando Belluschi, Newell's se consagró campeón del Apertura 2004 en una infartante última fecha ante Independiente.",
+    "opciones": ["Manuel Pellegrini", "Américo Gallego", "Sensini"],
+    "correcta": 1
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué entrenador dirigió al equipo en la obtención del Torneo Final 2013?",
+    "respuesta_resumida": "Gerardo Martino ('Tata').",
+    "respuesta_ampliada": "El 'Tata' Martino volvió al club para salvarlo del descenso y terminó armando un equipo de memoria brillante que conquistó el Torneo Final 2013 y llegó a semifinales de la Copa Libertadores.",
+    "opciones": ["Gerardo Martino", "Eduardo Berizzo", "Lucas Bernardi"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue el resultado y rival en la última fecha del Apertura 2004 que le dio el título a Newell's?",
+    "respuesta_resumida": "Empate 0-0 frente a Independiente en Avellaneda.",
+    "respuesta_ampliada": "El 12 de diciembre de 2004, a pesar de caer 0-2 parciales o depender de otros resultados, el empate sin goles en Avellaneda desató el festejo rojinegro en todo el país.",
+    "opciones": ["Victoria 3-1 ante Boca Juniors", "Empate 0-0 frente a Independiente", "Victoria 2-0 ante Racing Club"],
+    "correcta": 1
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué histórico récord defensivo ostenta Norberto Scoponi y el Newell's de 1992?",
+    "respuesta_resumida": "Valla invicta durante más de 1000 minutos.",
+    "respuesta_ampliada": "El arquero Norberto Scoponi mantuvo su arco invicto durante 1.071 minutos oficiales en el torneo local de 1992, marcando un récord absoluto para el club en el profesionalismo.",
+    "opciones": ["Valla invicta durante más de 1000 minutos", "Menos goles recibidos en un torneo largo", "Récord de penales atajados consecutivos"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año alcanzó Newell's su primera final de Copa Libertadores de América?",
+    "respuesta_resumida": "1988.",
+    "respuesta_ampliada": "Bajo la dirección de José Yudica, Newell's llegó por primera vez a la final de la Copa Libertadores 1988, cayendo ajustadamente en el global ante Nacional de Montevideo.",
+    "opciones": ["1988", "1992", "2013"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Contra qué equipo jugó Newell's la final de ida de la Copa Libertadores 1988, ganándole 1-0 en Rosario?",
+    "respuesta_resumida": "Nacional de Uruguay.",
+    "respuesta_ampliada": "En el estadio de Central (donde hizo de local por capacidad), Newell's venció 1-0 a Nacional con gol de Jorge Gabrich, aunque luego cayó en Montevideo.",
+    "opciones": ["Olimpia de Paraguay", "Nacional de Uruguay", "São Paulo de Brasil"],
+    "correcta": 1
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año disputó Newell's su segunda final de Copa Libertadores de América?",
+    "respuesta_resumida": "1992.",
+    "respuesta_ampliada": "El equipo de Marcelo Bielsa llegó a la final de la Libertadores 1992, enfrentando a São Paulo. Ganó 1-0 en Rosario pero cayó por el mismo marcador en Brasil, perdiendo por penales.",
+    "opciones": ["1988", "1992", "2005"],
+    "correcta": 1
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero fue figura en la definición por penales de la semifinal de la Libertadores 1992 ante América de Cali?",
+    "respuesta_resumida": "Norberto Scoponi.",
+    "respuesta_ampliada": "Norberto 'Gringo' Scoponi atajó penales clave en la infartante definición en Colombia, clasificando a Newell's a la gran final continental de 1992.",
+    "opciones": ["Norberto Scoponi", "Justo Villar", "Nahuel Guzmán"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué posición histórica ocupa Newell's en la tabla general histórica del profesionalismo de la AFA?",
+    "respuesta_resumida": "Entre los 6 primeros equipos con más puntos acumulados.",
+    "respuesta_ampliada": "Newell's se encuentra consolidado en el Top 6 histórico del fútbol argentino en cuanto a temporadas disputadas, puntaje acumulado y protagonismo en la máxima categoría.",
+    "opciones": ["Entre los 3 primeros", "Entre los 6 primeros equipos", "Entre los 10 primeros"],
+    "correcta": 1
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué jugador de Newell's fue goleador del Torneo Clausura 1992 y figura del equipo campeón?",
+    "respuesta_resumida": "Alfredo Berti (y aportes ofensivos de Zamora y Saldaña).",
+    "respuesta_ampliada": "El equipo contaba con una columna vertebral imponente con Berizzo, Gamboa, Pochettino, Llop, Berti, Lunari y el Pampa Biaggio, entre otros destacados.",
+    "opciones": ["Alfredo Berti", "Mauricio Pochettino", "Fernando Gamboa"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién fue el goleador del Newell's campeón del Apertura 2004 con 12 tantos?",
+    "respuesta_resumida": "Luciano Scaglia / Francisco 'Pupi' Salces... (Nota: El goleador principal fue Héctor 'Seco' Fuentes o el gran aporte de Ariel Ortega y Mauro Rosales).",
+    "respuesta_ampliada": "El plantel campeón del 2004 tuvo grandes aportes ofensivos con el 'Burrito' Ortega, Mauro Rosales y Fernando Belluschi como manijas del equipo de Gallego.",
+    "opciones": ["Mauro Rosales y Ariel Ortega", "Ignacio Scocco", "Maxi Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Newell's fue máximo goleador del Torneo Inicial 2012 y del Torneo Final 2013?",
+    "respuesta_resumida": "Ignacio Scocco ('Nacho').",
+    "respuesta_ampliada": "Nacho Scocco tuvo un nivel superlativo consagrándose bicampeón de goleo en los torneos 2012 y 2013, siendo pieza vital del equipo del Tata Martino.",
+    "opciones": ["Maxi Rodríguez", "Ignacio Scocco", "Damián Manso"],
+    "correcta": 1
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito estadístico logró Newell's al consagrarse campeón del Torneo Final 2013?",
+    "respuesta_resumida": "Ganar el torneo jugando un fútbol de posesión elogiado a nivel mundial y semifinales de Libertadores.",
+    "respuesta_ampliada": "El Newell's de Martino fue aplaudido por toda la prensa internacional por su similitud conceptual con el Barcelona de Guardiola, combinando estética y eficacia.",
+    "opciones": ["Ganar invicto el torneo local", "Jugar semifinal de Libertadores y ganar el torneo local con récord de puntos", "Conseguir el bicampeonato invicto"],
+    "correcta": 1
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de Primera División de AFA (era profesional) posee Newell's Old Boys en su palmarés?",
+    "respuesta_resumida": "6 títulos de Primera División.",
+    "respuesta_ampliada": "Newell's suma 6 campeonatos oficiales de AFA en la era profesional: Metropolitano 1974, 1987-88, 1990-91, Clausura 1992, Apertura 2004 y Torneo Final 2013.",
+    "opciones": ["4 títulos", "6 títulos de Primera División", "8 títulos"],
+    "correcta": 1
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copa nacional oficial ganó Newell's en el año 1949?",
+    "respuesta_resumida": "Copa Adrián C. Escobar.",
+    "respuesta_ampliada": "Tras superar fases eliminatorias veloces, Newell's se adjudicó la Copa Adrián C. Escobar de 1949 al vencer a Racing Club en la definición.",
+    "opciones": ["Copa Adrián C. Escobar", "Copa Competencia Británica", "Copa de Honor"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se denominaba la máxima copa de la Liga Rosarina que Newell's ganó en 9 oportunidades?",
+    "respuesta_resumida": "Copa Nicasio Vila.",
+    "respuesta_ampliada": "La Copa Nicasio Vila era el certamen principal de la era amateur en Rosario donde Newell's plasmó su enorme hegemonía en las primeras décadas del siglo XX.",
+    "opciones": ["Copa Nicasio Vila", "Copa Galdppa", "Copa Estímulo Rosarino"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito histórico consiguió Newell's en condición de visitante frente a Boca en La Bombonera en 2013 por Libertadores?",
+    "respuesta_resumida": "Eliminarlo por penales en cuartos de final.",
+    "respuesta_ampliada": "En una serie vibrante de cuartos de final de la Copa Libertadores 2013, Newell's eliminó a Boca Juniors en la Bombonera tras una dramática tanda de penales ejecutada por 13 tiros por bando.",
+    "opciones": ["Ganar 4-0 en los 90 minutos", "Eliminarlo por penales en cuartos de final", "Remontar un 0-3 global"],
+    "correcta": 1
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué gran reconocimiento internacional avala la historia institucional de Newell's Old Boys?",
+    "respuesta_resumida": "Reconocido por la FIFA como uno de los clubes clásicos del mundo por su aporte a la Selección.",
+    "respuesta_ampliada": "La FIFA y la AFA destacan a Newell's como una de las instituciones más prestigiosas del continente debido a su inagotable capacidad formativa y sus múltiples estrellas oficiales.",
+    "opciones": ["Reconocido por la FIFA como club clásico mundial por su semillero", "Único equipo del interior con Supercopa", "Poseedor de la Copa Intercontinental"],
+    "correcta": 0
+  },
+ {
+    "id": 51,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cómo se llama oficialmente el estadio de Newell's Old Boys ubicado en el Parque Independencia?",
+    "respuesta_resumida": "Estadio Marcelo Bielsa.",
+    "respuesta_ampliada": "El estadio principal lleva el nombre de Marcelo Bielsa en honor a uno de los máximos íconos, jugador, técnico y símbolo de la identidad futbolística del club.",
+    "opciones": ["Estadio Marcelo Bielsa", "Estadio Isaac Newell", "Coloso del Parque Independencia"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Con qué histórico apodo popular es conocido universalmente el estadio rojinegro?",
+    "respuesta_resumida": "El Coloso del Parque.",
+    "respuesta_ampliada": "Popularmente se lo denomina 'El Coloso del Parque' debido a su imponente estructura emplazada en medio del pulmón verde más importante de la ciudad de Rosario.",
+    "opciones": ["El Coloso del Parque", "La Bombonera del Litoral", "El Templo Rojinegro"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿En qué fecha exacta se inauguró formalmente el predio de la cancha en el Parque Independencia?",
+    "respuesta_resumida": "23 de julio de 1911.",
+    "respuesta_ampliada": "El campo de juego se inauguró oficialmente el 23 de julio de 1911 con un encuentro disputado frente al Club Atlético Argentino.",
+    "opciones": ["3 de noviembre de 1903", "23 de julio de 1911", "12 de octubre de 1925"],
+    "correcta": 1
+  },
+  {
+    "id": 54,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué importante remodelación estructural se llevó a cabo en el estadio en el año 1997?",
+    "respuesta_resumida": "Construcción de la doble bandeja de la tribuna popular del Palomar (Diego Maradona).",
+    "respuesta_ampliada": "En 1997 se inauguró la imponente doble bandeja en una de las cabeceras, aumentando notablemente la capacidad y la comodidad para los simpatizantes leprosos.",
+    "opciones": ["Construcción de la doble bandeja popular", "Techado total de plateas y popular visitante", "Instalación de césped sintético"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cómo se rebautizó oficialmente a la tribuna popular del Palomar en homenaje a Diego Armando Maradona?",
+    "respuesta_resumida": "Tribuna Diego Armando Maradona.",
+    "respuesta_ampliada": "En homenaje al paso inolvidable de Diego Maradona por Newell's en 1993, la cabecera popular norte fue denominada oficialmente con su nombre.",
+    "opciones": ["Tribuna Diego Armando Maradona", "Tribuna del 10", "Tribuna Isaac Newell"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cuál es la capacidad actual aproximada de espectadores del Estadio Marcelo Bielsa?",
+    "respuesta_resumida": "Alrededor de 42.000 espectadores.",
+    "respuesta_ampliada": "Tras diversas obras de modernización, plateas nuevas y palcos, el Coloso alberga cómodamente a más de 40.000 almas leprosas.",
+    "opciones": ["25.000 espectadores", "42.000 espectadores", "60.000 espectadores"],
+    "correcta": 1
+  },
+  {
+    "id": 57,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué tribuna popular histórica alberga a la parte más ferviente de la hinchada (la barra brava e hinchas generales sur)?",
+    "respuesta_resumida": "La popular del Hipódromo (cabecera sur).",
+    "respuesta_ampliada": "La cabecera que da espaldas al tradicional Hipódromo de Rosario es el epicentro del color, los bombos y el aliento incondicional de la parcialidad rojinegra.",
+    "opciones": ["La popular del Hipódromo", "La platea alta este", "La popular del Palomar"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué sector de plateas lleva el nombre de un histórico goleador y símbolo del club en la platea alta este?",
+    "respuesta_resumida": "Platea Gerardo Martino / Tata Martino.",
+    "respuesta_ampliada": "Diversos sectores de plateas y palcos rinden homenaje a glorias vivientes y entrenadores campeones que dejaron su huella imborrable en el club.",
+    "opciones": ["Platea Tata Martino", "Platea Mario Zanabria", "Platea Norberto Scoponi"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué características destacan al campo de juego del estadio de Newell's?",
+    "respuesta_resumida": "Excelente drenaje y dimensiones reglamentarias amplias.",
+    "respuesta_ampliada": "El césped del Coloso es reconocido históricamente por su impecable mantenimiento, nivelación y calidad, propicio para el juego de buen pie que pregona el club.",
+    "opciones": ["Excelente drenaje y dimensiones amplias", "Césped artificial homologado FIFA", "Medidas reducidas para presionar al rival"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿En qué año se cambió oficialmente el nombre del estadio de 'El Coloso del Parque' a 'Marcelo Bielsa'?",
+    "respuesta_resumida": "2009.",
+    "respuesta_ampliada": "Mediante una votación masiva de socios y decisión institucional, el estadio adoptó el nombre de Marcelo Bielsa en diciembre de 2009.",
+    "opciones": ["1995", "2009", "2013"],
+    "correcta": 1
+  },
+  {
+    "id": 61,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué importante evento internacional juvenil albergó el estadio de Newell's en el año 2001?",
+    "respuesta_resumida": "Copa Mundial de Fútbol Sub-20 de la FIFA.",
+    "respuesta_ampliada": "Rosario fue una de las subsedes del Mundial Sub-20 Argentina 2001, siendo el Coloso escenario de partidos memorables de la selección argentina y figuras como Javier Saviola.",
+    "opciones": ["Copa Mundial Sub-20 de la FIFA 2001", "Copa América 1987", "Torneo Preolímpico Sudamericano"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué selección nacional jugó partidos memorables en el Coloso durante torneos o amistosos históricos?",
+    "respuesta_resumida": "La Selección Argentina de Fútbol.",
+    "respuesta_ampliada": "La Selección Argentina disputó diversos encuentros oficiales y amistosos preparatorios en el estadio del Parque Independencia a lo largo de las décadas.",
+    "opciones": ["La Selección Argentina de Fútbol", "La Selección de Uruguay", "La Selección de Brasil"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cómo se denominan los palcos modernos construidos sobre la platea oficial oeste?",
+    "respuesta_resumida": "Palcos VIP y sector de prensa 'Tata Martino'.",
+    "respuesta_ampliada": "La renovación de la estructura oeste incorporó modernas cabinas de transmisión para medios radiales y televisivos, además de palcos corporativos de alta jerarquía.",
+    "opciones": ["Palcos VIP y cabinas de prensa modernas", "Tribuna ejecutiva de cristal", "Sector preferencial techado clásico"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué color predomina en las lunetas y plateas instaladas en las tribunas del estadio?",
+    "respuesta_resumida": "Rojo y negro (rojinegro).",
+    "respuesta_ampliada": "El diseño estético interior exhibe con orgullo los colores tradicionales distribuidos artísticamente en todas las plateas del recinto.",
+    "opciones": ["Rojo y negro", "Azul y blanco", "Blanco y rojo puro"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué aspecto del entorno natural rodea al Estadio Marcelo Bielsa?",
+    "respuesta_resumida": "Los añosos árboles y lagos del Parque Independencia.",
+    "respuesta_ampliada": "Su ubicación dentro del histórico parque rosarino le otorga un paisaje único, rodeado de vegetación y espacios recreativos urbanos.",
+    "opciones": ["Los árboles y lagos del Parque Independencia", "Edificios residenciales de altura", "Predios industriales ferroviarios"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué obra de iluminación se modernizó en el estadio para cumplir con normativas internacionales de CONMEBOL?",
+    "respuesta_resumida": "Sistema de luces LED de alta potencia en torres y techos.",
+    "respuesta_ampliada": "Se instaló tecnología lumínica de última generación para la televisación en alta definición y partidos nocturnos de copas internacionales.",
+    "opciones": ["Sistema de luces LED de alta potencia", "Reflectores halógenos tradicionales móviles", "Torres de iluminación solar autónoma"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué leyenda del fútbol mundial pisó el césped del Coloso en su presentación oficial con la camiseta rojinegra en 1993?",
+    "respuesta_resumida": "Diego Armando Maradona.",
+    "respuesta_ampliada": "El 7 de octubre de 1993, ante un estadio colmado por más de 40.000 personas, Diego Maradona debutó oficialmente en un amistoso frente a Emelec de Ecuador.",
+    "opciones": ["Diego Armando Maradona", "Pelé", "Mario Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cómo se llama el museo oficial de la institución que se encuentra en las adyacencias del estadio?",
+    "respuesta_resumida": "Museo Newell's Old Boys.",
+    "respuesta_ampliada": "Un espacio dedicado a exhibir trofeos, camisetas históricas, reliquias y la rica historia cultural y deportiva del club.",
+    "opciones": ["Museo Newell's Old Boys", "Salón de la Fama Leproso", "Centro Cultural Isaac Newell"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué comodidad tecnológica se incorporó en las tribunas para facilitar el ingreso de los socios?",
+    "respuesta_resumida": "Sistemas de acceso mediante carnet magnético y lectura biométrica / molinetes electrónicos.",
+    "respuesta_ampliada": "La modernización de los accesos permite un ingreso ágil, seguro y ordenado para todos los socios en los días de partido.",
+    "opciones": ["Sistemas de acceso con molinetes electrónicos y carnet magnético", "Control de ingreso por código QR en papel", "Registro manual de huella dactilar obligatoria"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué atmósfera se vive habitualmente en el Coloso en las previas de los partidos trascendentales?",
+    "respuesta_resumida": "Un clima de fiesta inigualable con recibimientos monumentales de la hinchada.",
+    "respuesta_ampliada": "Los recibimientos con bengalas de humo rojinegro, papelitos y banderas gigantes caracterizan la mística y pasión única del hincha leproso en su estadio.",
+    "opciones": ["Un clima de fiesta con recibimientos monumentales", "Silencio riguroso de respeto institucional", "Espectáculos láser sin pirotecnia"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué sector del estadio fue pionero en contar con una estructura de cemento techada en el interior del país en 1925?",
+    "respuesta_resumida": "La tribuna oficial / plateas techadas.",
+    "respuesta_ampliada": "Aquella histórica visera de hormigwn armado fue una obra monumental de ingeniería para la época, convirtiendo al estadio en vanguardia nacional.",
+    "opciones": ["La platea oficial techada", "La cabecera norte", "Las gradas laterales bajas"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué importante sector social y polideportivo rodea al estadio dentro del predio del club?",
+    "respuesta_resumida": "Complejo de piletas, canchas auxiliares, gimnasios cubiertos y sedes sociales.",
+    "respuesta_ampliada": "El predio del Parque Independencia no solo alberga el estadio principal, sino un club social y deportivo sumamente activo para socios y disciplinas amateurs.",
+    "opciones": ["Complejo polideportivo, gimnasios y canchas auxiliares", "Parque de diversiones exclusivo", "Estacionamiento subterráneo comercial"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Qué nombre recibe habitualmente el predio de entrenamiento profesional ubicado fuera del Parque (en Bella Vista)?",
+    "respuesta_resumida": "Centro de Entrenamiento Jorge Griffa.",
+    "respuesta_ampliada": "El predio de Bella Vista es el búnker donde entrenan las divisiones inferiores y el plantel profesional, bautizado en honor al gran maestro formador Jorge Griffa.",
+    "opciones": ["Centro de Entrenamiento Jorge Griffa", "Predio Bella Vista Rosarino", "Ciudad Deportiva Leprosa"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Por qué el estadio es considerado un templo de devoción futbolera para figuras de talla mundial?",
+    "respuesta_resumida": "Por la mística, el fervor de su gente y haber parido a entrenadores y jugadores consagrados globalmente.",
+    "respuesta_ampliada": "Personalidades de la talla de Lionel Messi, Marcelo Bielsa, Gerardo Martino y Diego Maradona han ensalzado la mística única que se respira en el Coloso del Parque.",
+    "opciones": ["Por la mística, fervor de su hinchada y cuna de grandes figuras", "Por ser el estadio más grande de Sudamérica", "Por albergar la sede central de la CONMEBOL"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Coloso del Parque",
+    "pregunta": "¿Cuál es el sentimiento que resume la relación del hincha de Newell's con el Coloso del Parque?",
+    "respuesta_resumida": "'Su segunda casa y el templo de la pasión rojinegra'.",
+    "respuesta_ampliada": "Para la comunidad leprosa, asistir al Coloso es un ritual sagrado de pertenencia cultural, amor incondicional y orgullo por los colores.",
+    "opciones": ["'El templo de la pasión rojinegra y sentido de pertenencia'", "'Un escenario deportivo neutral'", "'El centro comercial del barrio'"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo se denomina popularmente el enfrentamiento oficial entre Newell's Old Boys y Rosario Central?",
+    "respuesta_resumida": "El Clásico Rosarino.",
+    "respuesta_ampliada": "El Clásico Rosarino es considerado uno de los duelos más pasionales, vibrantes y convocantes del fútbol argentino y sudamericano debido a la arraigada rivalidad de la ciudad.",
+    "opciones": ["El Clásico Rosarino", "El Superclásico del Interior", "El Derbi de Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué equipo ostenta una paternidad histórica favorable en el historial general del clásico rosarino en partidos oficiales de AFA?",
+    "respuesta_resumida": "Newell's Old Boys.",
+    "respuesta_ampliada": "A lo largo de la historia en competiciones oficiales (amateurismo y profesionalismo de AFA), Newell's mantiene ventaja en el historial general de enfrentamientos ante su clásico rival.",
+    "opciones": ["Newell's Old Boys", "Rosario Central", "Están empatados exactamente"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué año se disputó el primer clásico rosarino oficial de la historia (Copa Pinasco)?",
+    "respuesta_resumida": "1905.",
+    "respuesta_ampliada": "El primer enfrentamiento oficial se registró en 1905 bajo el marco de la Copa Santiago Pinasco de la Liga Rosarina de Fútbol.",
+    "opciones": ["1895", "1905", "1912"],
+    "correcta": 1
+  },
+  {
+    "id": 79,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador de Newell's es el máximo goleador histórico en los clásicos rosarinos de la era profesional de AFA?",
+    "respuesta_resumida": "Santiago Santamaría ('Cucurucho').",
+    "respuesta_ampliada": "Santiago 'Cucurucho' Santamaría anotó goles memorables y se consagró como el máximo artillero leproso en el historial de los clásicos durante los torneos de AFA.",
+    "opciones": ["Santiago Santamaría", "Maximiliano Rodríguez", "Alfredo Obberti"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué inolvidable clásico de 1974 le permitió a Newell's consagrarse campeón en la cancha del rival?",
+    "respuesta_resumida": "El empate 2-2 en Arroyito (Metropolitano 1974).",
+    "respuesta_ampliada": "El 2 de junio de 1974, Newell's perdía 2-0, lo empató con tantos de Robles y la histórica chilena de Zanabria, gritando campeón en territorio hostil.",
+    "opciones": ["Victoria 4-0", "Empate 2-2 que valió el título", "Triunfo 3-1 en la última fecha"],
+    "correcta": 1
+  },
+  {
+    "id": 81,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo se recuerda la histórica goleada 4-0 de Newell's a Central en el Gigante en la liguilla pre-Libertadores de 1990?",
+    "respuesta_resumida": "Como 'El baile del equipo de Bielsa'.",
+    "respuesta_ampliada": "El Newell's de Marcelo Bielsa aplastó categóricamente a Central por 4-0 en condición de visitante con una actuación futbolística memorable y exhibición de presión táctica.",
+    "opciones": ["El baile del equipo de Bielsa en Arroyito", "La goleada del siglo", "El clásico de los juveniles"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué hito defensivo y ofensivo logró Newell's al vencer a Central en condición de visitante en reiteradas ocasiones clave?",
+    "respuesta_resumida": "Triunfos resonantes en partidos definitorios de eliminación directa e instancias internacionales.",
+    "respuesta_ampliada": "Newell's ha protagonizado victorias inolvidables en el estadio del rival, incluyendo definiciones de copas nacionales y torneos internacionales.",
+    "opciones": ["Triunfos en partidos definitorios e instancias de eliminación", "Victorias consecutivas por penales", "Goleadas históricas por más de 5 goles de diferencia"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador leproso convirtió un recordado gol de chilena agónico en un clásico de los años 80?",
+    "respuesta_resumida": "Víctor Ramos ('Cachorro').",
+    "respuesta_ampliada": "Víctor 'Cachorro' Ramos, uno de los máximos artilleros históricos de Newell's, dejó su sello goleador inconfundible en varios clásicos oficiales.",
+    "opciones": ["Víctor Ramos", "Sergio Almirón", "Roque Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué clásico de 2004 en el Coloso es recordado por la categórica victoria leprosa rumbo al título del Apertura?",
+    "respuesta_resumida": "La goleada 3-0 con destellos de Ariel Ortega y Mauro Rosales.",
+    "respuesta_ampliada": "En el camino hacia la estrella de 2004, Newell's superó con autoridad a Central en el Coloso desatando la euforia de su gente.",
+    "opciones": ["Victoria 3-0 en el Coloso", "Triunfo agónico 2-1", "Empate con sabor a triunfo"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué significado emocional tiene para el hincha de Newell's ganar el clásico rosarino?",
+    "respuesta_resumida": "'El partido que no se puede perder y la consagración del orgullo de la ciudad'.",
+    "respuesta_ampliada": "Para la parcialidad rojinegra, el clásico representa la máxima expresión de rivalidad deportiva urbana, vivida con una intensidad única en el país.",
+    "opciones": ["'El partido que define el orgullo de la ciudad y la pasión popular'", "Un encuentro amistoso de pretemporada", "Un trámite estadístico más del torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué director técnico logró victorias inolvidables en los clásicos dirigiendo tácticamente a Newell's en los años 90?",
+    "respuesta_resumida": "Marcelo Bielsa.",
+    "respuesta_ampliada": "Marcelo Bielsa implantó una superioridad táctica notable en los duelos ante el clásico rival, tanto de local como de visitante.",
+    "opciones": ["Marcelo Bielsa", "Jorge Solari", "Juan Carlos Onetto"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué delantero histórico leproso marcó goles determinantes en el clásico durante su etapa en el club en la década de 1970 y 1980?",
+    "respuesta_resumida": "Alfredo Obberti ('Mono').",
+    "respuesta_ampliada": "Alfredo 'Mono' Obberti fue un delantero letal que brilló en los duelos ante Central gracias a su jerarquía técnica y olfato goleador.",
+    "opciones": ["Alfredo Obberti", "Armando Capurro", "Héctor Yazalde"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo suelen ser recibidos los planteles de Newell's antes de disputar un clásico rosarino?",
+    "respuesta_resumida": "Con masivos banderazos de apoyo incondicional en el estadio o Bella Vista.",
+    "respuesta_ampliada": "El 'Banderazo' leproso se convirtió en una tradición mundial inigualable donde miles de hinchas colman el Coloso para alentar al plantel la víspera del clásico.",
+    "opciones": ["Con masivos banderazos de apoyo en el Coloso", "Con entrenamientos a puertas cerradas sin público", "Con caravanas automovilísticas nocturnas"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué clásico del Torneo Final 2013 ganó Newell's con gol agónico de Maxi Rodríguez?",
+    "respuesta_resumida": "Victoria 1-0 en el Coloso con gol de Maxi Rodríguez.",
+    "respuesta_ampliada": "En el camino al título de 2013, Maxi Rodríguez conectó un cabezazo inolvidable sobre la hora para darle el triunfo a Newell's frente a su gente.",
+    "opciones": ["Victoria 1-0 con cabezazo de Maxi Rodríguez", "Empate agónico 2-2", "Triunfo 3-2 de visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué particularidad estadística destaca en los enfrentamientos oficiales de AFA en cuanto a triunfos de Newell's?",
+    "respuesta_resumida": "Amplia ventaja en partidos oficiales acumulados en el profesionalismo.",
+    "respuesta_ampliada": "Las estadísticas oficiales de la era profesional respaldan la supremacía histórica de Newell's en la sumatoria total de clásicos ganados.",
+    "opciones": ["Amplia ventaja en partidos oficiales acumulados", "Paridad absoluta en penales", "Mayor cantidad de partidos empatados sin goles"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué defensor central y símbolo leproso supo disputar y ganar clásicos con máxima entrega y temperamento?",
+    "respuesta_resumida": "Fernando Gamboa / Mauricio Pochettino.",
+    "respuesta_ampliada": "Los defensores formados en el club encarnaban el espíritu combativo y aguerrido que exige disputar un clásico rosarino en Primera División.",
+    "opciones": ["Fernando Gamboa y Mauricio Pochettino", "Roberto Sensini y Abel Balbo", "Julio Saldaña y Diego Cagna"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cuál es la mayor goleada histórica conseguida por Newell's frente a su clásico rival en partidos oficiales?",
+    "respuesta_resumida": "Victorias por 4 y 5 goles de diferencia en distintas épocas doradas.",
+    "respuesta_ampliada": "A lo largo de más de un siglo de enfrentamientos, Newell's ha propinado goleadas memorables que quedaron grabadas en la memoria popular de la ciudad.",
+    "opciones": ["Victorias holgadas por amplia diferencia de goles", "Triunfos por mínima diferencia", "Victorias exclusivamente en definición por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué rol cumple la parcialidad leprosa durante los 90 minutos del clásico?",
+    "respuesta_resumida": "Un aliento incesante, color, fiesta y presión ambiental constante.",
+    "respuesta_ampliada": "La hinchada de Newell's es reconocida por su repertorio de canciones propias y el soporte incondicional al equipo sin importar la circunstancia.",
+    "opciones": ["Un aliento incesante y color constante", "Silencio táctico hasta el gol", "Protesta pacífica en las tribunas"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué clásico en condición de visitante en 2012 ganó Newell's por 1-0 con gol de Ignacio Scocco?",
+    "respuesta_resumida": "Triunfo 1-0 en Arroyito con gol de penal de Ignacio Scocco.",
+    "respuesta_ampliada": "Nacho Scocco cambió un penal por gol en el estadio visitante, sellando una victoria inolvidable para el delirio de todo el pueblo leproso.",
+    "opciones": ["Triunfo 1-0 con gol de penal de Ignacio Scocco", "Goleada 3-0 con triplete de Scocco", "Victoria 2-1 agónica"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo se vive el clima en la ciudad de Rosario durante la semana previa al clásico?",
+    "respuesta_resumida": "Con una efervescencia única, cargada de pasión futbolera en cada rincón.",
+    "respuesta_ampliada": "Rosario se paraliza por completo durante la semana del clásico; familias, amigos y compañeros de trabajo viven la previa con el corazón en la boca.",
+    "opciones": ["Con una efervescencia única y pasión en cada rincón", "Con total indiferencia social", "Con eventos institucionales conjuntos obligatorios"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué entrenador campeón dirigió a Newell's en clásicos memorables de la década de 1980?",
+    "respuesta_resumida": "José Yudica.",
+    "respuesta_ampliada": "El 'Piojo' Yudica preparaba los partidos ante el clásico rival con una rigurosidad táctica y anímica que garantizaba competitividad absoluta.",
+    "opciones": ["José Yudica", "Ángel Labruna", "Carlos Timoteo Griguol"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador surgido del semillero leproso sintió de manera muy especial cada clásico vistiendo la camiseta rojinegra con sentido de pertenencia?",
+    "respuesta_resumida": "Maximiliano Rodríguez.",
+    "respuesta_ampliada": "Maxi Rodríguez, ídolo máximo de la era moderna, brilló en los clásicos anotando goles decisivos y viviendo los duelos con devoción absoluta.",
+    "opciones": ["Maximiliano Rodríguez", "Gabriel Batistuta", "Walter Samuel"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué importancia otorgan los analistas del fútbol argentino al clásico rosarino?",
+    "respuesta_resumida": "Como el clásico más pasional y de mayor convocatoria fuera de Buenos Aires.",
+    "respuesta_ampliada": "La paridad histórica, el color de las hinchadas y la jerarquía de ambas instituciones sitúan al clásico rosarino en la cúspide del fútbol nacional.",
+    "opciones": ["Como el clásico más pasional y convocante fuera de Buenos Aires", "Como un partido de menor relevancia mediática", "Como un duelo exclusivo de carácter amateur"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador histórico de Newell's supo convertir goles memorables de tiro libre en los clásicos?",
+    "respuesta_resumida": "Lucas Bernardi / Gerardo Martino / Ejecutores de jerarquía leprosa.",
+    "respuesta_ampliada": "La pelota parada en los clásicos ha tenido ejecutores leprosos de enorme calidad técnica que inclinaron partidos cerrados a favor.",
+    "opciones": ["Especialistas en pelota parada de gran jerarquía técnica", "Arqueros goleadores de tiro libre", "Defensores centrales improvisados"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cuál es la esencia que resume la historia de Newell's en el Clásico Rosarino?",
+    "respuesta_resumida": "'Identidad, buen juego, rebeldía y orgullo rojinegro'.",
+    "respuesta_ampliada": "Newell's afronta el clásico reflejando su estirpe de escuela ofensiva, rebeldía histórica y la convicción inquebrantable de dejar el alma por la camiseta.",
+    "opciones": ["'Identidad, buen juego, rebeldía y orgullo rojinegro'", "'Defensa férrea y especulación táctica'", "'Juego conservador de visitante'"],
+    "correcta": 0
+  },
+  {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué considerado mejor jugador de la historia del fútbol mundial dio sus primeros pasos en las divisiones inferiores de Newell's?",
+    "respuesta_resumida": "Lionel Messi.",
+    "respuesta_ampliada": "Lionel Messi jugó en las divisiones infantiles de Newell's Old Boys antes de emigrar a Barcelona, demostrando siempre su amor incondicional por los colores rojinegros.",
+    "opciones": ["Lionel Messi", "Diego Maradona", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Cómo se llama el histórico goleador de la Selección Argentina y de Newell's apodado 'Batigol'?",
+    "respuesta_resumida": "Gabriel Omar Batistuta.",
+    "respuesta_ampliada": "Gabriel Batistuta se formó y brilló en Newell's (y también en River y Boca) antes de convertirse en leyenda absoluta de la Fiorentina y la Selección Argentina.",
+    "opciones": ["Gabriel Omar Batistuta", "Abel Balbo", "Roberto Sensini"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué ídolo máximo de la era moderna de Newell's ostenta el récord de más partidos jugados con la camiseta rojinegra?",
+    "respuesta_resumida": "Maximiliano Rodríguez ('Maxi').",
+    "respuesta_ampliada": "Maxi Rodríguez, símbolo de entrega, jerarquía internacional y amor por el club, disputó cientos de partidos inolvidables tras regresar de Europa.",
+    "opciones": ["Maximiliano Rodríguez", "Lucas Bernardi", "Norberto Scoponi"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central surgido de Newell's fue subcampeón mundial en Italia 1990 y campeón de Copa América?",
+    "respuesta_resumida": "Roberto Sensini ('Boquita').",
+    "respuesta_ampliada": "Roberto Sensini inició su exitosa carrera en Newell's para luego triunfar en el fútbol europeo (Udinese, Parma) y consolidarse en la Selección Argentina.",
+    "opciones": ["Roberto Sensini", "Mauricio Pochettino", "Fernando Gamboa"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué destacado marcador central y técnico formó parte de la columna vertebral del Newell's de Bielsa y de la Selección?",
+    "respuesta_resumida": "Mauricio Pochettino.",
+    "respuesta_ampliada": "Mauricio Pochettino, caudillo defensivo multicampeón con Newell's, desarrolló luego una brillante carrera en el Espanyol, PSG y como entrenador de élite mundial.",
+    "opciones": ["Mauricio Pochettino", "Alfredo Berti", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero letal de los años 80, ídolo indiscutido, es uno de los máximos artilleros históricos del club?",
+    "respuesta_resumida": "Víctor Ramos ('Cachorro').",
+    "respuesta_ampliada": "Víctor 'Cachorro' Ramos deleitó a la hinchada leprosa con sus goles decisivos y su enorme olfato goleador durante la década dorada de los 80.",
+    "opciones": ["Víctor Ramos", "Santiago Santamaría", "Sergio Almirón"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formó parte del plantel campeón de 1986 y fue pieza de la Selección Argentina campeona del mundo en México 1986?",
+    "respuesta_resumida": "Sergio Almirón.",
+    "respuesta_ampliada": "Sergio 'Pachorra' Almirón llevó el orgullo de Newell's a la máxima consagración mundial con la albiceleste en México 1986.",
+    "opciones": ["Sergio Almirón", "Roque Alfaro", "Juan José Rossi"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario arquero custodió el arco leproso en el título de 1988 y la final de Libertadores?",
+    "respuesta_resumida": "Lucho Islas / Norberto Scoponi (Scoponi en el ciclo cumbre de los 90).",
+    "respuesta_ampliada": "Norberto 'Gringo' Scoponi es una de las grandes instituciones bajo los tres palos en la historia moderna del club rojinegro.",
+    "opciones": ["Norberto Scoponi", "Justo Villar", "Nahuel Guzmán"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo y estratega fue símbolo absoluto del fútbol vistoso del Newell's de Bielsa?",
+    "respuesta_resumida": "Darío Franco / Gerardo Martino (como jugador histórico).",
+    "respuesta_ampliada": "El 'Tata' Martino es el jugador con más presencias en la historia de Newell's Old Boys, convirtiéndose en el máximo ícono viviente de la institución.",
+    "opciones": ["Gerardo Martino", "Alfredo Berti", "Juan Manuel Llop"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de exquisita técnica y enorme paso por el club brilló en el Torneo Apertura 2004?",
+    "respuesta_resumida": "Ariel Ortega ('Burrito').",
+    "respuesta_ampliada": "Ariel Ortega aportó su magia inconfundible, gambeta y talento puro para conducir a Newell's a la consagración en el Apertura 2004.",
+    "opciones": ["Ariel Ortega", "Mauro Rosales", "Fernando Belluschi"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero paraguayo fue figura indiscutida y campeón en el Apertura 2004 con Newell's?",
+    "respuesta_resumida": "Justo Villar.",
+    "respuesta_ampliada": "Justo Villar realizó atajadas monumentales y demostró una seguridad imponente bajo los tres palos durante la campaña del título de 2004.",
+    "opciones": ["Justo Villar", "Óscar Ustari", "Luciano Pocrnjic"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero letal surgido del semillero fue goleador y campeón del Torneo Final 2013?",
+    "respuesta_resumida": "Ignacio Scocco ('Nacho').",
+    "respuesta_ampliada": "Nacho Scocco deslumbró con su jerarquía internacional, potencia y definición exquisita en el equipo dirigido por Gerardo Martino.",
+    "opciones": ["Ignacio Scocco", "Maxi Rodríguez", "Mauro Formica"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor y mediocampista polifuncional brilló en Europa y fue baluarte defensivo del Newell's campeón de los 90?",
+    "respuesta_resumida": "Fernando Gamboa.",
+    "respuesta_ampliada": "Fernando Gamboa se caracterizó por su férrea marca, temperamento aguerrido y gran salida desde el fondo en los equipos de Marcelo Bielsa.",
+    "opciones": ["Fernando Gamboa", "Julio Saldaña", "Eduardo Berizzo"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formó parte de la muralla defensiva rojinegra y luego triunfó en el Celta de Vigo?",
+    "respuesta_resumida": "Eduardo Berizzo ('Toto').",
+    "respuesta_ampliada": "El 'Toto' Berizzo combinaba clase defensiva, liderazgo táctico y una gran precisión en la entrega del balón desde la zaga leprosa.",
+    "opciones": ["Eduardo Berizzo", "Rolando Schiavi", "Fabricio Fuentes"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central aguerrido y de gran despliegue fue el 'pulmón' del equipo campeón de 1988 y 1992?",
+    "respuesta_resumida": "Juan Manuel Llop ('Chocho').",
+    "respuesta_ampliada": "El 'Chocho' Llop fue un emblema de equilibrio táctico, sacrificio y temperamento en el mediocampo rojinegro durante los años dorados.",
+    "opciones": ["Juan Manuel Llop", "Alfredo Berti", "Lucas Bernardi"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué histórico goleador del amateurismo y la década de 1920 fue el primer sudamericano transferido a Europa?",
+    "respuesta_resumida": "Julio Libonatti.",
+    "respuesta_ampliada": "Julio Libonatti brilló en Newell's y en la Selección, siendo transferido al Torino de Italia en una época pionera del profesionalismo internacional.",
+    "opciones": ["Julio Libonatti", "Gabino Sosa", "Humberto Libonatti"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero campeón del mundo en México 1986 inició su carrera y tuvo etapas destacadas en Newell's?",
+    "respuesta_resumida": "Nery Pumpido.",
+    "respuesta_ampliada": "Nery Pumpido dejó su sello de seguridad en el arco leproso antes de consagrarse a nivel internacional con la Selección Argentina.",
+    "opciones": ["Nery Pumpido", "Ubaldo Fillol", "Luis Islas"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero desequilibrante y veloz formó una dupla letal en el ataque del Newell's campeón 2004?",
+    "respuesta_resumida": "Mauro Rosales.",
+    "respuesta_ampliada": "Mauro Rosales aportó desborde, velocidad y asistencias extraordinarias para abastecer a los delanteros en el equipo del Tolo Gallego.",
+    "opciones": ["Mauro Rosales", "Ezequiel Ponce", "Ignacio Scocco"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista creativo y elegante manejó los tiempos del equipo en el subcampeonato de la Libertadores 1988 y torneo local?",
+    "respuesta_resumida": "Roque Alfaro / Juan Simón.",
+    "respuesta_ampliada": "Juan Simón, reconvertido con enorme éxito a marcador central, fue un caudillo indiscutido de la defensa leprosa y subcampeón mundial en 1990.",
+    "opciones": ["Juan Simón", "Roque Alfaro", "Gerardo Reinoso"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central experimentado aportó solidez y temperamento en la defensa de Newell's antes de su exitoso paso por Boca?",
+    "respuesta_resumida": "Rolando Schiavi ('Flaco').",
+    "respuesta_ampliada": "El 'Flaco' Schiavi se formó y consolidó en Newell's, destacándose por su bravura defensiva, liderazgo y enorme jerarquía aérea.",
+    "opciones": ["Rolando Schiavi", "Fabricio Coloccini", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central de trayectoria internacional en Europa (Real Madrid, Manchester United) cerró su carrera siendo campeón con Newell's en 2013?",
+    "respuesta_resumida": "Gabriel Heinze ('Gringo').",
+    "respuesta_ampliada": "Gabriel Heinze regresó a Newell's por amor al club y fue pilar fundamental en la defensa del equipo campeón del Tata Martino en 2013.",
+    "opciones": ["Gabriel Heinze", "Walter Samuel", "Mauricio Pochettino"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central y posterior exitoso director técnico fue emblema absoluto del Newell's subcampeón de la Libertadores 1992?",
+    "respuesta_resumida": "Lucas Bernardi (también pieza clave posterior y DT).",
+    "respuesta_ampliada": "Lucas Bernardi dejó una huella imborrable en el club por su inteligencia táctica en el mediocampo, capitanía y posterior conducción técnica.",
+    "opciones": ["Lucas Bernardi", "Diego Mateo", "Hernán Bernardello"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué volante central apodado 'Rasta' se ganó el corazón de la hinchada por su entrega y quite incesante en la era moderna?",
+    "respuesta_resumida": "Diego Mateo ('Gato').",
+    "respuesta_ampliada": "Diego 'Gato' Mateo fue un bastión de temperamento, marca y liderazgo silencioso en el mediocampo leproso durante años.",
+    "opciones": ["Diego Mateo", "Hernán Bernardello", "Julián Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero y extremo zurdo fue figura del Newell's campeón del Metropolitano 1974?",
+    "respuesta_resumida": "Santiago Santamaría ('Cucurucho').",
+    "respuesta_ampliada": "Cucurucho Santamaría deslumbró con su velocidad, centros precisos y capacidad goleadora en la histórica consagración del 74.",
+    "opciones": ["Santiago Santamaría", "Mario Zanabria", "Armando Obberti"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo de enorme clase y pegada fue artífice del título de 1974 y DT posterior?",
+    "respuesta_resumida": "Mario Zanabria.",
+    "respuesta_ampliada": "Mario Zanabria, autor del histórico gol en Arroyito, es recordado como uno de los volantes más lúcidos y cerebrales surgidos de la institución.",
+    "opciones": ["Mario Zanabria", "Américo Gallego", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 126,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué goleador letal de la década de 1970 dejó su marca inconfundible con la camiseta rojinegra?",
+    "respuesta_resumida": "Alfredo Obberti ('Mono').",
+    "respuesta_ampliada": "El 'Mono' Obberti combinaba potencia física, ubicación privilegiada y una pegada formidable que lo erigió en máximo referente de ataque.",
+    "opciones": ["Alfredo Obberti", "Héctor Yazalde", "Aldo Poy"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero histórico de Newell's ostentó el récord de imbatibilidad en el arco rojinegro en 1992?",
+    "respuesta_resumida": "Norberto Scoponi.",
+    "respuesta_ampliada": "Los más de 1000 minutos sin recibir goles consolidaron a Scoponi como uno de los arqueros más seguros y ganadores de la historia del club.",
+    "opciones": ["Norberto Scoponi", "Justo Villar", "Nahuel Guzmán"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido de las inferiores brilló en el fútbol europeo y dejó un gran recuerdo en su paso por el club en los 2000?",
+    "respuesta_resumida": "Luciano Figueroa / Damián Manso.",
+    "respuesta_ampliada": "Damián 'El Puso' Manso cautivó a todos con su habilidad inigualable, gambeta corta y talento puro en el mediocampo ofensivo.",
+    "opciones": ["Damián Manso", "Ezequiel Ponce", "Maxi Urruti"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central se formó en el club y fue baluarte en la defensa de la Selección Argentina y el Inter de Milán?",
+    "respuesta_resumida": "Walter Samuel.",
+    "respuesta_ampliada": "Walter Samuel, apodado 'El Muro', dio sus primeros pasos en el semillero leproso antes de convertirse en uno de los mejores zagueros centrales del mundo.",
+    "opciones": ["Walter Samuel", "Fabricio Coloccini", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central con pasado en Newell's brilló en el fútbol europeo y mundialista sub-20 con Argentina?",
+    "respuesta_resumida": "Fabricio Coloccini.",
+    "respuesta_ampliada": "Coloccini inició su formación en Newell's antes de una destacada trayectoria internacional en clubes como el Milan y el Newcastle.",
+    "opciones": ["Fabricio Coloccini", "Germán Ré", "Marcos Cáceres"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo talentoso brilló en el Newell's subcampeón de la Libertadores 1992 y torneo local?",
+    "respuesta_resumida": "Alfredo Berti / Julio Saldaña.",
+    "respuesta_ampliada": "Julio Saldaña fue un lateral/volante infatigable con enorme despliegue físico y temperamento ganador en el equipo de Bielsa.",
+    "opciones": ["Julio Saldaña", "Ricardo Lunari", "Eduardo Berizzo"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué volante ofensivo apodado 'El Tanque' fue figura y goleador en equipos de distintas épocas leprosas?",
+    "respuesta_resumida": "Oscar Cardozo ('Tacuara' Cardozo - goleador internacional posterior).",
+    "respuesta_ampliada": "Tacuara Cardozo deslumbró en Newell's con su tremenda potencia de zurda y remates de media distancia antes de brillar en Benfica.",
+    "opciones": ["Oscar Cardozo", "Santiago Silva", "Mauro Formica"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero uruguayo dejó una huella goleadora imborrable en el club en la década del 2000?",
+    "respuesta_resumida": "Joaquín Boghossian / Sebastián Taborda.",
+    "respuesta_ampliada": "Joaquín Boghossian fue la gran referencia ofensiva y goleador del equipo en el torneo Apertura 2009 con destacadas actuaciones aéreas.",
+    "opciones": ["Joaquín Boghossian", "Mauro Cejas", "Iván Borghello"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero surgido de la cantera leprosa fue campeón del torneo Inicial 2013 y figura absoluta?",
+    "respuesta_resumida": "Nahuel Guzmán ('Patón').",
+    "respuesta_ampliada": "El 'Patón' Guzmán, con su personalidad única y enorme seguridad bajo los tres palos, fue baluarte del equipo de Martino campeón en 2013.",
+    "opciones": ["Nahuel Guzmán", "Luciano Pocrnjic", "Alan Aguerre"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué frase resume el orgullo de Newell's respecto a sus leyendas e ídolos?",
+    "respuesta_resumida": "'Cuna de campeones, sentido de pertenencia y orgullo mundial'.",
+    "respuesta_ampliada": "El semillero leproso es reconocido globalmente por haber formado a figuras que trascendieron fronteras y conquistaron la gloria eterna.",
+    "opciones": ["'Cuna de campeones y orgullo mundial'", "'Escuela exclusiva de arqueros'", "'Semillero de jugadores locales únicamente'"],
+    "correcta": 0
+  },
+ {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué histórico director técnico condujo a Newell's a la consagración en el Torneo Metropolitano 1974?",
+    "respuesta_resumida": "Juan Carlos Montes ('Pichón').",
+    "respuesta_ampliada": "Juan Carlos 'Pichón' Montes fue el cerebro táctico del histórico equipo que se coronó campeón en 1974 en la cancha de Rosario Central.",
+    "opciones": ["Juan Carlos Montes", "Marcelo Bielsa", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico dirigió al equipo en la inolvidable conquista del campeonato 1987-1988 con plantel 100% de la cantera?",
+    "respuesta_resumida": "José Yudica ('Piojo').",
+    "respuesta_ampliada": "José 'Piojo' Yudica cimentó una campaña extraordinaria basada en el orden defensivo, la contundencia y un sentido de pertenencia absoluto de los jugadores surgidos del club.",
+    "opciones": ["José Yudica", "Marcelo Bielsa", "Jorge Solari"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador revolucionó el fútbol argentino y sudamericano conduciendo a Newell's a los títulos de 1990-91 y Clausura 1992?",
+    "respuesta_resumida": "Marcelo Bielsa ('Loco').",
+    "respuesta_ampliada": "Marcelo Bielsa implantó una metodología de trabajo rigurosa, estudio obsesivo del rival y un juego ofensivo de presión asfixiante que marcó una era.",
+    "opciones": ["Marcelo Bielsa", "Jorge Solari", "Américo Gallego"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Newell's a la consagración en el Torneo Apertura 2004?",
+    "respuesta_resumida": "Américo Gallego ('Tolo').",
+    "respuesta_ampliada": "Américo Rubén Gallego armó un equipo sólido, competitivo y con destellos de gran juego asociado que terminó dando la vuelta olímpica en Avellaneda.",
+    "opciones": ["Américo Gallego", "Gerardo Martino", "Manuel Pellegrini"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador rosarino e ídolo máximo del club logró el Torneo Final 2013 y semifinales de la Copa Libertadores?",
+    "respuesta_resumida": "Gerardo Martino ('Tata').",
+    "respuesta_ampliada": "Gerardo 'Tata' Martino desplegó un fútbol estético, de posesión y vértigo muy elogiado a nivel mundial, enamorando a toda la hinchada leprosa.",
+    "opciones": ["Gerardo Martino", "Eduardo Berizzo", "Lucas Bernardi"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué DT formó y dirigió al equipo que llegó a la final de la Copa Libertadores de América en 1988?",
+    "respuesta_resumida": "José Yudica.",
+    "respuesta_ampliada": "Bajo la conducción de José Yudica, Newell's demostró carácter internacional llegando por primera vez a disputar la final del máximo torneo continental.",
+    "opciones": ["José Yudica", "Marcelo Bielsa", "Juan Carlos Montes"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cómo se denominaba popularmente al estilo táctico implementado por Marcelo Bielsa en Newell's?",
+    "respuesta_resumida": "Presión asfixiante, verticalidad y disciplina táctica estricta.",
+    "respuesta_ampliada": "El equipo de Bielsa se caracterizaba por correr permanentemente, asobornar la salida del rival y buscar el arco contrario con vértigo constante.",
+    "opciones": ["Presión alta, vértigo y rigor táctico", "Juego conservador de contragolpe", "Esquema defensivo de área poblada"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué gran maestro formador y descubridor de talentos dirigió técnicamente a Newell's en distintas etapas institucionales?",
+    "respuesta_resumida": "Jorge Griffa.",
+    "respuesta_ampliada": "Jorge Griffa no solo fue un técnico destacado, sino el arquitecto fundamental de la estructura de divisiones inferiores más prolífica del continente.",
+    "opciones": ["Jorge Griffa", "Isaac Newell", "Adolfo Pedernera"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió al equipo en la segunda final de Copa Libertadores en el año 1992?",
+    "respuesta_resumida": "Marcelo Bielsa.",
+    "respuesta_ampliada": "Marcelo Bielsa estuvo al frente del plantel rojinegro en aquella histórica definición continental disputada frente al São Paulo en Brasil.",
+    "opciones": ["Marcelo Bielsa", "Jorge Solari", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué DT campeón como jugador del club asumió la dirección técnica en temporadas complejas aportando identidad y jerarquía?",
+    "respuesta_resumida": "Lucas Bernardi / Alfredo Berti / Roberto Sensini.",
+    "respuesta_ampliada": "Diversos exjugadores formados en la casa asumieron la responsabilidad del banco de suplentes en etapas de reconstrucción institucional.",
+    "opciones": ["Exjugadores históricos de la institución", "Técnicos extranjeros sin pasado en el club", "Directores deportivos interinos sin licencia"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo tácticamente al equipo durante la etapa del recordado subcampeonato del Apertura 2009?",
+    "respuesta_resumida": "Roberto Sensini ('Boquita').",
+    "respuesta_ampliada": "Roberto Sensini armó un equipo sumamente competitivo que peleó palmo a palmo el campeonato hasta las últimas fechas con gran solidez colectiva.",
+    "opciones": ["Roberto Sensini", "Américo Gallego", "Fernando Gamboa"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué características fundamentales distinguen a los directores técnicos identificados con la escuela de Newell's?",
+    "respuesta_resumida": "Apuesta por el buen juego, protagonismo ofensivo y promoción de juveniles.",
+    "respuesta_ampliada": "La filosofía histórica del club exige entrenadores que prioricen el buen trato de balón, la audacia ofensiva y la confianza en los valores del semillero.",
+    "opciones": ["Vocación ofensiva, buen trato de balón y fe en los juveniles", "Esquemas ultra defensivos especulativos", "Renuncia al uso de jugadores formados en el club"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador campeón del Apertura 2004 declaró su profundo amor por los colores rojinegros tras lograr la estrella?",
+    "respuesta_resumida": "Américo Gallego.",
+    "respuesta_ampliada": "El 'Tolo' Gallego se metió de lleno en el corazón de la hinchada leprosa al conducir al equipo a la gloria en un torneo inolvidable.",
+    "opciones": ["Américo Gallego", "Gerardo Martino", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador implementó conceptos tácticos innovadores en los años 80 que sentaron las bases de los éxitos posteriores?",
+    "respuesta_resumida": "José Yudica y Jorge Solari.",
+    "respuesta_ampliada": "La línea de entrenadores formadores y ganadores de Newell's transformó la mentalidad competitiva de la institución a nivel nacional.",
+    "opciones": ["José Yudica y Jorge Solari", "Entrenadores de corta duración interina", "Cuerpo técnico exclusivo de preparadores físicos"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cómo valoran los hinchas de Newell's la gestión táctica de Gerardo Martino en 2012-2013?",
+    "respuesta_resumida": "Como una de las expresiones futbolísticas más hermosas y efectivas de la historia del club.",
+    "respuesta_ampliada": "El equipo del Tata combinó la salvación del descenso con un rendimiento superlativo que enamoró al fútbol argentino y sudamericano.",
+    "opciones": ["Como una expresión de fútbol hermoso y altamente efectivo", "Como un planteo conservador sin brillo", "Como una etapa de transición sin trascendencia"],
+    "correcta": 0
+  },
+  {
+    "id": 151,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió al equipo en la recordada liguilla pre-libertadores de 1990 con goleada a Central?",
+    "respuesta_resumida": "Marcelo Bielsa.",
+    "respuesta_ampliada": "El impacto táctico del equipo de Bielsa en aquellos años dejó una marca indeleble en los duelos clave frente al clásico rival.",
+    "opciones": ["Marcelo Bielsa", "José Yudica", "Juan Carlos Montes"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué importancia tiene para un director técnico haber surgido de las entrañas de Newell's?",
+    "respuesta_resumida": "Comprender la mística, la exigencia del buen juego y el sentido de pertenencia leproso.",
+    "respuesta_ampliada": "Los entrenadores con raíces en el club entienden de inmediato el paladar negro de la hinchada y la exigencia histórica de formar y ganar con estilo.",
+    "opciones": ["Conocer la mística, la exigencia y el sentido de pertenencia", "Tener mayor presupuesto en contrataciones", "Evitar el uso de divisiones inferiores"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué DT condujo al equipo en el histórico título del Metropolitano 1974 cerrando la campaña en Arroyito?",
+    "respuesta_resumida": "Juan Carlos Montes.",
+    "respuesta_ampliada": "La valentía táctica de Montes para plantar al equipo en cancha visitante aseguró la primera estrella metropolitana de la historia leprosa.",
+    "opciones": ["Juan Carlos Montes", "Ángel Labruna", "Cesar Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cuál fue el denominador común de los cuerpos técnicos que le dieron títulos oficiales a Newell's?",
+    "respuesta_resumida": "Liderazgo firme, convicción ofensiva y aprovechamiento de los talentos del club.",
+    "respuesta_ampliada": "Cada entrenador campeón dejó una impronta inconfundible basada en el trabajo riguroso, la jerarquía táctica y la sintonía con la pasión popular.",
+    "opciones": ["Liderazgo, convicción ofensiva y valorización de la cantera", "Estrategias especulativas basadas en empates", "Dependencia absoluta de jugadores extranjeros"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué frase define el legado de los grandes directores técnicos en Newell's Old Boys?",
+    "respuesta_resumida": "'Arquitectos de la escuela de buen fútbol y mentalidad ganadora'.",
+    "respuesta_ampliada": "Los técnicos que pasaron por el banco rojinegro forjaron la identidad de una institución respetada en todo el planeta por su propuesta futbolística.",
+    "opciones": ["'Arquitectos de la escuela de buen fútbol y mentalidad ganadora'", "'Especialistas en defensa ultraconservadora'", "'Gestores exclusivamente de resultados numéricos'"],
+    "correcta": 0
+  },
+ {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Newell's su primera final histórica de la Copa Libertadores de América?",
+    "respuesta_resumida": "1988.",
+    "respuesta_ampliada": "Bajo la dirección técnica de José Yudica, Newell's llegó por primera vez a la gran final continental de la Copa Libertadores en 1988.",
+    "opciones": ["1988", "1992", "2013"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo disputó Newell's la final de la Copa Libertadores 1988?",
+    "respuesta_resumida": "Nacional de Uruguay.",
+    "respuesta_ampliada": "En la final de 1988, Newell's enfrentó a Nacional de Montevideo, ganando 1-0 la ida en Rosario y cayendo en el partido de vuelta en Uruguay.",
+    "opciones": ["Nacional de Uruguay", "Olimpia de Paraguay", "São Paulo de Brasil"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año alcanzó Newell's su segunda final de la Copa Libertadores de América?",
+    "respuesta_resumida": "1992.",
+    "respuesta_ampliada": "El inolvidable equipo dirigido por Marcelo Bielsa llegó a la final de la Copa Libertadores 1992, enfrentando al poderoso São Paulo.",
+    "opciones": ["1988", "1992", "2005"],
+    "correcta": 1
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero fue gran figura en la definición por penales ante América de Cali en la semifinal de la Libertadores 1992?",
+    "respuesta_resumida": "Norberto Scoponi.",
+    "respuesta_ampliada": "Norberto 'Gringo' Scoponi atajó penales decisivos en la dramática tanda disputada en Colombia, depositando a Newell's en la final de América.",
+    "opciones": ["Norberto Scoponi", "Justo Villar", "Nahuel Guzmán"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se definió la final de la Copa Libertadores 1992 entre Newell's y São Paulo en el estadio Morumbí?",
+    "respuesta_resumida": "Por tiros desde el punto penal tras empate global.",
+    "respuesta_ampliada": "Tras sendas victorias por 1-0 para cada local, el título se definió en Brasil mediante remates desde los doce pasos a favor del conjunto paulista.",
+    "opciones": ["Por tiros desde el punto penal", "Gol de oro en tiempo extra", "Diferencia de goles en campo neutral"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Hasta qué instancia llegó Newell's en su recordada participación en la Copa Libertadores 2013?",
+    "respuesta_resumida": "Semifinales.",
+    "respuesta_ampliada": "El equipo de Gerardo 'Tata' Martino desplegó un fútbol magnífico y alcanzó las semifinales del torneo continental, siendo eliminado por penales ante Atlético Mineiro.",
+    "opciones": ["Semifinales", "Cuartos de final", "Octavos de final"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué gigante continental eliminó Newell's en los cuartos de final de la Copa Libertadores 2013 en La Bombonera?",
+    "respuesta_resumida": "Boca Juniors.",
+    "respuesta_ampliada": "En una serie de cuartos de final electrizante, Newell's superó a Boca Juniors por penales en Buenos Aires tras una tanda interminable de 13 ejecuciones por bando.",
+    "opciones": ["Boca Juniors", "Corinthians de Brasil", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué consideración especial otorga la CONMEBOL a Newell's Old Boys en el plano internacional?",
+    "respuesta_resumida": "Como club clásico de Sudamérica con rica historia copera.",
+    "respuesta_ampliada": "Newell's es reconocido internacionalmente por su protagonismo en torneos CONMEBOL y su constante aporte de figuras a nivel mundial.",
+    "opciones": ["Club clásico de Sudamérica con rica historia", "Único equipo del interior en ganar la Supercopa", "Fundador de la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero fue máximo goleador de la Copa Libertadores 2013 vistiendo la camiseta rojinegra?",
+    "respuesta_resumida": "Ignacio Scocco ('Nacho').",
+    "respuesta_ampliada": "Nacho Scocco aportó goles de jerarquía internacional que encumbraron a Newell's entre los mejores cuatro equipos de América en 2013.",
+    "opciones": ["Ignacio Scocco", "Maxi Rodríguez", "Mauro Formica"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué destacadas actuaciones cumplió Newell's en la Copa Sudamericana y otras copas internacionales a lo largo de su historia?",
+    "respuesta_resumida": "Participaciones competitivas llegando a instancias de eliminación directa avanzada.",
+    "respuesta_ampliada": "El club ha sabido representar al fútbol argentino en diversos certámenes internacionales organizados por CONMEBOL en diferentes décadas.",
+    "opciones": ["Instancias avanzadas de eliminación directa", "Títulos consecutivos invictos", "Participación exclusiva en fases de grupos"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué significado tiene para el hincha leproso competir en torneos internacionales de CONMEBOL?",
+    "respuesta_resumida": "'El sueño continental y la oportunidad de mostrar la mística rojinegra en el mundo'.",
+    "respuesta_ampliada": "Las travesías coperas movilizan multitudes de hinchas leprosos que acompañan al equipo por todo el continente con fervor inigualable.",
+    "opciones": ["'El sueño continental y la mística rojinegra en el mundo'", "Un compromiso secundario sin importancia", "Una exigencia comercial exclusiva"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué entrenador dirigió al equipo en la histórica campaña internacional de la Libertadores 1988?",
+    "respuesta_resumida": "José Yudica.",
+    "respuesta_ampliada": "José 'Piojo' Yudica diagramó estrategias impecables para superar duros cruces ante equipos brasileños, uruguayos y colombianos.",
+    "opciones": ["José Yudica", "Marcelo Bielsa", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué goleador histórico anotó el tanto en la final de ida de la Libertadores 1988 ante Nacional?",
+    "respuesta_resumida": "Jorge Gabrich.",
+    "respuesta_ampliada": "Jorge Gabrich marcó el gol del triunfo 1-0 en el partido de ida disputado en Rosario ante el conjunto uruguayo.",
+    "opciones": ["Jorge Gabrich", "Víctor Ramos", "Roque Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué impresiones dejó el Newell's de Marcelo Bielsa en la edición de la Copa Libertadores 1992?",
+    "respuesta_resumida": "Un nivel futbolístico superlativo, personalidad en canchas difíciles y respeto internacional.",
+    "respuesta_ampliada": "El equipo argentino demostró un rigor táctico y una ambición ofensiva que asombró a los analistas de todo el continente sudamericano.",
+    "opciones": ["Nivel superlativo y personalidad en canchas difíciles", "Estrategia defensiva especulativa", "Eliminación temprana en fase de grupos"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero fue baluarte defensivo clave en la gran campaña internacional del año 2013?",
+    "respuesta_resumida": "Nahuel Guzmán ('Patón').",
+    "respuesta_ampliada": "El 'Patón' Guzmán realizó atajadas monumentales en partidos determinantes de visitante en Brasil y Argentina durante la Copa Libertadores.",
+    "opciones": ["Nahuel Guzmán", "Justo Villar", "Norberto Scoponi"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se recuerda la serie de semifinales de la Libertadores 2013 frente a Atlético Mineiro en Belo Horizonte?",
+    "respuesta_resumida": "Como una batalla épica decidida por detalles mínimos en los penales.",
+    "respuesta_ampliada": "En un ambiente ensordecedor en Brasil, Newell's batalló con hidalguía hasta el último minuto, cayendo ajustadamente en la definición desde los doce pasos.",
+    "opciones": ["Batalla épica definida por penales", "Derrota holgada en los 90 minutos", "Victoria cómoda con equipo alternativo"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué valor histórico tienen las campañas internacionales de Newell's para el fútbol argentino del interior?",
+    "respuesta_resumida": "Demostrar que una institución del interior puede llegar a la cúspide del continente.",
+    "respuesta_ampliada": "Newell's rompió barreras históricas al posicionar al fútbol del interior de Argentina en lo más alto de la consideración internacional en reiteradas oportunidades.",
+    "opciones": ["Demostrar que el interior puede llegar a la cúspide continental", "Servir únicamente como experiencia formativa", "Obtener plazas por invitación especial de CONMEBOL"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué jugadores experimentados guiaron a los jóvenes talentos en la memorable campaña internacional de 2013?",
+    "respuesta_resumida": "Maxi Rodríguez, Gabriel Heinze e Ignacio Scocco.",
+    "respuesta_ampliada": "La columna vertebral experimentada combinada con la juventud del semillero fue la clave del éxito del equipo de Martino en América.",
+    "opciones": ["Maxi Rodríguez, Gabriel Heinze e Ignacio Scocco", "Jugadores exclusivamente extranjeros", "Plantel sin futbolistas de experiencia"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué impacto generan los partidos internacionales de Newell's en sus simpatizantes alrededor del planeta?",
+    "respuesta_resumida": "Un sentimiento de orgullo inquebrantable por portar la estirpe rojinegra.",
+    "respuesta_ampliada": "Cada participación en copas internacionales consolida el prestigio global de una institución nacida para trascender fronteras.",
+    "opciones": ["Orgullo inquebrantable por portar la estirpe rojinegra", "Preocupación por el desgaste físico local", "Indiferencia ante el calendario internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la ambición permanente de Newell's Old Boys en los torneos internacionales oficiales?",
+    "respuesta_resumida": "'Protagonismo, jerarquía copera y la búsqueda constante de la gloria eterna'.",
+    "respuesta_ampliada": "El club mantiene viva la ilusión de volver a conquistar América, fiel a su historia de buen juego, rebeldía y mentalidad ganadora.",
+    "opciones": ["'Protagonismo, jerarquía copera y búsqueda de la gloria eterna'", "'Participar sin exigencias deportivas altas'", "'Priorizar exclusivamente torneos regionales'"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Por qué motivo histórico se conoce popularmente a los hinchas de Newell's como 'Los Leprosos'?",
+    "respuesta_resumida": "Por aceptar jugar un partido benéfico a favor del Patronato de Leprosos en la década de 1920.",
+    "respuesta_ampliada": "El apodo nació con orgullo cuando Newell's aceptó disputar un encuentro benéfico para recaudar fondos en favor del Hospital Carrasco (leprosario), mientras que el tradicional rival declinó la invitación.",
+    "opciones": ["Por aceptar jugar un partido benéfico a favor del Patronato de Leprosos", "Por una epidemia histórica en el Parque Independencia", "Por un cántico despectivo transformado en emblema"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina la imponente y masiva movilización popular que realiza la hinchada de Newell's en la víspera de cada clásico?",
+    "respuesta_resumida": "El Banderazo.",
+    "respuesta_ampliada": "El 'Banderazo' es una creación cultural única de la hinchada leprosa, donde miles de simpatizantes colman el Coloso del Parque para alentar al plantel la víspera del clásico.",
+    "opciones": ["El Banderazo", "La Caravana Rojinegra", "El Gran Recibimiento"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿En qué año se originó la tradición del histórico Banderazo de los hinchas de Newell's?",
+    "respuesta_resumida": "A finales de la década de 1990 (1998/1999).",
+    "respuesta_ampliada": "Surgió como una muestra espontánea de apoyo incondicional previo a los clásicos, convirtiéndose con los años en un fenómeno de convocatoria mundial.",
+    "opciones": ["A fines de los años 90", "En la década de 1970", "En el año 2004"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué significado cultural tiene la frase 'Newell's es una religión' en el sentir de su hinchada?",
+    "respuesta_resumida": "La pasión desmedida, el culto al buen juego y la pertenencia incondicional.",
+    "respuesta_ampliada": "Para el simpatizante leproso, el club trasciende el plano deportivo para convertirse en un estilo de vida, una filosofía y un lazo afectivo familiar inquebrantable.",
+    "opciones": ["Pasión desmedida, culto al buen juego y pertenencia inquebrantable", "Una institución estrictamente religiosa", "Un lema comercial de marketing moderno"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué colores identifican de manera inconfundible la identidad visual y cultural de Newell's Old Boys?",
+    "respuesta_resumida": "El rojo y el negro (rojinegro).",
+    "respuesta_ampliada": "Adoptados en honor a las banderas de Inglaterra (patria de Isaac Newell) y Alemania (patria de su esposa), el rojo y el negro son sagrados.",
+    "opciones": ["Rojo y negro", "Azul y amarillo", "Blanco y celeste"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple la música, los bombos y el cancionero propio en las tribunas del Coloso del Parque?",
+    "respuesta_resumida": "Transmitir un aliento incesante con melodías originales y fervor único.",
+    "respuesta_ampliada": "La hinchada leprosa es reconocida nacionalmente por la creatividad de sus canciones, su ritmo característico y el aliento constante más allá del resultado.",
+    "opciones": ["Transmitir aliento incesante con melodías originales y fervor", "Coreografías sincronizadas sin cánticos", "Aliento condicionado exclusivamente al marcador favorable"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué relación histórica une a Newell's Old Boys con la ciudad de Rosario?",
+    "respuesta_resumida": "Es un pilar cultural, deportivo y social fundamental en la identidad de la ciudad.",
+    "respuesta_ampliada": "Newell's forma parte del pulso cotidiano rosarino, siendo una de las instituciones más arraigadas en el tejido social y urbano de la región.",
+    "opciones": ["Pilar cultural, deportivo y social fundamental de la identidad", "Una entidad ajena a la vida de la ciudad", "Un club con influencia exclusiva en la zona portuaria"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denominan habitualmente las agrupaciones de simpatizantes leprosos distribuidas por el mundo?",
+    "respuesta_resumida": "Peñas leprosas en el país y el exterior.",
+    "respuesta_ampliada": "Existen decenas de peñas oficiales y autoconvocadas de hinchas de Newell's en Buenos Aires, Córdoba, Europa y distintas latitudes del planeta.",
+    "opciones": ["Peñas leprosas en el país y el exterior", "Filiales corporativas oficiales", "Clubes de fanes virtuales únicamente"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué importancia cultural se le atribuye al 'Semillero' leproso en la identidad del club?",
+    "respuesta_resumida": "El orgullo de formar jugadores con estirpe técnica, picardía y vocación ofensiva.",
+    "respuesta_ampliada": "La cantera no solo produce futbolistas de élite, sino que inculca una manera entendible y vistosa de interpretar y sentir este deporte.",
+    "opciones": ["Orgullo de formar jugadores con estirpe técnica y vocación ofensiva", "Una fábrica exclusiva de defensores centrales", "Un centro de formación académica escolar"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué significado tiene el Parque Independencia en la cultura urbana y sentimental del hincha?",
+    "respuesta_resumida": "El hogar histórico, pulmón verde y escenario de los rituales leprosos.",
+    "respuesta_ampliada": "El Parque es el santuario donde convergen las ilusiones de cada fin de semana, rodeado de historia, amigos y familias rojinegras.",
+    "opciones": ["El hogar histórico, pulmón verde y escenario de rituales", "Un sitio de paso sin valor emocional", "Un predio exclusivamente dedicado a ferias"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué artistas, músicos y personalidades de la cultura argentina han manifestado públicamente su amor por Newell's?",
+    "respuesta_resumida": "Reconocidos músicos, escritores y actores de trayectoria nacional e internacional.",
+    "respuesta_ampliada": "Personalidades de la cultura como Fontanarrosa (aunque vinculado al rival, respetó la grandeza), músicos de rock nacional y artistas locales han ensalzado la mística leprosa.",
+    "opciones": ["Reconocidos músicos, escritores y artistas de trayectoria", "Únicamente deportistas profesionales retirados", "Figuras extranjeras sin vínculo con el país"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se expresa el folclore de la hinchada de Newell's en los recibimientos al equipo?",
+    "respuesta_resumida": "Con bengalas de humo rojinegro, papelitos, pirotecnia visual y banderas gigantes.",
+    "respuesta_ampliada": "Los recibimientos en el Coloso son una obra de arte visual creada por los propios hinchas, convirtiendo la salida del equipo en un espectáculo inigualable.",
+    "opciones": ["Con humo rojinegro, papelitos y banderas gigantes", "Con silencio absoluto de respeto institucional", "Con suelta globos blancos únicamente"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué relación existe entre la literatura, el periodismo y la mística futbolera de Newell's?",
+    "respuesta_resumida": "Inspiración constante en libros, crónicas y ensayos sobre fútbol romántico.",
+    "respuesta_ampliada": "La propuesta estética de entrenadores como Bielsa o Martino y la aparición de mitos vivientes han inspirado numerosas obras literarias y periodísticas.",
+    "opciones": ["Inspiración en crónicas y ensayos sobre fútbol romántico", "Ausencia total de menciones en medios gráficos", "Literatura exclusiva de manuales tácticos"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué valor le otorga el hincha leproso al sentido de pertenencia institucional?",
+    "respuesta_resumida": "Un valor supremo e inclaudicable por encima de los resultados deportivos.",
+    "respuesta_ampliada": "El orgullo de ser hinchas de un club fundado por educadores y construido por el esfuerzo colectivo define el ADN del simpatizante.",
+    "opciones": ["Un valor supremo e inclaudicable por encima de los resultados", "Un requisito administrativo secundario", "Una norma impuesta por la AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué representa el Museo Newell's Old Boys dentro de la vida cultural de la institución?",
+    "respuesta_resumida": "El custodio de la memoria histórica, reliquias, trofeos y camisetas sagradas.",
+    "respuesta_ampliada": "Un espacio donde las nuevas generaciones pueden palpar el legado glorioso de más de un siglo de vida institucional.",
+    "opciones": ["El custodio de la memoria histórica, reliquias y trofeos", "Un salón de eventos comerciales exclusivos", "Una oficina administrativa de socios"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se refleja la pasión de la hinchada de Newell's en los momentos deportivos adversos?",
+    "respuesta_resumida": "Con mayor fidelidad, respaldo incondicional y llenando el estadio.",
+    "respuesta_ampliada": "Lejos de abandonar, el hincha leprose se caracteriza por redoblar el aliento y la asistencia perfecta en las difíciles.",
+    "opciones": ["Con mayor fidelidad y respaldo incondicional en las difíciles", "Con ausencia masiva de socios a las tribunas", "Con protestas violentas permanentes"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué significado cultural tiene el escudo oficial del club diseñado por Ernesto Edwards?",
+    "respuesta_resumida": "Las siglas N.O.B. entrelazadas enmarcando la identidad rojinegra.",
+    "respuesta_ampliada": "El diseño clásico con las iniciales Newell's Old Boys y los colores divididos es uno de los emblemas más reconocidos y elegantes del fútbol sudamericano.",
+    "opciones": ["Las siglas N.O.B. entrelazadas con los colores rojinegros", "Un diseño abstracto sin letras identificatorias", "Un escudo modificado anualmente por votación"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol juegan las divisiones inferiores en la fibra íntima de la cultura leprosa?",
+    "respuesta_resumida": "Son el corazón y el motor espiritual que alimenta la ilusión de los hinchas.",
+    "respuesta_ampliada": "Ver debutar a los pibes formados en Bella Vista genera un orgullo inigualable que distingue a Newell's de cualquier otro club.",
+    "opciones": ["El corazón y el motor espiritual de la ilusión institucional", "Un sector prescindible del presupuesto", "Una obligación reglamentaria sin arraigo popular"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase popular resume de manera poética el sentimiento del hincha hacia Newell's?",
+    "respuesta_resumida": "'Newell's es mi vida, mi enfermedad y mi locura hermosa'.",
+    "respuesta_ampliada": "Las expresiones de amor incondicional en banderas, tatuajes y cánticos reflejan una devoción que se transmite de generación en generación.",
+    "opciones": ["'Newell's es mi vida, mi enfermedad y mi locura hermosa'", "'Un pasatiempo de fin de semana'", "'Una pasión condicionada por los títulos'"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se transmite de padres a hijos la pasión por Newell's Old Boys?",
+    "respuesta_resumida": "Como un legado familiar sagrado que se hereda desde la cuna.",
+    "respuesta_ampliada": "Asistir por primera vez al Coloso de la mano de un abuelo o un padre constituye el ritual iniciático de todo leproso de ley.",
+    "opciones": ["Como un legado familiar sagrado heredado desde la cuna", "A través de escuelas de fútbol rentadas obligatorias", "Mediante campañas de afiliación digital"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué impacto cultural genera en Rosario la rivalidad clásica vivida con respeto y pasión?",
+    "respuesta_resumida": "Una identidad futbolera única que distingue a la ciudad a nivel nacional e internacional.",
+    "respuesta_ampliada": "La rivalidad rosarina impregna la cultura urbana, convirtiendo a Rosario en la capital indiscutida de la pasión futbolera del interior.",
+    "opciones": ["Una identidad futbolera única que distingue a la ciudad", "Conflictos sociales permanentes sin arraigo deportivo", "Indiferencia cultural en los barrios rosarinos"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué significa el término 'Paladar Negro' en la jerga cultural e futbolera de Newell's?",
+    "respuesta_resumida": "La exigencia innegociable de buen juego, buen pie y vocación ofensiva.",
+    "respuesta_ampliada": "El hincha de Newell's no solo quiere ganar, sino hacerlo con estilo, estética, buen trato de pelota y protagonismo ofensivo.",
+    "opciones": ["La exigencia innegociable de buen juego y vocación ofensiva", "Una preferencia por indumentaria oscura", "Un exigente protocolo institucional de plateas"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué representan las banderas y telones gigantes diseñados por la hinchada leprosa?",
+    "respuesta_resumida": "El esfuerzo colectivo, la creatividad y el amor desmedido por los colores.",
+    "respuesta_ampliada": "Con un trabajo artesanal inmenso, los simpatizantes confeccionan banderas monumentales que cubren las tribunas en los partidos de alta convocatoria.",
+    "opciones": ["El esfuerzo colectivo, la creatividad y el amor por los colores", "Banderas comerciales provistas por marcas deportivas", "Estándares institucionales obligatorios de CONMEBOL"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué lugar ocupa Newell's Old Boys en el corazón del deporte rosarino y argentino?",
+    "respuesta_resumida": "Un sitial de privilegio como institución modelo, formadora y de arraigo popular.",
+    "respuesta_ampliada": "La historia, los ídolos, los títulos y la incomparable mística de su gente consagran a Newell's como un gigante indiscutido del fútbol argentino.",
+    "opciones": ["Un sitial de privilegio como institución modelo y formadora", "Una entidad deportiva de carácter amateur zonal", "Un club enfocado exclusivamente en disciplinas acuáticas"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es la definición definitiva que resume la cultura de la hinchada de Newell's Old Boys?",
+    "respuesta_resumida": "'Pasión rojinegra, orgullo leproso y una escuela de fútbol y vida'.",
+    "respuesta_ampliada": "La síntesis perfecta entre el legado educador de Isaac Newell, la rebeldía de sus ídolos y el aliento incondicional de su gente en las buenas y en las malas.",
+    "opciones": ["'Pasión rojinegra, orgullo leproso y escuela de fútbol y vida'", "'Aliento condicionado por estrellas logradas'", "'Sentimiento pasajero de fines de semana'"],
+    "correcta": 0
+  },
+  {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curiosa y legendaria historia rodea la llegada de la primera pelota de fútbol y reglamento a Rosario traída por Isaac Newell?",
+    "respuesta_resumida": "Llegó en barco desde Inglaterra en el equipaje personal de Isaac Newell a fines del siglo XIX.",
+    "respuesta_ampliada": "Isaac Newell introdujo los elementos fundacionales del deporte en la región, convirtiendo su colegio en el pionero absoluto en la enseñanza reglada del fútbol en Argentina.",
+    "opciones": ["Llegó en barco desde Inglaterra en su equipaje personal", "Fue un obsequio protocolar de la embajada británica", "Fue confeccionada artesanalmente en los talleres del ferrocarril"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se gestó la histórica decisión que bautizó popularmente a los hinchas de Newell's como 'Leprosos'?",
+    "respuesta_resumida": "Aceptando jugar un partido benéfico para los enfermos del Hospital Carrasco en los años 20.",
+    "respuesta_ampliada": "Mientras el clásico rival rechazó la invitación solidaria, Newell's aceptó de inmediato colaborar con el evento benéfico, adoptando el mote con un orgullo inquebrantable.",
+    "opciones": ["Aceptando jugar un partido benéfico para enfermos del Hospital Carrasco", "Por un apodo puesto por la prensa porteña en los años 40", "Debido a los colores oscuros de la primera camiseta histórica"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota inolvidable marcó la llegada de Diego Maradona a Newell's Old Boys en octubre de 1993?",
+    "respuesta_resumida": "Una multitud desbordó el Coloso y las calles adyacentes para presenciar su primer entrenamiento y amigable presentación.",
+    "respuesta_ampliada": "La locura colectiva fue total; más de 40.000 personas colmaron el estadio en un día laborable solo para ver pisar el césped a Diego con la camiseta rojinegra.",
+    "opciones": ["Una multitud desbordó el Coloso para ver su primer entrenamiento", "Llegó en helicóptero privado al centro de la cancha", "Firmó contrato en secreto en una estancia de las afueras"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota refleja la rigurosidad y obsesión táctica del ciclo de Marcelo Bielsa en Newell's?",
+    "respuesta_resumida": "Las maratónicas sesiones de visualización de videos y análisis detallados de rivales hasta altas horas de la madrugada.",
+    "respuesta_ampliada": "Bielsa vivía literalmente en el predio y sometía a sus jugadores a exigentes prácticas y visionados minuciosos que terminaron forjando campeones.",
+    "opciones": ["Maratónicas sesiones de videos y análisis tácticos nocturnos", "Entrenamientos obligatorios a medianoche bajo lluvia", "Prohibición absoluta de hablar con la prensa durante todo el torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio pintoresco se recuerda del partido en que Newell's gritó campeón del Metropolitano 1974 en Arroyito?",
+    "respuesta_resumida": "El festejo eufórico en territorio rival y el inolvidable gol de chilena de Mario Zanabria para sellar el 2-2.",
+    "respuesta_ampliada": "Dar la vuelta olímpica y consagrarse campeón en la cancha del clásico rival quedó grabado como una de las páginas más épicas de la historia del fútbol argentino.",
+    "opciones": ["El festejo de campeón con gol de chilena agónico en cancha visitante", "La suspensión del partido por invasión pacífica de hinchas leprosos", "La entrega de la copa en el vestuario local por falta de luz"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota destaca la hazaña del plantel 100% de la cantera campeón de la temporada 1987-1988?",
+    "respuesta_resumida": "Ningún jugador había sido contratado en el mercado de pases; todos se conocían desde infantiles.",
+    "respuesta_ampliada": "El equipo de José Yudica demostró que la hermandad gestada en las inferiores del club era suficiente para vencer a los poderosos del fútbol nacional.",
+    "opciones": ["Todos los jugadores se conocían desde infantiles sin refuerzos externos", "Jugaron todo el torneo utilizando camisetas prestadas", "El cuerpo técnico no cobró sueldo hasta levantar la copa"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curiosidad histórica encierran los colores rojo y negro elegidos por Isaac Newell y su esposa?",
+    "respuesta_resumida": "La fusión exacta de las banderas de Inglaterra y Alemania en homenaje a sus patrias de origen.",
+    "respuesta_ampliada": "La unión simétrica de ambos colores dio origen a la divisa rojinegra más elegante y representativa del continente.",
+    "opciones": ["La fusión de las banderas de Inglaterra y Alemania", "Una sugerencia aleatoria de los alumnos del colegio", "Los colores tradicionales del ferrocarril británico"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota se cuenta sobre el nacimiento de la tradición del 'Banderazo' en la previa de los clásicos?",
+    "respuesta_resumida": "Surgió de manera espontánea por hinchas autoconvocados que querían alentar al plantel antes de un duelo clave.",
+    "opciones": ["Surgió espontáneamente por hinchas que querían alentar antes del clásico", "Fue una iniciativa publicitaria de la directiva del club en 1990", "Comenzó como un festejo de cumpleaños de la institución"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota protagonizó Lionel Messi en su infancia vinculada a su paso por las infantiles de Newell's?",
+    "respuesta_resumida": "Convertía goles descomunales en canchas auxiliares y vendía rifas junto a su familia para viajar.",
+    "respuesta_ampliada": "Antes de cruzar el atlántico, Leo ya maravillaba a todos los entrenadores de la cantera leprosa con su talento inigualable con la pelota en los pies.",
+    "opciones": ["Convertía goles descomunales y deslumbraba en las infantiles del club", "Jugaba como arquero en sus inicios en el Parque", "Fue rechazado en su primera prueba oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota memorable dejó Norberto Scoponi en su récord de imbatibilidad en el arco de Newell's?",
+    "respuesta_resumida": "Superar los 1000 minutos sin recibir goles con compañeros que lo alentaban y cuidaban cada pelota.",
+    "respuesta_ampliada": "El 'Gringo' se convirtió en un muro impenetrable durante el torneo de 1992, siendo respaldado por una defensa de jerarquía absoluta.",
+    "opciones": ["Superar los 1000 minutos sin recibir goles oficiales", "Atajar tres penales consecutivos en un mismo partido", "Marcar un gol de arco a arco de tiro libre"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota se relata sobre la construcción de la histórica tribuna techada de cemento en 1925?",
+    "respuesta_resumida": "Fue una obra de ingeniería vanguardista pionera en el interior del país financiada por socios y directivos.",
+    "opciones": ["Una obra de ingeniería vanguardista pionera en el interior del país", "Construida en tiempo récord en menos de un mes", "Financiada íntegramente por un magnate británico anónimo"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio gracioso o curioso se recuerda de la consagración del Torneo Apertura 2004 en Avellaneda?",
+    "respuesta_resumida": "Los hinchas siguiendo el partido por radios portátiles a transistores y festejando en la cancha de Independiente.",
+    "opciones": ["Hinchas siguiendo el partido por radio y festejando en Avellaneda", "El corte de luz accidental en pleno festejo final", "La pérdida de las medallas oficiales del plantel campeón"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota destaca la mística del equipo del 'Tata' Martino en la Copa Libertadores 2013?",
+    "respuesta_resumida": "El aplauso cerrado de estadios rivales en Brasil y Argentina por la propuesta estética de posesión y buen juego.",
+    "opciones": ["El reconocimiento y aplauso de hinchas rivales por su propuesta estética", "Jugar todos los partidos de visitante con camiseta alternativa blanca", "Negarse a concentrar antes de los partidos decisivos"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota rodea el bautismo del estadio con el nombre de 'Marcelo Bielsa' en 2009?",
+    "respuesta_resumida": "Una votación masiva y emotiva de socios que decidieron honrar en vida al ícono máximo de la filosofía del club.",
+    "opciones": ["Una votación masiva de socios para honrar en vida al estratega", "Una imposición directa de la CONMEBOL por mérito deportivo", "Una iniciativa de exjugadores campeones de los 90"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota inolvidable dejó el paso de Gabriel Batistuta por las inferiores y su debut en primera?",
+    "respuesta_resumida": "Su potencia física descomunal y su rápida adaptación al gol antes de transformarse en leyenda.",
+    "opciones": ["Su potencia física descomunal y rápida adaptación al gol", "Comenzó su carrera jugando de marcador central", "Fue descubierto en un torneo amateur de provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota refleja la pasión incondicional de los hinchas leprosos en los viajes internacionales de Copa Libertadores?",
+    "respuesta_resumida": "Caravanas interminables de automóviles, colectivos y aviones colmando ciudades de Uruguay, Brasil y Colombia.",
+    "opciones": ["Caravanas interminables colmando ciudades de todo el continente", "Viajar escondidos en el avión oficial del plantel profesional", "Instalación de carpas gigantes en las puertas de los hoteles rivales"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota se asocia al histórico predio de Bella Vista y la labor de Jorge Griffa en la formación?",
+    "respuesta_resumida": "Detectar talentos ocultos en pueblos recónditos de Argentina con un ojo clínico infalible.",
+    "opciones": ["Detectar talentos en pueblos recónditos con ojo clínico infalible", "Construir las primeras canchas con herramientas propias", "Implementar entrenamientos a oscuras para mejorar la percepción"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio curioso se recuerda de los enfrentamientos de Newell's ante equipos europeos en giras históricas?",
+    "respuesta_resumida": "Sorprender a propios y extraños con un fútbol vistoso de toque y gambeta en canchas del viejo continente.",
+    "opciones": ["Sorprender a rivales europeos con un fútbol vistoso de toque y gambeta", "Jugar con indumentaria prestada por falta de equipaje", "Suspender partidos por temporales de nieve inusuales"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota resalta la jerarquía de los penales pateados en la dramática serie ante Boca en la Bombonera 2013?",
+    "respuesta_resumida": "Una tanda interminable de 13 penales por bando ejecutada con máxima tensión y frialdad.",
+    "opciones": ["Una tanda interminable de 13 penales por bando con máxima tensión", "Definirse con un penal polémico cobrado en el último minuto", "El arquero atajando cinco penales consecutivos"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota ilustra el significado del 'Paladar Negro' exigido históricamente por la platea leprosa?",
+    "respuesta_resumida": "El reproche cariñoso al equipo cuando ganaba jugando mal y la ovación cerrada ante una derrota con exibición de buen fútbol.",
+    "opciones": ["Exigir buen juego estético incluso por encima del resultado numérico", "Rechazar camisetas de marcas deportivas extranjeras", "Prohibir disparos de media distancia sin previa jugada asociada"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota se cuenta sobre la fundación del Colegio Comercial Anglicano y las reglas iniciales del fútbol?",
+    "respuesta_resumida": "Isaac Newell imponía la práctica obligatoria del deporte como herramienta educativa y formativa.",
+    "opciones": ["Isaac Newell imponía la práctica obligatoria del deporte como educación", "Las reglas se tradujeron al español en una servilleta de papel", "El colegio fue el primero en admitir alumnos sin distinción social"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota inmortalizó el paso fugaz pero pasional de Diego Maradona por Newell's en los entrenamientos?",
+    "respuesta_resumida": "La devoción de los juveniles que lo rodeaban en cada práctica absorbiendo sus enseñanzas como un maestro sagrado.",
+    "opciones": ["Los juveniles rodeándolo en prácticas como a un maestro sagrado", "Convertir goles olímpicos en todos los entrenamientos semanales", "Regalar botines personalizados a cada compañero de plantel"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota refleja el compromiso de los referentes en el título de Newell's en el Clausura 1992 bajo el mando de Bielsa?",
+    "respuesta_resumida": "El esfuerzo físico extremo y la disciplina táctica férrea aceptada con convicción absoluta por todo el plantel.",
+    "opciones": ["El esfuerzo físico extremo y disciplina táctica aceptada con convicción", "Concentraciones prolongadas de un mes sin visitas familiares", "Renuncia de premios económicos a cambio de una estrella"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota popular resume el folclore inigualable del hincha de Newell's en las buenas y en las malas?",
+    "respuesta_resumida": "Llenar el estadio bajo diluvios torrenciales o momentos institucionales adversos solo por amor a la camiseta.",
+    "opciones": ["Llenar el estadio bajo diluvios torrenciales solo por amor a la camiseta", "Realizar huelgas de silencio en señal de protesta pacífica", "Regalar entradas a simpatizantes rivales en partidos decisivos"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cuál es la enseñanza anecdótica definitiva que dejan más de 120 años de historia de Newell's Old Boys?",
+    "respuesta_resumida": "'Que la pasión, la escuela formativa y el buen juego son legados eternos que trascienden generaciones'.",
+    "opciones": ["'Que la pasión, escuela formativa y buen juego son legados eternos'", "'Que los títulos se consiguen únicamente con grandes presupuestos'", "'Que el fútbol es solo un negocio moderno sin arraigo popular'"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Por qué motivo Newell's Old Boys es reconocido universalmente como 'El Semillero del Mundo'?",
+    "respuesta_resumida": "Por su inagotable capacidad para formar y proyectar talentos de jerarquía internacional hacia las mejores ligas y selecciones.",
+    "respuesta_ampliada": "La institución ha parido a lo largo de su historia a futbolistas y entrenadores que brillaron en la élite mundial y consiguieron la gloria máxima con la Selección Argentina.",
+    "opciones": ["Por su inagotable capacidad de formar talentos para la élite mundial", "Por ser el club con más incorporaciones extranjeras del país", "Por poseer el presupuesto más alto en divisiones inferiores"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué considerado mejor jugador de la historia del fútbol mundial dio sus primeros pasos infantiles en el semillero leproso?",
+    "respuesta_resumida": "Lionel Messi.",
+    "respuesta_ampliada": "Lionel Messi vistió la camiseta rojinegra en sus categorías infantiles antes de emigrar a Europa, llevando siempre en su corazón el amor por Newell's.",
+    "opciones": ["Lionel Messi", "Diego Maradona", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué legendario goleador de la Selección Argentina y de la Fiorentina se formó íntegramente en Newell's ('Batigol')?",
+    "respuesta_resumida": "Gabriel Omar Batistuta.",
+    "respuesta_ampliada": "Gabriel Batistuta dio sus primeros pasos futbolísticos y se consagró en Newell's antes de iniciar su legendaria carrera internacional.",
+    "opciones": ["Gabriel Omar Batistuta", "Abel Balbo", "Jorge Valdano"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué marcador central y referente defensivo de la Selección Argentina en Italia 1990 surgió de las inferiores leprosas?",
+    "respuesta_resumida": "Roberto Sensini ('Boquita').",
+    "respuesta_ampliada": "Roberto Sensini se formó en Newell's y construyó una trayectoria excepcional en el fútbol europeo (Italia) y con la albiceleste.",
+    "opciones": ["Roberto Sensini", "Mauricio Pochettino", "Walter Samuel"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué prestigioso defensor central y técnico internacional se formó en la prolífica cantera del club?",
+    "respuesta_resumida": "Mauricio Pochettino.",
+    "respuesta_ampliada": "Mauricio Pochettino saltó desde las divisiones inferiores leprosas a la máxima exigencia internacional como jugador y entrenador de clubes de elite.",
+    "opciones": ["Mauricio Pochettino", "Rolando Schiavi", "Fabricio Coloccini"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué defensor central apodado 'El Muro', campeón en el Inter y mundialista, se inició en Newell's?",
+    "respuesta_resumida": "Walter Samuel.",
+    "respuesta_ampliada": "Walter Samuel dio sus primeros pasos formativos en el semillero rojinegro antes de convertirse en uno de los defensores más sólidos del planeta.",
+    "opciones": ["Walter Samuel", "Gabriel Heinze", "Fernando Gamboa"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué gran maestro formador lideró durante décadas la estructura metodológica del semillero de Newell's (Bella Vista)?",
+    "respuesta_resumida": "Jorge Griffa.",
+    "respuesta_ampliada": "Jorge Griffa fue el artífice intelectual y descubridor de talentos que estructuró la escuela formativa más exitosa del fútbol sudamericano.",
+    "opciones": ["Jorge Griffa", "Marcelo Bielsa", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué entrenadores de élite mundial surgieron de las entrañas de Newell's Old Boys aplicando su filosofía en todo el planeta?",
+    "respuesta_resumida": "Marcelo Bielsa y Gerardo Martino.",
+    "respuesta_ampliada": "Tanto Bielsa como Martino llevaron los conceptos de buen juego, presión y vocación ofensiva aprendidos en Newell's a los bancos de las mejores selecciones y clubes del mundo.",
+    "opciones": ["Marcelo Bielsa y Gerardo Martino", "Técnicos exclusivamente europeos sin pasado local", "Entrenadores interinos de corta trayectoria"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué delantero letal de los años 80 y 90, campeón de Copa América con Argentina, se formó en el club?",
+    "respuesta_resumida": "Abel Balbo / Víctor Ramos.",
+    "respuesta_ampliada": "Abel Balbo inició su brillante andadura goleadora en Newell's antes de triunfar en el fútbol italiano y disputar mundiales con la Selección.",
+    "opciones": ["Abel Balbo", "Sergio Almirón", "Roque Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué significado tiene para los clubes europeos fichar jugadores formados en la cantera leprosa?",
+    "respuesta_resumida": "Garantía de calidad técnica, inteligencia táctica y rápida adaptación al profesionalismo.",
+    "respuesta_ampliada": "Los futbolistas formados en Newell's se distinguen históricamente por su excelente lectura táctica, disciplina y técnica depurada.",
+    "opciones": ["Garantía de calidad técnica e inteligencia táctica", "Jugadores enfocados exclusivamente en el rigor físico defensivo", "Necesidad de un período de adaptación prolongado a Europa"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué defensor de trayectoria internacional en Real Madrid y Manchester United se formó y retiró siendo campeón en Newell's?",
+    "respuesta_resumida": "Gabriel Heinze ('Gringo').",
+    "respuesta_ampliada": "Gabriel Heinze proyectó su carrera internacional tras nacer futbolísticamente en el club de sus amores, al cual regresó para consagrarse campeón.",
+    "opciones": ["Gabriel Heinze", "Fabricio Coloccini", "Ezequiel Garay"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué defensor central subcampeón mundial sub-20 y de dilatada trayectoria internacional se inició en el semillero?",
+    "respuesta_resumida": "Fabricio Coloccini.",
+    "respuesta_ampliada": "Coloccini dio sus primeros pasos en Newell's antes de brillar en ligas de máxima exigencia en Europa.",
+    "opciones": ["Fabricio Coloccini", "Germán Ré", "Marcos Cáceres"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué delantero y extremo desequilibrante surgido de la cantera brilló en Europa y en la Selección Argentina (subcampeón mundial 2014)?",
+    "respuesta_resumida": "Ezequiel Lavezzi ('Pocho').",
+    "respuesta_ampliada": "El 'Pocho' Lavezzi se formó en las divisiones inferiores leprosas antes de desplegar su talento vertiginoso en Europa y la selección albiceleste.",
+    "opciones": ["Ezequiel Lavezzi", "Mauro Formica", "Maxi Urruti"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué mediocampista ofensivo talentoso formado en el club brilló en el fútbol italiano y la Selección?",
+    "respuesta_resumida": "Mauro Formica / mediocampistas formados en la cantera leprosa.",
+    "respuesta_ampliada": "El semillero rojinegro es una usina constante de creadores de juego dotados de gran habilidad técnica y visión de cancha.",
+    "opciones": ["Valiosos volantes creativos con depurada técnica", "Especialistas en juego brusco defensivo", "Delanteros de área exclusivamente estáticos"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué arquero surgido de las inferiores del club custodió el arco de la Selección Argentina y triunfó en el fútbol mexicano?",
+    "respuesta_resumida": "Nahuel Guzmán / Nery Pumpido (Pumpido surgido y campeón mundial).",
+    "respuesta_ampliada": "Nery Pumpido, formado en la región y con pasos y raíces en el club, se consagró campeón mundial en 1986 bajo los tres palos de la selección.",
+    "opciones": ["Nery Pumpido", "Luciano Pocrnjic", "Alan Aguerre"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Cómo valoran los especialistas internacionales el sistema de divisiones inferiores de Newell's Old Boys?",
+    "respuesta_resumida": "Como uno de los centros de formación de futbolistas más eficientes y prestigiosos del mundo.",
+    "respuesta_ampliada": "Organismos internacionales y clubes europeos estudian permanentemente la metodología de captación y desarrollo aplicada en Bella Vista.",
+    "opciones": ["Como uno de los centros formativos más prestigiosos del mundo", "Como un sistema amateur sin planificar", "Como una estructura dependiente de fichajes externos"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué rol fundamental cumple el sentido de pertenencia en los jugadores que emigran desde las inferiores leprosas?",
+    "respuesta_resumida": "Mantener un vínculo afectivo inquebrantable y el deseo constante de regresar al club.",
+    "respuesta_ampliada": "Estrellas mundiales formadas en el club demuestran públicamente su amor por Newell's y su sueño de volver a vestir la camiseta rojinegra.",
+    "opciones": ["Mantener un vínculo afectivo y el deseo de regresar al club", "Romper todo lazo institucional al emigrar", "Competir contra el club en etapas posteriores con indiferencia"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué impacto genera en la economía y prestigio institucional la venta de jugadores formados en el semillero?",
+    "respuesta_resumida": "Sustento económico fundamental y prestigio global respaldado por la FIFA.",
+    "respuesta_ampliada": "La transferencia de talentos formados en casa permite mantener la competitividad institucional y el reconocimiento internacional.",
+    "opciones": ["Sustento económico fundamental y prestigio global", "Dependencia exclusiva de aportes externos privados", "Reducción de la exigencia deportiva en divisiones juveniles"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué características técnicas inculca históricamente el semillero de Newell's a sus juveniles?",
+    "respuesta_resumida": "Buen trato de pelota, inteligencia táctica, gambeta y vocación ofensiva.",
+    "respuesta_ampliada": "Desde infantiles, a los chicos se les enseña a interpretar el juego con protagonismo, respeto por la pelota y audacia táctica.",
+    "opciones": ["Buen trato de pelota, inteligencia táctica y vocación ofensiva", "Juego directo de pelotazos largos y fricción", "Esquemas ultra defensivos especulativos"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué significa la frase 'Orgullo Leproso' al ver a jugadores formados en el club triunfar en Mundiales y Champions League?",
+    "respuesta_resumida": "La satisfacción suprema de saber que el ADN rojinegro conquista la cima del planeta.",
+    "respuesta_ampliada": "Ver a exalumnos de la cantera levantar la Copa del Mundo o la Liga de Campeones enaltece el espíritu de toda la hinchada.",
+    "opciones": ["La satisfacción de ver que el ADN rojinegro conquista la cima", "Una anécdota menor sin relevancia institucional", "Un motivo exclusivo de orgullo dirigencial"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué jugadores experimentados surgidos de la cantera regresaron para coronar al club en etapas modernas?",
+    "respuesta_resumida": "Maxi Rodríguez, Ignacio Scocco, Gabriel Heinze, entre otros.",
+    "respuesta_ampliada": "Ídolos formados en el club decidieron regresar en plena vigencia para volcar su experiencia internacional y lograr títulos oficiales.",
+    "opciones": ["Maxi Rodríguez, Ignacio Scocco y Gabriel Heinze", "Futbolistas extranjeros sin pasado formativo en la institución", "Juveniles recién ascendidos sin partidos en Europa"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Cómo se vincula el legado educador de Isaac Newell con la actual excelencia del semillero?",
+    "respuesta_resumida": "En la concepción del deporte como herramienta de formación integral, disciplina y jerarquía.",
+    "respuesta_ampliada": "La visión original del fundador británico de priorizar el fútbol en la enseñanza escolar sentó las bases de la escuela formadora moderna.",
+    "opciones": ["En la concepción del deporte como herramienta de formación integral", "En la imposición exclusiva de normas comerciales estrictas", "En la separación total entre estudio y práctica deportiva"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué legado dejan las sucesivas generaciones de futbolistas formados en Newell's para el fútbol argentino?",
+    "respuesta_resumida": "Una escuela conceptual inconfundible basada en el buen fútbol, la jerarquía y la rebeldía.",
+    "respuesta_ampliada": "El sello distintivo de los talentos salidos de Newell's ha enriquecido el patrimonio futbolístico de la Selección Argentina a lo largo de las décadas.",
+    "opciones": ["Una escuela conceptual inconfundible basada en buen fútbol y jerarquía", "Una escuela basada exclusivamente en rudeza defensiva", "Un estilo de especulación y refugio táctico"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Qué representa globalmente la marca 'Newell's Old Boys - Semillero del Mundo'?",
+    "respuesta_resumida": "Sinónimo indiscutido de talento, cuna de estrellas y excelencia futbolística internacional.",
+    "respuesta_ampliada": "El nombre del club resuena en cada rincón del planeta como sinónimo de calidad inagotable de futbolistas de clase mundial.",
+    "opciones": ["Sinónimo indiscutido de talento y cuna de estrellas mundiales", "Una denominación publicitaria sin sustento histórico real", "Un centro formativo enfocado en disciplinas amateurs únicamente"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero en el Mundo",
+    "pregunta": "¿Cuál es la conclusión definitiva que resume la grandeza del semillero de Newell's Old Boys?",
+    "respuesta_resumida": "'Una fábrica eterna de sueños, campeones y leyendas que iluminan el firmamento del fútbol mundial'.",
+    "respuesta_ampliada": "La obra fundacional de Isaac Newell y la mística rojinegra perdurarán por siempre a través de cada talento que nace en Bella Vista para conquistar el mundo.",
+    "opciones": ["'Una fábrica eterna de sueños, campeones y leyendas del fútbol mundial'", "'Un ciclo formativo agotado por el paso del tiempo'", "'Una fuente de jugadores con proyección exclusivamente local'"],
+    "correcta": 0
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

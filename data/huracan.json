@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Huracán?",
+    "respuesta_resumida": "El 1 de noviembre de 1908 (aunque hubo una reunión preliminar en 1903 en Nueva Pompeya).",
+    "respuesta_ampliada": "El 1 de noviembre de 1908, en la calle Ventana 859 del barrio de Nueva Pompeya, un grupo de jóvenes liderados por José Laguna, Américo Stefanini y Tomás Jeansalles refundó y constituyó oficialmente el Club Atlético Huracán.",
+    "opciones": ["1 de noviembre de 1908", "25 de mayo de 1903", "1 de abril de 1908"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el nombre 'Huracán' y el emblema del globo aerostático que distingue al club?",
+    "respuesta_resumida": "Del globo aerostático 'Huracán' con el que el ingeniero Jorge Newbery realizó una histórica travesía aérea desde Belgrano hasta Brasil en diciembre de 1909.",
+    "respuesta_ampliada": "Tras adoptar el emblema del globo en homenaje a la hazaña de Jorge Newbery en 1909, el pionero de la aviación argentina aceptó ser presidente honorario del club y envió un telegrama histórico felicitando a la institución por sus ascensos.",
+    "opciones": ["Del globo aerostático 'Huracán' de Jorge Newbery", "De un ciclón que azotó Parque Patricios en 1908", "De un barco mercante inglés"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué famosa frase escribió Jorge Newbery en el telegrama enviado a Huracán tras ascender a Primera División en 1913?",
+    "respuesta_resumida": "«El Huracán ha cumplido con su palabra: ha llegado a las altas regiones del fútbol argentino».",
+    "respuesta_ampliada": "En 1911 Jorge Newbery había escrito a la comisión directiva deseando que el club subiera tres categorías sin detenerse; al lograrlo en 1913, envió ese célebre mensaje que quedó grabado en la historia quemera.",
+    "opciones": ["El Huracán ha cumplido con su palabra: ha llegado a las altas regiones", "El Globo volará más alto que ningún otro", "La gloria pertenece a los valientes de Parque Patricios"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente oficial de Huracán tras su fundación en noviembre de 1908?",
+    "respuesta_resumida": "José Laguna.",
+    "respuesta_ampliada": "José Laguna no solo fue el primer presidente de la institución, sino también delantero titular del equipo y años más tarde el primer futbolista de Huracán en jugar y marcar un gol en la Selección Argentina.",
+    "opciones": ["José Laguna", "Jorge Newbery", "Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué barrio porteño nació Huracán en 1908 antes de radicarse definitivamente en Parque Patricios?",
+    "respuesta_resumida": "En el barrio de Nueva Pompeya.",
+    "respuesta_ampliada": "Fundado en Nueva Pompeya, el club instaló en 1914 su campo de juego en Avenida Chiclana y Alagón y en 1924 se mudó al predio actual de Avenida Amancio Alcorta y Luna en Parque Patricios.",
+    "opciones": ["Nueva Pompeya", "Boedo", "Barracas"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Huracán por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1913 (debutando en la máxima categoría en 1914 tras lograr tres ascensos consecutivos).",
+    "respuesta_ampliada": "Cumpliendo la profecía de Jorge Newbery, Huracán ascendió de Tercera a Segunda en 1912 y a Primera División en 1913.",
+    "opciones": ["1913", "1908", "1921"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Huracán su primer campeonato de Primera División?",
+    "respuesta_resumida": "En 1921 (en la Asociación Argentina de Football).",
+    "respuesta_ampliada": "Con figuras históricas como Guillermo Stábile, Ángel Chiesa y Cesáreo Onzari, Huracán obtuvo su primer título de liga en 1921 y repitió al año siguiente logrando el bicampeonato 1921-1922.",
+    "opciones": ["1921", "1925", "1973"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero formado en Huracán fue el máximo goleador del primer Mundial de la historia en Uruguay 1930?",
+    "respuesta_resumida": "Guillermo 'El Filtrador' Stábile (anotó 8 goles en 4 partidos en el Mundial de 1930).",
+    "respuesta_ampliada": "Guillermo Stábile debutó en Huracán en 1924, ganó los campeonatos de 1925 y 1928 con el Globo y se consagró Bota de Oro en la Copa Mundial de 1930.",
+    "opciones": ["Guillermo Stábile", "Herminio Masantonio", "Cesáreo Onzari"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué jugada mundialmente famosa del fútbol nació gracias a un futbolista de Huracán en octubre de 1924?",
+    "respuesta_resumida": "El 'Gol Olímpico' (anotado por el delantero de Huracán Cesáreo Onzari directamente desde un tiro de esquina para Argentina ante Uruguay).",
+    "respuesta_ampliada": "El 2 de octubre de 1924 en cancha de Sportivo Barracas, Cesáreo Onzari ejecutó un córner que ingresó directamente al arco de Uruguay (reciente campeón olímpico en París 1924), dando origen al término 'gol olímpico'.",
+    "opciones": ["El Gol Olímpico (por Cesáreo Onzari en 1924)", "La chilena", "La rabona"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico absoluto de Huracán y uno de los mayores artilleros de la historia del fútbol argentino?",
+    "respuesta_resumida": "Herminio Masantonio (256 goles oficiales en 358 partidos con la camiseta del Globo).",
+    "respuesta_ampliada": "Herminio Masantonio jugó en Huracán entre 1931 y 1945 (con un breve paso por Defensor y Banfield), siendo el tercer máximo goleador de toda la historia del profesionalismo argentino.",
+    "opciones": ["Herminio Masantonio", "Guillermo Stábile", "Miguel Ángel Brindisi"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el histórico dirigente militar y presidente que impulsó la construcción del monumental estadio de cemento de Huracán en Parque Patricios?",
+    "respuesta_resumida": "Teniente Coronel Tomás Adolfo Ducó.",
+    "respuesta_ampliada": "Presidente de Huracán en varias etapas entre 1938 y 1955, Tomás Adolfo Ducó lideró la construcción del imponente estadio inaugurado en 1947 que hoy lleva su nombre.",
+    "opciones": ["Tomás Adolfo Ducó", "José Laguna", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró Huracán su monumental estadio de cemento conocido como 'El Palacio'?",
+    "respuesta_resumida": "El 7 de septiembre de 1947 (victoria 4-3 frente a Boca Juniors).",
+    "respuesta_ampliada": "Con su característica torre mirador y arquitectura monumental en Avenida Amancio Alcorta y Luna, el Estadio Tomás Adolfo Ducó es uno de los escenarios más emblemáticos de Buenos Aires.",
+    "opciones": ["7 de septiembre de 1947", "1 de noviembre de 1908", "16 de septiembre de 1973"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Huracán su primer campeonato de Primera División de la era profesional, dirigido por César Luis Menotti?",
+    "respuesta_resumida": "En 1973 (Torneo Metropolitano 1973).",
+    "respuesta_ampliada": "Considerado uno de los equipos más vistosos de la historia del fútbol argentino, aquel Huracán contaba con figuras como Miguel Ángel Brindisi, Carlos Babington, René Houseman, Omar Larrosa, Roque Avallay y Alfio Basile.",
+    "opciones": ["1973 (Metropolitano 1973)", "1976", "1994"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué título oficial nacional conquistó Huracán en noviembre de 2014 venciendo por penales a Rosario Central en San Juan?",
+    "respuesta_resumida": "La Copa Argentina 2013/14 (dirigido por Néstor Apuzzo y con Marcos Díaz como héroe en los penales).",
+    "respuesta_ampliada": "El 26 de noviembre de 2014 en el Estadio San Juan del Bicentenario, Huracán cortó una sequía de 41 años sin títulos oficiales y clasificó a la Copa Libertadores.",
+    "opciones": ["Copa Argentina 2013/14", "Copa Sudamericana 2015", "Copa de la Liga 2014"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro trofeo oficial nacional ganó Huracán en abril de 2015 derrotando 1-0 a River Plate en San Juan?",
+    "respuesta_resumida": "La Supercopa Argentina 2014 (con gol del chileno Edson Puch).",
+    "respuesta_ampliada": "El 25 de abril de 2015 en San Juan, Huracán superó al River Plate de Marcelo Gallardo por 1-0 y levantó su segunda copa nacional oficial en cinco meses.",
+    "opciones": ["Supercopa Argentina 2014", "Trofeo de Campeones 2015", "Copa Bicentenario"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el apodo más emblemático de Huracán y sus simpatizantes, además de 'El Globo'?",
+    "respuesta_resumida": "«Los Quemeros».",
+    "respuesta_ampliada": "El apodo 'Quemeros' nació porque en las primeras décadas del siglo XX funcionaba en las cercanías del club en Parque Patricios y Nueva Pompeya la usina municipal donde se incineraba la basura ('La Quema').",
+    "opciones": ["Los Quemeros", "Los Cuervos", "Los Fortineros"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social histórica de Huracán en Parque Patricios?",
+    "respuesta_resumida": "En Avenida Caseros 3159 (Parque Patricios, Ciudad de Buenos Aires).",
+    "respuesta_ampliada": "Inaugurada en 1941 durante la presidencia de Tomás Adolfo Ducó, su imponente fachada racionalista sobre la Avenida Caseros es patrimonio arquitectónico del barrio.",
+    "opciones": ["Avenida Caseros 3159", "Avenida Amancio Alcorta 2570", "Avenida La Plata 1700"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos campeonatos de Primera División ganó Huracán durante la era amateur en la década de 1920?",
+    "respuesta_resumida": "4 campeonatos amateurs (1921, 1922, 1925 y 1928).",
+    "respuesta_ampliada": "Con cuatro ligas amateurs y un campeonato profesional (1973), Huracán suma 5 campeonatos de Primera División en su historia.",
+    "opciones": ["4 campeonatos amateurs (1921, 1922, 1925 y 1928)", "2 campeonatos amateurs", "6 campeonatos amateurs"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero formado en Huracán fue máximo goleador del fútbol argentino en 1937 con 47 goles (compartiendo el récord de su época con Arsenio Erico)?",
+    "respuesta_resumida": "Herminio Masantonio (anotó 28 goles en 1937 y 30 en 1939; en 1937 fue Arsenio Erico con 47, siendo Masantonio el máximo artillero histórico quemero con 256 goles).",
+    "respuesta_ampliada": "Herminio Masantonio mantuvo una regularidad goleadora extraordinaria durante quince temporadas en Parque Patricios.",
+    "opciones": ["Herminio Masantonio", "Emilio Baldonedo", "Norberto Méndez"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué recordado equipo de Huracán dirigido por Ángel Cappa fue subcampeón del Torneo Clausura 2009 desplegando un fútbol de toque muy elogiado, apodado 'Los Ángeles de Cappa'?",
+    "respuesta_resumida": "El plantel del Clausura 2009 integrado por Javier Pastore, Matías Defederico, Mario Bolatti, Patricio Toranzo y Gastón Monzón.",
+    "respuesta_ampliada": "Aquel equipo maravilló al público argentino con su juego asociado y goleadas memorables antes de perder la definición final en la última fecha ante Vélez bajo el granizo.",
+    "opciones": ["Los Ángeles de Cappa (Clausura 2009)", "Los Matadores", "Los Profesores"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año disputó Huracán por primera vez la final de un torneo internacional oficial organizado por CONMEBOL?",
+    "respuesta_resumida": "En 2015 (final de la Copa Sudamericana 2015 frente a Independiente Santa Fe de Colombia).",
+    "respuesta_ampliada": "Tras eliminar a Tigre, Sport Recife, Defensor Sporting y River Plate en semifinales, Huracán empató 0-0 ambos partidos finales ante Santa Fe y cayó por penales en Bogotá.",
+    "opciones": ["2015 (Copa Sudamericana)", "1974 (Copa Libertadores)", "2009 (Copa Mercosur)"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero surgido de Huracán anotó 17 goles en la Copa América con la Selección Argentina, siendo el máximo goleador histórico del certamen continental?",
+    "respuesta_resumida": "Norberto 'Tucho' Méndez (formado en Huracán, donde jugó entre 1941 y 1947 y luego en 1957-1958).",
+    "respuesta_ampliada": "Nacido en Nueva Pompeya y formado en las divisiones inferiores de Huracán, Norberto Méndez es uno de los mayores talentos surgidos de La Quemita.",
+    "opciones": ["Norberto 'Tucho' Méndez", "Herminio Masantonio", "René Houseman"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Huracán por última vez a Primera División tras ganar un recordado desempate ante Atlético Tucumán en Mendoza?",
+    "respuesta_resumida": "En diciembre de 2014 (victoria 4-1 en tiempo suplementario ante Atlético Tucumán, pocos días después de ganar la Copa Argentina).",
+    "respuesta_ampliada": "En apenas veinte días entre noviembre y diciembre de 2014, Huracán ganó la Copa Argentina y logró el ascenso a Primera División bajo la conducción de Néstor Apuzzo.",
+    "opciones": ["Diciembre de 2014", "Junio de 2007", "Mayo de 2011"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llama el predio de entrenamiento y divisiones inferiores de Huracán ubicado en el sur porteño?",
+    "respuesta_resumida": "Campo de Deportes Jorge Newbery, conocido popularmente como 'La Quemita'.",
+    "respuesta_ampliada": "Ubicado en Mariano Acosta y Avenida Roca, 'La Quemita' es el semillero histórico donde se formaron figuras como René Houseman (en sus inicios en Primera), Antonio Mohamed, Daniel Montenegro y Ramón Ábila.",
+    "opciones": ["La Quemita (Campo de Deportes Jorge Newbery)", "Predio Tita Mattiussi", "La Villa Olímpica"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué distinción honorífica posee Huracán en la historia del fútbol argentino por su trayectoria centenaria y convocatoria?",
+    "respuesta_resumida": "Es considerado históricamente por la prensa y la afición como el 'Sexto Grande' del fútbol argentino.",
+    "respuesta_ampliada": "Con 13 títulos oficiales (5 ligas y 8 copas nacionales), su imponente estadio de cemento y su historia desde 1908, Huracán ocupa un lugar destacado entre los clubes tradicionales del país.",
+    "opciones": ["El Sexto Grande del fútbol argentino", "El Primer Campeón Mundial", "El Rey de Copas"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales en total (sumando ligas de Primera División y copas nacionales) ha conquistado Huracán en su historia?",
+    "respuesta_resumida": "13 títulos oficiales (5 campeonatos de Primera División y 8 copas nacionales).",
+    "respuesta_ampliada": "Su vitrina incluye 4 ligas amateurs (1921, 1922, 1925 y 1928), 1 liga profesional (Metropolitano 1973), 6 copas nacionales de la era amateur/década del 40 y 2 copas nacionales modernas (Copa Argentina 2013/14 y Supercopa Argentina 2014).",
+    "opciones": ["13 títulos oficiales", "8 títulos oficiales", "18 títulos oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se consagró Huracán campeón del Torneo Metropolitano de 1973 dirigido por César Luis Menotti?",
+    "respuesta_resumida": "Se aseguró el título dos fechas antes del final (el 16 de septiembre de 1973, pese a caer 2-1 ante Gimnasia LP en El Palacio, beneficiado por la derrota de Boca Juniors).",
+    "respuesta_ampliada": "Con un juego ofensivo brillante y 62 goles a favor en 32 fechas, Huracán conquistó su primer título profesional con figuras como Brindisi, Babington, Houseman, Larrosa y Avallay.",
+    "opciones": ["Se consagró dos fechas antes del cierre del Metropolitano 1973", "Venció por penales a Boca Juniors en la final", "Salió campeón invicto sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copas nacionales oficiales de la era amateur conquistó Huracán durante la década de 1920?",
+    "respuesta_resumida": "La Copa Estímulo 1920 y tres ediciones de la Copa Dr. Carlos Ibarguren (1922, 1925 y 1928).",
+    "respuesta_ampliada": "Durante su época dorada de los años 20, Huracán dominó los duelos interligas entre el campeón porteño y el campeón rosarino, ganando tres Copas Ibarguren.",
+    "opciones": ["Copa Estímulo 1920 y tres Copas Ibarguren (1922, 1925 y 1928)", "Copa Competencia 1915 y Copa Honor 1918", "Copa Beccar Varela 1932 y 1933"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copas nacionales oficiales de la era profesional conquistó Huracán durante la década de 1940?",
+    "respuesta_resumida": "La Copa Adrián C. Escobar 1942, la Copa Adrián C. Escobar 1943 y la Copa de Competencia Británica George VI 1944.",
+    "respuesta_ampliada": "Con delanteros legendarios como Herminio Masantonio, Norberto Méndez, Emilio Baldonedo y Llamil Simes, Huracán ganó tres copas nacionales seguidas entre 1942 y 1944.",
+    "opciones": ["Dos Copas Adrián Escobar (1942 y 1943) y la Copa Británica (1944)", "Dos Copas Argentina y una Supercopa", "Copa Ibarguren 1945 y Copa República 1946"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Huracán la final de la Copa Argentina 2013/14 frente a Rosario Central en San Juan?",
+    "respuesta_resumida": "Empató 0-0 en los 90 minutos y venció 5-4 en la tanda de penales el 26 de noviembre de 2014 con dos atajadas de Marcos Díaz.",
+    "respuesta_ampliada": "El arquero Marcos Díaz atajó los remates de Mauricio Caranta y Hernán Encina, mientras que Federico Mancinelli convirtió el penal decisivo para darle el título al Globo.",
+    "opciones": ["Empate 0-0 y victoria 5-4 en los penales con Marcos Díaz como figura", "Victoria 2-0 en tiempo reglamentario", "Victoria 1-0 en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "10 a 1 frente a Rosario Central (en el Torneo Nacional de 1970) y 9 a 0 frente a Colón de Santa Fe (en 1972).",
+    "respuesta_ampliada": "El 20 de diciembre de 1970 en El Palacio de Parque Patricios, Huracán derrotó 10-1 a Rosario Central (que presentó juveniles por huelga de profesionales), marcando su mayor registro goleador oficial.",
+    "opciones": ["10 a 1 contra Rosario Central (1970) y 9 a 0 contra Colón (1972)", "8 a 0 contra Boca Juniors (1944)", "11 a 2 contra Atlanta (1935)"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Huracán fue el máximo goleador del Campeonato de Primera División de 1943 con 23 tantos?",
+    "respuesta_resumida": "Luis Arrieta (compartiendo el liderato de goleo con Ángel Labruna y Raúl Frutos).",
+    "respuesta_ampliada": "Luis Arrieta anotó 109 goles en 145 partidos en Huracán, ostentando uno de los mejores promedios goleadores de la historia del club.",
+    "opciones": ["Luis Arrieta", "Herminio Masantonio", "Norberto Méndez"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Huracán fue el máximo goleador del Torneo Clausura 1991 con 11 tantos?",
+    "respuesta_resumida": "Esteban 'Gallego' González.",
+    "respuesta_ampliada": "Esteban González brilló en Huracán en el inicio de los años 90 tras el regreso a Primera División en 1990.",
+    "opciones": ["Esteban González", "Antonio Mohamed", "Hugo Guerra"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué torneo de la década de 1990 Huracán peleó el título hasta la última fecha bajo la dirección de Héctor Cúper?",
+    "respuesta_resumida": "En el Torneo Clausura 1994 (siendo subcampeón detrás de Independiente tras caer en la última fecha en Avellaneda).",
+    "respuesta_ampliada": "Aquel equipo dirigido por Héctor Cúper y liderado en cancha por Hugo Morales, Walter Pelletti, Pedro Barrios y Víctor Hugo Delgado desplegó un gran fútbol en 1994.",
+    "opciones": ["Torneo Clausura 1994", "Torneo Apertura 1991", "Torneo Clausura 1998"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito histórico protagonizó Huracán en diciembre de 2014 en apenas 19 días?",
+    "respuesta_resumida": "Ganó la Copa Argentina 2013/14 (el 26 de noviembre) y ascendió a Primera División venciendo 4-1 a Atlético Tucumán (el 14 de diciembre), convirtiéndose en el único club argentino en jugar la Copa Libertadores estando inicialmente en la B Nacional.",
+    "respuesta_ampliada": "Gracias a su consagración en la Copa Argentina antes de concretar el ascenso en el desempate, Huracán aseguró su boleto a la Copa Libertadores 2015.",
+    "opciones": ["Ganó la Copa Argentina y ascendió a Primera en 19 días", "Ganó tres copas nacionales en un mes", "Salió campeón invicto de Primera y Segunda a la vez"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién anotó el gol de Huracán en la final de la Supercopa Argentina 2014 frente a River Plate en San Juan?",
+    "respuesta_resumida": "Edson Puch (a los 21 minutos del primer tiempo para el 1-0 definitivo).",
+    "respuesta_ampliada": "El 25 de abril de 2015 en el Estadio San Juan del Bicentenario, el delantero chileno Edson Puch marcó el tanto del triunfo ante el River de Marcelo Gallardo.",
+    "opciones": ["Edson Puch", "Ramón Ábila", "Patricio Toranzo"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Huracán en el Campeonato de Primera División de 1921 al ganar su primer título?",
+    "respuesta_resumida": "Ganó 14 de los 18 partidos disputados con apenas una derrota, aventajando por tres puntos a Del Plata y Boca Juniors.",
+    "respuesta_ampliada": "En 1922 defendió con éxito su corona ganando el bicampeonato amateur y la Copa Ibarguren.",
+    "opciones": ["Ganó 14 de 18 partidos con una sola derrota", "Ganó todos los partidos 5-0", "No recibió ningún gol en todo el año"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Huracán fue el máximo goleador del Torneo Metropolitano 1973 ganado por el equipo de Menotti?",
+    "respuesta_resumida": "Omar Larrosa (15 goles) y Roque Avallay (17 goles), acompañados por Miguel Ángel Brindisi (16 goles) y René Houseman (10 goles).",
+    "respuesta_ampliada": "La distribución goleadora de aquel equipo fue extraordinaria, con cuatro futbolistas superando la decena de tantos en el certamen.",
+    "opciones": ["Roque Avallay, Miguel Brindisi, Omar Larrosa y René Houseman", "Herminio Masantonio y Guillermo Stábile", "Ramón Ábila y Matías Cóccaro"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año logró Huracán el campeonato de Primera B Nacional bajo la conducción de Carlos Babington para volver a Primera División?",
+    "respuesta_resumida": "En la temporada 1989/90 (consagrándose campeón en abril de 1990 con Antonio Mohamed como figura y goleador).",
+    "respuesta_ampliada": "Tras cuatro años en el ascenso desde 1986, Huracán regresó a Primera División ganando el torneo de punta a punta.",
+    "opciones": ["Temporada 1989/90", "Temporada 1984/85", "Temporada 1999/00"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué rival venció Huracán en la final de la Copa de Competencia Británica George VI en diciembre de 1944?",
+    "respuesta_resumida": "A Boca Juniors (4 a 2 en cancha de San Lorenzo, con dos goles de Juan Carlos Salvini, uno de Atilio Mellone y uno de Norberto Méndez).",
+    "respuesta_ampliada": "El 9 de diciembre de 1944 Huracán derrotó 4-2 a Boca Juniors en una final vibrante para levantar la Copa Británica.",
+    "opciones": ["Boca Juniors (4-2)", "River Plate (3-1)", "Independiente (2-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero paraguayo de Huracán fue el máximo goleador del Campeonato de Primera División de 1944 con 26 tantos?",
+    "respuesta_resumida": "Atilio Mellone.",
+    "respuesta_ampliada": "Atilio Mellone brilló en Huracán en 1944-1945 formando un ataque temible junto a Norberto Méndez, Herminio Masantonio y Llamil Simes.",
+    "opciones": ["Atilio Mellone", "Arsenio Erico", "José Saturnino Cardozo"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año disputó Huracán las semifinales de la Copa Libertadores de América por primera vez en su historia?",
+    "respuesta_resumida": "En 1974 (tras ganar el Metropolitano 1973).",
+    "respuesta_ampliada": "En su debut en la Copa Libertadores en 1974, Huracán ganó su grupo ante Rosario Central, Unión Española y Colo-Colo y alcanzó el triangular semifinal junto a Independiente y Peñarol.",
+    "opciones": ["1974", "1968", "2015"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció el equipo de Ángel Cappa en el Torneo Clausura 2009 en cuanto a goles anotados?",
+    "respuesta_resumida": "Fue el equipo más goleador del torneo con 35 tantos en 19 partidos, logrando goleadas memorables como 4-0 a Arsenal, 4-1 a Racing y 3-0 a River Plate.",
+    "respuesta_ampliada": "Aquel equipo quedó en la memoria colectiva del fútbol argentino por su juego de posesión, paredes y audacia ofensiva.",
+    "opciones": ["Equipo más goleador del torneo con 35 goles en 19 fechas", "Ganó los 19 partidos del campeonato", "No recibió ningún gol en contra"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Huracán fue goleador del Torneo Apertura 2008 / Clausura 2009 con 11 goles en el equipo de Ángel Cappa?",
+    "respuesta_resumida": "Javier Pastore y Matías Defederico (anotaron 7 y 5 goles respectivamente, acompañados por Federico Nieto y César Carranza).",
+    "respuesta_ampliada": "Javier Pastore fue elegido la gran revelación del fútbol argentino en 2009 antes de ser transferido al Palermo de Italia y al PSG.",
+    "opciones": ["Javier Pastore y Matías Defederico", "Ramón Ábila y Cristian Espinoza", "Daniel Montenegro y Gastón Casas"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero surgido en Córdoba brilló en Huracán entre 2014 y 2016 anotando 53 goles oficiales y siendo figura en la Copa Argentina y la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Ramón 'Wanchope' Ábila.",
+    "respuesta_ampliada": "Ramón Ábila se convirtió en uno de los máximos goleadores modernos del Globo, marcando goles decisivos en torneos locales e internacionales.",
+    "opciones": ["Ramón Ábila", "Matías Cóccaro", "Ignacio Pussetto"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año peleó Huracán hasta la última fecha el título de la Liga Profesional de Fútbol bajo la conducción de Frank Darío Kudelka?",
+    "respuesta_resumida": "En la Liga Profesional 2024 (llegando a la última jornada en diciembre de 2024 con chances directas de ser campeón ante Vélez Sarsfield).",
+    "respuesta_ampliada": "Durante todo 2024 Huracán protagonizó una campaña extraordinaria liderada por figuras como Hernán Galíndez, Rodrigo Echeverría y Walter Mazzantti.",
+    "opciones": ["Liga Profesional 2024", "Liga Profesional 2021", "Superliga 2017/18"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Huracán la Copa Adrián C. Escobar de 1942 y 1943?",
+    "respuesta_resumida": "Venciendo en las finales a River Plate (2-0 en 1942) y a Platense (por mayor cantidad de tiros de esquina tras empatar 0-0 en 1943).",
+    "respuesta_ampliada": "La Copa Adrián Escobar reunía a los siete primeros equipos de la tabla de Primera División en partidos eliminatorios intensos en un mismo día.",
+    "opciones": ["Venciendo a River Plate en 1942 y a Platense en 1943", "Venciendo a Boca Juniors en ambas finales", "Goleando a Racing Club en Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino formado en Huracán fue goleador del Torneo Clausura 2000 con 14 goles?",
+    "respuesta_resumida": "Esteban Fuertes (en Colón) y en Huracán brilló Gastón Casas (goleador del ascenso 1999/2000 con 30 tantos).",
+    "respuesta_ampliada": "Gastón Casas anotó 30 goles en la temporada 1999/2000 bajo la dirección de Carlos Babington para devolver a Huracán a Primera División.",
+    "opciones": ["Gastón Casas (30 goles en 1999/2000)", "Daniel Montenegro", "Lucho González"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué equipo uruguayo sufrió una goleada 5-1 ante Huracán en Parque Patricios en la Copa Libertadores 1974?",
+    "respuesta_resumida": "Unión Española de Chile (5-1 en El Palacio el 26 de marzo de 1974 con triplete de Miguel Ángel Brindisi).",
+    "respuesta_ampliada": "Aquella noche en Parque Patricios Miguel Ángel Brindisi marcó tres goles en una exhibición inolvidable del equipo campeón de 1973.",
+    "opciones": ["Unión Española de Chile (5-1 con triplete de Brindisi)", "Peñarol de Montevideo", "Cerro Porteño"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos partidos oficiales invicto acumuló Huracán en el inicio de la era de Néstor Apuzzo entre noviembre de 2014 y febrero de 2015?",
+    "respuesta_resumida": "Encadenó una racha histórica que incluyó la final de la Copa Argentina, el ascenso ante Atlético Tucumán y la goleada 4-0 en Lima ante Alianza Lima por Copa Libertadores.",
+    "respuesta_ampliada": "La victoria 4-0 en Perú ante Alianza Lima en febrero de 2015 fue la mayor goleada visitante de Huracán en la historia de la Copa Libertadores.",
+    "opciones": ["Incluyó el 4-0 visitante ante Alianza Lima en la Libertadores 2015", "Perdió todos sus partidos internacionales", "No jugó torneos internacionales en 2015"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio de Huracán?",
+    "respuesta_resumida": "Estadio Tomás Adolfo Ducó (conocido popularmente como 'El Palacio').",
+    "respuesta_ampliada": "Inaugurado el 7 de septiembre de 1947 en el barrio de Parque Patricios, lleva el nombre de Tomás Adolfo Ducó desde 1967 en homenaje al presidente que impulsó y dirigió su construcción monumental en cemento.",
+    "opciones": ["Estadio Tomás Adolfo Ducó (El Palacio)", "Estadio Jorge Newbery", "Estadio Herminio Masantonio"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué al Estadio Tomás Adolfo Ducó se lo conoce popularmente como 'El Palacio'?",
+    "respuesta_resumida": "Por su monumental arquitectura de hormigón armado, sus torres miradores y sus amplias escalinatas de acceso, consideradas palaciegas al momento de su inauguración en 1947.",
+    "respuesta_ampliada": "Diseñado por los arquitectos Curuchet, Giner y Villar, su estética monumental lo convirtió en una joya arquitectónica declarada Patrimonio Histórico y Cultural de la Ciudad de Buenos Aires.",
+    "opciones": ["Por su arquitectura monumental de hormigón y sus torres miradores", "Porque fue construido sobre un antiguo palacio presidencial", "Porque tiene techos recubiertos en oro"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la Ciudad de Buenos Aires se encuentra emplazado el Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "En Avenida Amancio Alcorta 2570, esquina calle Luna (barrio de Parque Patricios).",
+    "respuesta_ampliada": "Emplazado en el corazón del sur porteño, se encuentra a apenas un par de kilómetros del estadio de su clásico rival, San Lorenzo de Almagro.",
+    "opciones": ["Avenida Amancio Alcorta 2570 y Luna (Parque Patricios)", "Avenida Caseros 3159", "Avenida Chiclana y Alagón"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Quién anotó el primer gol oficial en el inaugurado Estadio Tomás Adolfo Ducó el 7 de septiembre de 1947?",
+    "respuesta_resumida": "Néstor 'Pipo' Rossi (en contra o Llamil Simes / Juan Carlos Salvini; el primer tanto quemero fue de Juan Carlos Salvini en la victoria 4-3 ante Boca Juniors).",
+    "respuesta_ampliada": "El 7 de septiembre de 1947 Huracán estrenó oficialmente su estadio de cemento venciendo 4-3 a Boca Juniors en un partido vibrante ante más de 70.000 espectadores.",
+    "opciones": ["Juan Carlos Salvini (en la victoria 4-3 ante Boca Juniors)", "Herminio Masantonio", "René Houseman"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué distinción patrimonial oficial recibió el Estadio Tomás Adolfo Ducó por parte de la Legislatura de la Ciudad de Buenos Aires en 2007?",
+    "respuesta_resumida": "Fue declarado Patrimonio Histórico y Cultural de la Ciudad Autónoma de Buenos Aires.",
+    "respuesta_ampliada": "Gracias a su conservación arquitectónica original de 1947, el Palacio Ducó está protegido legalmente como bien patrimonial porteño.",
+    "opciones": ["Patrimonio Histórico y Cultural de la Ciudad de Buenos Aires", "Estadio Olímpico Nacional", "Monumento Natural de la Reserva Sur"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual habilitada del Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "Alrededor de 48.314 espectadores (siendo uno de los cinco estadios de mayor capacidad de Argentina).",
+    "respuesta_ampliada": "En las décadas de 1940 y 1950 llegó a albergar más de 80.000 personas de pie antes de la colocación de butacas y normativas modernas de seguridad.",
+    "opciones": ["Alrededor de 48.314 espectadores", "Unos 25.000 espectadores", "Más de 85.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llaman las cuatro tribunas principales del Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "Platea Alcorta (oficial, con la torre mirador), Platea Miravé, Popular Local Guillermo Stábile (cabecera Bonavena) y Popular Visitante Herminio Masantonio (cabecera Luna).",
+    "respuesta_ampliada": "Los nombres de sus tribunas rinden homenaje a los máximos ídolos históricos de la institución: Guillermo Stábile, Herminio Masantonio y Ringo Bonavena.",
+    "opciones": ["Platea Alcorta, Platea Miravé, Cabecera Stábile y Cabecera Masantonio", "Tribuna Menotti y Tribuna Houseman", "Platea Norte y Platea Sur"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso boxeador argentino e ídolo popular hincha de Huracán da nombre a la cabecera popular local de la calle Lavardén/Bonavena?",
+    "respuesta_resumida": "Oscar Natalio 'Ringo' Bonavena (cuya estatua también se encuentra en el acceso al estadio).",
+    "respuesta_ampliada": "Ringo Bonavena era un fanático incondicional de Huracán y entrenaba en el gimnasio del club; tras su fallecimiento en 1976, la calle lindera y la cabecera local llevan su nombre.",
+    "opciones": ["Oscar 'Ringo' Bonavena", "Carlos Monzón", "Nicolino Locche"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa película argentina ganadora del premio Óscar en 2010 filmó su célebre escena de plano secuencia en el estadio de Huracán?",
+    "respuesta_resumida": "«El secreto de sus ojos» (dirigida por Juan José Campanella).",
+    "respuesta_ampliada": "La icónica toma aérea que desciende desde afuera del estadio hasta la tribuna en medio de un partido nocturno fue filmada en el Estadio Tomás Adolfo Ducó.",
+    "opciones": ["El secreto de sus ojos", "Nueve reinas", "La historia oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa banda de rock argentino eligió el Estadio Tomás Adolfo Ducó para múltiples recitales históricos desde fines de los años 90?",
+    "respuesta_resumida": "La Renga, Patricio Rey y sus Redonditos de Ricota (en 1993 y 1994), Divididos, Los Piojos y Guns N' Roses.",
+    "respuesta_ampliada": "Los históricos conciertos de Los Redondos en noviembre de 1993 y mayo de 1994 en Parque Patricios quedaron grabados en la cultura rockera argentina.",
+    "opciones": ["Patricio Rey y sus Redonditos de Ricota y La Renga", "The Beatles", "Nirvana"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde estaba ubicada la anterior cancha de madera de Huracán entre 1924 y 1943 antes de levantarse el Palacio de cemento?",
+    "respuesta_resumida": "En el mismo predio de Avenida Amancio Alcorta y Luna (tras haber tenido previamente canchas en Avenida Chiclana y en Cobo y Caseros).",
+    "respuesta_ampliada": "Entre 1943 y 1947, mientras se construía el estadio de hormigón armado, Huracán jugó como local en los estadios de Ferro, San Lorenzo y Boca Juniors.",
+    "opciones": ["En el mismo predio de Amancio Alcorta y Luna", "En el barrio de Palermo", "En la ciudad de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué elemento arquitectónico distintivo corona la parte central de la Platea oficial sobre Avenida Amancio Alcorta?",
+    "respuesta_resumida": "La Torre Mirador (de estilo monumental racionalista con el mástil donde flamea la bandera del Globo).",
+    "respuesta_ampliada": "Visible desde gran parte de Parque Patricios, la Torre Mirador es el ícono visual inconfundible del Estadio Tomás Adolfo Ducó.",
+    "opciones": ["La Torre Mirador sobre Avenida Amancio Alcorta", "Un techo corredizo de vidrio", "Una cúpula dorada"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró el sistema de iluminación artificial del Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "En 1958 (y renovado íntegramente con tecnología LED de estándares CONMEBOL en 2020-2022).",
+    "respuesta_ampliada": "Con las nuevas luminarias LED, el Palacio Ducó albergó noches de Copa Libertadores y Copa Sudamericana con estándar internacional.",
+    "opciones": ["1958 (y renovado con LED en 2020-2022)", "1930", "1995"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido decisivo de la final de la Copa Sudamericana 2015 disputó Huracán en el Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "La final de ida el 2 de diciembre de 2015 frente a Independiente Santa Fe de Colombia (empate 0-0 ante un estadio repleto).",
+    "respuesta_ampliada": "Fue la primera final continental de clubes disputada en la historia del Estadio Tomás Adolfo Ducó.",
+    "opciones": ["La final de ida de la Copa Sudamericana 2015 ante Santa Fe (0-0)", "La final de la Copa Libertadores 1974", "La final de la Copa Intercontinental 1973"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué club argentino utilizó el Estadio Tomás Adolfo Ducó como local durante años mientras construía su propio estadio en los años 80 y 90?",
+    "respuesta_resumida": "San Lorenzo de Almagro (en numerosos partidos entre 1980 y 1993) y también Barracas Central y Argentinos Juniors en distintas épocas.",
+    "respuesta_ampliada": "Por su excelente campo de juego y gran capacidad en el sur porteño, el Ducó fue sede habitual de partidos oficiales de otros clubes y finales de ascenso.",
+    "opciones": ["San Lorenzo, Barracas Central y Argentinos Juniors", "River Plate durante diez años", "Boca Juniors en los años 70"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Tomás Adolfo Ducó?",
+    "respuesta_resumida": "105 metros de largo por 70 metros de ancho.",
+    "respuesta_ampliada": "El césped del Palacio es reconocido históricamente por su amplitud y calidad para el juego asociado.",
+    "opciones": ["105 x 70 metros", "96 x 62 metros", "112 x 74 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estatua de bronce rinde homenaje al máximo ídolo futbolístico de Huracán de los años 70 en el hall del estadio?",
+    "respuesta_resumida": "Las estatuas de René Houseman, Herminio Masantonio y Ringo Bonavena.",
+    "respuesta_ampliada": "En las instalaciones de la sede y el estadio se preservan esculturas y murales en honor a las máximas glorias quemeras.",
+    "opciones": ["René Houseman, Herminio Masantonio y Ringo Bonavena", "Carlos Bianchi", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord estableció Huracán como local en el Estadio Tomás Adolfo Ducó durante el Torneo Metropolitano de 1973?",
+    "respuesta_resumida": "Ganó 13 de sus 16 partidos en Parque Patricios desplegando un fútbol ofensivo inolvidable.",
+    "respuesta_ampliada": "El Palacio fue una fiesta en cada presentación del equipo de César Luis Menotti durante 1973.",
+    "opciones": ["Ganó 13 de 16 partidos como local en el Metropolitano 1973", "Empató todos los partidos de local", "Jugó todo el torneo fuera de Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento deportivo de los Juegos Olímpicos de la Juventud Buenos Aires 2018 tuvo vínculo con el barrio de Parque Patricios y las instalaciones del club?",
+    "respuesta_resumida": "El Parque Olímpico de la Juventud se emplazó en el sur porteño y las instalaciones de Huracán recibieron delegaciones internacionales de entrenamiento.",
+    "respuesta_ampliada": "Tanto el Ducó como La Quemita funcionaron como sedes de entrenamiento para selecciones extranjeras en competencias internacionales.",
+    "opciones": ["Sede de entrenamiento de delegaciones internacionales", "Albergó las pruebas de natación olímpica", "Fue sede de esquí acuático"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva el museo oficial inaugurado en la sede social y el estadio de Huracán?",
+    "respuesta_resumida": "Museo del Club Atlético Huracán (donde se exhiben las copas oficiales, trofeos desde 1912 y recuerdos de Jorge Newbery).",
+    "respuesta_ampliada": "El museo preserva piezas históricas únicas como el telegrama original de Jorge Newbery de 1913 y los trofeos del Metropolitano 1973 y Copa Argentina 2014.",
+    "opciones": ["Museo del Club Atlético Huracán", "Galería Boedo", "Salón Albiceleste"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se jugó en el Estadio Tomás Adolfo Ducó el primer partido oficial de la historia de la Copa Libertadores disputado en suelo argentino?",
+    "respuesta_resumida": "El 20 de abril de 1960 (cuando San Lorenzo venció 3-0 a Bahía de Brasil haciendo de local en el estadio de Huracán).",
+    "respuesta_ampliada": "El Palacio Ducó tuvo el privilegio histórico de albergar el primer encuentro de Copa Libertadores jugado en la República Argentina.",
+    "opciones": ["20 de abril de 1960", "7 de septiembre de 1947", "15 de mayo de 1974"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular del Estadio Tomás Adolfo Ducó ocupa tradicionalmente la hinchada local de Huracán ('La Banda de la Quema')?",
+    "respuesta_resumida": "La Popular Local Guillermo Stábile (cabecera de la calle Ringo Bonavena).",
+    "respuesta_ampliada": "Desde la cabecera Bonavena se despliegan los recibimientos con globos blancos y rojos característicos del club.",
+    "opciones": ["Popular Local Guillermo Stábile (cabecera Bonavena)", "Platea Miravé", "Cabecera calle Luna"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso director de cine internacional filmó escenas en el Estadio Tomás Adolfo Ducó además de Juan José Campanella?",
+    "respuesta_resumida": "Francis Ford Coppola (filmó escenas de la película 'Tetro' en Parque Patricios y en el estadio de Huracán en 2008).",
+    "respuesta_ampliada": "La estética monumental y clásica del Palacio Ducó atrajo a cineastas nacionales e internacionales.",
+    "opciones": ["Francis Ford Coppola ('Tetro')", "Steven Spielberg", "Martin Scorsese"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se financió principalmente la construcción del Estadio Tomás Adolfo Ducó en la década de 1940?",
+    "respuesta_resumida": "Mediante un crédito otorgado por el Estado Nacional gestionado por Tomás Adolfo Ducó y el aporte masivo de los socios quemeros.",
+    "respuesta_ampliada": "Las obras comenzaron en 1943 y culminaron en septiembre de 1947 con la inauguración oficial.",
+    "opciones": ["Crédito estatal gestionado por Tomás Ducó y aporte de los socios", "Donación de un club inglés", "Venta de todos los jugadores del plantel"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Huracán en el Estadio Tomás Adolfo Ducó frente a River Plate en el Torneo Clausura 2009 dirigido por Ángel Cappa?",
+    "respuesta_resumida": "Victoria 4 a 0 sobre River Plate (el 5 de abril de 2009, con tres goles de Javier Pastore y uno de Matías Defederico).",
+    "respuesta_ampliada": "Aquel 4-0 en El Palacio fue una de las exhibiciones futbolísticas más recordadas de 'Los Ángeles de Cappa'.",
+    "opciones": ["4 a 0 sobre River Plate en abril de 2009", "2 a 1 con gol de arquero", "Empate 3 a 3"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina el clásico histórico barrial que protagonizan Huracán y San Lorenzo de Almagro?",
+    "respuesta_resumida": "El Clásico Porteño (o Clásico de Barrio: Parque Patricios vs. Boedo).",
+    "respuesta_ampliada": "Disputado oficialmente desde octubre de 1915, es el clásico barrial más trascendente de la Ciudad de Buenos Aires y uno de los derbis más pasionales del fútbol argentino.",
+    "opciones": ["El Clásico Porteño (Parque Patricios vs. Boedo)", "El Clásico del Oeste", "El Clásico del Sur"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán sobre San Lorenzo de Almagro en Primera División?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de 1944 en el Viejo Gasómetro) y 4 a 0 (en el Campeonato de 1943).",
+    "respuesta_ampliada": "Con Herminio Masantonio, Norberto Méndez y Emilio Baldonedo en su delantera, Huracán logró sus triunfos más abultados en el clásico porteño durante la década de 1940.",
+    "opciones": ["5 a 1 (en 1944) y 4 a 0 (en 1943)", "6 a 0 (en 1973)", "7 a 2 (en 1928)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Huracán es el máximo goleador histórico del Globo en el clásico frente a San Lorenzo?",
+    "respuesta_resumida": "Herminio Masantonio (con 10 goles oficiales ante el Ciclón, seguido por Emilio Baldonedo con 7).",
+    "respuesta_ampliada": "Herminio Masantonio fue el gran artillero quemero en los clásicos de las décadas de 1930 y 1940.",
+    "opciones": ["Herminio Masantonio (10 goles)", "René Houseman (6 goles)", "Guillermo Stábile (5 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado clásico entre Huracán y San Lorenzo del Torneo Apertura 2001 en Parque Patricios?",
+    "respuesta_resumida": "Victoria de Huracán 1 a 0 (con gol de Cristian Fernández).",
+    "respuesta_ampliada": "Con aquel triunfo en El Palacio, Huracán cortó una extensa racha sin victorias en el clásico porteño.",
+    "opciones": ["1 a 0 a favor de Huracán", "3 a 0 a favor de Huracán", "2 a 2"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se resolvió la histórica final de la Copa de Honor de 1936 disputada entre Huracán y San Lorenzo?",
+    "respuesta_resumida": "San Lorenzo venció 4-2 en cancha de Independiente (tras ir ganando Huracán 2-0 en el primer tiempo con goles de Emilio Baldonedo y Herminio Masantonio).",
+    "respuesta_ampliada": "Aquella final de julio de 1936 fue uno de los clásicos más vibrantes de la década del 30.",
+    "opciones": ["San Lorenzo remontó un 0-2 y ganó 4-2 en cancha de Independiente", "Huracán ganó 3-1 en El Palacio", "Empataron 1-1 y se definió por córners"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán frente a Boca Juniors en Primera División?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de 1945) y 4 a 0 (en el Torneo Apertura 1994 en Parque Patricios).",
+    "respuesta_ampliada": "En octubre de 1994, dirigido por Héctor Cúper, Huracán goleó 4-0 a Boca Juniors en El Palacio con una actuación memorable.",
+    "opciones": ["5 a 1 (1945) y 4 a 0 (1994)", "6 a 0 (1973)", "7 a 1 (1928)"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán sobre River Plate en Primera División?",
+    "respuesta_resumida": "5 a 0 (en el Torneo Metropolitano de 1972) y 4 a 0 (en el Torneo Clausura 2009 en Parque Patricios).",
+    "respuesta_ampliada": "El 30 de julio de 1972 Huracán goleó 5-0 a River Plate con goles de Miguel Ángel Brindisi (2), Carlos Babington, Roque Avallay y Francisco Russo.",
+    "opciones": ["5 a 0 (1972) y 4 a 0 (2009)", "6 a 1 (1943)", "7 a 0 (1925)"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordada eliminación internacional protagonizó Huracán frente a River Plate en las semifinales de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Huracán venció 1-0 en el Estadio Monumental (gol de Cristian Espinoza) y empató 2-2 en Parque Patricios (goles de Patricio Toranzo y Ramón Ábila), eliminando al campeón vigente de América.",
+    "respuesta_ampliada": "En noviembre de 2015, el equipo dirigido por Eduardo Domínguez superó al River Plate de Marcelo Gallardo para clasificar a la final de la Copa Sudamericana.",
+    "opciones": ["Eliminó a River (1-0 en el Monumental y 2-2 en El Palacio)", "Ganó por penales en Núñez", "Perdió la ida 2-0 y remontó 4-0 en Parque Patricios"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán sobre Racing Club en Primera División?",
+    "respuesta_resumida": "5 a 0 (en el Torneo Metropolitano de 1973 rumbo al título de César Luis Menotti).",
+    "respuesta_ampliada": "En aquella campaña campeona de 1973, Huracán goleó 5-0 a Racing Club y 5-2 a Independiente en una muestra de fútbol ofensivo.",
+    "opciones": ["5 a 0 (en el Metropolitano 1973)", "6 a 1 (en 1944)", "4 a 0 (en 2009)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Huracán frente a Independiente en Primera División?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de 1938) y 5 a 2 (en el Metropolitano de 1973).",
+    "respuesta_ampliada": "En el Metropolitano de 1973 Huracán derrotó 5-2 a Independiente en un encuentro brillante de René Houseman y Miguel Ángel Brindisi.",
+    "opciones": ["5 a 1 (1938) y 5 a 2 (1973)", "6 a 0 (1925)", "7 a 2 (1946)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Huracán y Boca Juniors en la final de la Copa de Competencia Británica de 1944?",
+    "respuesta_resumida": "Victoria de Huracán 4 a 2 (el 9 de diciembre de 1944).",
+    "respuesta_ampliada": "Huracán venció a Boca en la final para conquistar uno de los trofeos oficiales más prestigiosos de la década de 1940.",
+    "opciones": ["4 a 2 a favor de Huracán", "2 a 1 a favor de Huracán", "1 a 0 a favor de Huracán"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Huracán anotó un gol memorable de tiro libre en el triunfo 3-0 frente a San Lorenzo en el Torneo Clausura 2010 en Parque Patricios?",
+    "respuesta_resumida": "Patricio Toranzo (anotó un golazo desde fuera del área en la goleada 3-0 del 2 de mayo de 2010, junto a Gastón Machín y Guillermo Goltz de penal).",
+    "respuesta_ampliada": "El 2 de mayo de 2010 en El Palacio, Huracán derrotó 3-0 a San Lorenzo en uno de los clásicos más recordados del siglo XXI.",
+    "opciones": ["Patricio Toranzo (en el 3-0 de mayo de 2010)", "Javier Pastore", "Ramón Ábila"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rivalidad moderna protagonizó Huracán frente a Vélez Sarsfield en las últimas fechas del Clausura 2009 y la Liga Profesional 2024?",
+    "respuesta_resumida": "En ambos campeonatos llegaron peleando el título hasta la última fecha en Liniers, imponiéndose Vélez (1-0 en 2009 y 2-0 en 2024).",
+    "respuesta_ampliada": "Tanto en 2009 con Ángel Cappa como en 2024 con Frank Darío Kudelka, Huracán fue protagonista hasta la última jornada.",
+    "opciones": ["Se enfrentaron en Liniers en la última fecha de 2009 y 2024 por el título", "Huracán ganó ambas finales en Parque Patricios", "Se enfrentaron en la final de la Copa Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo colombiano enfrentó Huracán en la final de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Independiente Santa Fe (empate 0-0 en Buenos Aires, 0-0 en Bogotá y derrota 3-1 en los penales).",
+    "respuesta_ampliada": "En diciembre de 2015 en el Estadio El Campín de Bogotá, Huracán estuvo a un paso de ganar su primer trofeo continental.",
+    "opciones": ["Independiente Santa Fe", "Atlético Nacional", "Millonarios"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Huracán en las semifinales de la Copa Argentina 2013/14 rumbo al título?",
+    "respuesta_resumida": "Atlético de Rafaela (victoria 2-0 en Formosa) tras haber eliminado previamente a Boca Juniors (2-0 en San Juan) y Estudiantes de La Plata (por penales).",
+    "respuesta_ampliada": "El 26 de julio de 2014 en San Juan, Huracán derrotó 2-0 a Boca Juniors con goles de Ramón Ábila y Federico Mancinelli en los dieciseisavos de final.",
+    "opciones": ["Eliminó a Boca Juniors (2-0), Estudiantes LP y Atlético de Rafaela", "Eliminó a River Plate en semifinales", "Venció a Racing Club en cuartos de final"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del clásico entre Huracán y San Lorenzo en la Copa de la Liga 2023 en Parque Patricios?",
+    "respuesta_resumida": "Empate 1 a 1 (con gol de Matías Cóccaro de penal para Huracán y empate agónico de Nahuel Barrios).",
+    "respuesta_ampliada": "En los últimos años el clásico porteño mantuvo una gran paridad en el Estadio Tomás Adolfo Ducó.",
+    "opciones": ["Empate 1 a 1", "Victoria de Huracán 4 a 0", "Victoria de San Lorenzo 5 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club rosarino fue derrotado por Huracán en las tres finales de la Copa Dr. Carlos Ibarguren ganadas en la década de 1920?",
+    "respuesta_resumida": "Newell's Old Boys (en 1922) y Tiro Federal de Rosario (en 1925 y 1928).",
+    "respuesta_ampliada": "En los duelos entre el campeón de Buenos Aires y el campeón de la Liga Rosarina, Huracán se impuso en las ediciones de 1922, 1925 y 1928.",
+    "opciones": ["Newell's Old Boys (1922) y Tiro Federal (1925 y 1928)", "Rosario Central en las tres finales", "Central Córdoba de Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Huracán marcó el gol de la victoria 2-0 frente a San Lorenzo en el Torneo de Primera División 2025 en Parque Patricios?",
+    "respuesta_resumida": "Fabio Pereyra y Rodrigo Cabral (victoria 2-0 de Huracán en febrero de 2025 en El Palacio).",
+    "respuesta_ampliada": "El 23 de febrero de 2025 en el Estadio Tomás Adolfo Ducó, Huracán venció 2-0 a San Lorenzo ante una multitud quemera.",
+    "opciones": ["Victoria 2-0 de Huracán en febrero de 2025 (Pereyra y Cabral)", "Derrota 3-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero argentino vistió ambas camisetas (Huracán y San Lorenzo) y fue campeón con San Lorenzo en 1968 tras surgir en Huracán?",
+    "respuesta_resumida": "Narciso Doval (surgió en San Lorenzo y jugó en Huracán) y Oscar 'Coco' Rossi / Héctor Veira / Carlos Buttice / Esteban 'Gallego' González (goleador en Huracán en 1991 y campeón con San Lorenzo en 1995).",
+    "respuesta_ampliada": "Esteban González fue goleador del Clausura 1991 con Huracán y autor del gol del título de San Lorenzo en 1995.",
+    "opciones": ["Esteban 'Gallego' González y Oscar 'Coco' Rossi", "Herminio Masantonio", "René Houseman"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Huracán y Boca Juniors en el Torneo Apertura 2010 o Clausura 2009?",
+    "respuesta_resumida": "En noviembre de 2014 Huracán venció 2-0 a Boca por Copa Argentina y en marzo de 2022 lo derrotó 1-0 en La Bombonera con gol de Matías Cóccaro.",
+    "respuesta_ampliada": "El 6 de marzo de 2022 en La Bombonera, un cabezazo del uruguayo Matías Cóccaro le dio a Huracán un recordado triunfo 1-0 como visitante ante Boca.",
+    "opciones": ["Triunfo 1-0 en La Bombonera en 2022 con gol de Matías Cóccaro", "Derrota 6-0", "Empate 4-4"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue derrotado por Huracán en el partido de desempate por el ascenso en diciembre de 2014 en Mendoza?",
+    "respuesta_resumida": "Atlético Tucumán (victoria 4-1 de Huracán en tiempo suplementario el 14 de diciembre de 2014).",
+    "respuesta_ampliada": "Tras empatar 1-1 en los 90 minutos, Huracán anotó tres goles en el alargue (Federico Mancinelli, Alejandro Romero Gamarra y Ramón Ábila) para regresar a Primera División.",
+    "opciones": ["Atlético Tucumán (4-1 en alargue)", "Instituto de Córdoba (2-0)", "Belgrano de Córdoba (1-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del partido entre Huracán y River Plate en la Supercopa Argentina disputada en abril de 2015 en San Juan?",
+    "respuesta_resumida": "1 a 0 a favor de Huracán (con gol de Edson Puch).",
+    "respuesta_ampliada": "Con una gran actuación defensiva y de Marcos Díaz bajo los tres palos, Huracán superó al River Plate campeón de la Sudamericana 2014.",
+    "opciones": ["1 a 0 a favor de Huracán", "3 a 2 a favor de Huracán", "0 a 0 y victoria por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño fue derrotado por Huracán en los octavos de final de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Sport Recife (empate 1-1 en Brasil y goleada 3-0 de Huracán en Parque Patricios).",
+    "respuesta_ampliada": "Con goles de Ramón Ábila (2) y Mauro Bogado en El Palacio, Huracán eliminó con autoridad al conjunto brasileño.",
+    "opciones": ["Sport Recife", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo uruguayo fue eliminado por Huracán en los cuartos de final de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Defensor Sporting (victoria 1-0 en Buenos Aires con gol de Ramón Ábila y empate 0-0 en Montevideo).",
+    "respuesta_ampliada": "En octubre de 2015 en el Estadio Luis Franzini de Montevideo, Huracán sostuvo el 0-0 y avanzó a semifinales.",
+    "opciones": ["Defensor Sporting", "Nacional de Montevideo", "Peñarol"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué ventaja histórica mantiene Huracán frente a Ferro Carril Oeste y Atlanta en los duelos porteños?",
+    "respuesta_resumida": "Mantiene ventaja positiva tanto frente a Atlanta (clásico histórico de los años 20 y 30) como frente a Ferro Carril Oeste.",
+    "respuesta_ampliada": "Aunque su máximo clásico histórico es San Lorenzo, Huracán protagonizó también tradicionales duelos barriales porteños ante Atlanta y Vélez.",
+    "opciones": ["Ventaja positiva en el historial ante Atlanta y Ferro", "Nunca jugó contra clubes de Buenos Aires", "Empata todos los historiales porteños"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos disputados en toda la historia del Club Atlético Huracán?",
+    "respuesta_resumida": "Jorge Alberti (424 partidos oficiales entre 1930 y 1947).",
+    "respuesta_ampliada": "El defensor lateral Jorge Alberti jugó 18 temporadas consecutivas en Huracán, conquistando las copas nacionales de la década de 1940 y disputando además la Selección Argentina.",
+    "opciones": ["Jorge Alberti", "Herminio Masantonio", "Miguel Ángel Brindisi"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho apodado 'El Loco' es considerado uno de los máximos ídolos populares de Huracán, figura del campeón de 1973 y campeón mundial en 1978?",
+    "respuesta_resumida": "René Orlando 'El Loco' Houseman.",
+    "respuesta_ampliada": "Con su gambeta eléctrica y desfachatez de potrero, René Houseman disputó 277 partidos y anotó 109 goles en Huracán en dos ciclos (1973-1980 y 1983), convirtiéndose en símbolo eterno del club.",
+    "opciones": ["René Houseman", "Miguel Ángel Brindisi", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de Huracán anotó 194 goles oficiales en el club (segundo máximo goleador histórico) y fue figura del campeón de 1973?",
+    "respuesta_resumida": "Miguel Ángel Brindisi.",
+    "respuesta_ampliada": "Formado en las inferiores quemeras, Miguel Ángel Brindisi disputó 365 partidos y marcó 194 goles con la camiseta del Globo en dos ciclos (1967-1976 y 1979-1980).",
+    "opciones": ["Miguel Ángel Brindisi", "Carlos Babington", "Omar Larrosa"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo apodado 'El Inglés' brilló en el Huracán campeón de 1973, jugó el Mundial de Alemania 1974 y luego fue técnico y presidente del club?",
+    "respuesta_resumida": "Carlos Alberto 'El Inglés' Babington.",
+    "respuesta_ampliada": "Carlos Babington disputó 305 partidos y anotó 126 goles en Huracán en tres ciclos como futbolista, además de lograr como director técnico el ascenso de 1990 y de 2000.",
+    "opciones": ["Carlos Babington", "Omar Larrosa", "Roque Avallay"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué centrodelantero histórico es el máximo goleador de Huracán con 256 goles oficiales y tiene una estatua en el Palacio Ducó?",
+    "respuesta_resumida": "Herminio Masantonio.",
+    "respuesta_ampliada": "Con un promedio de 0,71 goles por partido, Herminio Masantonio es el máximo ídolo goleador de Parque Patricios y uno de los grandes artilleros de la historia de la Selección Argentina.",
+    "opciones": ["Herminio Masantonio", "Guillermo Stábile", "Emilio Baldonedo"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Huracán fue el goleador del primer Mundial de Fútbol en 1930 antes de ser el DT más ganador de la Copa América con Argentina?",
+    "respuesta_resumida": "Guillermo 'El Filtrador' Stábile.",
+    "respuesta_ampliada": "Guillermo Stábile jugó en Huracán entre 1924 y 1930, conquistando los campeonatos de 1925 y 1928 y convirtiendo 102 goles en 119 partidos oficiales con el Globo.",
+    "opciones": ["Guillermo Stábile", "Cesáreo Onzari", "Luis Arrieta"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'El Turco' surgió de Huracán, fue figura y goleador del ascenso de 1990 y luego regresó como técnico campeón de la Copa Sudamericana 2017 con Independiente?",
+    "respuesta_resumida": "Antonio 'El Turco' Mohamed.",
+    "respuesta_ampliada": "Confeso hincha fanático de Huracán, Antonio Mohamed disputó 172 partidos y anotó 50 goles en el club, logrando el ascenso de 1990 como jugador y el de 2007 como entrenador.",
+    "opciones": ["Antonio Mohamed", "Daniel Montenegro", "Lucho González"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero se convirtió en ídolo moderno de Huracán al conquistar la Copa Argentina 2013/14, el ascenso de 2014 y la Supercopa Argentina 2014?",
+    "respuesta_resumida": "Marcos Díaz.",
+    "respuesta_ampliada": "Marcos Díaz defendió el arco de Huracán en más de 170 partidos oficiales en dos etapas, siendo héroe absoluto en las definiciones por penales y finales de 2014 y 2015.",
+    "opciones": ["Marcos Díaz", "Gastón Monzón", "Héctor Baley"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido de La Quemita brilló en cuatro etapas en Huracán, anotando 67 goles oficiales en el club, apodado 'Rolfi'?",
+    "respuesta_resumida": "Daniel 'Rolfi' Montenegro.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Huracán (debutó en 1997), Daniel Montenegro regresó en varias etapas para ayudar al club y se retiró vistiendo la camiseta quemera en 2018.",
+    "opciones": ["Daniel Montenegro", "Javier Pastore", "Patricio Toranzo"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista formado en Huracán conquistó el oro olímpico en Atenas 2004, la Copa Libertadores con River Plate y múltiples ligas en Europa con Porto y Marsella?",
+    "respuesta_resumida": "Luis Oscar 'Lucho' González.",
+    "respuesta_ampliada": "Formado en La Quemita, Lucho González debutó en la Primera de Huracán en 1999 y logró el ascenso del año 2000 antes de iniciar una brillante carrera internacional.",
+    "opciones": ["Lucho González", "Javier Pastore", "Mario Bolatti"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo apodado 'El Flaco' deslumbró en el Huracán subcampeón de 2009 dirigido por Ángel Cappa antes de jugar en el PSG y la Selección Argentina?",
+    "respuesta_resumida": "Javier Pastore.",
+    "respuesta_ampliada": "Javier Pastore formó una sociedad inolvidable con Matías Defederico, Mario Bolatti y Patricio Toranzo en 'Los Ángeles de Cappa' durante el Clausura 2009.",
+    "opciones": ["Javier Pastore", "Matías Defederico", "Gastón Casas"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Wanchope' marcó 53 goles en Huracán en dos ciclos y fue figura clave en la Copa Argentina 2014 y la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Ramón 'Wanchope' Ábila.",
+    "respuesta_ampliada": "Con su potencia física y olfato goleador, Ramón Ábila se ganó el cariño de toda la hinchada quemera entre 2014 y 2016 y en su regreso en 2024.",
+    "opciones": ["Ramón Ábila", "Matías Cóccaro", "Ignacio Pussetto"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central y capitán fue símbolo de entrega en Huracán entre 2011 y 2019 ganando la Copa Argentina 2014 y la Supercopa 2014?",
+    "respuesta_resumida": "Patricio Toranzo.",
+    "respuesta_ampliada": "Patricio Toranzo disputó más de 210 partidos oficiales con la camiseta de Huracán en tres ciclos, destacándose por su pegada y liderazgo dentro del vestuario.",
+    "opciones": ["Patricio Toranzo", "Mauro Bogado", "Federico Vismara"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán levantó la Copa Argentina 2014 y la Supercopa Argentina 2014 con Huracán tras anotar el penal decisivo ante Rosario Central?",
+    "respuesta_resumida": "Federico Mancinelli.",
+    "respuesta_ampliada": "Federico Mancinelli jugó más de 170 partidos en Huracán entre 2013 y 2019, siendo referente indiscutido de la defensa quemera.",
+    "opciones": ["Federico Mancinelli", "Eduardo Domínguez", "Paolo Goltz"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero fue el goleador del Huracán campeón del Torneo Metropolitano de 1973 con 17 tantos?",
+    "respuesta_resumida": "Roque Alberto Avallay.",
+    "respuesta_ampliada": "Roque Avallay disputó 170 partidos y anotó 68 goles en Huracán entre 1970 y 1975, siendo el ariete titular del equipo de César Luis Menotti.",
+    "opciones": ["Roque Avallay", "Omar Larrosa", "Miguel Ángel Brindisi"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista campeón del mundo en 1978 fue pieza fundamental del mediocampo del Huracán campeón de 1973 junto a Brindisi y Babington?",
+    "respuesta_resumida": "Omar Rubén Larrosa.",
+    "respuesta_ampliada": "Omar Larrosa anotó 15 goles en el Metropolitano 1973 formando una sociedad extraordinaria en el mediocampo ofensivo de Parque Patricios.",
+    "opciones": ["Omar Larrosa", "Osvaldo Ardiles", "Jorge Carrascosa"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo capitaneó a Huracán en el Metropolitano 1973 y también capitaneó a la Selección Argentina en el inicio del ciclo de Menotti?",
+    "respuesta_resumida": "Jorge Carrascosa.",
+    "respuesta_ampliada": "Apodado 'El Lobo', Jorge Carrascosa jugó en Huracán entre 1973 y 1979 ganando el Metropolitano 1973 y siendo emblema de conducta deportiva.",
+    "opciones": ["Jorge Carrascosa", "Alfio Basile", "Nelson Chabay"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de la década de 1930 y 1940 marcó 164 goles en 261 partidos en Huracán, formando una dupla letal junto a Herminio Masantonio?",
+    "respuesta_resumida": "Emilio Baldonedo.",
+    "respuesta_ampliada": "Emilio Baldonedo es el tercer máximo goleador histórico de Huracán, recordado también por sus goles en la Selección Argentina frente a Brasil.",
+    "opciones": ["Emilio Baldonedo", "Luis Arrieta", "Juan Carlos Salvini"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Huracán fue figura en los años 20 ganando los cuatro títulos amateurs (1921, 1922, 1925 y 1928) junto a Guillermo Stábile?",
+    "respuesta_resumida": "Ángel Chiesa y Cesáreo Onzari.",
+    "respuesta_ampliada": "Ángel Chiesa anotó 105 goles en Huracán y fue figura en el Campeonato Sudamericano de 1921 ganado por Argentina.",
+    "opciones": ["Ángel Chiesa y Cesáreo Onzari", "José Laguna y Guillermo Stábile", "Herminio Masantonio y Emilio Baldonedo"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central surgido de Huracán fue capitán del club entre 2005 y 2010 y luego jugó en Lanús y Boca Juniors?",
+    "respuesta_resumida": "Paolo Goltz.",
+    "respuesta_ampliada": "Formado en La Quemita, Paolo Goltz disputó más de 170 partidos en Huracán, logrando el ascenso de 2007 y el subcampeonato del Clausura 2009.",
+    "opciones": ["Paolo Goltz", "Eduardo Domínguez", "Federico Mancinelli"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo apodado 'Kaku' surgió de las inferiores de Huracán, ganó la Copa Argentina 2014 y fue figura en la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Alejandro 'Kaku' Romero Gamarra.",
+    "respuesta_ampliada": "Surgido de La Quemita, Alejandro Romero Gamarra anotó un gol clave en el desempate por el ascenso ante Atlético Tucumán en 2014 antes de triunfar en el exterior.",
+    "opciones": ["Alejandro Romero Gamarra", "Cristian Espinoza", "Ignacio Pussetto"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho formado en La Quemita brilló en Huracán entre 2013 y 2016 ganando dos títulos nacionales y anotando el gol del triunfo ante River en el Monumental en 2015?",
+    "respuesta_resumida": "Cristian Espinoza.",
+    "respuesta_ampliada": "Cristian Espinoza fue una de las grandes apariciones juveniles de Huracán en la década de 2010, pieza fundamental en la delantera junto a Ramón Ábila.",
+    "opciones": ["Cristian Espinoza", "Walter Mazzantti", "Juan Gauto"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de Huracán durante más de 230 partidos en las décadas de 1970 y 1980, apodado 'Chocolate'?",
+    "respuesta_resumida": "Héctor Rodolfo 'Chocolate' Baley (campeón mundial en 1978 y arquero de Huracán entre 1976 y 1981).",
+    "respuesta_ampliada": "Héctor Baley fue el arquero titular de Huracán en el subcampeonato del Metropolitano 1976 y representante del club en el plantel campeón mundial de 1978.",
+    "opciones": ["Héctor Baley", "Rogelio Domínguez", "Marcos Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero uruguayo apodado 'Zorro' se ganó la ovación del Palacio Ducó entre 2021 y 2024 marcando goles decisivos en clásicos y torneos locales?",
+    "respuesta_resumida": "Matías 'Zorro' Cóccaro.",
+    "respuesta_ampliada": "Con su característico bigote y entrega incansable, Matías Cóccaro anotó 31 goles oficiales en Huracán, incluido el gol del triunfo ante Boca en La Bombonera en 2022.",
+    "opciones": ["Matías Cóccaro", "Diego Mendoza", "Lucas Barrios"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido en Córdoba fue el motor futbolístico de 'Los Ángeles de Cappa' en 2009 y luego anotó el gol de clasificación de Argentina al Mundial 2010?",
+    "respuesta_resumida": "Mario Bolatti.",
+    "respuesta_ampliada": "El altísimo nivel de Mario Bolatti en el Huracán de Ángel Cappa en 2009 lo llevó directamente a la Selección Argentina dirigida por Diego Maradona.",
+    "opciones": ["Mario Bolatti", "Patricio Toranzo", "Leandro Díaz"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico que condujo al histórico Huracán campeón del Torneo Metropolitano de 1973 con un fútbol ofensivo inolvidable?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "Asumió en 1971 tras haber jugado en el club y construyó un equipo histórico con Brindisi, Babington, Houseman, Larrosa y Avallay que ganó el Metropolitano 1973 y le valió su nombramiento como entrenador de la Selección Argentina.",
+    "opciones": ["César Luis Menotti", "Ángel Cappa", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió al recordado equipo de Huracán subcampeón del Torneo Clausura 2009 conocido como 'Los Ángeles de Cappa'?",
+    "respuesta_resumida": "Ángel Cappa.",
+    "respuesta_ampliada": "Con un estilo basado en la posesión, paredes cortas y protagonismo ofensivo con Javier Pastore, Matías Defederico y Mario Bolatti, Ángel Cappa llevó a Huracán a pelear el título hasta la última fecha en 2009.",
+    "opciones": ["Ángel Cappa", "César Luis Menotti", "Antonio Mohamed"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico surgido de las inferiores del club condujo a Huracán a ganar la Copa Argentina 2013/14, el ascenso de 2014 y la Supercopa Argentina 2014?",
+    "respuesta_resumida": "Néstor Apuzzo.",
+    "respuesta_ampliada": "Histórico coordinador y entrenador de las divisiones inferiores de La Quemita, Néstor Apuzzo asumió en noviembre de 2014 y conquistó dos títulos nacionales oficiales y el regreso a Primera en apenas cinco meses.",
+    "opciones": ["Néstor Apuzzo", "Eduardo Domínguez", "Frank Darío Kudelka"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor y capitán del club dirigió a Huracán en la histórica campaña de la Copa Sudamericana 2015 alcanzando la final continental?",
+    "respuesta_resumida": "Eduardo Domínguez.",
+    "respuesta_ampliada": "Eduardo Domínguez se retiró como jugador de Huracán en agosto de 2015 para asumir inmediatamente como director técnico, llevando al Globo hasta la final de la Copa Sudamericana 2015 tras eliminar a River Plate.",
+    "opciones": ["Eduardo Domínguez", "Néstor Apuzzo", "Gustavo Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en el subcampeonato del Torneo Clausura 1994 antes de iniciar su exitosa carrera en Europa?",
+    "respuesta_resumida": "Héctor Raúl Cúper.",
+    "respuesta_ampliada": "Exdefensor histórico del club entre 1988 y 1992, Héctor Cúper debutó como entrenador en Huracán en 1993 y peleó el título del Clausura 1994 hasta la última jornada.",
+    "opciones": ["Héctor Cúper", "Carlos Babington", "Osvaldo Ardiles"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué ídolo del club logró dos ascensos a Primera División como director técnico de Huracán en las temporadas 1989/90 y 1999/00?",
+    "respuesta_resumida": "Carlos Alberto 'El Inglés' Babington.",
+    "respuesta_ampliada": "Carlos Babington dirigió cuatro etapas al primer equipo quemero, devolviéndolo a Primera División como campeón tanto en 1990 como en el año 2000.",
+    "opciones": ["Carlos Babington", "Antonio Mohamed", "Miguel Ángel Brindisi"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué ídolo quemero condujo como director técnico el ascenso de Huracán a Primera División en junio de 2007 tras vencer a Godoy Cruz en la Promoción?",
+    "respuesta_resumida": "Antonio 'El Turco' Mohamed.",
+    "respuesta_ampliada": "Tras haber ascendido como jugador en 1990, Antonio Mohamed cumplió su sueño de ascender como entrenador en junio de 2007 ganando ambos partidos de la Promoción ante Godoy Cruz (2-0 y 3-2).",
+    "opciones": ["Antonio Mohamed", "Osvaldo Ardiles", "Claudio Úbeda"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en dos ciclos exitosos (2013-2014 y 2024-2025), peleando la Liga Profesional 2024 hasta la última fecha?",
+    "respuesta_resumida": "Frank Darío Kudelka.",
+    "respuesta_ampliada": "Frank Darío Kudelka realizó una campaña extraordinaria en 2024 manteniendo a Huracán en la cima durante gran parte del campeonato y llegando con chances de título hasta la última jornada.",
+    "opciones": ["Frank Darío Kudelka", "Diego Martínez", "Israel Damonte"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán entre 2017 y 2018 clasificándolo a la Copa Libertadores 2019 tras terminar cuarto en la Superliga 2017/18?",
+    "respuesta_resumida": "Gustavo Alfaro.",
+    "respuesta_ampliada": "Gustavo Alfaro devolvió la solidez defensiva y competitiva al equipo entre 2017 y 2018, clasificando al Globo directamente a la fase de grupos de la Copa Libertadores 2019.",
+    "opciones": ["Gustavo Alfaro", "Juan Manuel Azconzábal", "Sebastián Méndez"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en las conquistas de la Copa Adrián Escobar 1942 y 1943 y la Copa Británica 1944?",
+    "respuesta_resumida": "José Laguna y Pablo Bartolucci (en la conducción técnica de los años 40).",
+    "respuesta_ampliada": "El primer presidente y jugador fundador José Laguna también dirigió técnicamente al primer equipo durante la década de 1940.",
+    "opciones": ["José Laguna y Pablo Bartolucci", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en el subcampeonato del Torneo Metropolitano de 1976 y las semifinales de la Copa Libertadores 1974?",
+    "respuesta_resumida": "Delém (en 1974) y Juan Carlos Lorenzo / Alberto Rendo (en 1976).",
+    "respuesta_ampliada": "El exfutbolista brasileño Delém reemplazó a César Luis Menotti en 1974 y condujo al equipo hasta las semifinales de la Copa Libertadores.",
+    "opciones": ["Delém y Alberto Rendo", "Osvaldo Zubeldía", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué ídolo del club campeón en 1973 dirigió como entrenador a Huracán entre 2001 y 2002?",
+    "respuesta_resumida": "Miguel Ángel Brindisi.",
+    "respuesta_ampliada": "Miguel Ángel Brindisi tuvo dos etapas como entrenador en Parque Patricios (1988 y 2001-2002), logrando una destacada campaña en el Clausura 2002.",
+    "opciones": ["Miguel Ángel Brindisi", "René Houseman", "Omar Larrosa"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón del mundo en 1978 y exjugador de Huracán dirigió al primer equipo entre 2002 y 2003?",
+    "respuesta_resumida": "Jorge Carrascosa (fue ídolo como jugador; como DT pasaron figuras como Carlos Babington, Osvaldo Ardiles y Fernando Quiroz).",
+    "respuesta_ampliada": "Osvaldo Ardiles dirigió a Huracán en 2007 tras el ascenso de Primera División realizando un buen torneo Apertura.",
+    "opciones": ["Osvaldo Ardiles y Fernando Quiroz", "Jorge Carrascosa", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en la temporada 1939 cuando el equipo finalizó subcampeón detrás de Independiente con Herminio Masantonio como figura?",
+    "respuesta_resumida": "Guillermo Stábile (en su primer ciclo como entrenador tras regresar de Europa antes de asumir en la Selección Argentina).",
+    "respuesta_ampliada": "Tras brillar como jugador en Huracán, Italia y Francia, Guillermo Stábile inició su carrera como entrenador dirigiendo al Globo en 1939-1940 y 1943.",
+    "opciones": ["Guillermo Stábile", "Emérico Hirschl", "José Della Torre"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador salvó a Huracán del descenso en 2023 protagonizando una gran remontada en la Copa de la Liga Profesional 2023?",
+    "respuesta_resumida": "Diego Martínez.",
+    "respuesta_ampliada": "Diego Martínez asumió en julio de 2023 en zona de descenso directo y logró ganar su zona en la Copa de la Liga 2023 asegurando la permanencia en Primera División.",
+    "opciones": ["Diego Martínez", "Sebastián Battaglia", "Facundo Sava"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista de Huracán dirigió al primer equipo en 2020 y 2021 tras retirarse como mediocampista en la institución?",
+    "respuesta_resumida": "Israel Damonte.",
+    "respuesta_ampliada": "Israel Damonte jugó en Huracán entre 2018 y 2019 y asumió directamente como director técnico del plantel profesional en enero de 2020.",
+    "opciones": ["Israel Damonte", "Patricio Toranzo", "Daniel Montenegro"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en los cuartos de final de la Copa Libertadores 2016 frente a Atlético Nacional de Medellín?",
+    "respuesta_resumida": "Eduardo Domínguez.",
+    "respuesta_ampliada": "En mayo de 2016, tras sobrevivir al grave accidente vial sufrido por el plantel en Caracas, el equipo de Eduardo Domínguez alcanzó los octavos de final de la Libertadores.",
+    "opciones": ["Eduardo Domínguez", "Néstor Apuzzo", "Ricardo Caruso Lombardi"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en la temporada 1986 cuando el club sufrió su primer descenso a la Primera B Nacional tras una serie de desempate ante Deportivo Italiano?",
+    "respuesta_resumida": "Héctor Yazalde / Ángel Cappa (en su primera etapa como ayudante/técnico) / José Varacka.",
+    "respuesta_ampliada": "Tras permanecer 72 años ininterrumpidos en Primera División desde 1914 hasta 1986, Huracán vivió su primer descenso en 1986 antes de regresar en 1990.",
+    "opciones": ["José Varacka y Héctor Yazalde", "César Luis Menotti", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en 1995 y 1996 tras la salida de Héctor Cúper?",
+    "respuesta_resumida": "Nelson Chabay (exdefensor campeón con el club en 1973).",
+    "respuesta_ampliada": "Nelson Chabay fue zaguero titular del Huracán campeón de 1973 y regresó como director técnico en dos etapas en los años 90.",
+    "opciones": ["Nelson Chabay", "Alfio Basile", "Roque Avallay"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en el primer campeonato amateur conquistado en 1921?",
+    "respuesta_resumida": "No existía la figura formal de director técnico en 1921 (el equipo era conducido por el capitán Ángel Chiesa y la comisión deportiva).",
+    "respuesta_ampliada": "Como era norma en la era amateur argentina, los propios capitanes y referentes del equipo organizaban el juego en la cancha.",
+    "opciones": ["No existía el cargo formal de DT en 1921", "Guillermo Stábile", "Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en la Copa Libertadores 2023 y Copa Sudamericana 2023 antes de la llegada de Diego Martínez?",
+    "respuesta_resumida": "Diego Dabove (en el inicio) y Sebastián Battaglia.",
+    "respuesta_ampliada": "Diego Dabove realizó una gran campaña en la Liga Profesional 2022 clasificando al club nuevamente a las competencias internacionales de 2023.",
+    "opciones": ["Diego Dabove y Sebastián Battaglia", "Gustavo Alfaro", "Ángel Cappa"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en la década de 1960 (1961-1962) haciendo debutar a jóvenes que luego brillarían en Primera?",
+    "respuesta_resumida": "Néstor 'Pipo' Rossi (exmediocampista estrella de River y Huracán).",
+    "respuesta_ampliada": "Néstor Rossi jugó el cierre de su carrera en Huracán entre 1959 y 1961 y luego fue director técnico del club.",
+    "opciones": ["Néstor 'Pipo' Rossi", "Adolfo Pedernera", "José Manuel Moreno"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué recordado preparador físico acompañó a César Luis Menotti en el Huracán campeón de 1973 y luego en la Selección Argentina campeona de 1978?",
+    "respuesta_resumida": "Profesor Ricardo Pizzarotti.",
+    "respuesta_ampliada": "La dupla técnica conformada por César Luis Menotti y el profesor Ricardo Pizzarotti nació en Huracán en 1971 antes de conquistar el mundo en 1978.",
+    "opciones": ["Profesor Ricardo Pizzarotti", "Jorge Kistenmacher", "Julio Santella"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Huracán en 2011 cuando el club peleó la permanencia en el Clausura 2011?",
+    "respuesta_resumida": "Roberto Pompei (tras el paso de Miguel Ángel Brindisi).",
+    "respuesta_ampliada": "Roberto Pompei dirigió a Huracán en 2011 y posteriormente regresó al cuerpo técnico institucional del club.",
+    "opciones": ["Roberto Pompei", "Ángel Cappa", "Antonio Mohamed"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Huracán en la temporada 1952 cuando el equipo peleó los primeros puestos con Ricardo Infante y Llamil Simes?",
+    "respuesta_resumida": "Mario Fortunato.",
+    "respuesta_ampliada": "Mario Fortunato fue uno de los entrenadores más experimentados del fútbol argentino en las décadas de 1930, 1940 y 1950.",
+    "opciones": ["Mario Fortunato", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año participó Huracán por primera vez en su historia en la Copa Libertadores de América?",
+    "respuesta_resumida": "En 1974 (tras ganar el Torneo Metropolitano de 1973 bajo la conducción de César Luis Menotti).",
+    "respuesta_ampliada": "En su debut continental de 1974, Huracán ganó el Grupo 1 integrado por Rosario Central, Unión Española y Colo-Colo, avanzando directamente hasta el triangular semifinal frente a Independiente y Peñarol.",
+    "opciones": ["1974", "1968", "2015"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué hecho inédito en la historia del fútbol sudamericano protagonizó Huracán en la Copa Libertadores 2015?",
+    "respuesta_resumida": "Disputó y ganó la fase clasificatoria goleando 4-0 a Alianza Lima en Perú mientras todavía militaba oficialmente en la Primera B Nacional (antes de iniciar el torneo de Primera 2015).",
+    "respuesta_ampliada": "Tras conquistar la Copa Argentina en noviembre de 2014 estando en segunda división, Huracán debutó en la Libertadores 2015 convirtiéndose en el primer club argentino de ascenso en jugar el certamen.",
+    "opciones": ["Jugó la Copa Libertadores habiendo clasificado desde la Primera B Nacional", "Ganó la Copa Libertadores sin empatar ni perder", "Jugó todos sus partidos como local en Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Huracán en su historia?",
+    "respuesta_resumida": "En 5 ediciones (1974, 2015, 2016, 2019 y 2023).",
+    "respuesta_ampliada": "Su mejor actuación histórica fue alcanzar las semifinales en 1974 y los octavos de final en 2016.",
+    "opciones": ["5 ediciones (1974, 2015, 2016, 2019 y 2023)", "2 ediciones", "10 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Huracán en la Copa Sudamericana 2015, su mejor campaña internacional de la historia?",
+    "respuesta_resumida": "Subcampeón de la Copa Sudamericana 2015 (tras empatar 0-0 ambos partidos finales ante Independiente Santa Fe de Colombia y caer 3-1 por penales en Bogotá).",
+    "respuesta_ampliada": "Dirigido por Eduardo Domínguez, Huracán eliminó sucesivamente a Tigre, Sport Recife, Defensor Sporting y River Plate antes de llegar invicto a la definición en El Campín de Bogotá.",
+    "opciones": ["Subcampeón (final ante Independiente Santa Fe)", "Cuartos de final", "Fase de grupos"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Huracán en las semifinales de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "River Plate (victoria 1-0 de Huracán en el Estadio Monumental y empate 2-2 en El Palacio de Parque Patricios).",
+    "respuesta_ampliada": "El 5 de noviembre de 2015 en Núñez, un gol de Cristian Espinoza le dio el triunfo al Globo, y en la revancha del 26 de noviembre los goles de Patricio Toranzo y Ramón Ábila sellaron el histórico pase a la final.",
+    "opciones": ["River Plate", "Boca Juniors", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Huracán en competiciones internacionales oficiales?",
+    "respuesta_resumida": "Ramón 'Wanchope' Ábila (con 14 goles internacionales oficiales entre Copa Libertadores y Copa Sudamericana).",
+    "respuesta_ampliada": "Ramón Ábila anotó 9 goles en Copa Libertadores (2015 y 2016) y 5 tantos en la histórica campaña de la Copa Sudamericana 2015.",
+    "opciones": ["Ramón Ábila (14 goles)", "Miguel Ángel Brindisi (7 goles)", "René Houseman (5 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue la mayor goleada oficial de Huracán como visitante en la Copa Libertadores de América?",
+    "respuesta_resumida": "4 a 0 frente a Alianza Lima de Perú (el 3 de febrero de 2015 en el Estadio Alejandro Villanueva de Lima).",
+    "respuesta_ampliada": "Con goles de Ramón Ábila, Alejandro Romero Gamarra y Patricio Toranzo (2), Huracán logró una goleada histórica en su regreso al torneo continental tras 41 años.",
+    "opciones": ["4 a 0 ante Alianza Lima (2015)", "3 a 0 ante Peñarol (1974)", "5 a 0 ante Flamengo (2019)"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano eliminó a Huracán en los octavos de final de la Copa Libertadores 2016 en una serie muy recordada y polémica?",
+    "respuesta_resumida": "Atlético Nacional de Medellín (futuro campeón del torneo; 0-0 en Buenos Aires y 4-2 en Colombia).",
+    "respuesta_ampliada": "En mayo de 2016 en el Estadio Atanasio Girardot, Huracán cayó 4-2 tras sufrir expulsiones cuestionadas en una edición marcada por la resiliencia del plantel tras el accidente en Venezuela.",
+    "opciones": ["Atlético Nacional de Medellín", "Independiente Santa Fe", "Deportivo Cali"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué dramatico episodio vivió el plantel de Huracán en febrero de 2016 en Caracas tras clasificar a la fase de grupos de la Copa Libertadores frente a Caracas FC?",
+    "respuesta_resumida": "El micro que trasladaba al plantel hacia el aeropuerto sufrió una falla de frenos y volcó en una rampa de emergencia; afortunadamente todos sobrevivieron y el equipo siguió compitiendo en la copa.",
+    "respuesta_ampliada": "Ocurrido el 10 de febrero de 2016 tras eliminar agónicamente al Caracas FC con un gol de Diego Mendoza en el minuto 92, el plantel mostró un temple extraordinario al avanzar hasta octavos de final.",
+    "opciones": ["Vuelco del micro en Caracas tras falla de frenos, sobreviviendo todo el plantel", "Una tormenta de nieve suspendió el vuelo durante diez días", "Se extraviaron los pasaportes de todo el equipo"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino fue derrotado por Huracán en la primera fase de la Copa Sudamericana 2015 (su debut absoluto en ese torneo)?",
+    "respuesta_resumida": "Club Atlético Tigre (victoria 5-2 en Victoria y triunfo 1-0 en Parque Patricios, global 6-2).",
+    "respuesta_ampliada": "En agosto de 2015 Huracán debutó en la Copa Sudamericana goleando 5-2 a Tigre como visitante con un triplete de Mauro Bogado.",
+    "opciones": ["Tigre (global 6-2)", "Lanús", "Arsenal de Sarandí"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Conmebol participó Huracán durante la década de 1990?",
+    "respuesta_resumida": "En 2 ediciones (1993 y 1994, alcanzando los cuartos de final en 1993).",
+    "respuesta_ampliada": "En su debut en la Copa Conmebol 1993, Huracán eliminó a Deportivo Español antes de caer ante Peñarol de Uruguay en cuartos de final.",
+    "opciones": ["2 ediciones (1993 y 1994)", "5 ediciones", "Ninguna"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de Huracán anotó el gol agónico en el minuto 92 ante Caracas FC en Venezuela que clasificó al club a la fase de grupos de la Libertadores 2016?",
+    "respuesta_resumida": "Diego Mendoza (el 9 de febrero de 2016 en el Estadio Olímpico de la UCV).",
+    "respuesta_ampliada": "Con un cabezazo sobre la hora en el 1-2 en Caracas (tras ganar 1-0 en Buenos Aires), Diego Mendoza selló la clasificación por gol de visitante.",
+    "opciones": ["Diego Mendoza", "Ramón Ábila", "Cristian Espinoza"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue derrotado por Huracán 3-0 en Parque Patricios en la fase de grupos de la Copa Libertadores 2015?",
+    "respuesta_resumida": "Mineros de Guayana de Venezuela (3-1 en El Palacio; ante Cruzeiro Huracán empató 0-0 en Belo Horizonte y ganó 3-1 en Parque Patricios).",
+    "respuesta_ampliada": "El 14 de abril de 2015 en El Palacio, Huracán derrotó 3-1 al bicampeón brasileño Cruzeiro con dos goles de Ramón Ábila y uno de Federico Mancinelli.",
+    "opciones": ["Cruzeiro de Brasil (3-1 en El Palacio en abril de 2015)", "Santos FC", "Grêmio"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué futbolista marcó el gol de Huracán en el partido de vuelta de las semifinales de la Copa Sudamericana 2015 ante River Plate a los 2 minutos de juego?",
+    "respuesta_resumida": "Patricio Toranzo (con un remate cruzado de derecha desde fuera del área).",
+    "respuesta_ampliada": "Ese gol tempranero en El Palacio encendió a más de 40.000 hinchas quemeros rumbo a la final continental.",
+    "opciones": ["Patricio Toranzo", "Mauro Bogado", "Daniel Montenegro"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué rival uruguayo derrotó Huracán en los cuartos de final de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "A Defensor Sporting de Montevideo (1-0 en Buenos Aires y 0-0 en Montevideo).",
+    "respuesta_ampliada": "Huracán mantuvo su valla invicta en los dos partidos de cuartos de final para meterse entre los cuatro mejores del torneo.",
+    "opciones": ["Defensor Sporting", "Nacional", "Liverpool de Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo peruano compartió grupo con Huracán en la Copa Libertadores 2016 sufriendo una goleada 4-2 en Parque Patricios?",
+    "respuesta_resumida": "Sporting Cristal (victoria 4-2 de Huracán en El Palacio el 5 de abril de 2016 con doblete de Ramón Ábila y goles de Mariano González y Ezequiel Miralles).",
+    "respuesta_ampliada": "Aquella remontada 4-2 ante Sporting Cristal tras ir perdiendo 2-1 fue clave para clasificar a los octavos de final.",
+    "opciones": ["Sporting Cristal", "Universitario", "Melgar"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del partido entre Huracán y Peñarol de Montevideo en la fase de grupos de la Copa Libertadores 2016 en el Estadio Campeón del Siglo?",
+    "respuesta_resumida": "Victoria de Huracán 1-0 como visitante en Montevideo (gol de Alejandro Romero Gamarra el 1 de marzo de 2016).",
+    "respuesta_ampliada": "Huracán logró un triunfo histórico en Uruguay ante un estadio repleto de hinchas aurinegros.",
+    "opciones": ["1 a 0 a favor de Huracán en Montevideo", "Derrota 3 a 0", "Empate 2 a 2"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué instancia de la Copa Libertadores 1974 finalizó la participación del Huracán campeón de 1973?",
+    "respuesta_resumida": "En el triangular semifinal (segundo detrás de Independiente, futuro campeón, y delante de Peñarol).",
+    "respuesta_ampliada": "Huracán venció 1-0 a Peñarol en Parque Patricios y empató 1-1 con Independiente en un grupo semifinal de altísimo nivel.",
+    "opciones": ["Segundo en el triangular semifinal detrás de Independiente", "Eliminado en fase de grupos", "Subcampeón en la final ante São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo ecuatoriano compartió grupo con Huracán en la Copa Libertadores 2019?",
+    "respuesta_resumida": "Emelec de Guayaquil (junto a Cruzeiro de Brasil y Deportivo Lara de Venezuela).",
+    "respuesta_ampliada": "En 2019 Huracán disputó su cuarta participación en la máxima competición continental.",
+    "opciones": ["Emelec de Guayaquil", "Liga de Quito", "Barcelona de Guayaquil"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo peruano eliminó a Huracán en la Fase 3 previa de la Copa Libertadores 2023 en el último minuto en Lima?",
+    "respuesta_resumida": "Sporting Cristal (0-0 en Buenos Aires y derrota 1-0 en Lima en el minuto 97).",
+    "respuesta_ampliada": "Tras superar previamente a Boston River de Uruguay, Huracán quedó a segundos de ingresar a la fase de grupos de la Libertadores 2023.",
+    "opciones": ["Sporting Cristal", "Alianza Lima", "Cienciano"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de Huracán anotó el gol del empate 1-1 en la revancha ante Independiente Santa Fe en Bogotá antes de los penales en la final de la Sudamericana 2015?",
+    "respuesta_resumida": "El partido terminó 0-0 en los 90 minutos y 0-0 en el tiempo suplementario (global 0-0), definiéndose directamente por penales.",
+    "respuesta_ampliada": "Huracán no recibió goles en ninguno de los dos encuentros finales de la Copa Sudamericana 2015.",
+    "opciones": ["El global terminó 0-0 tras dos empates sin goles", "Ramón Ábila anotó de tiro libre", "Marcos Díaz empató de cabeza"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gira internacional histórica realizó Huracán en 1941 por países de Sudamérica?",
+    "respuesta_resumida": "Realizó giras exitosas por Brasil, Perú y Chile donde Herminio Masantonio y Emilio Baldonedo deslumbraron por su capacidad goleadora.",
+    "respuesta_ampliada": "Las giras internacionales de Huracán en los años 30 y 40 consolidaron el prestigio del fútbol rioplatense en todo el continente.",
+    "opciones": ["Giras internacionales por Brasil, Perú y Chile", "Un torneo de verano en Australia", "Una gira por la Antártida"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Huracán hasta 2025?",
+    "respuesta_resumida": "En 5 ediciones (2015, 2017, 2020, 2023 y 2025).",
+    "respuesta_ampliada": "Su debut en 2015 con el subcampeonato continental sigue siendo el punto más alto de su trayectoria en el torneo.",
+    "opciones": ["5 ediciones (2015, 2017, 2020, 2023 y 2025)", "1 edición", "12 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano sufrió una goleada 4-0 ante Huracán en Parque Patricios en la Copa Libertadores 1974?",
+    "respuesta_resumida": "Colo-Colo de Chile (cayó 2-0 en El Palacio en 1974) y Unión Española (cayó 5-1).",
+    "respuesta_ampliada": "Huracán ganó todos sus partidos como local en la fase de grupos de la Libertadores 1974.",
+    "opciones": ["Ganó todos sus partidos de local en la fase de grupos de 1974", "Perdió todos los partidos en Buenos Aires", "Empató todos los encuentros 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción recibió el plantel de Huracán por parte de la CONMEBOL tras su campaña en la Copa Sudamericana 2015 y su resiliencia en 2016?",
+    "respuesta_resumida": "Reconocimiento institucional por el juego limpio y la superación deportiva tras el accidente sufrido en Caracas en febrero de 2016.",
+    "respuesta_ampliada": "La solidaridad recibida por Huracán en todo el continente en 2016 quedó como un capítulo emotivo en la historia del club.",
+    "opciones": ["Reconocimiento institucional por superación deportiva tras el episodio de Caracas", "La entrega de una Copa Libertadores honoraria", "El cambio de nombre del torneo"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Huracán y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Globo» (por el globo aerostático de Jorge Newbery) y «Los Quemeros» (por la antigua usina incineradora de residuos de Parque Patricios).",
+    "respuesta_ampliada": "Ambos apodos forman parte esencial de la identidad popular del club desde principios del siglo XX.",
+    "opciones": ["El Globo y Los Quemeros", "El Ciclón y Los Cuervos", "El Fortín y Los Fortineros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa distinción tiene la camiseta de Huracán respecto al emblema que lleva sobre el pecho izquierdo?",
+    "respuesta_resumida": "En lugar de un escudo heráldico tradicional, lleva estampado el globo aerostático rojo 'Huracán' de Jorge Newbery.",
+    "respuesta_ampliada": "Es el único club histórico del fútbol argentino cuyo escudo oficial es un globo aerostático, acompañado por estrellas que representan sus títulos oficiales.",
+    "opciones": ["Un globo aerostático rojo en el pecho", "Un león rampante dorado", "Un barco a vapor"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de Huracán' y qué hecho histórico conmemora?",
+    "respuesta_resumida": "El 28 de marzo (en recuerdo de la histórica caravana de 1973 y la movilización popular de los hinchas quemeros; también se celebra el 1 de noviembre por la fundación).",
+    "respuesta_ampliada": "El 28 de marzo fue instituido oficialmente por el club como el Día Mundial del Hincha de Huracán en homenaje a la fidelidad incondicional de su gente en las buenas y en las malas.",
+    "opciones": ["28 de marzo (Día Mundial del Hincha de Huracán)", "25 de mayo", "4 de noviembre"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué legendario boxeador argentino de peso pesado, que peleó con Muhammad Ali en 1970, era hincha fanático y símbolo popular de Huracán?",
+    "respuesta_resumida": "Oscar Natalio 'Ringo' Bonavena.",
+    "respuesta_ampliada": "Nacido en Parque Patricios, Ringo Bonavena llevaba siempre los colores de Huracán en sus batas de boxeo y hoy tiene su estatua y una tribuna con su nombre en el Palacio Ducó.",
+    "opciones": ["Oscar 'Ringo' Bonavena", "Nicolino Locche", "Víctor Galíndez"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso músico argentino, creador de clásicos del rock nacional como 'Juntos a la par' y líder de Riff y Pappo's Blues, era hincha de Huracán?",
+    "respuesta_resumida": "Norberto 'Pappo' Napolitano (junto a otros músicos fanáticos como Miguel Mateos, Ciro Pertusi y La Renga).",
+    "respuesta_ampliada": "La cultura rockera porteña tiene una fuerte identificación con Parque Patricios y el Estadio Tomás Adolfo Ducó.",
+    "opciones": ["Norberto 'Pappo' Napolitano y Miguel Mateos", "Charly García", "Gustavo Cerati"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocido actor y director argentino, protagonista de películas icónicas del cine nacional como 'Esperando la carroza' y 'La tregua', era hincha fanático de Huracán?",
+    "respuesta_resumida": "Luis Brandoni (y también actores como Héctor Alterio, Coco Sily y Pablo Echarri es de Independiente / Diego Peretti simpatizante).",
+    "respuesta_ampliada": "Luis Brandoni y Coco Sily son reconocidos referentes de la cultura argentina identificados con la pasión quemera.",
+    "opciones": ["Luis Brandoni y Coco Sily", "Guillermo Francella", "Viggo Mortensen"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa expresión define el estilo histórico de juego asociado que enamoró al fútbol argentino en 1973 y 2009?",
+    "respuesta_resumida": "«El Tiki-Tiki» / «El fútbol de Parque Patricios».",
+    "respuesta_ampliada": "Desde 'Los Ángeles de Cappa' en 2009 hasta el campeón de César Luis Menotti en 1973, Huracán es asociado con el buen trato de pelota y el fútbol ofensivo.",
+    "opciones": ["El Tiki-Tiki / El fútbol de Parque Patricios", "El Catenaccio", "El Juego Aéreo Directo"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué tradicional recibimiento visual realiza la hinchada de Huracán en los clásicos y partidos importantes en El Palacio?",
+    "respuesta_resumida": "Lanzar miles de globos aerostáticos y globos comunes blancos y rojos al cielo de Parque Patricios cuando sale el equipo.",
+    "respuesta_ampliada": "El cielo cubierto de globos blancos y rojos sobre las torres miradores del Palacio Ducó es una postal única del fútbol argentino.",
+    "opciones": ["Lanzamiento de miles de globos blancos y rojos al cielo", "Un desfile de autos antiguos en la pista", "Encender antorchas olímpicas en el césped"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur de Huracán tiene una enorme tradición de campeonatos nacionales y mundiales en su sede de Avenida Caseros?",
+    "respuesta_resumida": "El hockey sobre patines (uno de los clubes más ganadores de Argentina y Sudamérica), el patín artístico, el boxeo y el futsal.",
+    "respuesta_ampliada": "La pista de hockey sobre patines de la Sede Social de Avenida Caseros es cuna de campeones mundiales con la Selección Argentina.",
+    "opciones": ["Hockey sobre patines, patín artístico, boxeo y futsal", "Polo y golf", "Remo y vela"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué designación tradicional utiliza la hinchada de Huracán para referirse a sí misma?",
+    "respuesta_resumida": "«La Banda de la Quema» / «Los Quemeros».",
+    "respuesta_ampliada": "Con fuerte identidad barrial en Parque Patricios, Nueva Pompeya, Barracas y Soldati, la hinchada quemera es reconocida por su fidelidad.",
+    "opciones": ["La Banda de la Quema", "La Guardia Imperial", "La Pandilla de Liniers"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Huracán en sus partidos como visitante?",
+    "respuesta_resumida": "Camiseta roja con vivos blancos (y en ocasiones camiseta negra con detalles rojos y blancos).",
+    "respuesta_ampliada": "Mientras la titular es blanca con vivos rojos y el globo en el pecho, la casaca roja intensa es la alternativa histórica del club.",
+    "opciones": ["Camiseta roja con vivos blancos (y negra alternativa)", "Camiseta azul y amarilla", "Camiseta verde con franja blanca"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos superó Huracán tras su protagonismo en las temporadas 2023 y 2024?",
+    "respuesta_resumida": "Más de 45.000 socios activos al día.",
+    "respuesta_ampliada": "La gran campaña en la Liga Profesional 2024 y las obras en el Palacio Ducó impulsaron un notable crecimiento societario en Parque Patricios.",
+    "opciones": ["Más de 45.000 socios", "Unos 10.000 socios", "Alrededor de 20.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso periodista y escritor argentino escribió recordadas páginas sobre el Huracán de 1973 y la magia de René Houseman?",
+    "respuesta_resumida": "Alejandro Apo, Eduardo Galeano y Osvaldo Ardizzone.",
+    "respuesta_ampliada": "El escritor uruguayo Eduardo Galeano dedicó un célebre relato a René Houseman en su libro 'El fútbol a sol y sombra', destacando su genio futbolístico en Parque Patricios.",
+    "opciones": ["Eduardo Galeano y Osvaldo Ardizzone", "Jorge Luis Borges", "Julio Cortázar"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta especial utilizó Huracán en 2013 y 2023 para homenajear el aniversario del título del Metropolitano 1973?",
+    "respuesta_resumida": "Una camiseta blanca retro de cuello polo rojo con el globo bordado en homenaje al equipo campeón de César Luis Menotti.",
+    "respuesta_ampliada": "Las camisetas conmemorativas del campeón de 1973 son de las más valoradas por los coleccionistas quemeros.",
+    "opciones": ["Camiseta blanca retro de cuello rojo homenaje a 1973", "Camiseta totalmente dorada", "Camiseta a cuadros blancos y negros"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa esquina o punto de encuentro del barrio de Parque Patricios reúne a los hinchas de Huracán en los festejos?",
+    "respuesta_resumida": "La esquina de Avenida Caseros y Rioja (frente a la Sede Social y el Parque de los Patricios).",
+    "respuesta_ampliada": "Tanto en 1973 como en 2014 y 2015, la Avenida Caseros frente a la sede fue el epicentro de las celebraciones quemeras.",
+    "opciones": ["Avenida Caseros y Rioja (frente a la Sede Social)", "Avenida San Juan y Boedo", "Avenida Rivadavia y Acoyte"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o personaje simbólico acompaña al club en eventos y productos oficiales?",
+    "respuesta_resumida": "Un globo aerostático animado con sonrisa y gorra de piloto (en homenaje a Jorge Newbery).",
+    "respuesta_ampliada": "La figura del piloto y el globo 'Huracán' simboliza la gesta aeronáutica que dio origen al emblema de la institución.",
+    "opciones": ["El Globo piloto de Jorge Newbery", "Un cuervo negro", "Un león rojo"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Huracán suena en cada partido en El Palacio?",
+    "respuesta_resumida": "«Soy de Huracán, soy de Huracán, de Parque Patricios vengo a alentar...» / «Dale Globo, dale Globo...».",
+    "respuesta_ampliada": "El orgullo por el barrio de Parque Patricios y la historia del Globo atraviesan todo el repertorio musical de las tribunas.",
+    "opciones": ["Soy de Huracán, de Parque Patricios vengo a alentar", "Muchachos, traigan vino", "Soy del barrio de Liniers"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Huracán con René 'El Loco' Houseman?",
+    "respuesta_resumida": "El número 7.",
+    "respuesta_ampliada": "Con la camiseta número 7 en la espalda y las medias bajas, René Houseman encantó a todo el fútbol argentino desde la raya derecha del Palacio Ducó.",
+    "opciones": ["El número 7", "El número 10", "El número 9"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de la fundación de Huracán cada año?",
+    "respuesta_resumida": "El 1 de noviembre.",
+    "respuesta_ampliada": "Cada 1 de noviembre los hinchas quemeros celebran un nuevo aniversario de aquel encuentro de 1908 en Nueva Pompeya.",
+    "opciones": ["1 de noviembre", "28 de marzo", "7 de septiembre"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Huracán para destacar la identidad histórica de su club frente a otros equipos?",
+    "respuesta_resumida": "«El Sexto Grande» / «La magia de Parque Patricios».",
+    "respuesta_ampliada": "Por historia, títulos oficiales desde 1920, estadio monumental y jugadores aportados a la Selección Argentina, Huracán sostiene con orgullo ese título honorífico.",
+    "opciones": ["El Sexto Grande / La magia de Parque Patricios", "La Mitad Más Uno", "El Único Rey de Copas"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental estrenada en 2013 retrató la historia, el barrio y la pasión de los hinchas de Huracán?",
+    "respuesta_resumida": "«Quemeros» (y «El Globo, una historia de amor»).",
+    "respuesta_ampliada": "El documental recogió testimonios de ídolos como Brindisi, Babington, Houseman, Mohamed y vecinos de Parque Patricios.",
+    "opciones": ["Quemeros", "El Día Más Esperado", "Fortineros"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso boxeador internacional visitó y entrenó en el gimnasio de la sede de Huracán cuando peleó en Buenos Aires?",
+    "respuesta_resumida": "Nicolino Locche, Víctor Galíndez y Ringo Bonavena entrenaron en el histórico gimnasio de boxeo de Avenida Caseros.",
+    "respuesta_ampliada": "El gimnasio de boxeo de la Sede Social de Huracán es uno de los más tradicionales de la Ciudad de Buenos Aires.",
+    "opciones": ["Ringo Bonavena, Nicolino Locche y Víctor Galíndez", "Mike Tyson", "Manny Pacquiao"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué detalle especial lleva el escudo de Huracán en conmemoración de sus conquistas oficiales?",
+    "respuesta_resumida": "Las estrellas que simbolizan sus campeonatos de Primera División y copas nacionales oficiales.",
+    "respuesta_ampliada": "El globo rojo con la inscripción 'HURACÁN' en blanco es uno de los emblemas más originales del fútbol mundial.",
+    "opciones": ["Estrellas alrededor del globo aerostático rojo", "Una corona real encima de un balón", "Tres franjas diagonales azules"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso festejo de gol caracterizó a Matías Cóccaro durante su etapa en Huracán?",
+    "respuesta_resumida": "Acariciarse su característico bigote mirando hacia la tribuna popular ('El Zorro').",
+    "respuesta_ampliada": "El gesto del bigote se volvió rápidamente popular entre los niños e hinchas de Parque Patricios.",
+    "opciones": ["Acariciarse el bigote ('El Zorro')", "Hacer el Topo Gigio", "Dar una vuelta carnero"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase célebre de César Luis Menotti sobre el Huracán de 1973 quedó grabada para siempre en la historia del fútbol argentino?",
+    "respuesta_resumida": "«Aquel equipo de Huracán jugaba como a mí me gustaba ver el fútbol desde chico: con alegría, compromiso y respeto por la pelota».",
+    "respuesta_ampliada": "El título de 1973 marcó un antes y un después en la estética del fútbol argentino.",
+    "opciones": ["Jugaba con alegría, compromiso y respeto por la pelota", "Solo importaba ganar defendiendo en el área", "El resultado es lo único que cuenta"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó el término 'Gol Olímpico' gracias al delantero de Huracán Cesáreo Onzari el 2 de octubre de 1924?",
+    "respuesta_resumida": "Onzari convirtió un gol directo desde un tiro de esquina para Argentina frente a Uruguay (reciente campeón olímpico en París 1924), apenas meses después de que la FIFA modificara la regla para permitir goles directos de córner.",
+    "respuesta_ampliada": "El encuentro se disputó en cancha de Sportivo Barracas y la prensa bautizó aquella conquista como 'el gol a los olímpicos', derivando en 'gol olímpico' en todo el mundo.",
+    "opciones": ["Por marcar un gol directo de córner ante Uruguay, campeón olímpico de 1924", "Porque lo anotó durante la final de los Juegos Olímpicos de París", "Porque la pelota pegó en los cinco aros olímpicos"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió con el primer emblema de Huracán cuando le pidieron permiso al ingeniero Jorge Newbery en 1910?",
+    "respuesta_resumida": "Newbery les respondió con entusiasmo autorizando el uso de su globo aerostático y deseándoles que subieran de categoría sin parar hasta Primera División, profecía que el club cumplió exactamente entre 1911 y 1913.",
+    "respuesta_ampliada": "El telegrama original de felicitación enviado por Jorge Newbery en 1913 se conserva como la reliquia más valiosa de la institución.",
+    "opciones": ["Jorge Newbery auguró que ascenderían sin parar a Primera y el club lo cumplió", "Newbery jugó un partido como arquero suplente", "El globo aterrizó dentro de la cancha en medio de un partido"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Miguel Ángel Brindisi sobre el estilo de entrenamiento de César Luis Menotti en el Huracán campeón de 1973?",
+    "respuesta_resumida": "Menotti convenció a los jugadores de que debían ser protagonistas en cualquier cancha del país, logrando que incluso hinchas rivales aplaudieran de pie al equipo tras goleadas como el 5-2 a Independiente o el 5-0 a Racing.",
+    "respuesta_ampliada": "Aquel equipo de 1973 enamoró a todo el público futbolero argentino por su juego vistoso y solidario.",
+    "opciones": ["El equipo era aplaudido de pie incluso por hinchas rivales tras sus exhibiciones", "Entrenaban sin pelota durante todo el campeonato", "Jugaban siempre con tres arqueros"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al extremo René Houseman durante el Campeonato Metropolitano de 1973 cuando jugó un partido con unas horas de descanso tras una fiesta familiar?",
+    "respuesta_resumida": "Ingresó en el segundo tiempo, eludió a media defensa rival y anotó un golazo inolvidable antes de pedir el cambio para volver a descansar.",
+    "respuesta_ampliada": "Las anécdotas sobre la genialidad espontánea y el talento natural de René Houseman forman parte del folclore más querido del fútbol argentino.",
+    "opciones": ["Entró unos minutos, gambeteó a medio equipo, hizo un golazo y pidió el cambio", "Jugó todo el partido descalzo", "Atajó dos penales en el último minuto"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo se resolvió por 'cantidad de tiros de esquina' la final de la Copa Adrián C. Escobar de 1943 entre Huracán y Platense?",
+    "respuesta_resumida": "Porque el reglamento especial de aquel torneo relámpago establecía que, en caso de empate tras 40 minutos y tiempo suplementario, ganaba el equipo que hubiera ejecutado más córners (Huracán ganó 4-1 en tiros de esquina).",
+    "respuesta_ampliada": "El 11 de diciembre de 1943 en cancha de San Lorenzo, Huracán se consagró bicampeón de la Copa Adrián Escobar bajo esa curiosa normativa.",
+    "opciones": ["Por reglamento del torneo relámpago, tras empatar 0-0 ganó 4-1 en córners", "Porque se rompió el único balón disponible", "Por decisión de un jurado de periodistas"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el plantel de Huracán en la previa de la final de la Copa Argentina 2014 en San Juan frente a Rosario Central?",
+    "respuesta_resumida": "El entrenador interino Néstor Apuzzo había asumido apenas semanas antes desde las divisiones inferiores y motivó al grupo para ganar el título tras 41 años y luego lograr el ascenso en 19 días.",
+    "respuesta_ampliada": "Apuzzo conocía desde niños a varios integrantes del plantel surgidos de La Quemita, logrando una cohesión emocional decisiva.",
+    "opciones": ["Néstor Apuzzo asumió desde inferiores y ganó la copa y el ascenso en 19 días", "Concentraron en la cima de la Cordillera de los Andes", "Jugaron la final con camisetas prestadas"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio protagonizó el arquero Marcos Díaz en la tanda de penales de la final de la Copa Argentina 2014 ante Rosario Central?",
+    "respuesta_resumida": "Tras errar Huracán el primer penal, Marcos Díaz atajó dos disparos (a Mauricio Caranta y Hernán Encina) y desató el festejo quemero en San Juan.",
+    "respuesta_ampliada": "Marcos Díaz se convirtió en especialista en penales durante toda su etapa en Parque Patricios.",
+    "opciones": ["Atajó dos penales tras fallar Huracán su primer disparo en la tanda", "Pateó y convirtió el penal decisivo de rabona", "Atajó toda la serie sin guantes"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió al defensor Federico Mancinelli en el partido de desempate por el ascenso ante Atlético Tucumán en diciembre de 2014?",
+    "respuesta_resumida": "Empató el partido 1-1 de cabeza en el segundo tiempo tras ir perdiendo Huracán, llevando el encuentro al alargue donde el Globo goleó 4-1.",
+    "respuesta_ampliada": "Pocas semanas después de convertir el penal del título de la Copa Argentina, Mancinelli volvió a ser héroe en Mendoza para concretar el regreso a Primera.",
+    "opciones": ["Marcó el empate 1-1 de cabeza que llevó el partido al alargue ganador (4-1)", "Atajó los últimos diez minutos por expulsión del arquero", "Anotó tres goles de tiro libre"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1970 Huracán venció 10-1 a Rosario Central en El Palacio en la mayor goleada de su historia profesional?",
+    "respuesta_resumida": "Debido a una huelga de futbolistas profesionales en noviembre/diciembre de 1970, Rosario Central presentó un equipo integrado por juveniles de cuarta y quinta división.",
+    "respuesta_ampliada": "El 20 de diciembre de 1970 Huracán aprovechó la diferencia de experiencia para marcar 10 goles en Parque Patricios.",
+    "opciones": ["Rosario Central presentó juveniles por una huelga de profesionales", "Central jugó con siete futbolistas por expulsiones", "Se jugó en cancha reducida"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famosa anécdota recuerda el entrenador Ángel Cappa sobre la camiseta que utilizaba en 'Los Ángeles de Cappa' en el Clausura 2009?",
+    "respuesta_resumida": "Usaba siempre una chomba blanca o celeste con el cuello levantado y repetía exactamente las mismas rutinas previas con su cuerpo técnico durante la racha ganadora.",
+    "respuesta_ampliada": "La imagen de Ángel Cappa celebrando los goles de Javier Pastore y Matías Defederico quedó grabada en el recuerdo del Clausura 2009.",
+    "opciones": ["Usaba siempre la misma chomba con el cuello levantado por cábala", "Dirigía sentado en una reposera junto al banderín del córner", "Entraba al campo con un sombrero blanco"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió cuando el director Francis Ford Coppola filmó en Parque Patricios en 2008 durante el Centenario de Huracán?",
+    "respuesta_resumida": "Coppola quedó fascinado con la arquitectura del Estadio Tomás Adolfo Ducó y la pasión de los hinchas quemeros, incorporando escenas del club en su película 'Tetro'.",
+    "respuesta_ampliada": "El cineasta estadounidense recibió una camiseta oficial de Huracán con su apellido estampado durante el rodaje.",
+    "opciones": ["Incorporó escenas del estadio y del barrio en su película 'Tetro'", "Dirigió un entrenamiento del plantel profesional", "Compró un palco vitalicio en la Platea Alcorta"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho singular ocurrió en el partido de ida de las semifinales de la Copa Sudamericana 2015 en el Estadio Monumental frente a River Plate?",
+    "respuesta_resumida": "Huracán venció 1-0 con gol de Cristian Espinoza cortando una racha histórica de River Plate en eliminatorias internacionales bajo el ciclo de Marcelo Gallardo.",
+    "respuesta_ampliada": "El triunfo en Núñez el 5 de noviembre de 2015 fue clave para que Huracán eliminara al campeón vigente de la Copa Libertadores.",
+    "opciones": ["Venció 1-0 a River en el Monumental cortando su invicto en series internacionales", "Ganó 5-0 en el primer tiempo", "El partido se jugó a puertas cerradas"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota protagonizó Herminio Masantonio en un partido de 1939 cuando se lesionó el arquero de Huracán y no existían los cambios en el reglamento?",
+    "respuesta_resumida": "Masantonio se puso el buzo de arquero, atajó durante gran parte del partido manteniendo su valla invicta y en los minutos finales salió a jugar de delantero para anotar el gol del triunfo.",
+    "respuesta_ampliada": "La potencia física y entrega de Herminio Masantonio lo convirtieron en una leyenda mítica del fútbol argentino.",
+    "opciones": ["Atajó por lesión del arquero y luego volvió al ataque para hacer el gol del triunfo", "Jugó con un brazo enyesado todo el campeonato", "Pateó un penal desde mitad de cancha"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1924 Huracán debió construir su estadio en Avenida Amancio Alcorta y Luna tras dejar su cancha anterior de Avenida Chiclana?",
+    "respuesta_resumida": "Porque el crecimiento explosivo de socios e hinchas tras el bicampeonato de 1921-1922 exigía un predio mucho más amplio en Parque Patricios.",
+    "respuesta_ampliada": "En ese mismo predio de Amancio Alcorta y Luna se levantó primero la cancha de madera en 1924 y luego el monumental Palacio de cemento en 1947.",
+    "opciones": ["Por el crecimiento masivo de socios tras los títulos de 1921 y 1922", "Por un incendio en la cancha anterior", "Por orden de la Municipalidad para construir una autopista"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario histórico realizó Huracán en febrero de 2016 tras el accidente de micro sufrido por el plantel en Caracas?",
+    "respuesta_resumida": "Los jugadores Patricio Toranzo y Diego Mendoza, los más afectados físicamente tras el vuelco, regresaron meses después a jugar profesionalmente emocionando a todo el fútbol argentino.",
+    "respuesta_ampliada": "El retorno a las canchas de Patricio Toranzo y Diego Mendoza en el Palacio Ducó fue ovacionado de pie por hinchas de todos los clubes.",
+    "opciones": ["Toranzo y Mendoza se recuperaron del accidente y volvieron a jugar en El Palacio", "El club suspendió su participación por dos años", "Se mudaron temporalmente a Venezuela"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué delantero de Huracán anotó un gol de rabona en el Torneo Apertura 2008 o Clausura 2009 que fue elegido entre los mejores del año?",
+    "respuesta_resumida": "Javier Pastore y Matías Defederico deleitaron con sus lujos, rabonas y paredes en 'Los Ángeles de Cappa'.",
+    "respuesta_ampliada": "El tridente ofensivo de 2009 dejó jugadas colectivas que siguen siendo recordadas como modelo de fútbol asociado.",
+    "opciones": ["Javier Pastore y Matías Defederico", "Herminio Masantonio", "Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó el delantero Ramón 'Wanchope' Ábila en la Copa Sudamericana 2015 frente a River Plate en Parque Patricios?",
+    "respuesta_resumida": "Marcó el 2-0 parcial en el primer tiempo tras eludir al arquero Marcelo Barovero con gran categoría en el Palacio Ducó.",
+    "respuesta_ampliada": "Aquel gol encaminó la clasificación histórica de Huracán a la final de la Copa Sudamericana.",
+    "opciones": ["El 2-0 ante River en El Palacio eludiendo a Marcelo Barovero", "Un gol olímpico desde la izquierda", "Un gol de cabeza desde fuera del área"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a Guillermo Stábile con el Mundial de Uruguay 1930?",
+    "respuesta_resumida": "Viajó como delantero suplente de la Selección Argentina, debutó recién en el segundo partido por lesión de Roberto Cherro y terminó siendo el máximo goleador del torneo con 8 tantos en 4 partidos.",
+    "respuesta_ampliada": "Guillermo Stábile marcó un triplete en su debut mundialista ante México y anotó también en la final frente a Uruguay.",
+    "opciones": ["Empezó como suplente y terminó goleador del Mundial 1930 con 8 goles", "Atajó en la final por lesión del arquero", "Fue expulsado en el primer minuto del debut"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en el partido inaugural del Estadio Tomás Adolfo Ducó el 7 de septiembre de 1947 frente a Boca Juniors?",
+    "respuesta_resumida": "Huracán ganó 4-3 en un partidazo vibrante con dos goles de Juan Carlos Salvini, uno de Llamil Simes y otro de Norberto Méndez.",
+    "respuesta_ampliada": "El estreno del Palacio fue una fiesta inolvidable para todo el barrio de Parque Patricios.",
+    "opciones": ["Huracán ganó 4-3 en un partido lleno de goles ante Boca Juniors", "Empataron 0-0 bajo una tormenta", "Se suspendió por invasión de público"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1941 Huracán inauguró su imponente Sede Social en Avenida Caseros 3159 con pileta climatizada, gimnasios y salón de fiestas?",
+    "respuesta_resumida": "Gracias a la visión social y urbanística de Tomás Adolfo Ducó, quien concibió al club como un centro cultural y deportivo integral para las familias de Parque Patricios.",
+    "respuesta_ampliada": "La sede de Avenida Caseros sigue siendo hoy un emblema arquitectónico del sur porteño.",
+    "opciones": ["Por el proyecto social y cultural impulsado por Tomás Adolfo Ducó", "Porque era un antiguo hotel de inmigrantes", "Por donación de la embajada británica"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué futbolista de Huracán marcó el gol de la victoria 1-0 en la final de la Supercopa Argentina 2014 ante River Plate en San Juan?",
+    "respuesta_resumida": "El delantero chileno Edson Puch, quien aprovechó un rebote en el área chica para vencer a Marcelo Barovero.",
+    "respuesta_ampliada": "Aquel triunfo le dio a Huracán su título oficial número 13.",
+    "opciones": ["Edson Puch", "Ramón Ábila", "Alejandro Romero Gamarra"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Antonio Mohamed sobre su gol del ascenso en abril de 1990 en cancha de Los Andes?",
+    "respuesta_resumida": "Anotó el gol decisivo de cabeza para vencer 1-0 a Los Andes y devolver a Huracán a Primera División tras cuatro años en la B Nacional.",
+    "respuesta_ampliada": "Antonio Mohamed fue el goleador y emblema absoluto de aquel equipo dirigido por Carlos Babington.",
+    "opciones": ["Marcó el gol de cabeza del triunfo 1-0 ante Los Andes para ascender en 1990", "Atajó un penal en el último minuto", "Dirigió y jugó al mismo tiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió a Huracán en la última fecha del Torneo Clausura 2009 frente a Vélez Sarsfield en Liniers?",
+    "respuesta_resumida": "Llegó puntero con un punto de ventaja y necesitaba solo un empate para ser campeón, pero cayó 1-0 en el minuto 83 tras una tormenta de granizo y una jugada muy discutida en el área.",
+    "respuesta_ampliada": "A pesar del subcampeonato, aquel plantel fue recibido como campeón por miles de hinchas en Parque Patricios.",
+    "opciones": ["Llegó puntero y perdió 1-0 sobre la hora bajo el granizo en Liniers", "Ganó 3-0 pero perdió el título por escritorio", "Empató 2-2 y perdió por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué delantero de Huracán anotó un triplete en el triunfo 4-0 frente a River Plate en el Torneo Clausura 2009?",
+    "respuesta_resumida": "Javier Pastore (anotó dos goles y dio dos asistencias, o un doblete junto a Matías Defederico y Federico Nieto en una exhibición histórica).",
+    "respuesta_ampliada": "Javier Pastore fue la figura indiscutida de aquella tarde inolvidable en el Palacio Ducó.",
+    "opciones": ["Javier Pastore", "Ramón Ábila", "Matías Cóccaro"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué detalle especial tuvo el ascenso de Huracán en diciembre de 2014 respecto al formato del torneo de Primera B Nacional?",
+    "respuesta_resumida": "Empató en puntos con Atlético Tucumán en el quinto puesto de su zona y ganó un partido de desempate 4-1 en tiempo suplementario en Mendoza.",
+    "respuesta_ampliada": "Esa victoria cerró un cierre de año inolvidable junto a la conquista de la Copa Argentina.",
+    "opciones": ["Ganó un desempate 4-1 en alargue ante Atlético Tucumán en Mendoza", "Ascendió por sorteo", "Ganó todos los partidos de visitante"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo derecho consolidado en Huracán fue campeón del mundo en Argentina 1978, anotando goles decisivos ante Perú y Países Bajos en el Mundial?",
+    "respuesta_resumida": "René Orlando 'El Loco' Houseman.",
+    "respuesta_ampliada": "René Houseman disputó los Mundiales de Alemania 1974 y Argentina 1978, jugando 55 partidos y marcando 13 goles con la camiseta de la Selección Argentina mientras brillaba en Huracán.",
+    "opciones": ["René Houseman", "Daniel Bertoni", "Mario Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Huracán fue campeón del mundo en Argentina 1978 y figura del Huracán campeón de 1973?",
+    "respuesta_resumida": "Omar Rubén Larrosa.",
+    "respuesta_ampliada": "Omar Larrosa ingresó en la final del Mundial de 1978 ante Países Bajos y participó activamente en la jugada del segundo gol de Mario Kempes en el tiempo suplementario.",
+    "opciones": ["Omar Larrosa", "Osvaldo Ardiles", "Américo Gallego"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Huracán disputó el Mundial de Alemania 1974 con la Selección Argentina?",
+    "respuesta_resumida": "Jorge Carrascosa (y Carlos Babington y Miguel Ángel Brindisi también fueron titulares de Argentina en Alemania 1974 representando a Huracán).",
+    "respuesta_ampliada": "En el Mundial de Alemania 1974, Huracán aportó cuatro futbolistas titulares a la Selección Argentina: René Houseman, Miguel Ángel Brindisi, Carlos Babington y Jorge Carrascosa.",
+    "opciones": ["Jorge Carrascosa, Miguel Ángel Brindisi, Carlos Babington y René Houseman", "Roberto Perfumo y Ubaldo Fillol", "Daniel Passarella y Alberto Tarantini"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán fue el máximo goleador del primer Mundial de Fútbol en 1930 y luego el técnico más ganador de la Copa América con Argentina (6 títulos)?",
+    "respuesta_resumida": "Guillermo Stábile.",
+    "respuesta_ampliada": "Como entrenador de la Selección Argentina entre 1939 y 1960, Guillermo Stábile conquistó seis Campeonatos Sudamericanos (1941, 1945, 1946, 1947, 1955 y 1957).",
+    "opciones": ["Guillermo Stábile", "César Luis Menotti", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de La Quemita es el máximo goleador histórico de la Copa América con 17 tantos, ganando las ediciones de 1945, 1946 y 1947 con Argentina?",
+    "respuesta_resumida": "Norberto 'Tucho' Méndez.",
+    "respuesta_ampliada": "Formado íntegramente en las inferiores de Huracán, Norberto Méndez comparte el récord histórico de máximo artillero de la Copa América junto al brasileño Zizinho.",
+    "opciones": ["Norberto 'Tucho' Méndez", "Gabriel Batistuta", "Lionel Messi"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Huracán conquistó la medalla de oro en los Juegos Olímpicos de Atenas 2004 y disputó el Mundial de Alemania 2006?",
+    "respuesta_resumida": "Luis Oscar 'Lucho' González.",
+    "respuesta_ampliada": "Surgido de La Quemita, Lucho González jugó 45 partidos con la Selección Argentina y ganó el oro olímpico en Atenas 2004.",
+    "opciones": ["Lucho González", "Javier Mascherano", "Esteban Cambiasso"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán ganó el Mundial Sub-20 de Qatar 1995 con la Selección Argentina y disputó los Mundiales de 1998 y 2002?",
+    "respuesta_resumida": "Claudio López (Racing) y en Huracán se formó Sixto Peralta (campeón Sub-20 en Malasia 1997) y Mariano Andújar (surgido de La Quemita y subcampeón mundial en Brasil 2014).",
+    "respuesta_ampliada": "Mariano Andújar se formó en las divisiones inferiores de Huracán (debutando en Primera en 2003) y formó parte de los planteles mundialistas de 2010 y 2014.",
+    "opciones": ["Mariano Andújar y Sixto Peralta", "Sergio Romero", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán ganó la Copa América 1991 con la Selección Argentina tras brillar como goleador del ascenso quemero en 1990?",
+    "respuesta_resumida": "Antonio 'El Turco' Mohamed.",
+    "respuesta_ampliada": "Antonio Mohamed integró el plantel argentino campeón de la Copa América de Chile 1991 dirigido por Alfio Basile.",
+    "opciones": ["Antonio Mohamed", "Gabriel Batistuta", "Claudio Caniggia"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Huracán disputó el Mundial de Sudáfrica 2010 y tres Copas América (2011, 2015 y 2016) con la Selección Argentina?",
+    "respuesta_resumida": "Javier Pastore.",
+    "respuesta_ampliada": "El brillo de Javier Pastore en el Huracán de 2009 le valió la convocatoria de Diego Maradona al Mundial de Sudáfrica 2010.",
+    "opciones": ["Javier Pastore", "Ángel Di María", "Éver Banega"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido en Huracán en 2009 disputó el Mundial de Sudáfrica 2010 con la Selección Argentina?",
+    "respuesta_resumida": "Mario Bolatti.",
+    "respuesta_ampliada": "Tras brillar en Huracán bajo la dirección de Ángel Cappa, Mario Bolatti marcó el gol decisivo en Montevideo ante Uruguay que clasificó a Argentina a Sudáfrica 2010.",
+    "opciones": ["Mario Bolatti", "Fernando Gago", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador formado en Huracán condujo a la Selección Argentina a ganar su primera Copa Mundial de la FIFA en 1978?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "César Luis Menotti fue elegido entrenador de la Selección Argentina en 1974 gracias al fútbol brillante desplegado por el Huracán campeón de 1973.",
+    "opciones": ["César Luis Menotti", "Carlos Salvador Bilardo", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero de Huracán en los años 30 y 40 anotó 21 goles en apenas 19 partidos con la Selección Argentina (un promedio superior a un gol por encuentro)?",
+    "respuesta_resumida": "Herminio Masantonio.",
+    "respuesta_ampliada": "Herminio Masantonio conquistó los Campeonatos Sudamericanos de 1937 y 1941 con la Selección Argentina, siendo goleador en ambos torneos.",
+    "opciones": ["Herminio Masantonio", "Emilio Baldonedo", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán fue goleador de la Copa América 1942 con la Selección Argentina anotando 7 tantos?",
+    "respuesta_resumida": "Herminio Masantonio (compartiendo el primer puesto con José Manuel Moreno).",
+    "respuesta_ampliada": "La dupla de Masantonio y Baldonedo en el ataque argentino dejó una huella imborrable en los torneos sudamericanos de la década de 1940.",
+    "opciones": ["Herminio Masantonio", "Norberto Méndez", "Adolfo Pedernera"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero consolidado en Huracán integró el plantel de la Selección Argentina campeona del mundo en 1978?",
+    "respuesta_resumida": "Héctor Rodolfo 'Chocolate' Baley.",
+    "respuesta_ampliada": "Héctor Baley fue uno de los tres arqueros del plantel campeón mundial de César Luis Menotti en 1978 mientras defendía el arco de Huracán.",
+    "opciones": ["Héctor Baley", "Ubaldo Fillol", "Ricardo La Volpe"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en La Quemita disputó la Copa América 1999 y las Eliminatorias con la Selección Argentina?",
+    "respuesta_resumida": "Daniel 'Rolfi' Montenegro.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Huracán, Daniel Montenegro jugó también el Mundial Sub-20 de 1999 y partidos oficiales con la Selección Mayor.",
+    "opciones": ["Daniel Montenegro", "Juan Román Riquelme", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo derecho formado en La Quemita disputó los Juegos Olímpicos de Río de Janeiro 2016 con la Selección Argentina?",
+    "respuesta_resumida": "Cristian Espinoza.",
+    "respuesta_ampliada": "Cristian Espinoza surgió de las inferiores quemeras, ganó dos títulos con el club y representó a Argentina en el Sudamericano Sub-20 de 2015 y los Juegos Olímpicos de 2016.",
+    "opciones": ["Cristian Espinoza", "Ángel Correa", "Giovani Lo Celso"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán jugó en la Selección Argentina en los años 20 y anotó el primer gol olímpico de la historia del fútbol en 1924?",
+    "respuesta_resumida": "Cesáreo Onzari.",
+    "respuesta_ampliada": "Cesáreo Onzari disputó 15 partidos con la Selección Argentina entre 1922 y 1924.",
+    "opciones": ["Cesáreo Onzari", "Ángel Chiesa", "José Laguna"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven mediocampista ofensivo formado en La Quemita fue convocado a la Selección Mayor por Lionel Scaloni en 2023 tras brillar en la MLS?",
+    "respuesta_resumida": "Alejandro 'Kaku' Romero Gamarra (representó a Paraguay por ascendencia) y en Argentina fue convocado en juveniles Juan Gauto / Federico Fattori / Ignacio Pussetto.",
+    "respuesta_ampliada": "La cantera de La Quemita continúa formando futbolistas que destacan en el fútbol argentino e internacional.",
+    "opciones": ["Juan Gauto y Alejandro Romero Gamarra", "Thiago Almada", "Valentín Carboni"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor formado en Huracán ganó el Campeonato Sudamericano de 1941 con la Selección Argentina?",
+    "respuesta_resumida": "Jorge Alberti (el jugador con más partidos en la historia de Huracán, disputó 23 encuentros con la Selección Argentina).",
+    "respuesta_ampliada": "Jorge Alberti fue capitán y referente tanto en Huracán como en la defensa de la Selección Nacional en los años 40.",
+    "opciones": ["Jorge Alberti", "José Salomón", "Oscar Montañés"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué exfutbolista surgido en Córdoba que brilló como goleador en Huracán entre 2014 y 2016 debutó en la Selección Mayor Argentina?",
+    "respuesta_resumida": "Ramón 'Wanchope' Ábila (y Marcelo Barovero / Marcos Díaz fueron referentes en el arco).",
+    "respuesta_ampliada": "El gran rendimiento de Ramón Ábila en Huracán lo llevó a ser convocado a la Selección Argentina y a triunfar en el fútbol brasileño y argentino.",
+    "opciones": ["Ramón Ábila", "Mauro Icardi", "Lucas Alario"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Huracán ganó el Mundial Sub-20 de Malasia 1997 junto a Juan Román Riquelme y Pablo Aimar?",
+    "respuesta_resumida": "Sixto Peralta (formado en las divisiones inferiores de Huracán antes de jugar en Racing, Inter de Milán y Torino).",
+    "respuesta_ampliada": "Sixto Peralta surgió de La Quemita y fue pieza titular en el mediocampo campeón del mundo Sub-20 en 1997.",
+    "opciones": ["Sixto Peralta", "Esteban Cambiasso", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Huracán jugó en la Selección Argentina en los Juegos Olímpicos de París 1924 o Ámsterdam 1928?",
+    "respuesta_resumida": "Ángel Chiesa y Guillermo Stábile fueron grandes figuras internacionales del club en la década de 1920.",
+    "respuesta_ampliada": "Ángel Chiesa conquistó los Campeonatos Sudamericanos de 1921 y 1925 con la Selección Argentina.",
+    "opciones": ["Ángel Chiesa", "Herminio Masantonio", "René Houseman"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de entrenamiento y formación juvenil de Huracán?",
+    "respuesta_resumida": "En el Campo de Deportes Jorge Newbery ('La Quemita'), ubicado en Mariano Acosta y Avenida Roca (Villa Soldati / Parque Patricios).",
+    "respuesta_ampliada": "La Quemita cuenta con múltiples canchas de entrenamiento, pensión juvenil e infraestructura médica para todas las divisiones formativas.",
+    "opciones": ["La Quemita (Mariano Acosta y Avenida Roca)", "Villa Domínico", "Predio Tita Mattiussi"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Cuántos futbolistas de Huracán integraron el plantel de la Selección Argentina campeona del mundo en 1978?",
+    "respuesta_resumida": "2 jugadores (René Houseman y Héctor Baley, además de Omar Larrosa formado en el club y el DT César Luis Menotti).",
+    "respuesta_ampliada": "La escuela futbolística de Parque Patricios tuvo un protagonismo central en la conquista del primer título mundial argentino en 1978.",
+    "opciones": ["2 jugadores en el plantel (Houseman y Baley) más el DT Menotti", "Ninguno", "6 jugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el legado de Huracán en la historia del fútbol argentino?",
+    "respuesta_resumida": "«La cuna del buen fútbol de Parque Patricios, el gol olímpico y campeones mundiales desde 1908».",
+    "respuesta_ampliada": "Con 13 títulos oficiales, un estadio monumental declarado Patrimonio Histórico y figuras eternas como Stábile, Masantonio, Houseman, Brindisi y Babington, Huracán es orgullo del sur porteño.",
+    "opciones": ["La cuna del buen fútbol de Parque Patricios y campeones mundiales", "El club más antiguo de la Patagonia", "Un club fundado exclusivamente por estudiantes universitarios"],
+    "correcta": 0
+  }
+]

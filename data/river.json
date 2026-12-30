@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué fecha exacta se fundó oficialmente el Club Atlético River Plate?",
+    "respuesta_resumida": "El 25 de mayo de 1901.",
+    "respuesta_ampliada": "El club nació oficialmente el 25 de mayo de 1901 en el barrio porteño de La Boca, fruto de la fusión de dos equipos locales: Santa Rosa y La Rosales, adoptando el nombre en inglés propuesto por sus fundadores.",
+    "opciones": ["25 de mayo de 1901", "3 de abril de 1905", "1 de enero de 1903"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué barrio de la Ciudad de Buenos Aires tuvo su nacimiento y primeros años de vida la institución antes de mudarse a otras zonas?",
+    "respuesta_resumida": "En el barrio de La Boca.",
+    "respuesta_ampliada": "River Plate nació y dio sus primeros pasos en el corazón de La Boca, cerca de las dársenas del puerto, antes de trasladarse transitoriamente a Sarandí y posteriormente al barrio de Palermo y Belgrano.",
+    "opciones": ["Belgrano", "La Boca", "Nuñez"],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cuál es el origen de la denominación 'River Plate' adoptada como nombre oficial del club?",
+    "respuesta_resumida": "Una traducción al inglés del nombre informal del Río de la Plata.",
+    "respuesta_ampliada": "Los fundadores tomaron la inscripción 'The River Plate' que leyeron en cajones de madera abandonados en el puerto que contenían mercadería, combinando el idioma inglés muy arraigado en el fútbol de la época con la geografía local.",
+    "opciones": ["Homenaje a un marino británico de la época", "Traducción al inglés del nombre del Río de la Plata", "Nombre de un vapor mercante sueco"],
+    "correcta": 1
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cuál fue el primer diseño y color de camiseta oficial que utilizó River Plate en sus primeros años de vida?",
+    "respuesta_resumida": "Camiseta blanca con una banda vertical roja (en ocasiones con tiras negras).",
+    "respuesta_ampliada": "Aunque en sus primeros meses alternó con casacas blancas o negras, la emblemática camiseta blanca cruzada por una banda diagonal roja se oficializó muy temprano, convirtiéndose en su seña de identidad universal.",
+    "opciones": ["Bastones rojos y blancos", "Camiseta blanca con una banda diagonal roja", "Camiseta azul y oro"],
+    "correcta": 1
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cómo se originó la famosa incorporación de la banda roja diagonal en la camiseta según la anécdota tradicional del club?",
+    "respuesta_resumida": "Tomando una cinta de seda roja de una comparsa de carnaval y colocándola sobre una camisa blanca.",
+    "respuesta_ampliada": "Cuenta la leyenda que para un partido de 1905, los dirigentes tomaron una cinta de seda roja utilizada en un disfraz de murga durante los carnavales y la cruzaron sobre una camiseta blanca para distinguirse.",
+    "opciones": ["Un diseño importado directamente desde Inglaterra", "Tomando una cinta roja de una comparsa de carnaval sobre una camisa blanca", "Un homenaje a la bandera de la Ciudad de Buenos Aires"],
+    "correcta": 1
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué año logró River Plate su primer ascenso histórico a la Primera División del fútbol argentino en la era amateur?",
+    "respuesta_resumida": "En el año 1908.",
+    "respuesta_ampliada": "Tras ganar un recordado partido de desempate ante Racing Club por 2 a 1 en diciembre de 1908, River consiguió el ansiado ascenso a la máxima categoría de la Asociación Argentina de Football.",
+    "opciones": ["1905", "1908", "1912"],
+    "correcta": 1
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cuál fue el primer título oficial de Primera División que obtuvo River Plate en la era amateur (1920)?",
+    "respuesta_resumida": "El Campeonato de Primera División de 1920.",
+    "respuesta_ampliada": "En el año 1920, River conquistó su primer campeonato oficial de la máxima categoría de la Asociación Amateurs de Football, marcando su primer gran hito dorado en el amateurismo.",
+    "opciones": ["1915", "1920", "1927"],
+    "correcta": 1
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cómo se denominó popularmente a River Plate debido a las millonarias contrataciones de jugadores que realizó en la década de 1930?",
+    "respuesta_resumida": "'Los Millonarios'.",
+    "respuesta_ampliada": "A comienzos de la era profesional (1931 en adelante), River realizó fichajes estelares por sumas récord para la época (como Bernabé Ferreyra), lo que le valió el célebre y definitivo apodo de 'Los Millonarios'.",
+    "opciones": ["La Academia", "Los Millonarios", "El Taladro"],
+    "correcta": 1
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué célebre delantero argentino fue adquirido por River en 1932 por una cifra récord mundial para la época, impulsando el apodo del club?",
+    "respuesta_resumida": "Bernabé Ferreyra ('La Fiera').",
+    "respuesta_ampliada": "Bernabé Ferreyra llegó procedente de Tigre a cambio de una suma exorbitante para 1932. Su potencia goleadora descolló en las redes rivales y cimentó la fama del club.",
+    "opciones": ["Adolfo Pedernera", "Bernabé Ferreyra", "Ángel Labruna"],
+    "correcta": 1
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué estadio ubicado en la zona de Recoleta / Palermo (en la actual Avenida Alvear o Tagle) actuó River antes de mudarse a Núñez?",
+    "respuesta_resumida": "El Estadio de Alvear y Tagle.",
+    "respuesta_ampliada": "Entre 1923 y 1937, River localizó su estadio en la manzana comprendida por las calles Tagle, Alvear (hoy Av. Del Libertador), Austria y Tagle, un escenario emblemático de la transición al profesionalismo.",
+    "opciones": ["El Gasómetro de Boedo", "El Estadio de Alvear y Tagle", "La Dársena Sur"],
+    "correcta": 1
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué torneo oficial inauguró el profesionalismo en el fútbol argentino en el cual participó River Plate en 1931?",
+    "respuesta_resumida": "El primer Campeonato de la Liga Argentina de Football de 1931.",
+    "respuesta_ampliada": "El 31 de mayo de 1931 se puso en marcha el primer torneo oficial rentado de la historia de la AFA, en el cual River formó parte como uno de los clubes fundadores y protagonistas.",
+    "opciones": ["La Copa Competencia 1930", "El Campeonato de la Liga Argentina de Football de 1931", "La Copa de Honor 1931"],
+    "correcta": 1
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué significado cultural y social tuvo la mudanza de River Plate desde La Boca hacia los barrios del norte porteño?",
+    "respuesta_resumida": "La expansión institucional y la consolidación de su base social hacia sectores de mayor poder adquisitivo.",
+    "respuesta_ampliada": "El traslado progresivo hacia Palermo y finalmente a Núñez acompañó el crecimiento patrimonial de la institución, diversificando su masa societaria y transformándolo en un club polideportivo masivo.",
+    "opciones": ["La pérdida total de su identidad popular", "La expansión institucional y consolidación de su infraestructura", "El abandono definitivo del fútbol profesional"],
+    "correcta": 1
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué nombre alternativo se evaluó en la fundación de 1901 antes de decidirse definitivamente por 'River Plate'?",
+    "respuesta_resumida": "Se barajaron nombres como 'FC United' o 'Juventud Boquense'.",
+    "respuesta_ampliada": "En las reuniones preliminares de los jóvenes fundadores en La Boca se discutieron diversas denominaciones de estilo británico y local, optando finalmente por 'River Plate' por sugerencia de uno de sus socios fundadores.",
+    "opciones": ["The Strongest o River Plate", "Juventud Boquense o Forward", "Alvear FC o United"],
+    "correcta": 1
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Quién fue uno de los principales impulsores y primer presidente formal de la historia institucional de River Plate en 1901?",
+    "respuesta_resumida": "Leopoldo Bard.",
+    "respuesta_ampliada": "Leopoldo Bard, médico y deportista, fue el primer presidente de la institución y una figura clave en la organización administrativa y deportiva de los primeros años del club.",
+    "opciones": ["Antonio Vespucio Liberti", "Leopoldo Bard", "Enrique Zanni"],
+    "correcta": 1
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué año se mudó River Plate de su cancha en Dársena Sur para establecerse temporalmente en Sarandí?",
+    "respuesta_resumida": "En el año 1906.",
+    "respuesta_ampliada": "Debido a la escasez de terrenos accesibles en La Boca y a exigencias de la liga, River debió trasladar su cancha de fútbol a la localidad bonaerense de Sarandí durante la temporada de 1906.",
+    "opciones": ["1903", "1906", "1910"],
+    "correcta": 1
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cuál fue el resultado del partido de desempate en 1908 ante Racing Club que le otorgó a River el histórico ascenso a Primera División?",
+    "respuesta_resumida": "Triunfo de River por 2 a 1.",
+    "respuesta_ampliada": "El 13 de diciembre de 1908, en un encuentro vibrante y decisivo de la Segunda División, River derrotó a Racing Club por 2 a 1, logrando el boleto a la máxima categoría del fútbol argentino.",
+    "opciones": ["Empate 0 a 0", "Triunfo de River por 2 a 1", "Triunfo de Racing por 3 a 1"],
+    "correcta": 1
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cómo se denominó el clásico rival histórico de los primeros años de River en La Boca y Sarandí antes del surgimiento del Superclásico?",
+    "respuesta_resumida": "Club Atlético Boca Juniors y otros equipos porteños de la época como Riachuelo.",
+    "respuesta_ampliada": "En los primeros años de existencia en La Boca, River compartió territorio y rivalidad barrial con numerosos clubes de la zona portuaria, forjando paulatinamente los cimientos de los futuros grandes duelos.",
+    "opciones": ["San Lorenzo de Almagro", "Club Atlético Boca Juniors y equipos zonales", "Independiente de Avellaneda"],
+    "correcta": 1
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué rol jugó la fusión de los clubes Santa Rosa y La Rosales en la génesis de River Plate?",
+    "respuesta_resumida": "Aportaron los jugadores, la infraestructura básica y el impulso asociativo inicial.",
+    "respuesta_ampliada": "La unión de los jóvenes integrantes de ambas instituciones de barrio confluyó el 25 de mayo de 1901 para dar nacimiento definitivo al Club Atlético River Plate en un solar de La Boca.",
+    "opciones": ["Fueron rivales en la primera final oficial", "Aportaron los jugadores y el impulso asociativo inicial para la fusión", "Fueron los fundadores de la liga amateur"],
+    "correcta": 1
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿En qué año inauguró River Plate su estadio en la zona de Alvear y Tagle, consolidando su arraigo en los barrios del norte?",
+    "respuesta_resumida": "En el año 1923.",
+    "respuesta_ampliada": "El 25 de mayo de 1923, River inauguró oficialmente su imponente cancha en la manzana de Alvear y Tagle, un escenario con tribunas de madera que albergó grandes jornadas de gloria hasta 1937.",
+    "opciones": ["1915", "1923", "1931"],
+    "correcta": 1
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué impacto económico tuvo para River la compra del pase de Bernabé Ferreyra en 1932 por una suma récord mundial?",
+    "respuesta_resumida": "Un salto de calidad institucional masiva que atrajo multitudes a las canchas.",
+    "respuesta_ampliada": "La inversión millonaria por 'La Fiera' Ferreyra generó una enorme atracción taquillera, llenando los estadios de todo el país y justificando plenamente el apodo de 'Los Millonarios'.",
+    "opciones": ["Una bancarrota financiera inmediata", "Un salto de calidad masiva y récord de recaudación en taquillas", "La suspensión del club por deudas"],
+    "correcta": 1
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué dirigente histórico fue el gran visionario impulsor de la construcción del estadio Monumental y la compra de los terrenos en Núñez?",
+    "respuesta_resumida": "Antonio Vespucio Liberti.",
+    "respuesta_ampliada": "Antonio Vespucio Liberti, presidente de múltiples períodos, ideó y concretó la titánica obra de construir el Estadio Monumental en una zona por entonces anegadiza de Núñez a fines de los años 30.",
+    "opciones": ["Leopoldo Bard", "Antonio Vespucio Liberti", "Enrique Pardo"],
+    "correcta": 1
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cuál fue el primer título oficial de la era profesional obtenido por River Plate en el año 1932?",
+    "respuesta_resumida": "El Campeonato de Primera División de 1932.",
+    "respuesta_ampliada": "En un recordado desempate frente a Independiente en el estadio de San Lorenzo, River se coronó campeón del torneo de 1932, logrando su primer título oficial en la era del profesionalismo argentino.",
+    "opciones": ["1932", "1936", "1941"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Cómo se denominó el primer torneo oficial largo de la era profesional que ganó River en 1936 (Copa de Honor / Campeonato)?",
+    "respuesta_resumida": "El Campeonato de Primera División de 1936 (Copa de Oro).",
+    "respuesta_ampliada": "En 1936 la AFA organizó torneos divididos (Copa de Honor y Copa Campeonato), culminando con una finalísima donde River se consagró campeón absoluto de la temporada.",
+    "opciones": ["El torneo Apertura y Clausura", "El Campeonato de 1936 y la Copa de Oro", "La Copa Competencia 1936"],
+    "correcta": 1
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué significado cultural tuvo la adopción definitiva de la camiseta blanca con la banda roja para la identidad de River?",
+    "respuesta_resumida": "Sinónimo de elegancia, juego vistoso y el distintivo universal del club.",
+    "respuesta_ampliada": "La banda roja diagonal sobre fondo blanco se convirtió en una de las camisetas más reconocidas y estéticas del fútbol mundial, asociándose históricamente al buen trato de pelota y el fútbol ofensivo.",
+    "opciones": ["Un diseño provisorio que cambió varias veces", "Sinónimo de elegancia, juego vistoso y estandarte universal del club", "Una imitación de clubes europeos"],
+    "correcta": 1
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Orígenes de River Plate",
+    "pregunta": "¿Qué legado dejaron los primeros treinta años de historia de River Plate (1901-1930) para su posterior consolidación como gigante nacional?",
+    "respuesta_resumida": "El tránsito exitoso del amateurismo al profesionalismo y el nacimiento de 'Los Millonarios'.",
+    "respuesta_ampliada": "Las primeras tres décadas sentaron las bases institucionales, el crecimiento de su masa societaria y la construcción de una identidad ganadora que preparó al club para la época dorada de 'La Máquina'.",
+    "opciones": ["Un período de crisis sin títulos ni arraigo", "El tránsito exitoso al profesionalismo y el nacimiento de la mística de 'Los Millonarios'", "La permanencia exclusiva en divisiones secundarias"],
+    "correcta": 1
+  },
+{
+    "id": 26,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿En qué fecha exacta se inauguró oficialmente el Estadio Monumental de River Plate?",
+    "respuesta_resumida": "El 26 de mayo de 1938.",
+    "respuesta_ampliada": "El Estadio Monumental (actualmente denominado Mâs Monumental) fue inaugurado oficialmente el 26 de mayo de 1938 con un partido amistoso internacional en el que River venció a Peñarol de Uruguay por 3 a 1.",
+    "opciones": ["25 de mayo de 1935", "26 de mayo de 1938", "12 de diciembre de 1940"],
+    "correcta": 1
+  },
+  {
+    "id": 27,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿En qué barrio de la Ciudad de Buenos Aires se encuentra emplazado el Estadio Monumental?",
+    "respuesta_resumida": "En el barrio de Núñez.",
+    "respuesta_ampliada": "El estadio está ubicado en el barrio porteño de Núñez, delimitado por las avenidas Figueroa Alcorta y Udaondo, en una zona estratégica cercana al Río de la Plata.",
+    "opciones": ["Palermo", "Belgrano", "Núñez"],
+    "correcta": 2
+  },
+  {
+    "id": 28,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cómo se denominó oficialmente el estadio en honor al histórico presidente que ideó y concretó su construcción?",
+    "respuesta_resumida": "Estadio Antonio Vespucio Liberti.",
+    "respuesta_ampliada": "En reconocimiento a la titánica gestión de Antonio Vespucio Liberti, quien impulsó la compra de los terrenos ganados al río y la construcción del coliseo, el estadio lleva su nombre oficial.",
+    "opciones": ["Estadio Monumental Bernabé Ferreyra", "Estadio Antonio Vespucio Liberti", "Estadio Monumental de Núñez"],
+    "correcta": 1
+  },
+  {
+    "id": 29,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cuál era la forma arquitectónica original proyectada para el Estadio Monumental en su diseño de 1938 antes de cerrarse años más tarde?",
+    "respuesta_resumida": "Una forma de herradura abierta hacia el Río de la Plata.",
+    "respuesta_ampliada": "Originalmente, el estadio fue concebido y construido con una estructura en forma de 'herradura' o letra 'U' abierta hacia el norte. Recién en 1958, con la venta de Enrique Omar Sívori, se construyó la tribuna alta faltante (hoy tribuna Sívori) cerrando el anillo.",
+    "opciones": ["Un círculo perfecto cerrado", "Una forma de herradura abierta hacia el río", "Un diseño rectangular clásico"],
+    "correcta": 1
+  },
+  {
+    "id": 30,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué gran evento deportivo mundial albergó y coronó al Estadio Monumental como sede principal en el año 1978?",
+    "respuesta_resumida": "La Copa Mundial de la FIFA Argentina 1978.",
+    "respuesta_ampliada": "El Monumental fue el estadio principal y escenario de la gran final de la Copa del Mundo de 1978, donde la Selección Argentina se consagró campeona del mundo por primera vez al vencer a Holanda en tiempo suplementario.",
+    "opciones": ["La Copa América 1987", "La Copa Mundial de la FIFA Argentina 1978", "Los Juegos ODESUR"],
+    "correcta": 1
+  },
+  {
+    "id": 31,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Mâs Monumental tras las remodelaciones históricas de los últimos años convirtiéndolo en el estadio más grande de Sudamérica?",
+    "respuesta_resumida": "Más de 84.000 espectadores.",
+    "respuesta_ampliada": "Gracias a las obras de modernización profunda iniciadas a partir de 2020 (bajada del campo de juego, nuevas tribunas bajas inferiores, eliminación de la pista de atletismo y plateas modernas), el aforo superó los 84.000 lugares.",
+    "opciones": ["60.000 espectadores", "72.000 espectadores", "Más de 84.000 espectadores"],
+    "correcta": 2
+  },
+  {
+    "id": 32,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué importante modificación estructural se realizó en el campo de juego y las tribunas bajas durante las obras de remodelación moderna de la década de 2020?",
+    "respuesta_resumida": "Se bajó el nivel del campo de juego, se instaló césped híbrido y se acercaron las tribunas populares a la cancha.",
+    "respuesta_ampliada": "Las obras incluyeron la eliminación de la vieja pista de atletismo, la excavación y descenso del terreno de juego para incorporar tecnología híbrida de última generación y la construcción de tribunas populares bajas más cercanas al césped.",
+    "opciones": ["Se techó completamente el estadio", "Se bajó el campo de juego, se puso césped híbrido y se acercaron las tribunas", "Se redujo la capacidad para sumar estacionamientos"],
+    "correcta": 1
+  },
+  {
+    "id": 33,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué nombre comercial adoptó el estadio en los últimos años tras un acuerdo estratégico de sponsorización institucional?",
+    "respuesta_resumida": "Mâs Monumental.",
+    "respuesta_ampliada": "A través de un acuerdo comercial histórico de naming rights con la empresa de supermercados Mâs, el estadio oficializó el nombre comercial de 'Mâs Monumental', preservando su identidad tradicional.",
+    "opciones": ["Monumental Supermarket", "Mâs Monumental", "Monumental Stadium"],
+    "correcta": 1
+  },
+  {
+    "id": 34,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué selección nacional juega habitualmente la gran mayoría de sus partidos oficiales como local en el Estadio Monumental?",
+    "respuesta_resumida": "La Selección Argentina de Fútbol.",
+    "respuesta_ampliada": "Por su capacidad masiva, infraestructura y condición de estadio histórico de las grandes gestas mundiales, el Monumental es la casa histórica de la Selección Argentina en las Eliminatorias y amistosos.",
+    "opciones": ["La Selección de Uruguay", "La Selección Argentina de Fútbol", "La Selección de Brasil"],
+    "correcta": 1
+  },
+  {
+    "id": 35,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué recordados recitales y eventos masivos internacionales de la música mundial alberga históricamente el Estadio Monumental?",
+    "respuesta_resumida": "Conciertos de bandas y artistas legendarios como The Rolling Stones, Madonna, AC/DC, Coldplay, entre otros.",
+    "respuesta_ampliada": "Además del fútbol, el Monumental se consolidó como el escenario de conciertos musicales más importante de la Argentina, batiendo récords históricos de shows consecutivos de artistas internacionales de primer nivel.",
+    "opciones": ["Únicamente festivales de folklore nacional", "Conciertos masivos de bandas y artistas globales como The Rolling Stones y Coldplay", "Exclusivamente eventos corporativos cerrados"],
+    "correcta": 1
+  },
+  {
+    "id": 36,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué tribuna histórica del Monumental lleva el nombre en honor al máximo ídolo y goleador eterno del club, Ángel Labruna?",
+    "respuesta_resumida": "La tribuna Centenario (o sectores homenajeados en su honor).",
+    "respuesta_ampliada": "El club ha tributado homenajes permanentes a Ángel Labruna, incluyendo su emblemática estatua de bronce gigante en las inmediaciones del estadio y la nominación de sectores de honor dentro de las instalaciones.",
+    "opciones": ["La tribuna San Martín", "La tribuna Centenario / sectores del complejo", "La platea Belgrano"],
+    "correcta": 1
+  },
+  {
+    "id": 37,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué tribuna alta del estadio fue construida en 1958 gracias a los fondos obtenidos por la transferencia del delantero Enrique Omar Sívori a la Juventus?",
+    "respuesta_resumida": "La tribuna Sívori (en ese entonces completando la herradura).",
+    "respuesta_ampliada": "La venta récord del talentoso delantero Enrique Omar Sívori al fútbol italiano en 1957 permitió a la dirigencia financiar la construcción de la tribuna alta que cerró definitivamente el anillo del estadio.",
+    "opciones": ["La tribuna Centenario baja", "La tribuna Sívori alta", "La platea San Martín media"],
+    "correcta": 1
+  },
+  {
+    "id": 38,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cómo se denominan tradicionalmente las dos grandes plateas laterales principales que recorren de este a oeste el campo de juego del Monumental?",
+    "respuesta_resumida": "San Martín y Belgrano.",
+    "respuesta_ampliada": "Las plateas laterales San Martín (sobre la avenida Figueroa Alcorta) y Belgrano son las tribunas principales del estadio, abarcando toda la extensión longitudinal de la cancha.",
+    "opciones": ["Centenario y Sívori", "San Martín y Belgrano", "Alvear y Tagle"],
+    "correcta": 1
+  },
+  {
+    "id": 39,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cómo se denominan las dos tribunas populares ubicadas detrás de ambos arcos en el diseño actual del estadio?",
+    "respuesta_resumida": "Sívori y Centenario.",
+    "respuesta_ampliada": "La cabecera norte lleva el nombre de Sívori (en homenaje al crack surgido del club) y la cabecera sur es la tribuna Centenario, albergando ambas a las populares y sectores generales de los hinchas.",
+    "opciones": ["Norte y Sur tradicionales", "Sívori y Centenario", "San Martín baja y Belgrano baja"],
+    "correcta": 1
+  },
+  {
+    "id": 40,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué importante obra de infraestructura gastronómica y hotelera se integró recientemente al complejo del Monumental en su fachada exterior?",
+    "respuesta_resumida": "Un hotel de categoría internacional y un restaurante con vista directa al campo de juego.",
+    "respuesta_ampliada": "El proyecto de modernización integral del club incluyó la apertura de un hotel dentro del estadio y un exclusivo restaurante gastronómico con visuales panorámicas hacia el césped del Mâs Monumental.",
+    "opciones": ["Un centro comercial cerrado de indumentaria", "Un hotel internacional y un restaurante con vista al campo de juego", "Un parque de diversiones temático"],
+    "correcta": 1
+  },
+  {
+    "id": 41,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué tecnología de última generación se implementó en el sistema de drenaje y césped del Monumental durante las obras de 2020-2021?",
+    "respuesta_resumida": "Sistema híbrido de césped reforzado con tecnología de vanguardia y drenaje avanzado.",
+    "respuesta_ampliada": "Se instaló un campo de juego con tecnología híbrida (95% césped natural y 5% sintético reforzado), combinado con un sistema de drenaje súper avanzado capaz de absorber lluvias torrenciales sin acumular agua.",
+    "opciones": ["Césped sintético 100% artificial", "Sistema híbrido de césped natural y sintético con drenaje avanzado", "Césped natural tradicional sin modificaciones"],
+    "correcta": 1
+  },
+  {
+    "id": 42,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué hito histórico representó para la AFA y la Selección el Monumental en términos de recaudación y asistencia de público?",
+    "respuesta_resumida": "Récords absolutos de concurrencia en partidos de Eliminatorias sudamericanas.",
+    "respuesta_ampliada": "Gracias a su enorme capacidad operativa, el estadio se convirtió en el recinto que mayor recaudación y apoyo masivo genera para los partidos del seleccionado nacional en condición de local.",
+    "opciones": ["El estadio con menor asistencia histórica", "Récords absolutos de concurrencia y apoyo masivo en Eliminatorias", "Capacidad limitada únicamente a socios vitalicios"],
+    "correcta": 1
+  },
+  {
+    "id": 43,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué característica acústica particular destaca la prensa internacional al jugar partidos nocturnos de Copa Libertadores en el Monumental?",
+    "respuesta_resumida": "Un eco ensordecedor y una presión ambiental agobiante para los equipos visitantes.",
+    "respuesta_ampliada": "La cercanía de las nuevas tribunas bajas al campo de juego y el aliento coordinado de más de 84.000 almas generan una presión acústica imponente que intimida a cualquier rival sudamericano.",
+    "opciones": ["Absoluto silencio durante los 90 minutos", "Un eco ensordecedor y presión ambiental agobiante para los visitantes", "Una acústica deficiente que no permite escuchar los cánticos"],
+    "correcta": 1
+  },
+  {
+    "id": 44,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué significado cultural tiene el Monumental para los socios e hinchas de River a lo largo de las generaciones?",
+    "respuesta_resumida": "El hogar sagrado de la mística riverplatense y el orgullo patrimonial de la institución.",
+    "respuesta_ampliada": "El estadio no es sólo una mole de cemento, sino el epicentro sentimental donde se celebran las mayores glorias deportivas, festejos de campeonatos y un punto de encuentro inquebrantable de la familia millonaria.",
+    "opciones": ["Un edificio secundario sin valor sentimental", "El hogar sagrado de la mística riverplatense y orgullo patrimonial", "Un espacio alquilado transitoriamente a terceros"],
+    "correcta": 1
+  },
+  {
+    "id": 45,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué famoso monumento o placa conmemorativa se encuentra en los accesos principales del estadio en honor al título mundial de 1978?",
+    "respuesta_resumida": "Placas conmemorativas y recuerdos de la final mundial disputada allí.",
+    "respuesta_ampliada": "Diversas placas y monumentos recuerdan que el estadio fue el epicentro organizativo y escenario de la coronación de la Selección Argentina en la Copa del Mundo de 1978.",
+    "opciones": ["Una réplica exacta del Obelisco porteño", "Placas conmemorativas y recuerdos de la final mundial disputada allí", "Un mural dedicado únicamente a la Copa América 1987"],
+    "correcta": 1
+  },
+  {
+    "id": 46,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué importante obra de circulación interna y estacionamiento se añadió en las inmediaciones del complejo deportivo moderno?",
+    "respuesta_resumida": "Un moderno estacionamiento interno de varios niveles conectado directamente al estadio.",
+    "respuesta_ampliada": "La modernización incluyó la construcción de un nuevo edificio de estacionamiento vehicular multinivel para optimizar el acceso y la comodidad de los socios en los días de partido y eventos.",
+    "opciones": ["Un helipuerto exclusivo para dirigentes", "Un moderno estacionamiento interno de varios niveles", "Un túnel subterráneo hacia la costanera"],
+    "correcta": 1
+  },
+  {
+    "id": 47,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué magnitud aproximada en metros cuadrados abarca todo el complejo polideportivo que rodea al estadio en Núñez?",
+    "respuesta_resumida": "Decenas de hectáreas que incluyen canchas auxiliares, quinchos, pileta y colegios.",
+    "respuesta_ampliada": "El predio del Monumental es un verdadero club social y deportivo de dimensiones gigantescas, albergando instalaciones para disciplinas olímpicas, educación, tenis, natación y áreas recreativas.",
+    "opciones": ["Menos de una manzana urbana", "Decenas de hectáreas con polideportivo, colegio y quinchos", "Un espacio reducido exclusivamente al campo de juego"],
+    "correcta": 1
+  },
+  {
+    "id": 48,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cómo se vincula estéticamente la fachada exterior modernizada del estadio con los colores institucionales del club?",
+    "respuesta_resumida": "Con detalles en rojo, blanco y gris corporativo, junto a pantallas gigantes y nueva señalética.",
+    "respuesta_ampliada": "Las renovadas fachadas exteriores exhiben con orgullo los colores tradicionales de la banda roja sobre fondo blanco, combinados con estructuras vidriadas y tecnología de iluminación LED de última generación.",
+    "opciones": ["Pintado íntegramente de color negro y amarillo", "Con detalles en rojo, blanco, pantallas gigantes y diseño vanguardista", "Sin modificaciones estéticas exteriores en la fachada"],
+    "correcta": 1
+  },
+  {
+    "id": 49,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Qué rol juegan las modernas pantallas LED gigantes instaladas en las cabeceras del Mâs Monumental durante los partidos?",
+    "respuesta_resumida": "Brindar estadísticas en tiempo real, repeticiones de jugadas y experiencias visuales inmersivas.",
+    "respuesta_ampliada": "Las pantallas ultra panorámicas de alta definición ubicadas en las tribunas Sívori y Centenario ofrecen a los más de 84.000 espectadores una experiencia visual de primer nivel internacional.",
+    "opciones": ["Utilizarse exclusivamente para transmitir publicidades comerciales", "Brindar estadísticas, repeticiones y experiencias visuales inmersivas", "Funcionar como tableros manuales antiguos"],
+    "correcta": 1
+  },
+  {
+    "id": 50,
+    "categoria": "El Estadio Monumental",
+    "pregunta": "¿Cuál es el resumen definitivo del estatus del Mâs Monumental en la geografía del fútbol mundial actual?",
+    "respuesta_resumida": "Es considerado uno de los estadios más grandes, modernos, imponentes y convocantes del planeta.",
+    "respuesta_ampliada": "Gracias a su capacidad récord superior a 84.000 espectadores, su tecnología de césped híbrido y su impecable infraestructura, el Monumental se posiciona en la elite mundial de los recintos deportivos.",
+    "opciones": ["Un estadio histórico en desuso", "Uno de los estadios más grandes, modernos e imponentes del planeta", "Una cancha pequeña con capacidad reducida"],
+    "correcta": 1
+  },
+{
+    "id": 51,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Quién es considerado el máximo ídolo histórico, goleador y símbolo eterno de la identidad futbolística de River Plate?",
+    "respuesta_resumida": "Ángel Labruna.",
+    "respuesta_ampliada": "Ángel Amadeo Labruna es el máximo goleador histórico del club (con 317 goles oficiales y amistosos), emblema absoluto de 'La Máquina' y el director técnico que conquistó el campeonato de 1975 cortando una sequía de 18 años.",
+    "opciones": ["Norberto Alonso", "Ángel Labruna", "Enzo Francescoli"],
+    "correcta": 1
+  },
+  {
+    "id": 52,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué recordado mediocampista ofensivo, dueño de una zurda mágica y gran ídolo de los años 70 y 80, es apodado 'El Beto'?",
+    "respuesta_resumida": "Norberto Alonso ('El Beto' Alonso).",
+    "respuesta_ampliada": "Norberto Osvaldo Alonso es uno de los máximos ídolos de la historia riverplatense, cerebro de los equipos campeones de 1975 y de la Copa Libertadores y Copa Intercontinental de 1986, autor de los recordados goles con pelota naranja en La Bombonera.",
+    "opciones": ["Enzo Francescoli", "Norberto Alonso", "Ariel Ortega"],
+    "correcta": 1
+  },
+  {
+    "id": 53,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué elegante delantero uruguayo deslumbró con su clase internacional en sus dos etapas en River, ganando la Copa Libertadores 1996?",
+    "respuesta_resumida": "Enzo Francescoli ('El Príncipe').",
+    "respuesta_ampliada": "Enzo Francescoli dejó una huella imborrable en el corazón de los hinchas por su distinguida técnica, elegancia y liderazgo positivo, siendo capitán y figura en la conquista de la Copa Libertadores de América de 1996.",
+    "opciones": ["Marcelo Salas", "Enzo Francescoli", "Radamel Falcao"],
+    "correcta": 1
+  },
+  {
+    "id": 54,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Cómo se denominó a la mítica delantera de River Plate en la década de 1940 que revolucionó el fútbol argentino con su juego ofensivo?",
+    "respuesta_resumida": "'La Máquina'.",
+    "respuesta_ampliada": "Integrada por Juan Carlos Muñoz, José Manuel Moreno, Adolfo Pedernera, Ángel Labruna y Félix Loustau, 'La Máquina' maravilló a propios y extraños con su sincronización táctica, toque y desequilibrio ofensivo.",
+    "opciones": ["Los Matadores", "'La Máquina'", "Los Diablos Rojos"],
+    "correcta": 1
+  },
+  {
+    "id": 55,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué célebre integrante de 'La Máquina' fue considerado por muchos expertos como uno de los futbolistas más completos y totales de la historia mundial?",
+    "respuesta_resumida": "José Manuel Moreno ('El Charro' Moreno).",
+    "respuesta_ampliada": "'El Charro' Moreno poseía una habilidad técnica asombrosa, gran visión de juego, potencia física y enorme categoría, brillando tanto en la creación como en la definición dentro de ese recordado quinteto ofensivo.",
+    "opciones": ["Adolfo Pedernera", "José Manuel Moreno", "Félix Loustau"],
+    "correcta": 1
+  },
+  {
+    "id": 56,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué talentoso mediocampista y gambeteador nato surgido de las inferiores del club es mundialmente conocido como 'El Burrito'?",
+    "respuesta_resumida": "Ariel Ortega.",
+    "respuesta_ampliada": "Ariel Arnaldo Ortega cautivó a los simpatizantes con su habilidad innata, sus gambetas imprevisibles y su jerarquía técnica, conquistando múltiples títulos locales e internacionales con la camiseta de la banda roja.",
+    "opciones": ["Marcelo Gallardo", "Ariel Ortega", "Pablo Aimar"],
+    "correcta": 1
+  },
+  {
+    "id": 57,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué brillante mediocampista ofensivo y cerebro táctico se convirtió en el director técnico más ganador de la historia de River Plate?",
+    "respuesta_resumida": "Marcelo Gallardo ('El Muñeco').",
+    "respuesta_ampliada": "Tras una brillante etapa como jugador con destellos de enorme calidad, Marcelo Gallardo asumió como DT a mediados de 2014, construyendo el ciclo más exitoso y glorioso de la historia internacional del club con 14 títulos.",
+    "opciones": ["Ramón Díaz", "Marcelo Gallardo", "Ángel Labruna"],
+    "correcta": 1
+  },
+  {
+    "id": 58,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué recordado director técnico y exdelantero cosechó múltiples títulos nacionales e internacionales en sus distintas etapas al frente del primer equipo en los años 90 y 2000?",
+    "respuesta_resumida": "Ramón Díaz ('El Pelado').",
+    "respuesta_ampliada": "Ramón Ángel Díaz imprimió su impronta ganadora, liderazgo y estilo ofensivo, conduciendo a River a la obtención de la Copa Libertadores 1996 y varios torneos locales con equipos sumamente recordados.",
+    "opciones": ["Héctor Veira", "Ramón Díaz", "Ángel Labruna"],
+    "correcta": 1
+  },
+  {
+    "id": 59,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero histórico y leyenda del arco riverplatense fue baluarte en los campeonatos de los años 40 y la selección nacional?",
+    "respuesta_resumida": "Amadeo Carrizo.",
+    "respuesta_ampliada": "Amadeo Raúl Carrizo revolucionó el puesto de arquero en el fútbol mundial, siendo pionero en salir jugando con los pies, cortar centros fuera del área chica y utilizar guantes y saques largos con precisión.",
+    "opciones": ["Ubaldo Fillol", "Amadeo Carrizo", "Franco Armani"],
+    "correcta": 1
+  },
+  {
+    "id": 60,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero campeón del mundo con Argentina en 1978 e ídolo indiscutido defendió vallas memorables en River durante la década del 70 y 80?",
+    "respuesta_resumida": "Ubaldo Matildo Fillol ('El Pato' Fillol).",
+    "respuesta_ampliada": "'El Pato' Fillol demostró reflejos felinos prodigiosos, seguridad bajo los tres palos y una jerarquía descomunal en los torneos metropolitanos y nacionales obtenidos por River.",
+    "opciones": ["Nery Pumpido", "Ubaldo Matildo Fillol", "Amadeo Carrizo"],
+    "correcta": 1
+  },
+  {
+    "id": 61,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué goleador letal chileno formó una dupla ofensiva inolvidable junto a Enzo Francescoli en la consagración de la Copa Libertadores 1996?",
+    "respuesta_resumida": "Marcelo Salas ('El Matador').",
+    "respuesta_ampliada": "Marcelo Salas aportó potencia física, juego aéreo demoledor y una enorme cuota goleadora en partidos decisivos, convirtiéndose en ídolo indiscutido de la parcialidad riverplatense.",
+    "opciones": ["Iván Zamorano", "Marcelo Salas", "Radamel Falcao"],
+    "correcta": 1
+  },
+  {
+    "id": 62,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué talentoso mediocampista ofensivo surgido de las inferiores deslumbró con su habilidad y sociedad futbolística con Ortega a fines de los 90?",
+    "respuesta_resumida": "Pablo Aimar ('El Payaso').",
+    "respuesta_ampliada": "Pablo Aimar maravilló al público por su visión de juego, cambio de ritmo y finura técnica, siendo pieza clave en los campeonatos locales logrados bajo la dirección técnica de Ramón Díaz.",
+    "opciones": ["Andrés D'Alessandro", "Pablo Aimar", "Marcelo Gallardo"],
+    "correcta": 1
+  },
+  {
+    "id": 63,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero letal francés-argentino y goleador implacable brilló en River consagrándose campeón de la Copa Libertadores 2015 y 2018?",
+    "respuesta_resumida": "Lucas Alario.",
+    "respuesta_ampliada": "Lucas Alario fue el delantero goleador de jerarquía fundamental en los momentos más calientes de la era Gallardo, anotando goles decisivos en semifinales y finales internacionales con la banda roja.",
+    "opciones": ["Rafael Santos Borré", "Lucas Alario", "Julián Álvarez"],
+    "correcta": 1
+  },
+  {
+    "id": 64,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero surgido de las inferiores del club brilló de forma estelar antes de ser transferido al Manchester City y ganar la Copa del Mundo con Argentina?",
+    "respuesta_resumida": "Julián Álvarez ('La Araña').",
+    "respuesta_ampliada": "Julián Álvarez se transformó en un símbolo del esfuerzo, presión asfixiante y jerarquía goleadora bajo la conducción de Marcelo Gallardo, brillando tanto en River como en la élite del fútbol mundial.",
+    "opciones": ["Lucas Beltrán", "Julián Álvarez", "Giovanni Simeone"],
+    "correcta": 1
+  },
+  {
+    "id": 65,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista central aguerrido y capitán histórico levantó la Copa Libertadores 2015 como estandarte del mediocampo?",
+    "respuesta_resumida": "Leonardo Ponzio.",
+    "respuesta_ampliada": "Leonardo Ponzio se convirtió en un símbolo absoluto de la era moderna de River por su temperamento, liderazgo positivo, entrega inquebrantable y múltiples títulos conseguidos con la capitanía.",
+    "opciones": ["Matías Kranevitter", "Leonardo Ponzio", "Enzo Pérez"],
+    "correcta": 1
+  },
+  {
+    "id": 66,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista central de enorme jerarquía internacional e hincha confeso del club cumplió su sueño de brillar y ser capitán en River a su regreso de Europa?",
+    "respuesta_resumida": "Enzo Pérez.",
+    "respuesta_ampliada": "Enzo Pérez aportó inteligencia táctica, experiencia y un liderazgo descomunal, llegando incluso a desempeñarse como arquero titular de emergencia en un histórico partido de Copa Libertadores en 2021.",
+    "opciones": ["Javier Mascherano", "Enzo Pérez", "Esteban Cambiasso"],
+    "correcta": 1
+  },
+  {
+    "id": 67,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista ofensivo peruano deslumbró con su pegada exquisita y goles memorables en torneos internacionales en los años 2000?",
+    "respuesta_resumida": "José Luis 'El Puma' Carranza / (Nota: referida al talentoso centrocampista peruano Juan Jayo o al volante creativo *Nolberto Solano* / *Daniel Onega* en otra época).",
+    "respuesta_ampliada": "A lo largo de su historia, River contó con magníficos futbolistas peruanos como Juan Joya Cordero o posteriormente en la era moderna, aportando talento y jerarquía internacional al mediocampo.",
+    "opciones": ["Teófilo Cubillas", "Juan Joya Cordero", "Paolo Guerrero"],
+    "correcta": 1
+  },
+  {
+    "id": 68,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero colombiano se convirtió en el máximo goleador extranjero de la historia de River Plate y pieza clave de la era Gallardo?",
+    "respuesta_resumida": "Rafael Santos Borré.",
+    "respuesta_ampliada": "El delantero colombiano Rafael Santos Borré dejó su huella imborrable al consagrarse como el máximo artillero extranjero de la historia del club, destacándose por su constante presión y goles importantes.",
+    "opciones": ["Radamel Falcao", "Rafael Santos Borré", "Juan Fernando Quintero"],
+    "correcta": 1
+  },
+  {
+    "id": 69,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué talentoso mediocampista colombiano anotó el histórico gol de tiro libre y el golazo de media distancia en la final de la Copa Libertadores 2018 en Madrid?",
+    "respuesta_resumida": "Juan Fernando Quintero ('Juanfer').",
+    "respuesta_ampliada": "Juan Fernando Quintero cautivó a los hinchas con su pegada zurda magistral y su enorme talento, siendo el héroe indiscutible de la final de Madrid ante Boca con su inolvidable gol en tiempo extra.",
+    "opciones": ["James Rodríguez", "Juan Fernando Quintero", "Miguel Ángel Borja"],
+    "correcta": 1
+  },
+  {
+    "id": 70,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué veloz delantero mendocino marcó el recordado tercer gol en la final de la Copa Libertadores 2018 corriendo con pelota dominada hacia el arco vacío de Boca?",
+    "respuesta_resumida": "Gonzalo 'Pity' Martínez.",
+    "respuesta_ampliada": "Gonzalo Martínez inmortalizó su nombre en la historia eterna del club con su corrida inolvidable y el grito de gol que selló el 3 a 1 en el estadio Santiago Bernabéu, acompañado del relato 'Y se va el Pity, se va el Pity...'",
+    "opciones": ["Ignacio Scocco", "Gonzalo 'Pity' Martínez", "Rodrigo Mora"],
+    "correcta": 1
+  },
+  {
+    "id": 71,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué defensor central uruguayo, de gran temperamento y firmeza defensiva, fue baluarte en la zaga durante la exitosa etapa de Marcelo Gallardo?",
+    "respuesta_resumida": "Jonatan Maidana.",
+    "respuesta_ampliada": "Jonatan Maidana se ganó el corazón de los hinchas por su entrega defensiva, su capacidad en los duelos mano a mano y su protagonismo absoluto en los títulos coperos más importantes de la historia moderna.",
+    "opciones": ["Emanuel Mammana", "Jonatan Maidana", "Lucas Martínez Quarta"],
+    "correcta": 1
+  },
+  {
+    "id": 72,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero argentino se convirtió en el dueño indiscutido del arco riverplatense, siendo bicampeón de América y figura consagratoria?",
+    "respuesta_resumida": "Franco Armani.",
+    "respuesta_ampliada": "Franco Armani aportó seguridad bajo los tres palos, atajadas salvadoras en momentos límite y una jerarquía absoluta que lo llevó a consagrarse campeón de la Copa Libertadores y de la Copa del Mundo con la selección.",
+    "opciones": ["Marcelo Barovero", "Franco Armani", "Germán Lux"],
+    "correcta": 1
+  },
+  {
+    "id": 73,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué recordado arquero clave atajó un penal histórico a Emmanuel Gigliotti en la semifinal de la Copa Sudamericana 2014 frente a Boca?",
+    "respuesta_resumida": "Marcelo Barovero ('Trapito').",
+    "respuesta_ampliada": "Marcelo Barovero se convirtió en ídolo eterno de River gracias a su seguridad, su enorme perfil bajo y su penal atajado en un momento cumbre que impulsó al equipo hacia la conquista internacional.",
+    "opciones": ["Franco Armani", "Marcelo Barovero", "Juan Pablo Carrizo"],
+    "correcta": 1
+  },
+  {
+    "id": 74,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero colombiano deslumbró con sus goles de cabeza y potencia a mediados de los 2000, siendo ídolo de la afición?",
+    "respuesta_resumida": "Radamel Falcao García ('El Tigre').",
+    "respuesta_ampliada": "Radamel Falcao se formó en las divisiones inferiores del club y desplegó una capacidad goleadora formidable en el torneo local y copas internacionales antes de su exitoso salto a Europa.",
+    "opciones": ["Juan Pablo Ángel", "Radamel Falcao García", "Teófilo Gutiérrez"],
+    "correcta": 1
+  },
+  {
+    "id": 75,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué significado tienen todas estas leyendas e ídolos para la rica historia institucional de River Plate?",
+    "respuesta_resumida": "Representan el ADN de buen juego, jerarquía técnica y mentalidad ganadora del club.",
+    "respuesta_ampliada": "Los ídolos riverplatenses encarnan la filosofía histórica de la institución: buscar el arco rival con elegancia, talento y protagonismo, dejando una huella imborrable en el corazón de los hinchas.",
+    "opciones": ["Jugadores pasajeros sin trascendencia colectiva", "El ADN de buen juego, talento, elegancia y mentalidad ganadora", "Figuras comerciales de corta duración"],
+    "correcta": 1
+  },
+{
+    "id": 76,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año conquistó River Plate su primera Copa Libertadores de América, rompiendo el maleficio internacional?",
+    "respuesta_resumida": "En el año 1986.",
+    "respuesta_ampliada": "Tras perder las finales de 1966 y 1976, River se consagró campeón de América por primera vez en 1986 al derrotar en la serie final al América de Cali de Colombia, con un recordado gol de Juan Gilberto Funes en el Monumental.",
+    "opciones": ["1975", "1986", "1996"],
+    "correcta": 1
+  },
+  {
+    "id": 77,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué delantero argentino fue el héroe goleador y autor del tanto decisivo en la final de vuelta de la Copa Libertadores 1986 ante América de Cali?",
+    "respuesta_resumida": "Juan Gilberto Funes ('El Búfalo').",
+    "respuesta_ampliada": "'El Búfalo' Funes aportó su potencia física y temperamento inquebrantable, marcando el gol de la victoria en el partido de vuelta en el Monumental para asegurar la ansiada primera Copa Libertadores para el club.",
+    "opciones": ["Enzo Francescoli", "Juan Gilberto Funes", "Antonio Alzamendi"],
+    "correcta": 1
+  },
+  {
+    "id": 78,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué título mundial interclubes conquistó River Plate en Tokio en el año 1986 tras vencer al Steaua Bucarest de Rumania?",
+    "respuesta_resumida": "La Copa Intercontinental de Clubes.",
+    "respuesta_ampliada": "El 14 de diciembre de 1986, en Tokio, River venció al Steaua Bucarest por 1 a 0 con un gol consagratorio del uruguayo Antonio Alzamendi, alzando por primera vez la Copa Intercontinental.",
+    "opciones": ["La Copa Interamericana", "La Copa Intercontinental", "El Mundial de Clubes FIFA"],
+    "correcta": 1
+  },
+  {
+    "id": 79,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué jugador uruguayo marcó el histórico gol de la victoria en la final de la Copa Intercontinental 1986 en Japón?",
+    "respuesta_resumida": "Antonio Alzamendi.",
+    "respuesta_ampliada": "Antonio Alzamendi aprovechó un rebote tras una gran jugada colectiva para anotar con el pecho y la rodilla el único tanto del encuentro ante el campeón europeo, siendo elegido la figura del partido en Tokio.",
+    "opciones": ["Enzo Francescoli", "Antonio Alzamendi", "Nelson Gutiérrez"],
+    "correcta": 1
+  },
+  {
+    "id": 80,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año ganó River Plate su segunda Copa Libertadores de América, venciendo nuevamente al América de Cali?",
+    "respuesta_resumida": "En el año 1996.",
+    "respuesta_ampliada": "Con un plantel plagado de jerarquía conducido por Ramón Díaz y liderado adentro de la cancha por Enzo Francescoli, River se coronó bicampeón de América en 1996 tras vencer 2 a 0 al América de Cali en un Monumental colmado con dos goles de Hernán Crespo.",
+    "opciones": ["1986", "1996", "2015"],
+    "correcta": 1
+  },
+  {
+    "id": 81,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué delantero juvenil brilló con un doblete consagratorio en la final de vuelta de la Copa Libertadores 1996 frente a los colombianos?",
+    "respuesta_resumida": "Hernán Crespo.",
+    "respuesta_ampliada": "Hernán Crespo demostró su jerarquía goleadora anotando los dos tantos con los que River superó 2 a 0 al América de Cali, antes de ser transferido al fútbol europeo.",
+    "opciones": ["Julio Cruz", "Hernán Crespo", "Ángel Labruna"],
+    "correcta": 1
+  },
+  {
+    "id": 82,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año obtuvo River Plate su tercera Copa Libertadores, iniciando la era dorada internacional de Marcelo Gallardo?",
+    "respuesta_resumida": "En el año 2015.",
+    "respuesta_ampliada": "Bajo la dirección técnica de Marcelo Gallardo, River conquistó la Copa Libertadores 2015 superando en la final a Tigres de México, en una campaña inolvidable marcada por partidos bajo lluvia y una mística copera inquebrantable.",
+    "opciones": ["2015", "2018", "2019"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué trofeo internacional de la Conmebol conquistó River Plate en el año 2014, marcando el inicio de la era gloriosa de Marcelo Gallardo?",
+    "respuesta_resumida": "La Copa Sudamericana de 2014.",
+    "respuesta_ampliada": "River se consagró campeón invicto de la Copa Sudamericana 2014 eliminando en semifinales a Boca Juniors en una serie histórica y venciendo en la final a Atlético Nacional de Colombia.",
+    "opciones": ["La Recopa Sudamericana", "La Copa Sudamericana de 2014", "La Supercopa Sudamericana"],
+    "correcta": 1
+  },
+  {
+    "id": 84,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué título internacional conquistó River al vencer a San Lorenzo a comienzos de 2015 como campeón sudamericano vigente?",
+    "respuesta_resumida": "La Recopa Sudamericana 2015.",
+    "respuesta_ampliada": "Como campeón de la Sudamericana 2014, River disputó la Recopa Sudamericana frente a San Lorenzo (campeón de la Libertadores), derrotándolo en ambos partidos de la serie para sumar un nuevo trofeo internacional a sus vitrinas.",
+    "opciones": ["La Copa Suruga Bank", "La Recopa Sudamericana 2015", "La Copa Interamericana"],
+    "correcta": 1
+  },
+  {
+    "id": 85,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué fecha exacta se disputó la histórica y definitiva final de la Copa Libertadores 2018 entre River Plate y Boca Juniors en el estadio Santiago Bernabéu de Madrid?",
+    "respuesta_resumida": "El 9 de diciembre de 2018.",
+    "respuesta_ampliada": "Tras incidentes extradeportivos que obligaron a mudar la superfinal de vuelta fuera de Sudamérica, el partido definitivo se disputó el domingo 9 de diciembre de 2018 en el estadio Santiago Bernabéu del Real Madrid, consagrando a River campeón de América.",
+    "opciones": ["24 de noviembre de 2018", "9 de diciembre de 2018", "15 de diciembre de 2018"],
+    "correcta": 1
+  },
+  {
+    "id": 86,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Cuál fue el resultado global y el marcador final del tiempo suplementario de aquella recordada final de la Copa Libertadores 2018 en Madrid?",
+    "respuesta_resumida": "Victoria de River por 3 a 1 (global 5-3).",
+    "respuesta_ampliada": "Tras empatar 2 a 2 en el partido de ida en La Bombonera, la vuelta en Madrid finalizó 1 a 1 en los 90 minutos reglamentarios, y en el tiempo suplementario River se impuso con los tantos de Juan Fernando Quintero y Gonzalo Martínez para sellar el 3 a 1 definitivo.",
+    "opciones": ["Triunfo de River por 2 a 0", "Victoria de River por 3 a 1 en tiempo suplementario", "Empate 0 a 0 y definición por penales"],
+    "correcta": 1
+  },
+  {
+    "id": 87,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué jugador argentino empató parcialmente el partido (1-1) en el tiempo reglamentario de la final en Madrid tras un gran pase filtrado?",
+    "respuesta_resumida": "Lucas Pratto ('El Oso').",
+    "respuesta_ampliada": "Lucas Pratto coronó una gran jugada colectiva con una definición precisa para estampar el empate 1 a 1 parcial en el Santiago Bernabéu, desatando la euforia de todo el pueblo riverplatense en Europa.",
+    "opciones": ["Ignacio Scocco", "Lucas Pratto", "Rafael Santos Borré"],
+    "correcta": 1
+  },
+  {
+    "id": 88,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué significó a nivel histórico y folclórico deportivo la obtención de la Copa Libertadores 2018 para River Plate frente a su eterno rival?",
+    "respuesta_resumida": "La consagración en la final internacional más trascendente y recordada de todos los tiempos.",
+    "respuesta_ampliada": "Vencer al clásico rival en una final continental de semejante magnitud y repercusión global consagró a la conquista de 2018 como el hito internacional más importante de la historia de los superclásicos.",
+    "opciones": ["Un torneo internacional de menor jerarquía", "La consagración en la final internacional más trascendente de la historia", "Un título amistoso de verano"],
+    "correcta": 1
+  },
+  {
+    "id": 89,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué título internacional de la Recopa Sudamericana conquistó River Plate en el año 2016 venciendo a San Lorenzo?",
+    "respuesta_resumida": "La Recopa Sudamericana 2016.",
+    "respuesta_ampliada": "Como campeón de la Libertadores 2015, River disputó la Recopa Sudamericana frente a Independiente Santa Fe de Colombia (campeón de la Sudamericana), consagrándose bicampeón del certamen con un triunfo global en el Monumental.",
+    "opciones": ["La Recopa Sudamericana 2016 (ante Independiente Santa Fe)", "La Copa Suruga Bank 2016", "La Copa Interamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué edición de la Recopa Sudamericana volvió a levantar River Plate en el año 2019 tras superar al Athletico Paranaense de Brasil?",
+    "respuesta_resumida": "La Recopa Sudamericana 2019.",
+    "respuesta_ampliada": "Tras perder el partido de ida en Curitiba por 1 a 0, River dio vuelta la serie de manera categórica en un Monumental colmado al vencer por 3 a 0 al Athletico Paranaense, adjudicándose una nueva estrella internacional.",
+    "opciones": ["2016", "2019", "2020"],
+    "correcta": 1
+  },
+  {
+    "id": 91,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué torneo internacional oficial de la Conmebol conquistó River Plate en el año 1997 bajo la dirección técnica de Ramón Díaz?",
+    "respuesta_resumida": "La Supercopa Sudamericana de 1997.",
+    "respuesta_ampliada": "River se coronó campeón de la Supercopa Sudamericana 1997 tras vencer en una recordada final al Sao Paulo de Brasil, sumando otro título internacional de gran prestigio a sus vitrinas en los años 90.",
+    "opciones": ["La Copa Conmebol", "La Supercopa Sudamericana de 1997", "La Copa Mercosur"],
+    "correcta": 1
+  },
+  {
+    "id": 92,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué delantero chileno fue la gran figura goleadora del equipo en la campaña de la Supercopa Sudamericana 1997?",
+    "respuesta_resumida": "Marcelo Salas ('El Matador').",
+    "respuesta_ampliada": "Marcelo Salas anotó goles decisivos durante toda la competencia internacional de 1997, ratificando su enorme jerarquía en las noches de Copa con la camiseta de la banda roja.",
+    "opciones": ["Enzo Francescoli", "Marcelo Salas", "Julio Cruz"],
+    "correcta": 1
+  },
+  {
+    "id": 93,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué torneo internacional oficial de la Conmebol conquistó River Plate en el año 2015 al vencer a Gamba Osaka en Japón?",
+    "respuesta_resumida": "La Copa Suruga Bank 2015.",
+    "respuesta_ampliada": "Como campeón de la Copa Sudamericana 2014, River viajó a Japón para disputar la Copa Suruga Bank, imponiéndose por 3 a 0 ante el Gamba Osaka con goles de Carlos Sánchez, Leonardo Pisculichi y Gonzalo Martínez.",
+    "opciones": ["La Copa Suruga Bank 2015", "La Copa Interamericana", "El Mundial de Clubes FIFA"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué recordado torneo internacional oficial disputó River Plate en la década del 60 y 70, alcanzando finales memorables con el apodo de 'Gallinas' en la jerga popular?",
+    "respuesta_resumida": "La Copa Libertadores de América (subcampeón en 1966 y 1976).",
+    "respuesta_ampliada": "River disputó finales dramáticas de Copa Libertadores frente a Peñarol (1966) y Cruzeiro (1976), donde el equipo desplegó un gran fútbol pero no pudo alzar el trofeo en esas ediciones iniciales.",
+    "opciones": ["La Supercopa", "La Copa Libertadores (subcampeonatos históricos)", "La Copa Conmebol"],
+    "correcta": 1
+  },
+  {
+    "id": 95,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué récord histórico ostenta Marcelo Gallardo como entrenador en cuanto a series de eliminación directa internacionales al frente de River?",
+    "respuesta_resumida": "Una efectividad histórica imponente eliminando en numerosas ocasiones al clásico rival y a potencias continentales.",
+    "respuesta_ampliada": "Durante su ciclo dorado, River se convirtió en un especialista en fases de mano a mano de Copa Libertadores y Sudamericana, eliminando a rivales brasileños, argentinos y uruguayos de forma sistemática.",
+    "opciones": ["Jamás ganó una serie de eliminación directa", "Una efectividad histórica imponente en fases de mano a mano internacional", "Solo superó fases ante equipos de ligas menores"],
+    "correcta": 1
+  },
+  {
+    "id": 96,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué distinción institucional y de ranking mundial ha recibido River Plate por parte de la FIFA y la IFFHS debido a sus logros internacionales?",
+    "respuesta_resumida": "Posicionamiento constante entre los mejores clubes del mundo del siglo XXI.",
+    "respuesta_ampliada": "Las estadísticas oficiales de organismos internacionales han catalogado reiteradamente a River Plate en sitiales de privilegio mundial por su regularidad competitiva y títulos continentales.",
+    "opciones": ["Exclusión de los rankings oficiales de Conmebol", "Posicionamiento constante entre los mejores clubes del mundo del siglo XXI", "Sanciones por participación internacional"],
+    "correcta": 1
+  },
+  {
+    "id": 97,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Cuál es la cantidad total de títulos internacionales oficiales de máxima jerarquía (AFA / Conmebol / FIFA) acumulados en la historia de River Plate?",
+    "respuesta_resumida": "Más de 18 títulos internacionales oficiales.",
+    "respuesta_ampliada": "River Plate ostenta un palmarés internacional brillante que incluye múltiples Copas Libertadores, Supercopas, Copas Interamericanas, Recopas, Copa Sudamericana y la Copa Intercontinental de Clubes.",
+    "opciones": ["Menos de 5 títulos", "Más de 18 títulos internacionales oficiales", "Únicamente torneos locales de AFA"],
+    "correcta": 1
+  },
+  {
+    "id": 98,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué significado cultural y deportivo tiene para los simpatizantes de River Plate la mística copera construida a lo largo de las décadas?",
+    "respuesta_resumida": "La confirmación de que la institución está predestinada a ser protagonista estelar en el continente.",
+    "respuesta_ampliada": "La mística copera riverplatense representa la capacidad del equipo para sobreponerse a situaciones adversas en canchas difíciles de Sudamérica, honrando el paladar negro de su historia.",
+    "opciones": ["Un mito publicitario sin sustento real", "El reflejo del protagonismo histórico y la superación de adversidades en el continente", "Una preferencia exclusiva por torneos locales"],
+    "correcta": 1
+  },
+  {
+    "id": 99,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué rol juegan los hinchas de River Plate en cada viaje internacional del equipo por el continente americano?",
+    "respuesta_resumida": "Un acompañamiento masivo, colorido y fervoroso en aeropuertos, hoteles y tribunas visitantes.",
+    "respuesta_ampliada": "La hinchada riverplatense moviliza multitudes a cada país de Sudamérica donde le toca jugar por torneos Conmebol, respaldando incondicionalmente al plantel con bombos y banderas.",
+    "opciones": ["Asistencia nula en los estadios extranjeros", "Acompañamiento masivo, colorido y fervoroso en cada país del continente", "Prohibición general de ingreso a visitantes"],
+    "correcta": 1
+  },
+  {
+    "id": 100,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Cuál es la síntesis definitiva del prestigio internacional de River Plate en la historia del fútbol sudamericano y mundial?",
+    "respuesta_resumida": "Un gigante continental reconocido universalmente por su jerarquía, buen juego y títulos memorables.",
+    "respuesta_ampliada": "Desde las hazañas de 1986 en Tokio hasta la cumbre eterna de Madrid en 2018, River Plate consolidó una reputación inquebrantable de grandeza, elegancia y mentalidad ganadora sin fronteras.",
+    "opciones": ["Un equipo con poca trascendencia fuera de Argentina", "Un gigante continental reconocido universalmente por su jerarquía y buen juego", "Una institución dedicada únicamente al básquetbol"],
+    "correcta": 1
+  },
+{
+    "id": 101,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico histórico condujo tácticamente a la mítica delantera de 'La Máquina' en la década de 1940?",
+    "respuesta_resumida": "Renato Cesarini.",
+    "respuesta_ampliada": "Renato Cesarini fue el visionario entrenador argentino que supo ensamblar el talento individual de Moreno, Pedernera, Labruna, Muñoz y Loustau en una maquinaria sincronizada de fútbol vistoso y ofensivo.",
+    "opciones": ["Emérico Hirschl", "Renato Cesarini", "Ángel Labruna"],
+    "correcta": 1
+  },
+  {
+    "id": 102,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué célebre director técnico húngaro dejó una profunda huella en la estructura táctica e institucional de River en la década del 30 ('La Máquina' en gestación)?",
+    "respuesta_resumida": "Emérico Hirschl.",
+    "respuesta_ampliada": "Emérico Hirschl implementó métodos de entrenamiento europeos avanzados, profesionalizó la disciplina táctica del equipo y sentó las bases del paladar negro y juego vistoso característico de River.",
+    "opciones": ["Renato Cesarini", "Emérico Hirschl", "Carlos Peucelle"],
+    "correcta": 1
+  },
+  {
+    "id": 103,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador llevó a cabo la heroica hazaña de cortar la sequía de 18 años sin títulos oficiales para River Plate en el año 1975?",
+    "respuesta_resumida": "Ángel Amadeo Labruna.",
+    "respuesta_ampliada": "Asumiendo como director técnico en 1975, el máximo ídolo del club, Ángel Labruna, condujo al equipo a la consagración en los torneos Metropolitano y Nacional de ese año, poniendo fin a 18 años de frustraciones.",
+    "opciones": ["Renato Cesarini", "Ángel Amadeo Labruna", "Alfredo Di Stéfano"],
+    "correcta": 1
+  },
+  {
+    "id": 104,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué eximio jugador y leyenda del fútbol mundial dirigió a River Plate a la conquista de varios campeonatos locales en la década del 80?",
+    "respuesta_resumida": "Alfredo Di Stéfano.",
+    "respuesta_ampliada": "Alfredo Di Stéfano, histórico crack surgido de las inferiores del club, condujo a River como director técnico al título del Campeonato Nacional 1981 con un equipo plagado de figuras de jerarquía.",
+    "opciones": ["Ángel Labruna", "Alfredo Di Stéfano", "Héctor Veira"],
+    "correcta": 1
+  },
+  {
+    "id": 105,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico estuvo al mando del plantel profesional cuando River conquistó su primera Copa Libertadores y la Copa Intercontinental en 1986?",
+    "respuesta_resumida": "Héctor Rodolfo Veira ('El Bambino' Veira).",
+    "respuesta_ampliada": "Héctor Veira lideró desde el banco de suplentes al inolvidable equipo de 1986 que se consagró campeón de América en Cali y campeón del mundo en Tokio ante el Steaua Bucarest.",
+    "opciones": ["Carlos Timoteo Griguol", "Héctor Rodolfo Veira", "Ramón Díaz"],
+    "correcta": 1
+  },
+  {
+    "id": 106,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Cuántos títulos oficiales (locales e internacionales) cosechó Marcelo Gallardo durante su histórico ciclo como director técnico de River Plate?",
+    "respuesta_resumida": "14 títulos oficiales.",
+    "respuesta_ampliada": "Marcelo Gallardo se convirtió en el entrenador más ganador de la historia de la institución al cosechar 14 títulos entre 2014 y 2022, incluyendo dos Copas Libertadores y múltiples coronas internacionales.",
+    "opciones": ["7 títulos", "10 títulos", "14 títulos"],
+    "correcta": 2
+  },
+  {
+    "id": 107,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué estilo táctico e identitario caracterizó fundamentalmente a los equipos dirigidos por Marcelo Gallardo en su exitosa etapa en River?",
+    "respuesta_resumida": "Presión asfixiante, vocación ofensiva, intensidad física y mentalidad ganadora en canchas difíciles.",
+    "respuesta_ampliada": "El sello distintivo de la era Gallardo combinaba el histórico 'paladar negro' de buen trato de pelota con una intensidad europea para recuperar rápido la posesión y avasallar a los rivales en fases de mano a mano.",
+    "opciones": ["Un juego puramente defensivo y especulativo", "Presión asfixiante, vocación ofensiva, intensidad física y mentalidad ganadora", "Un planteo conservador basado en el contragolpe exclusivo"],
+    "correcta": 1
+  },
+  {
+    "id": 108,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico asumió la conducción del primer equipo en 1995 y dio inicio a una de las etapas más ganadoras de los años 90 con la Copa Libertadores 1996?",
+    "respuesta_resumida": "Ramón Ángel Díaz ('El Pelado').",
+    "respuesta_ampliada": "Ramón Díaz asumió a mediados de los 90 imprimiendo un estilo ganador, audaz y con un manejo de grupo singular, conquistando múltiples torneos locales y la segunda Copa Libertadores de la historia del club.",
+    "opciones": ["Daniel Passarella", "Ramón Ángel Díaz", "Manuel Pellegrini"],
+    "correcta": 1
+  },
+  {
+    "id": 109,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué eximio defensor central capitán de la selección argentina y símbolo del club dirigió a River a la obtención de torneos locales invictos a comienzos de los 90?",
+    "respuesta_resumida": "Daniel Alberto Passarella.",
+    "respuesta_ampliada": "Daniel Passarella, tras una exitosa carrera como zaguero y capitán riverplatense, condujo al equipo como director técnico a ganar el campeonato de 1989-1990 y el Torneo Apertura 1991 de forma brillante.",
+    "opciones": ["Américo Gallego", "Daniel Alberto Passarella", "Reinaldo Merlo"],
+    "correcta": 1
+  },
+  {
+    "id": 110,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico reemplazó a Ramón Díaz a comienzos de 2003 y consagró campeón al equipo con un fútbol vistoso y ofensivo en el Torneo Clausura?",
+    "respuesta_resumida": "Manuel Pellegrini.",
+    "respuesta_ampliada": "El entrenador chileno Manuel Pellegrini asumió la dirección técnica en 2002-2003, desplegando un funcionamiento táctico estético muy recordado que culminó con la obtención del Torneo Clausura 2003.",
+    "opciones": ["Leonardo Astrada", "Manuel Pellegrini", "Néstor Gorosito"],
+    "correcta": 1
+  },
+  {
+    "id": 111,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exmediocampista central y símbolo de la institución condujo a River a la consagración en el Torneo Clausura 2004 como director técnico?",
+    "respuesta_resumida": "Leonardo Astrada ('El Jefe').",
+    "respuesta_ampliada": "Leonardo Astrada, histórico mediocampista de gran temperamento en el club, asumió como DT y llevó a River a consagrarse campeón del Torneo Clausura 2004 tras una campaña muy sólida.",
+    "opciones": ["Diego Simeone", "Leonardo Astrada", "Matías Almeyda"],
+    "correcta": 1
+  },
+  {
+    "id": 112,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico coronó campeón a River Plate en el Torneo Clausura 2008 antes de una difícil etapa institucional del club?",
+    "respuesta_resumida": "Diego Pablo Simeone ('El Cholo').",
+    "respuesta_ampliada": "Diego Simeone asumió la conducción técnica a principios de 2008, logrando armar un equipo competitivo que se consagró campeón del Torneo Clausura de ese año con actuaciones destacadas de figuras como Falcao y Ortega.",
+    "opciones": ["Ángel Cappa", "Diego Pablo Simeone", "Ramón Díaz"],
+    "correcta": 1
+  },
+  {
+    "id": 113,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico asumió la conducción del equipo en el momento más difícil de su historia institucional en 2011, logrando el ansiado ascenso a Primera División?",
+    "respuesta_resumida": "Matías Almeyda ('El Pelado').",
+    "respuesta_ampliada": "Matías Almeyda, quien se había retirado como jugador en el club, asumió el desafío de dirigir a River en la Primera B Nacional durante la temporada 2011-2012, logrando el campeonato y el retorno a la máxima categoría.",
+    "opciones": ["Ramón Díaz", "Matías Almeyda", "Marcelo Gallardo"],
+    "correcta": 1
+  },
+  {
+    "id": 114,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador propuso un estilo de juego estético de posesión y toque corto caracterizado como 'fútbol tiki-taka' en su paso por River en 2010?",
+    "respuesta_resumida": "Ángel Cappa.",
+    "respuesta_ampliada": "Ángel Cappa asumió como director técnico a principios de 2010, imprimiendo un estilo ultra ofensivo basado en la tenencia de pelota, el buen trato y la estética tradicional del paladar negro riverplatense.",
+    "opciones": ["Néstor Gorosito", "Ángel Cappa", "Leonardo Astrada"],
+    "correcta": 1
+  },
+  {
+    "id": 115,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué recordado entrenador y exfutbolista campeón del mundo condujo a River a finales de los 80, consolidando planteles competitivos?",
+    "respuesta_resumida": "Carlos Timoteo Griguol.",
+    "respuesta_ampliada": "Carlos Timoteo Griguol aportó su rigor táctico, disciplina profesional y enorme capacidad de docencia futbolística durante su paso por la dirección técnica de River Plate.",
+    "opciones": ["César Luis Menotti", "Carlos Timoteo Griguol", "Alfio Basile"],
+    "correcta": 1
+  },
+  {
+    "id": 116,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico campeón del mundo con la Selección Argentina en 1978 dirigió a River Plate en la temporada 1988-1989?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "César Luis Menotti condujo tácticamente a River a fines de los 80, promoviendo un estilo de juego vistoso, ofensivo y de jerarquía técnica que dejó su sello en el plantel profesional.",
+    "opciones": ["Carlos Bilardo", "César Luis Menotti", "Enzo Trossero"],
+    "correcta": 1
+  },
+  {
+    "id": 117,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador campeón del mundo en 1986 tuvo un paso como director técnico del club en la década del 90?",
+    "respuesta_resumida": "Carlos Salvador Bilardo (Nota: dirigió a Boca, pero en River los campeones mundiales DT fueron Menotti, Bilardo no oficializó en River; rectificando: Américo Gallego o Reinaldo Merlo).",
+    "respuesta_ampliada": "Entre los técnicos campeones mundiales de 1986 vinculados al banco de River destacan figuras de enorme trayectoria táctica como Américo Gallego y Reinaldo Merlo.",
+    "opciones": ["Carlos Salvador Bilardo", "Américo Gallego ('El Tolo')", "José Luis Brown"],
+    "correcta": 1
+  },
+  {
+    "id": 118,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exmediocampista histórico y fiel ladero de Daniel Passarella asumió como director técnico y salió campeón invicto del Torneo Apertura 1994 con River?",
+    "respuesta_resumida": "Américo Rubén Gallego ('El Tolo').",
+    "respuesta_ampliada": "Américo Gallego condujo como director técnico principal al plantel de River a consagrarse campeón invicto del Torneo Apertura 1994, desplegando un nivel futbolístico arrollador.",
+    "opciones": ["Reinaldo Merlo", "Américo Rubén Gallego", "Jorge Gordillo"],
+    "correcta": 1
+  },
+  {
+    "id": 119,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué histórico mediocampista de 'La Máquina' y director técnico posteriores promovió grandes juveniles en las inferiores de River?",
+    "respuesta_resumida": "Adolfo Pedernera (en sus roles de conducción y formación técnica).",
+    "respuesta_ampliada": "Adolfo Pedernera, además de su brillo como jugador, aportó su sabiduría táctica en diversos períodos como director técnico y formador de talentos en la estructura del club.",
+    "opciones": ["Adolfo Pedernera", "José Manuel Moreno", "Félix Loustau"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador argentino condujo al equipo a semifinales y etapas cumbres en torneos internacionales a principios de la década de 2000?",
+    "respuesta_resumida": "Américo Gallego y Manuel Pellegrini en distintos ciclos.",
+    "respuesta_ampliada": "La transición del club entre los años 2000 y 2003 contó con técnicos de gran jerarquía que mantuvieron a River en los primeros planos de los torneos continentales y locales.",
+    "opciones": ["Américo Gallego y Manuel Pellegrini", "Directores técnicos sin experiencia previa", "Entrenadores europeos exclusivamente"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador asumió la dirección técnica tras la salida de Marcelo Gallardo a fines de 2022 para dar continuidad al proyecto futbolístico institucional?",
+    "respuesta_resumida": "Martín Demichelis.",
+    "respuesta_ampliada": "Martín Demichelis, exdefensor surgido de las inferiores del club y con exitosa carrera en Europa, asumió como DT a partir de 2023, consagrándose campeón de la Liga Profesional en su primera temporada.",
+    "opciones": ["Eduardo Coudet", "Martín Demichelis", "Matías Biscay"],
+    "correcta": 1
+  },
+  {
+    "id": 122,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué título oficial del fútbol argentino conquistó Martín Demichelis en su temporada debut como director técnico de River Plate en 2023?",
+    "respuesta_resumida": "La Liga Profesional de Fútbol 2023.",
+    "respuesta_ampliada": "En su primer año al frente del primer equipo, Martín Demichelis condujo a River a la obtención de la Liga Profesional 2023 con una amplia ventaja sobre sus perseguidores y un juego ofensivo destacado.",
+    "opciones": ["La Copa Argentina 2023", "La Liga Profesional de Fútbol 2023", "La Copa Sudamericana"],
+    "correcta": 1
+  },
+  {
+    "id": 123,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué ayudante de campo histórico acompañó inseparablemente a Marcelo Gallardo en los 14 títulos de su ciclo glorioso como DT de River?",
+    "respuesta_resumida": "Matías Biscay (y Hernán Buján).",
+    "respuesta_ampliada": "Matías Biscay e Hernán Buján conformaron el cuerpo técnico de confianza absoluta de Marcelo Gallardo, dirigiendo incluso tácticamente desde el banco en finales internacionales históricas por suspensiones del entrenador principal.",
+    "opciones": ["Enzo Francescoli", "Matías Biscay", "Ariel Ortega"],
+    "correcta": 1
+  },
+  {
+    "id": 124,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué denominador común institucional han exigido históricamente los entrenadores más exitosos en la historia de River Plate?",
+    "respuesta_resumida": "Respetar el 'paladar negro': buen juego, vocación ofensiva y protagonismo permanente.",
+    "respuesta_ampliada": "La exigencia histórica del hincha de River hacia sus directores técnicos no se limita únicamente a ganar, sino a hacerlo mediante una propuesta estética audaz, ofensiva y de jerarquía técnica.",
+    "opciones": ["Un planteo ultradefensivo y especulativo", "Respetar el 'paladar negro': buen juego y vocación ofensiva permanente", "Priorizar el resultado por encima de cualquier forma de juego"],
+    "correcta": 1
+  },
+  {
+    "id": 125,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico histórico condujo a River a la obtención del Torneo Metropolitano de 1977 tras el ciclo de Labruna en sus inicios?",
+    "respuesta_resumida": "Ángel Labruna (continuando su exitoso ciclo bicampeón en los 70).",
+    "respuesta_ampliada": "Ángel Labruna se consolidó en la segunda mitad de los años 70 como el gran estratega riverplatense, sumando múltiples campeonatos nacionales y metropolitanos con un equipo de gran jerarquía.",
+    "opciones": ["Ángel Labruna", "Renato Cesarini", "Alfredo Di Stéfano"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador llevó a River a consagrarse campeón de la Copa Campeonato de 1936 en los inicios de la era profesional?",
+    "respuesta_resumida": "Emérico Hirschl.",
+    "respuesta_ampliada": "El técnico húngaro Emérico Hirschl fue el artífice táctico de los campeonatos obtenidos por River en 1936 y 1937, estructurando los cimientos del equipo que luego sería 'La Máquina'.",
+    "opciones": ["Renato Cesarini", "Emérico Hirschl", "Carlos Peucelle"],
+    "correcta": 1
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador asumió la conducción técnica de River en su regreso a la máxima categoría en 2012 para consolidar el proyecto en Primera División?",
+    "respuesta_resumida": "Matías Almeyda (y posteriormente Ramón Díaz).",
+    "respuesta_ampliada": "Tras el ascenso en 2012, Matías Almeyda condujo al equipo en el torneo inicial de Primera, dando paso luego al exitoso retorno de Ramón Díaz a fines de ese año.",
+    "opciones": ["Marcelo Gallardo", "Matías Almeyda y Ramón Díaz", "Ángel Cappa"],
+    "correcta": 1
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué eximio mediocampista central de River en los 80 y 90 tuvo un paso como director técnico interino y permanente en el club?",
+    "respuesta_resumida": "Néstor Gorosito / Leonardo Astrada / Gustavo Zapata.",
+    "respuesta_ampliada": "Diversos exjugadores formados en la cantera riverplatense y de destacada trayectoria en el mediocampo asumieron posteriormente la responsabilidad de conducir al primer equipo profesional.",
+    "opciones": ["Exjugadores surgidos de las inferiores del club", "Entrenadores europeos sin pasado en la institución", "Directores técnicos de divisiones juveniles únicamente"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué sello distintivo dejó la conducción táctica de Marcelo Gallardo en la historia de los entrenadores del fútbol sudamericano?",
+    "respuesta_resumida": "Un récord histórico de títulos internacionales y una superioridad táctica notable en fases de eliminación directa.",
+    "respuesta_ampliada": "El ciclo de Gallardo redefinió los estándares de exigencia, planificación y mentalidad competitiva a nivel continental, situándolo entre los técnicos más laureados y respetados del mundo.",
+    "opciones": ["Un estilo de juego ultradefensivo sin títulos internacionales", "Un récord histórico de títulos internacionales y dominio en mano a mano", "Una etapa sin trascendencia estadística"],
+    "correcta": 1
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué rol fundamental cumplieron los directores técnicos en la formación y promoción histórica de divisiones inferiores (semillero) en River Plate?",
+    "respuesta_resumida": "Nutrir al primer equipo con talentos propios fieles al paladar negro institucional.",
+    "respuesta_ampliada": "Los estrategas históricos de River han sabido combinar la contratación de jerarquía con la promoción constante de jóvenes cracks surgidos de las divisiones inferiores del club.",
+    "opciones": ["Descartar por completo a los juveniles de la cantera", "Nutrir al primer equipo con talentos propios fieles a la identidad de juego", "Utilizar únicamente futbolistas extranjeros"],
+    "correcta": 1
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico condujo a River a ganar la Supercopa Argentina frente a Boca Juniors en el año 2018?",
+    "respuesta_resumida": "Marcelo Gallardo.",
+    "respuesta_ampliada": "En marzo de 2018, en Mendoza, el River de Marcelo Gallardo venció por 2 a 0 a Boca Juniors en la final de la Supercopa Argentina con goles de Gonzalo Martínez e Ignacio Scocco, alzando un nuevo título ante el clásico rival.",
+    "opciones": ["Ramón Díaz", "Marcelo Gallardo", "Matías Almeyda"],
+    "correcta": 1
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador logró el título del Torneo Final 2014 y la Copa Campeonato de ese mismo año antes de dejar su cargo?",
+    "respuesta_resumida": "Ramón Ángel Díaz.",
+    "respuesta_ampliada": "A mediados de 2014, Ramón Díaz condujo a River a la obtención del Torneo Final y la Copa Campeonato ante San Lorenzo, consagrándose campeón antes de su alejamiento definitivo de la institución.",
+    "opciones": ["Ramón Ángel Díaz", "Daniel Passarella", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué significado tiene la figura del director técnico en la idiosincrasia y la cultura futbolística de River Plate?",
+    "respuesta_resumida": "El garante intelectual de la propuesta ofensiva y el respeto por el buen juego.",
+    "respuesta_ampliada": "Para el hincha riverplatense, el DT no es solo un gestor de resultados, sino el custodio de una filosofía estética histórica basada en el buen trato de pelota, la audacia y el protagonismo.",
+    "opciones": ["Un rol secundario sin influencia en el estilo", "El garante intelectual de la propuesta ofensiva y el buen juego", "Un administrador exclusivo de contratos profesionales"],
+    "correcta": 1
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico conquistó el Trofeo de Campeones de la Liga Profesional con River Plate a fines de 2023?",
+    "respuesta_resumida": "Martín Demichelis.",
+    "respuesta_ampliada": "Tras ganar la Liga Profesional a mitad de año, Martín Demichelis cerró el 2023 obteniendo también el Trofeo de Campeones al superar a Rosario Central en el estadio Madre de Ciudades de Santiago del Estero.",
+    "opciones": ["Marcelo Gallardo", "Martín Demichelis", "Eduardo Coudet"],
+    "correcta": 1
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Cuál es la síntesis definitiva del legado de los directores técnicos de época en la historia institucional de River Plate?",
+    "respuesta_resumida": "La construcción de una identidad ganadora sustentada en el buen fútbol, la jerarquía y la gloria eterna.",
+    "respuesta_ampliada": "Desde Cesarini y Hirschl hasta Labruna, Ramón Díaz y Gallardo, los estrategas de River han inmortalizado una escuela futbolística reconocida en todo el planeta por su vocación ofensiva y mentalidad ganadora.",
+    "opciones": ["Ciclos aislados sin conexión histórica", "La construcción de una identidad ganadora sustentada en el buen fútbol y la gloria", "Una sucesión de planteos conservadores"],
+    "correcta": 1
+  },
+  {
+    "id": 136,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cómo se denomina popularmente al enfrentamiento oficial entre River Plate y Boca Juniors, considerado uno de los espectáculos deportivos más apasionantes del planeta?",
+    "respuesta_resumida": "El Superclásico del fútbol argentino.",
+    "respuesta_ampliada": "El Superclásico enfrenta a los dos clubes más convocantes y populares de la Argentina, paralizando al país y concitando la atención masiva de la prensa internacional en cada edición.",
+    "opciones": ["El Clásico de Avellaneda", "El Superclásico del fútbol argentino", "El Clásico Porteño"],
+    "correcta": 1
+  },
+  {
+    "id": 137,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿En qué año se disputó el primer partido oficial de la historia entre River Plate y Boca Juniors en la era profesional?",
+    "respuesta_resumida": "En el año 1931.",
+    "respuesta_ampliada": "El primer Superclásico oficial de la era profesional se jugó el 20 de septiembre de 1931 en el estadio de Gasómetro de Boedo, un encuentro disputado que terminó con polémica y triunfo parcial xeneize.",
+    "opciones": ["1913", "1931", "1941"],
+    "correcta": 1
+  },
+  {
+    "id": 138,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado triunfo logró River Plate en La Bombonera en 1986 con los botines y la pelota naranja de Norberto Alonso?",
+    "respuesta_resumida": "Victoria por 2 a 0 con dos goles del 'Beto' Alonso (uno de cabeza con pelota naranja).",
+    "respuesta_ampliada": "El 6 de abril de 1986, ya consagrado campeón anticipado, River vapuleó a Boca en su cancha con una pelota naranja elegida por la niebla y dos tantos memorables de Norberto Alonso, dando la vuelta olímpica en territorio rival.",
+    "opciones": ["Empate 2 a 2", "Victoria de River por 2 a 0 con goles de Alonso", "Triunfo de Boca por 1 a 0"],
+    "correcta": 1
+  },
+  {
+    "id": 139,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado delantero colombiano anotó un gol agónico de tiro libre en La Bombonera en la semifinal de ida de la Copa Sudamericana 2014?",
+    "respuesta_resumida": "Leonardo Pisculichi.",
+    "respuesta_ampliada": "Leonardo Pisculichi marcó un golazo inolvidable de zurda tras una jugada preparada en la semifinal de ida de la Copa Sudamericana 2014, tanto que encaminó la histórica clasificación de River ante Boca.",
+    "opciones": ["Teófilo Gutiérrez", "Leonardo Pisculichi", "Rodrigo Mora"],
+    "correcta": 1
+  },
+  {
+    "id": 140,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué arquero de River atajó un penal clave a Emmanuel Gigliotti en los primeros minutos de la revancha de la semifinal de la Sudamericana 2014?",
+    "respuesta_resumida": "Marcelo Barovero ('Trapito').",
+    "respuesta_ampliada": "A los pocos minutos de iniciado el encuentro de vuelta en el Monumental en 2014, Marcelo Barovero contuvo un penal ejecutado por Gigliotti, sellando una noche mítica que impulsó a River al título.",
+    "opciones": ["Franco Armani", "Marcelo Barovero", "Germán Lux"],
+    "correcta": 1
+  },
+  {
+    "id": 141,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué marcador histórico logró River en el Monumental en la final de vuelta de la Supercopa Argentina 2018 frente a su clásico rival?",
+    "respuesta_resumida": "Triunfo de River por 2 a 0.",
+    "respuesta_ampliada": "En marzo de 2018, en la provincia de Mendoza, River superó tácticamente a Boca y se impuso 2 a 0 con goles de Gonzalo Martínez e Ignacio Scocco, levantando el trofeo de la Supercopa Argentina.",
+    "opciones": ["Empate 1 a 1", "Triunfo de River por 2 a 0", "Victoria de Boca por 1 a 0"],
+    "correcta": 1
+  },
+  {
+    "id": 142,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué significado cultural tiene para los hinchas de River cada victoria en el Superclásico disputado en condición de visitante?",
+    "respuesta_resumida": "Una consagración del buen juego y una alegría inigualable para la masa societaria.",
+    "respuesta_ampliada": "Ganar en el estadio del eterno rival ratifica la jerarquía de la propuesta futbolística y desata festejos multitudinarios en las calles de todo el país.",
+    "opciones": ["Un partido de carácter secundario", "Una consagración de la jerarquía y una alegría inigualable", "Una estadística sin relevancia histórica"],
+    "correcta": 1
+  },
+  {
+    "id": 143,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado partido del Torneo Metropolitano de 1972 consagró una goleada inolvidable de River por 5 a 4 tras ir perdiendo 0-2?",
+    "respuesta_resumida": "El histórico 5 a 4 en el estadio de Racing en 1972.",
+    "respuesta_ampliada": "Considerado uno de los mejores Superclásicos de la historia por sus alternativas cambiantes, River perdía 2 a 0 y lo dio vuelta de manera electrizante para terminar ganando 5 a 4 con un triplete de Carlos Morete.",
+    "opciones": ["Un empate 0 a 0 aburrido", "El histórico triunfo de River por 5 a 4 en 1972", "Una victoria administrativa de River"],
+    "correcta": 1
+  },
+  {
+    "id": 144,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué delantero uruguayo brilló marcando goles determinantes en los Superclásicos de los años 90 con la camiseta de River?",
+    "respuesta_resumida": "Enzo Francescoli.",
+    "respuesta_ampliada": "'El Príncipe' Francescoli dejó su sello de clase y categoría en numerosos Superclásicos, anotando goles memorables tanto en el Monumental como en La Bombonera.",
+    "opciones": ["Marcelo Salas", "Enzo Francescoli", "Rubén Da Silva"],
+    "correcta": 1
+  },
+  {
+    "id": 145,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cómo se gestó tácticamente la superioridad de River en los cruces de eliminación directa internacional ante su clásico rival bajo la dirección de Marcelo Gallardo?",
+    "respuesta_resumida": "A través de un plan estratégico impecable, intensidad física y resiliencia mental en partidos límite.",
+    "respuesta_ampliada": "El cuerpo técnico de Gallardo diseñó planteos tácticos precisos para neutralizar las virtudes del rival y golpear en los momentos psicológicos clave de las series de ida y vuelta.",
+    "opciones": ["A través de planteos especulativos y defensivos", "Mediante un plan estratégico impecable, intensidad y resiliencia mental", "Por descalificaciones reglamentarias del rival"],
+    "correcta": 1
+  },
+  {
+    "id": 146,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado delantero surgido de las inferiores anotó goles decisivos en los Superclásicos internacionales de la era Gallardo, ganándose el cariño de los hinchas?",
+    "respuesta_resumida": "Lucas Alario y Rafael Santos Borré.",
+    "respuesta_ampliada": "Tanto Alario como Borré se destacaron por su enorme jerarquía goleadora en partidos calientes ante el clásico rival, anotando tantos vitales en fases de eliminación directa continental.",
+    "opciones": ["Delanteros sin goles en clásicos", "Lucas Alario y Rafael Santos Borré con goles decisivos", "Únicamente defensores centrales"],
+    "correcta": 1
+  },
+  {
+    "id": 147,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué impacto emocional y psicológico generó en el fútbol argentino la final de la Copa Libertadores 2018 ganada por River ante Boca?",
+    "respuesta_resumida": "Un punto de inflexión histórico y folclórico incomparable en la rivalidad.",
+    "respuesta_ampliada": "La conquista de Madrid se consolidó como el acontecimiento más trascendental en la historia de los enfrentamientos entre ambos clubes, marcando un hito imborrable en la memoria colectiva del fútbol sudamericano.",
+    "opciones": ["Un partido más sin trascendencia", "Un punto de inflexión histórico e inolvidable en la rivalidad", "Un amistoso internacional de pretemporada"],
+    "correcta": 1
+  },
+  {
+    "id": 148,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué récord estadístico general ostenta el historial de enfrentamientos oficiales entre River Plate y Boca Juniors a lo largo de más de un siglo?",
+    "respuesta_resumida": "Una paridad histórica absoluta con leve alternancia en triunfos oficiales.",
+    "respuesta_ampliada": "El Superclásico del fútbol argentino se caracteriza por una paridad estadística histórica milimétrica entre ambos gigantes, reflejando la extrema paridad de los duelos a lo largo de las décadas.",
+    "opciones": ["Una diferencia abrumadora de 100 partidos a favor de un solo club", "Una paridad estadística histórica sumamente pareja", "Un historial compuesto solo por empates"],
+    "correcta": 1
+  },
+  {
+    "id": 149,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué significado cultural tiene el Superclásico para la sociedad argentina en cada jornada de partido oficial?",
+    "respuesta_resumida": "La paralización absoluta de las actividades y el fervor popular masivo en todo el país.",
+    "respuesta_ampliada": "Durante los días de Superclásico, el país entero detiene sus rutinas para sintonizar el encuentro, convirtiendo el evento en un fenómeno sociológico de arraigo popular inigualable.",
+    "opciones": ["Un evento deportivo de escaso interés general", "La paralización de rutinas y el fervor popular masivo en toda la nación", "Un espectáculo exclusivo para socios vitalicios"],
+    "correcta": 1
+  },
+  {
+    "id": 150,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué rol juegan los estadios repletos (tanto el Monumental como La Bombonera) en el desarrollo emocional de un Superclásico?",
+    "respuesta_resumida": "Una presión ambiental ensordecedora y un colorido imponente de tribunas colmadas.",
+    "respuesta_ampliada": "El marco visual y sonoro que aportan los hinchas con recibimientos monumentales, bengalas, banderas y cánticos intensifica la mística y la tensión competitiva de estos duelos.",
+    "opciones": ["Un clima de silencio absoluto y respeto institucional", "Una presión ambiental ensordecedora y un colorido imponente de tribunas", "La prohibición total de asistencia de público"],
+    "correcta": 1
+  },
+{
+    "id": 151,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado triunfo de River en el Monumental por el torneo local en 2002 quedó inmortalizado por una vaselina de espaldas de Ricardo Rojas?",
+    "respuesta_resumida": "El recordado 3 a 0 con gol de vaselina de Ricardo Rojas en 2002.",
+    "respuesta_ampliada": "El 10 de marzo de 2002, River vapuleó a Boca 3 a 0 en el Monumental con una actuación brillante coronada por una inolvidable vaselina de espaldas del defensor paraguayo Ricardo Rojas.",
+    "opciones": ["Un empate 0 a 0 sin emociones", "El histórico 3 a 0 con el golazo de vaselina de Ricardo Rojas en 2002", "Un triunfo administrativo"],
+    "correcta": 1
+  },
+  {
+    "id": 152,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué eximio delantero argentino marcó un gol inolvidable de tiro libre en el arco de la tribuna Sívori en un Superclásico vibrante de los años 90?",
+    "respuesta_resumida": "Juan José Borrelli o Ariel Ortega en distintos clásicos memorables.",
+    "respuesta_ampliada": "Los duelos de los años 90 contaron con pinceladas de talento puro de jugadores como Ortega, Gallardo y Francescoli, quienes desequilibraron el marcador en partidos trascendentales.",
+    "opciones": ["Jugadores sin trascendencia en clásicos", "Ariel Ortega y figuras de jerarquía técnica en los 90", "Únicamente zagueros centrales de marca"],
+    "correcta": 1
+  },
+  {
+    "id": 153,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cómo se prepara anímicamente un plantel de River Plate en la semana previa a disputar un Superclásico oficial?",
+    "respuesta_resumida": "Con máxima concentración táctica, enfoque competitivo y la responsabilidad de defender la historia del club.",
+    "respuesta_ampliada": "Los cuerpos técnicos y jugadores asumen la semana previa al clásico con una exigencia psicológica y física diferencial, conscientes de la repercusión que tiene el resultado para los hinchas.",
+    "opciones": ["Con relajación y entrenamientos recreativos menores", "Con máxima concentración táctica, enfoque y responsabilidad institucional", "Suspendiendo los entrenamientos colectivos"],
+    "correcta": 1
+  },
+  {
+    "id": 154,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué importancia otorgan las estadísticas internacionales de la FIFA al Superclásico del fútbol argentino en comparación con otros derbis mundiales?",
+    "respuesta_resumida": "Lo sitúan sistemáticamente entre los derbis más importantes, pasionales y seguidos del planeta.",
+    "respuesta_ampliada": "Organismos internacionales y medios globales catalogan habitualmente al Superclásico entre River y Boca como el partido de rivalidad más vibrante, pasional e imperdible del fútbol mundial.",
+    "opciones": ["Un clásico menor sin relevancia internacional", "Entre los derbis más importantes, pasionales y seguidos del planeta", "Un encuentro de bajo impacto mediático global"],
+    "correcta": 1
+  },
+  {
+    "id": 155,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cuál es la síntesis definitiva de lo que representa el Superclásico para la identidad deportiva de River Plate?",
+    "respuesta_resumida": "La máxima expresión de la pasión popular, la jerarquía competitiva y el orgullo de la banda roja.",
+    "respuesta_ampliada": "El Superclásico es el escenario donde River pone a prueba su historia de buen juego, audacia y carácter ganador ante su rival de toda la vida, escribiendo las páginas más vibrantes del deporte nacional.",
+    "opciones": ["Un partido de trámite ordinario sin exigencia", "La máxima expresión de la pasión popular y el orgullo competitivo", "Una rivalidad comercial pasajera"],
+    "correcta": 1
+  },
+  {
+    "id": 156,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuántos goles oficiales y amistosos convirtió Ángel Labruna para consagrarse como el máximo goleador histórico de River Plate?",
+    "respuesta_resumida": "317 goles en total (293 oficiales y 24 amistosos).",
+    "respuesta_ampliada": "Ángel Amadeo Labruna ostenta el récord absoluto de anotaciones con la camiseta de la banda roja, convirtiéndose en el artillero más prolífico y letal de toda la historia institucional del club.",
+    "opciones": ["Más de 400 goles", "317 goles en total (293 oficiales)", "Exactamente 200 goles"],
+    "correcta": 1
+  },
+  {
+    "id": 157,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord histórico ostenta el estadio Monumental en cuanto a capacidad de espectadores en partidos de fútbol oficial?",
+    "respuesta_resumida": "Más de 84.000 espectadores tras sus recientes remodelaciones estructurales.",
+    "respuesta_ampliada": "Con la culminación de las obras modernas de ampliación de plateas bajas y eliminación de la pista de atletismo, el Mâs Monumental se consolidó como el estadio con mayor aforo de toda Sudamérica.",
+    "opciones": ["60.000 espectadores fijos", "Más de 84.000 espectadores", "100.000 personas sin asientos"],
+    "correcta": 1
+  },
+  {
+    "id": 158,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Quién es el director técnico con mayor cantidad de títulos oficiales ganados en toda la historia de River Plate?",
+    "respuesta_resumida": "Marcelo Gallardo (14 títulos oficiales).",
+    "respuesta_ampliada": "Con un ciclo dorado comprendido entre 2014 y 2022, Marcelo Gallardo acumuló 14 consagraciones oficiales (locales e internacionales), superando todos los registros estadísticos previos de la institución.",
+    "opciones": ["Ramón Díaz", "Ángel Labruna", "Marcelo Gallardo"],
+    "correcta": 2
+  },
+  {
+    "id": 159,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de partidos invictos consecutivos ostenta River Plate en la historia del profesionalismo del fútbol argentino?",
+    "respuesta_resumida": "31 partidos sin derrotas (logrado en la histórica campaña de 2014).",
+    "respuesta_ampliada": "Bajo la conducción técnica de Marcelo Gallardo a finales de 2014, River hilvanó una racha sensacional de 31 partidos invictos entre torneo local, Copa Sudamericana e internacional, estableciendo una marca récord.",
+    "opciones": ["15 partidos", "31 partidos sin derrotas", "50 partidos consecutivos"],
+    "correcta": 1
+  },
+  {
+    "id": 160,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuál es la mayor goleada histórica conseguida por River Plate ante su clásico rival en partidos oficiales de AFA?",
+    "respuesta_resumida": "El histórico 5 a 1 registrado en el año 1941.",
+    "respuesta_ampliada": "El 19 de octubre de 1941, en el apogeo de 'La Máquina', River vapuleó categóricamente a Boca por 5 a 1 en el estadio de Alvear y Tagle con goles de Labruna, Moreno, Pedernera y Aristóbulo Deambrossi.",
+    "opciones": ["3 a 0", "El histórico 5 a 1 de 1941", "10 a 0 en la era amateur"],
+    "correcta": 1  
+  },
+  {
+    "id": 161,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord internacional ostenta River Plate en cuanto a la obtención consecutiva de títulos de la Recopa Sudamericana?",
+    "respuesta_resumida": "Múltiples títulos continentales logrados en la era moderna (2015, 2016 y 2019).",
+    "respuesta_ampliada": "River se consolidó como un especialista absoluto en finales de Recopa Sudamericana, consagrándose bicampeón y tricampeón del certamen bajo la dirección técnica de Marcelo Gallardo frente a los campeones de la Sudamericana.",
+    "opciones": ["Jamás ganó la Recopa", "Múltiples títulos continentales en 2015, 2016 y 2019", "Un único título aislado en 1990"],
+    "correcta": 1
+  },
+  {
+    "id": 162,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de venta y transferencia económica al fútbol europeo estableció River Plate con la partida del delantero Julián Álvarez?",
+    "respuesta_resumida": "Una de las operaciones más importantes y lucrativas de la historia del club al Manchester City.",
+    "respuesta_ampliada": "La transferencia de Julián Álvarez al Manchester City se estructuró como una de las ventas más destacadas y récord en términos económicos y de proyección global para la institución de Núñez.",
+    "opciones": ["Una cesión gratuita sin rédito", "Una operación récord y lucrativa al Manchester City", "Un préstamo de una temporada sin opción"],
+    "correcta": 1
+  },
+  {
+    "id": 163,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuántos títulos oficiales de Primera División (Era Amateur y Profesional) ostenta aproximadamente el palmarés histórico de River Plate?",
+    "respuesta_resumida": "Más de 38 campeonatos locales de Primera División.",
+    "respuesta_ampliada": "River Plate es uno de los clubes más ganadores de la historia del fútbol argentino, acumulando cerca de 40 títulos de liga locales además de sus múltiples copas nacionales e internacionales oficiales de AFA y Conmebol.",
+    "opciones": ["Menos de 10 campeonatos", "Más de 38 campeonatos locales de Primera División", "Exactamente 5 torneos oficiales"],
+    "correcta": 1
+  },
+  {
+    "id": 164,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de presencias oficiales con la camiseta de River Plate ostenta el histórico arquero Amadeo Carrizo?",
+    "respuesta_resumida": "552 partidos oficiales disputados en el arco riverplatense.",
+    "respuesta_ampliada": "Amadeo Carrizo disputó 552 encuentros oficiales defendiendo la valla de River entre 1945 y 1968, estableciendo una marca de longevidad y continuidad récord para un guardameta en el club.",
+    "opciones": ["100 partidos", "552 partidos oficiales", "1.000 partidos exactos"],
+    "correcta": 1
+  },
+  {
+    "id": 165,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué significado estadístico y deportivo tiene el palmarés general de River Plate en el contexto del fútbol sudamericano?",
+    "respuesta_resumida": "Se sitúa en la elite absoluta de clubes más laureados y respetados del continente.",
+    "respuesta_ampliada": "Con decenas de títulos locales e internacionales oficiales, River Plate ratifica estadísticamente su estatus de coloso continental, combinando récords de goles, asistencias y campeonatos a lo largo de su historia centenaria.",
+    "opciones": ["Un palmarés de carácter secundario", "La ubicación en la elite absoluta de clubes más laureados de Sudamérica", "Estadísticas restringidas únicamente a torneos amistosos"],
+    "correcta": 1
+  },
+  {
+    "id": 166,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord histórico ostenta Rafael Santos Borré dentro de la era moderna de competiciones internacionales con River Plate?",
+    "respuesta_resumida": "Máximo goleador histórico de la era Marcelo Gallardo (y máximo artillero extranjero del club).",
+    "respuesta_ampliada": "El delantero colombiano Rafael Santos Borré se consolidó estadísticamente como el artillero más prolífico del ciclo técnico más exitoso de la historia del club, rompiendo récords de anotaciones en torneos Conmebol.",
+    "opciones": ["Único jugador sin goles internacionales", "Máximo goleador histórico de la era Gallardo y de origen extranjero", "Arquero con más goles de tiro libre"],
+    "correcta": 1
+  },
+  {
+    "id": 167,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué marca estadística ostenta el club en cuanto a cantidad de divisiones inferiores aportadas a las Selecciones Argentinas campeonas del mundo?",
+    "respuesta_resumida": "Un aporte histórico masivo de futbolistas formados en la cantera riverplatense.",
+    "respuesta_ampliada": "River Plate es reconocido a nivel global como uno de los semilleros más importantes del planeta, habiendo formado y aportado numerosos campeones mundiales a la Selección Argentina en 1978, 1986 y 2022.",
+    "opciones": ["Ningún aporte en Mundiales", "Un aporte histórico masivo de futbolistas formados en el club", "Exclusivamente jugadores extranjeros nacionalizados"],
+    "correcta": 1
+  },
+  {
+    "id": 168,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de asistencias y pases gol acumula el histórico mediocampista creativo Ariel Ortega vistiendo la camiseta de River?",
+    "respuesta_resumida": "Cientos de asistencias memorables y gambetas récord en múltiples etapas en el club.",
+    "respuesta_ampliada": "Ariel Ortega no solo se destacó por sus goles de jerarquía y gambetas indescifrables, sino por ser el principal asistidor y socio ofensivo de sus compañeros a lo largo de sus exitosas etapas en la institución.",
+    "opciones": ["Cero asistencias oficiales registradas", "Cientos de asistencias y pases gol decisivos", "Estadísticas restringidas a saques de arco"],
+    "correcta": 1
+  },
+  {
+    "id": 169,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué marca histórica posee el Monumental en cuanto a cantidad de partidos consecutivos de la Selección Argentina como local en Eliminatorias?",
+    "respuesta_resumida": "La condición de sede principal histórica con la mayor cantidad de partidos oficiales albergados.",
+    "respuesta_ampliada": "Por su capacidad récord y su mística inigualable, el estadio de Núñez es estadísticamente el escenario donde el seleccionado nacional ha disputado la gran mayoría de sus encuentros clasificatorios a Copas del Mundo.",
+    "opciones": ["Ningún partido oficial de selección", "La condición de sede principal histórica con récord de partidos albergados", "Sede alternativa prohibida por Conmebol"],
+    "correcta": 1
+  },
+  {
+    "id": 170,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord estadístico de recaudación y venta de entradas posee River Plate en el fútbol argentino moderno?",
+    "respuesta_resumida": "Récords absolutos de concurrencia ininterrumpida con más de 84.000 socios por partido.",
+    "respuesta_ampliada": "La masa societaria y la fidelidad de los hinchas han llevado a River a agotar las localidades de su estadio en absolutamente todos los partidos de los últimos años, estableciendo récords de recaudación y asistencia en el continente.",
+    "opciones": ["Estadios vacíos sin venta de entradas", "Récords absolutos de concurrencia ininterrumpida con estadio lleno", "Venta exclusiva por internet sin público en tribunas"],
+    "correcta": 1
+  },
+  {
+    "id": 171,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de partidos invictos como local en la Copa Libertadores ostentó River Plate durante su época dorada internacional?",
+    "respuesta_resumida": "Una prolongada e imponente racha sin derrotas jugando en el estadio Monumental.",
+    "respuesta_ampliada": "La fortaleza del Monumental se reflejó estadísticamente en largas rachas sin caídas en condición de local frente a potencias de todo el continente durante los torneos internacionales de la Conmebol.",
+    "opciones": ["Derrotas consecutivas en fase de grupos", "Una prolongada e imponente racha sin caídas como local en torneos Conmebol", "Prohibición de jugar en su estadio"],
+    "correcta": 1
+  },
+  {
+    "id": 172,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuántos títulos oficiales totales (locales e internacionales) acumula aproximadamente el palmarés histórico de River Plate en el profesionalismo?",
+    "respuesta_resumida": "Más de 70 títulos oficiales en su historia.",
+    "respuesta_ampliada": "River Plate se ubica en la cima de los clubes más ganadores del fútbol argentino, sumando cerca de 40 ligas locales, numerosas copas nacionales y más de 18 consagraciones internacionales oficiales.",
+    "opciones": ["Menos de 10 títulos en total", "Más de 70 títulos oficiales entre ligas, copas y torneos internacionales", "Exactamente 5 trofeos institucionales"],
+    "correcta": 1
+  },
+  {
+    "id": 173,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord estadístico ostenta Enzo Francescoli en cuanto a la obtención de campeonatos en sus distintas etapas como jugador en River?",
+    "respuesta_resumida": "Múltiples campeonatos locales y la conquista de la Copa Libertadores de 1996 como capitán.",
+    "respuesta_ampliada": "El crack uruguayo dejó una marca estadística y futbolística insuperable, alzando múltiples torneos locales de gran jerarquía y liderando al equipo a la cúspide continental en los años 90.",
+    "opciones": ["Cero títulos en su carrera", "Múltiples campeonatos locales y la Libertadores 1996 como capitán", "Únicamente torneos amistosos de verano"],
+    "correcta": 1
+  },
+  {
+    "id": 174,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué importancia tienen las estadísticas oficiales en la consolidación de la grandeza histórica de River Plate?",
+    "respuesta_resumida": "Validan cuantitativamente su hegemonía, su poderío ofensivo y su vigencia en la elite mundial.",
+    "respuesta_ampliada": "Los registros numéricos de goles, récords de asistencia, títulos y partidos invictos respaldan con datos concretos la filosofía de grandeza y protagonismo permanente que caracteriza al club.",
+    "opciones": ["Datos irrelevantes sin sustento estadístico", "Validan cuantitativamente la hegemonía, el poderío y la vigencia en la elite", "Registros ficticios sin validación oficial"],
+    "correcta": 1
+  },
+  {
+    "id": 175,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuál es la conclusión estadística definitiva que define a River Plate en el mapa del fútbol profesional?",
+    "respuesta_resumida": "Un coloso histórico de récords imbatibles, palmarés monumental y protagonismo global ininterrumpido.",
+    "respuesta_ampliada": "La sumatoria de sus goleadores históricos, sus títulos internacionales, la capacidad récord de su estadio y su enorme caudal de socios consolidan a River Plate como una de las instituciones deportivas más poderosas del planeta.",
+    "opciones": ["Un club de paso sin registros oficiales", "Un coloso de récords imbatibles y protagonismo global ininterrumpido", "Una entidad dedicada exclusivamente a deportes menores"],
+    "correcta": 1
+  },
+{
+    "id": 176,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cuáles son los colores históricos y oficiales que identifican universalmente al Club Atlético River Plate?",
+    "respuesta_resumida": "El blanco y el rojo (con la tradicional banda diagonal roja).",
+    "respuesta_ampliada": "Los colores rojo y blanco adoptados desde los primeros años de vida institucional forman la seña de identidad visual más reconocida del club en todo el mundo del fútbol.",
+    "opciones": ["Azul y amarillo", "Blanco y rojo con banda diagonal", "Negro y blanco a bastones"],
+    "correcta": 1
+  },
+  {
+    "id": 177,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cómo se originó la tradicional incorporación de la banda roja diagonal sobre la camiseta blanca en los primeros años del club?",
+    "respuesta_resumida": "Utilizando una cinta de seda roja de una comparsa de carnaval sobre una camisa blanca.",
+    "respuesta_ampliada": "Según la leyenda popular y fundacional de 1905, los jóvenes dirigentes cruzaron una cinta de raso roja utilizada en un disfraz de murga sobre una camisa blanca para disputar un partido oficial.",
+    "opciones": ["Un diseño importado de clubes ingleses", "Tomando una cinta roja de una comparsa de carnaval sobre una camisa blanca", "Un homenaje a la bandera de la provincia de Buenos Aires"],
+    "correcta": 1
+  },
+  {
+    "id": 178,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué modelo de camiseta suplente o alternativa histórica (a menudo de color negro con detalles rojos o grises) ha sido muy recordado por los hinchas?",
+    "respuesta_resumida": "La camiseta suplente de color negro con la banda roja.",
+    "respuesta_ampliada": "A lo largo de las décadas, River ha utilizado icónicas camisetas suplentes de color negro con la banda roja diagonal, asociadas a noches memorables de Copa Libertadores y triunfos importantes.",
+    "opciones": ["Camiseta verde flúor exclusiva", "Camiseta negra con la banda roja diagonal", "Camiseta completamente amarilla"],
+    "correcta": 1
+  },
+  {
+    "id": 179,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué elementos principales componen el escudo oficial actual de la institución en su diseño más clásico?",
+    "respuesta_resumida": "Las siglas C.A.R.P. entrelazadas dentro de un diseño con los colores rojo y blanco.",
+    "respuesta_ampliada": "El escudo oficial presenta las iniciales del Club Atlético River Plate estilizadas en su interior, con la banda roja diagonal cruzando el fondo blanco sobre un contorno de elegante diseño.",
+    "opciones": ["Un ancla marinera y un balón antiguo", "Las siglas C.A.R.P. entrelazadas con los colores rojo y blanco", "Una corona dorada con estrellas continentales"],
+    "correcta": 1
+  },
+  {
+    "id": 180,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué significado tienen las siglas C.A.R.P. inscriptas en el centro del escudo oficial de la institución?",
+    "respuesta_resumida": "Club Atlético River Plate.",
+    "respuesta_ampliada": "Las siglas representan el nombre oficial del club fundado el 25 de mayo de 1901, siendo el acrónimo institucional más emblemático del fútbol sudamericano.",
+    "opciones": ["Centro Atlítico de Regatas Porteñas", "Club Atlético River Plate", "Corporación Argentina de Rivalidad Platense"],
+    "correcta": 1
+  },
+  {
+    "id": 181,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cómo se denominó popularmente a la camiseta alternativa tricolor (roja, blanca y negra) muy recordada en los años 90?",
+    "respuesta_resumida": "La camiseta tricolor de franjas verticales.",
+    "respuesta_ampliada": "La casaca con bastones verticales rojos, negros y blancos se convirtió en una de las camisetas suplentes más aclamadas y estéticas de la historia del club, utilizada en campañas exitosas de los 90.",
+    "opciones": ["La camiseta albiceleste", "La camiseta tricolor de bastones verticales", "La casaca dorada con estrellas"],
+    "correcta": 1
+  },
+  {
+    "id": 182,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué evolución histórica ha tenido el escudo del club en cuanto a la disposición de sus letras y tipografía con el paso de las décadas?",
+    "respuesta_resumida": "Modernización de la tipografía manteniendo siempre la esencia de las siglas C.A.R.P.",
+    "respuesta_ampliada": "Si bien el formato general ha transitado diversas estilizaciones (desde diseños circulares y cuadrados hasta el formato actual más limpio y minimalista), las siglas y la banda roja han permanecido inalterables.",
+    "opciones": ["Un cambio total de nombre y colores institucionales", "Modernización tipográfica manteniendo la esencia de las siglas C.A.R.P.", "La eliminación definitiva de la banda roja del escudo"],
+    "correcta": 1
+  },
+  {
+    "id": 183,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué importancia estética y comercial tiene la camiseta titular de River Plate en el mercado internacional de indumentaria deportiva?",
+    "respuesta_resumida": "Es considerada una de las camisetas más elegantes, icónicas y cotizadas del fútbol mundial.",
+    "respuesta_ampliada": "El diseño de la banda roja diagonal sobre fondo blanco es internacionalmente reconocido por su elegancia y distinción, siendo un producto de alta demanda en las tiendas oficiales globales.",
+    "opciones": ["Una indumentaria de escaso valor estético", "Una de las camisetas más elegantes, icónicas y cotizadas del fútbol mundial", "Un diseño idéntico al de clubes de ligas menores"],
+    "correcta": 1
+  },
+  {
+    "id": 184,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué detalles especiales suelen incorporar las camisetas conmemorativas que lanza el club en aniversarios de fundaciones o títulos?",
+    "respuesta_resumida": "Inscripciones históricas, fechas clave, tonos retro y detalles en honor a próceres del club.",
+    "respuesta_ampliada": "Las ediciones especiales de indumentaria suelen rendir homenaje a hitos históricos, utilizando tipografías retro, texturas alusivas a estadios antiguos o leyendas de campeonatos inolvidables.",
+    "opciones": ["Cambio obligatorio de los colores tradicionales", "Inscripciones históricas, fechas clave y detalles retro de homenaje", "Publicidades de marcas ajenas al deporte"],
+    "correcta": 1
+  },
+  {
+    "id": 185,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cuál es la síntesis definitiva del simbolismo que encierran los colores y la indumentaria oficial de River Plate?",
+    "respuesta_resumida": "Elegancia, tradición, buen gusto y el estandarte universal de la mística riverplatense.",
+    "respuesta_ampliada": "La camiseta con la banda roja no es solo una prenda deportiva, sino el símbolo sagrado que engloba la historia, la estética del buen juego y el orgullo de millones de hinchas en todo el mundo.",
+    "opciones": ["Un uniforme provisorio sujeto a modas pasajeras", "El estandarte universal de la elegancia, la tradición y la mística riverplatense", "Una imitación de diseños europeos modernos"],
+    "correcta": 1
+  },
+  {
+    "id": 186,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué tono específico de rojo caracteriza tradicionalmente a la histórica banda diagonal de la camiseta titular?",
+    "respuesta_resumida": "Un rojo vivo e intenso que contrasta de manera elegante con el fondo blanco.",
+    "respuesta_ampliada": "El tono de rojo institucional se ha mantenido constante a lo largo de las décadas, simbolizando junto al blanco la pureza y la pasión que distinguen la estética tradicional del club.",
+    "opciones": ["Un tono rosado pastel", "Un rojo vivo e intenso característico", "Un color naranja fluorescente"],
+    "correcta": 1
+  },
+  {
+    "id": 187,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué importancia tiene el diseño del escudo en la indumentaria oficial de entrenamiento y salida del plantel profesional?",
+    "respuesta_resumida": "Refuerza la pertenencia institucional y la elegancia corporativa de la marca River.",
+    "respuesta_ampliada": "Todas las prendas de indumentaria oficial (camperas, shorts, chombas y buzos) llevan bordado o estampado el escudo estilizado de C.A.R.P., manteniendo una línea estética sobria y distinguida.",
+    "opciones": ["Se reemplaza por nombres de sponsors comerciales", "Refuerza la pertenencia institucional y la elegancia de la marca River", "Carece de insignias oficiales"],
+    "correcta": 1
+  },
+  {
+    "id": 188,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué marca multinacional de indumentaria deportiva ha vestido habitualmente a River Plate en sus períodos más exitosos de la era moderna?",
+    "respuesta_resumida": "Adidas.",
+    "respuesta_ampliada": "La marca alemana Adidas mantiene una alianza histórica de patrocinio y provisión de indumentaria oficial con River Plate, vistiendo al plantel en las conquistas más memorables de su historia contemporánea.",
+    "opciones": ["Nike", "Adidas", "Puma"],
+    "correcta": 1
+  },
+  {
+    "id": 189,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cómo ha evolucionado el cuello de la camiseta titular de River a lo largo de los años en comparación con los modelos antiguos de cordones?",
+    "respuesta_resumida": "Desde los antiguos cuellos camiseros con cordón hasta diseños modernos en V o redondos estilizados.",
+    "respuesta_ampliada": "La indumentaria ha transitado desde la estética clásica de principios del siglo XX (con cordones y mangas largas) hacia tecnologías textiles de vanguardia ultralivianas y ergonómicas.",
+    "opciones": ["Inalterable sin ningún tipo de modificación desde 1901", "Desde cuellos con cordón antiguos hasta diseños modernos ergonómicos", "Eliminación total del cuello en todas las épocas"],
+    "correcta": 1
+  },
+  {
+    "id": 190,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué relevancia histórica tuvieron los pantalones y medias oficiales que acompañan tradicionalmente al uniforme titular?",
+    "respuesta_resumida": "Pantalones negros (o blancos según la ocasión) y medias blancas con detalles rojos.",
+    "respuesta_ampliada": "El uniforme titular clásico se complementa históricamente con short negro y medias blancas, aunque en determinados partidos oficiales se han utilizado combinaciones totalmente blancas.",
+    "opciones": ["Pantalones amarillos flúor obligatorios", "Pantalones negros y medias blancas con detalles rojos tradicionales", "Shorts azules a bastones"],
+    "correcta": 1
+  },
+  {
+    "id": 191,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué significado tienen los parches y escudos de campeones continentales incorporados en las mangas de la camiseta oficial?",
+    "respuesta_resumida": "Acreditan los títulos vigentes de torneos internacionales de la Conmebol o torneos locales.",
+    "respuesta_ampliada": "En los últimos años, las reglamentaciones permiten lucir parches oficiales que certifican las consagraciones vigentes en Copa Libertadores u otros certámenes organizados por la AFA y Conmebol.",
+    "opciones": ["Publicidades comerciales de marcas de automóviles", "Parches oficiales que acreditan títulos vigentes de Conmebol y AFA", "Distintivos de categorías juveniles formativas"],
+    "correcta": 1
+  },
+  {
+    "id": 192,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué impacto generan las camisetas especiales lanzadas en homenaje a fechas patrias (como el 25 de mayo) en la parcialidad riverplatense?",
+    "respuesta_resumida": "Una altísima aceptación y un fuerte sentido de orgullo por los orígenes patrios del club.",
+    "respuesta_ampliada": "Dado que el club fue fundado el 25 de mayo, coincidiendo con la fecha patria argentina, las camisetas alusivas suelen incorporar detalles celestes y blancos o referencias históricas muy valoradas por los socios.",
+    "opciones": ["Rechazo generalizado de los simpatizantes", "Altísima aceptación y orgullo por los orígenes patrios del club", "Prohibición de uso por parte de la AFA"],
+    "correcta": 1
+  },
+  {
+    "id": 193,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué característica tecnológica poseen los tejidos modernos de las camisetas oficiales de River en comparación con las de algodón antiguo?",
+    "respuesta_resumida": "Tecnología antitranspirante de alta performance y telas ultralivianas de secado rápido.",
+    "respuesta_ampliada": "Las modernas camisetas de juego incorporan sistemas textiles avanzados de ventilación y absorción de humedad, optimizando el rendimiento físico de los futbolistas en el campo de juego.",
+    "opciones": ["Tejidos pesados de lana pura", "Tecnología antitranspirante de alta performance y telas ultralivianas", "Materiales plásticos rígidos no flexibles"],
+    "correcta": 1
+  },
+  {
+    "id": 194,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué rol juega la tienda oficial del club ('River Store') en la comercialización de la indumentaria institucional?",
+    "respuesta_resumida": "La distribución global y exclusiva de la indumentaria oficial para socios e hinchas.",
+    "respuesta_ampliada": "Las tiendas oficiales ubicadas en el complejo del Monumental y canales digitales permiten a los simpatizantes acceder a toda la línea de indumentaria de juego, entrenamiento y tiempo libre.",
+    "opciones": ["Una red de distribución de alimentos", "La comercialización exclusiva y global de la indumentaria oficial del club", "Un espacio cerrado exclusivamente para dirigentes"],
+    "correcta": 1
+  },
+  {
+    "id": 195,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cuál es la conclusión definitiva sobre la indumentaria y los colores de River Plate en la cultura del fútbol mundial?",
+    "respuesta_resumida": "Un emblema mundial de diseño elegante, identidad inalterable y prestigio deportivo.",
+    "respuesta_ampliada": "La combinación de la camiseta blanca con la banda roja y las siglas C.A.R.P. se ha convertido en un auténtico ícono estético global, reconocido y respetado en los cinco continentes.",
+    "opciones": ["Un diseño efímero sin reconocimiento internacional", "Un ícono estético global de diseño elegante y prestigio deportivo", "Una indumentaria idéntica a la de equipos amateurs"],
+    "correcta": 1
+  },
+  {
+    "id": 196,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué célebre gira internacional realizada por River Plate en la década de 1930 y 1940 maravilló a los públicos de América Latina y Europa?",
+    "respuesta_resumida": "Las históricas giras internacionales de 'La Máquina' y los planteles de oro.",
+    "respuesta_ampliada": "River Plate ha recorrido el mundo a lo largo de su historia con giras memorables donde exhibió el talento y la categoría del fútbol argentino ante estadios repletos en el exterior.",
+    "opciones": ["Giras exclusivamente locales sin salir de Buenos Aires", "Las históricas giras internacionales que cautivaron al mundo", "Excursiones de carácter amateur regional"],
+    "correcta": 1
+  },
+  {
+    "id": 197,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué prestigio global consolidó a River Plate como uno de los 'ambajadores' más importantes del fútbol sudamericano en el planeta?",
+    "respuesta_resumida": "Su propuesta ofensiva de buen juego, elegancia y victorias ante clubes europeos.",
+    "respuesta_ampliada": "La filosofía del 'paladar negro' y la jerarquía técnica de sus planteles permitieron a River cosechar triunfos resonantes frente a los mejores equipos de Europa en partidos amistosos y oficiales de alta exigencia.",
+    "opciones": ["Un estilo puramente defensivo de especulación", "Su propuesta ofensiva, elegancia y triunfos ante potencias europeas", "La negativa sistemática a disputar partidos en el exterior"],
+    "correcta": 1
+  },
+  {
+    "id": 198,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué trascendencia tuvo para River Plate disputar partidos en sedes míticas como el estadio Santiago Bernabéu de Madrid?",
+    "respuesta_resumida": "La consagración en el escenario de la final internacional más importante de todos los tiempos.",
+    "respuesta_ampliada": "El estadio del Real Madrid quedó inmortalizado en la historia riverplatense tras albergar la final de la Copa Libertadores 2018, donde River se coronó campeón ante su clásico rival en suelo europeo.",
+    "opciones": ["Un torneo amistoso de pretemporada sin valor", "La consagración en la final internacional más importante de la historia", "Un partido de liga local disputado en España"],
+    "correcta": 1
+  },
+  {
+    "id": 199,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cómo se han recibido históricamente a los planteles de River Plate en los aeropuertos y estadios de distintos continentes?",
+    "respuesta_resumida": "Con fervor, admiración y reconocimiento por la jerarquía de su historia futbolística.",
+    "respuesta_ampliada": "La presencia de River en torneos internacionales como el Mundial de Clubes de la FIFA genera enorme expectativa global, movilizando multitudes de simpatizantes en cada país que visita.",
+    "opciones": ["Indiferencia total de la prensa internacional", "Fervor, admiración y reconocimiento por su jerarquía histórica", "Prohibición de ingreso a los estadios extranjeros"],
+    "correcta": 1
+  },
+  {
+    "id": 200,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué rol fundamental cumplen las divisiones inferiores de River en la exportación de talento hacia las ligas más competitivas de Europa?",
+    "respuesta_resumida": "Constituyen un semillero de categoría mundial que nutre a los gigantes europeos.",
+    "respuesta_ampliada": "La capacidad de formación del club ha permitido que grandes figuras surgidas de la cantera brillen en la Champions League y las principales ligas del planeta, jerarquizando la marca River a nivel global.",
+    "opciones": ["Ninguna participación en el mercado internacional", "Un semillero de categoría mundial que nutre a la élite europea", "Ventas exclusivas a equipos de ligas regionales menores"],
+    "correcta": 1
+  },
+{
+    "id": 201,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué significado tuvo la disputa de la Copa Intercontinental en Tokio para la expansión de la imagen institucional de River en Asia?",
+    "respuesta_resumida": "La conquista del mundo en 1986 y la apertura de mercados y simpatizantes en el continente asiático.",
+    "respuesta_ampliada": "Ganar la Copa Intercontinental en Japón en 1986 y disputar posteriormente el Mundial de Clubes de la FIFA posicionó a River en la vitrina de los campeones mundiales interclubes reconocidos en todo el planeta.",
+    "opciones": ["Un viaje sin trascendencia deportiva", "La conquista mundial de 1986 y el reconocimiento en el continente asiático", "La pérdida de estatus internacional"],
+    "correcta": 1
+  },
+  {
+    "id": 202,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué torneos internacionales oficiales organizados por la FIFA y la Conmebol han ratificado el protagonismo global de River Plate?",
+    "respuesta_resumida": "Copa Libertadores, Copa Sudamericana, Recopa, Supercopa y Copa Intercontinental.",
+    "respuesta_ampliada": "La participación constante y exitosa en los certámenes más exigentes del calendario internacional consolida la reputación de gigante continental de la institución.",
+    "opciones": ["Únicamente torneos regionales de verano", "Copa Libertadores, Sudamericana, Recopa e Intercontinental", "Campeonatos de divisiones juveniles de barrio"],
+    "correcta": 1
+  },
+  {
+    "id": 203,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué impacto mediático internacional generan los enfrentamientos de River Plate en las fases finales de la Copa Libertadores?",
+    "respuesta_resumida": "Cobertura masiva de los principales medios deportivos globales y cadenas de televisión.",
+    "respuesta_ampliada": "La magnitud institucional, la convocatoria de sus hinchas y la trascendencia de sus partidos decisivos atraen la atención de la prensa internacional especializada en el fútbol de elite.",
+    "opciones": ["Cero repercusión en la prensa extranjera", "Cobertura masiva de cadenas globales y medios especializados", "Transmisiones restringidas a emisoras zonales"],
+    "correcta": 1
+  },
+  {
+    "id": 204,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué valor histórico otorgan los historiadores del deporte a las giras realizadas por River Plate por el continente europeo a lo largo del siglo XX?",
+    "respuesta_resumida": "La validación internacional de la escuela de buen juego y elegancia del fútbol argentino.",
+    "respuesta_ampliada": "Las excursiones de River por Europa y América sirvieron para exportar una forma de concebir el juego basada en el talento, el toque y la vocación ofensiva.",
+    "opciones": ["Partidos amistosos sin valor estético", "La validación internacional de la escuela de buen juego y elegancia", "Excursiones obligatorias por sanciones disciplinarias"],
+    "correcta": 1
+  },
+  {
+    "id": 205,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cuál es la síntesis definitiva de la presencia internacional de River Plate en la historia del fútbol mundial?",
+    "respuesta_resumida": "Un embajador universal de jerarquía, títulos memorables y prestigio inalterable sin fronteras.",
+    "respuesta_ampliada": "La combinación de sus conquistas continentales, sus giras históricas y el reconocimiento global de su identidad consolidan a River Plate como un coloso universal del deporte.",
+    "opciones": ["Una institución circunscrita estrictamente al ámbito local", "Un embajador universal de jerarquía, títulos y prestigio sin fronteras", "Un club sin participación en torneos fuera de Argentina"],
+    "correcta": 1
+  },
+  {
+    "id": 206,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué recordado triunfo logró River Plate en Europa durante la célebre gira de 1952 frente al Real Madrid en el estadio Chamartín?",
+    "respuesta_resumida": "Victoria por 4 a 3 con una brillante exhibición del plantel de River.",
+    "respuesta_ampliada": "El 23 de diciembre de 1952, en el histórico estadio Chamartín (actual Santiago Bernabéu), River venció 4 a 3 al Real Madrid con actuaciones estelares de Ángel Labruna y Santiago Vernazza, deslumbrando al público español.",
+    "opciones": ["Derrota por 5 a 0", "Victoria de River por 4 a 3 en una exhibición memorable", "Empate 0 a 0 sin tiros al arco"],
+    "correcta": 1
+  },
+  {
+    "id": 207,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué rival europeo enfrentó River Plate en la final de la Copa Intercontinental 1996 disputada en el estadio Nacional de Tokio?",
+    "respuesta_resumida": "La Juventus de Italia.",
+    "respuesta_ampliada": "Tras ganar la Copa Libertadores 1996, River viajó a Japón para medirse ante la poderosa Juventus de Turín, campeona de la UEFA Champions League, disputando una final inolvidable de máxima jerarquía.",
+    "opciones": ["AC Milan", "Juventus de Italia", "Real Madrid"],
+    "correcta": 1
+  },
+  {
+    "id": 208,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué célebre torneo amistoso de gran prestigio en España conquistó River Plate en 1980 venciendo al Athletic Club de Bilbao?",
+    "respuesta_resumida": "El Trofeo Joan Gamper / Trofeo Ciudad de Sevilla (o torneos estivales de jerarquía).",
+    "respuesta_ampliada": "En sus habituales giras estivales por España durante los años 70 y 80, River fue invitado regular a trofeos de renombre internacional, enfrentando y superando a los clubes más tradicionales de Europa.",
+    "opciones": ["Torneos regionales menores", "Trofeos estivales de gran prestigio en territorio español", "Ligas de exhibición no oficiales"],
+    "correcta": 1
+  },
+  {
+    "id": 209,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué récord de hinchas movilizados al exterior estableció la parcialidad riverplatense en el Mundial de Clubes FIFA 2015 en Japón?",
+    "respuesta_resumida": "Más de 15.000 a 20.000 hinchas viajando al continente asiático.",
+    "respuesta_ampliada": "La marea de hinchas de River que copó las calles de Osaka y Yokohama en diciembre de 2015 se convirtió en uno de los desplazamientos de simpatizantes más masivos e impactantes de la historia del fútbol sudamericano hacia Asia.",
+    "opciones": ["Menos de 100 personas", "Una marea histórica de más de 15.000 a 20.000 hinchas en Japón", "Viaje exclusivo para comitiva dirigencial"],
+    "correcta": 1
+  },
+  {
+    "id": 210,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué importante club de la Premier League inglesa enfrentó River Plate en la final del Mundial de Clubes FIFA 2015?",
+    "respuesta_resumida": "Enfrentó al FC Barcelona de España (campeón europeo en esa edición).",
+    "respuesta_ampliada": "En la final disputada en Yokohama en 2015, River se midió frente al poderoso Barcelona integrado por Lionel Messi, Neymar y Luis Suárez, consagrándose subcampeón del mundo tras una campaña internacional brillante.",
+    "opciones": ["Manchester United", "FC Barcelona", "Bayern Múnich"],
+    "correcta": 1
+  },
+  {
+    "id": 211,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué título oficial binacional de Conmebol/Concacaf conquistó River Plate en 1998 venciendo al Alajuelense de Costa Rica?",
+    "respuesta_resumida": "La Copa Interamericana (correspondiente a la edición de 1986).",
+    "respuesta_ampliada": "Como campeón de la Copa Libertadores 1986, River disputó la Copa Interamericana en 1987 ante el Alajuelense costarricense, venciendo en la serie final para sumar otra copa oficial internacional a su palmarés.",
+    "opciones": ["La Copa Interamericana", "La Copa Oro", "La Copa Merconorte"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué repercusión internacional tuvo la victoria de River ante el Napoli de Italia en una famosa gira por Europa en la época de esplendor del fútbol italiano?",
+    "respuesta_resumida": "El reconocimiento unánime de los medios europeos a la jerarquía del fútbol riverplatense.",
+    "respuesta_ampliada": "Enfrentar y superar a clubes del Calcio italiano durante los años de mayor inversión europea ratificó la competitividad y vigencia del modelo futbolístico de Núñez ante los ojos del mundo.",
+    "opciones": ["Indiferencia periodística total", "El reconocimiento unánime a la jerarquía y estirpe del fútbol de River", "Sanciones por partidos no autorizados"],
+    "correcta": 1
+  },
+  {
+    "id": 213,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué país asiático fue sede de múltiples consagraciones y participaciones mundiales de River Plate a lo largo de su historia?",
+    "respuesta_resumida": "Japón.",
+    "respuesta_ampliada": "Japón ocupa un lugar entrañable en la memoria del hincha de River, albergando la gesta de la Copa Intercontinental 1986, la Suruga Bank 2015 y el Mundial de Clubes de ese mismo año.",
+    "opciones": ["China", "Japón", "Corea del Sur"],
+    "correcta": 1
+  },
+  {
+    "id": 214,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué papel juegan las Filiales e Agrupaciones internacionales de hinchas de River en ciudades como Madrid, Miami, Nueva York o Barcelona?",
+    "respuesta_resumida": "Representan la expansión cultural y el sentido de pertenencia de la comunidad riverplatense en el mundo.",
+    "respuesta_ampliada": "Las decenas de filiales oficiales distribuidas por todos los continentes permiten a los simpatizantes organizarse, realizar banderazos, actividades benéficas y mantener viva la pasión por la banda roja a miles de kilómetros de Argentina.",
+    "opciones": ["Clubes independientes de otras disciplinas", "La expansión cultural y el sentido de pertenencia de la comunidad riverplatense", "Sedes exclusivamente comerciales sin hinchas"],
+    "correcta": 1
+  },
+  {
+    "id": 215,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué valor histórico y de prestigio otorga la Conmebol a la trayectoria internacional ininterrumpida de River Plate?",
+    "respuesta_resumida": "Lo coloca de manera permanente en los puestos de vanguardia del Ranking de Clubes sudamericanos.",
+    "respuesta_ampliada": "Gracias a su regularidad, cantidad de semifinales y títulos internacionales conseguidos, River Plate encabeza sistemáticamente los coeficientes y rankings continentales elaborados por la confederación sudamericana.",
+    "opciones": ["Exclusión del ranking de clubes", "Posicionamiento permanente en los puestos de vanguardia del Ranking Conmebol", "Ubicación en los últimos lugares de Sudamérica"],
+    "correcta": 1
+  },
+  {
+    "id": 216,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué recordada gira internacional por América del Norte disputó River Plate enfrentando a equipos europeos y selecciones nacionales en los años 60 y 70?",
+    "respuesta_resumida": "Las giras de exhibición por Estados Unidos y México.",
+    "respuesta_ampliada": "Durante las décadas del 60 y 70, River realizó exitosas giras por estadios de Estados Unidos y México, enfrentando a potencias continentales y sirviendo como gran difusor del talento argentino en Norteamérica.",
+    "opciones": ["Giras suspendidas por clima", "Giras de exhibición por Estados Unidos y México", "Partidos a puerta cerrada sin público"],
+    "correcta": 1
+  },
+  {
+    "id": 217,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué significado tuvo la gira de River Plate por Europa en 1925 en los inicios del fútbol profesional e internacional sudamericano?",
+    "respuesta_resumida": "Una expedición pionera que mostró la elegancia y el nivel técnico del fútbol rioplatense.",
+    "respuesta_ampliada": "Junto con otros clubes pioneros de la época, las primeras incursiones de River al viejo continente abrieron las puertas para el reconocimiento mundial de los futbolistas de la región.",
+    "opciones": ["Una competencia de atletismo secundario", "Una expedición pionera de enorme valor técnico y cultural", "Un fracaso deportivo sin repercusión"],
+    "correcta": 1
+  },
+  {
+    "id": 218,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué récord de pasaportes y viajes acumula el plantel profesional de River Plate en la historia de la Copa Libertadores?",
+    "respuesta_resumida": "Cientos de miles de kilómetros recorridos por todos los países de Sudamérica.",
+    "respuesta_ampliada": "Desde la altura de La Paz y Quito hasta las calurosas tierras caribeñas y los imponentes estadios de Brasil, River ha competido en cada rincón del continente a lo largo de sus más de 35 participaciones coperas.",
+    "opciones": ["Viajes exclusivos a países limítrofes", "Cientos de miles de kilómetros recorridos por todo el continente", "Participaciones limitadas al territorio argentino"],
+    "correcta": 1
+  },
+  {
+    "id": 219,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué papel juegan los banderazos organizados por hinchas en ciudades extranjeras antes de una final internacional?",
+    "respuesta_resumida": "Un apoyo emocional arrollador que transforma plazas e hitos turísticos en fortalezas riverplatenses.",
+    "respuesta_ampliada": "Escenarios icónicos como la Puerta del Sol en Madrid, la playa de Copacabana en Río de Janeiro o el centro de Osaka se vistieron de rojo y blanco gracias al aliento incondicional de la masa societaria.",
+    "opciones": ["Manifestaciones de protesta institucional", "Un apoyo emocional arrollador en plazas e hitos turísticos del mundo", "Reuniones comerciales de directivos"],
+    "correcta": 1
+  },
+  {
+    "id": 220,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cuál es la conclusión sobre la proyección internacional de River Plate en el mapa global del deporte?",
+    "respuesta_resumida": "Una marca deportiva respetada, admirada y con una huella indeleble en la historia del fútbol universal.",
+    "respuesta_ampliada": "El respeto cosechado en cada país visitado, la calidad de sus jugadores exportados y las coronaciones en estadios emblemáticos ratifican a River Plate como una de las instituciones más grandes del planeta.",
+    "opciones": ["Una proyección limitada exclusivamente a Sudamérica", "Una marca deportiva respetada y admirada en todo el fútbol universal", "Un club sin reconocimiento fuera de su ciudad natal"],
+    "correcta": 1
+  },
+  {
+    "id": 221,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿En qué fecha se celebra anualmente el 'Día Internacional del Hincha de River', en conmemoración del nacimiento de Ángel Labruna?",
+    "respuesta_resumida": "El 28 de septiembre.",
+    "respuesta_ampliada": "Cada 28 de septiembre la parcialidad riverplatense celebra su día en homenaje al nacimiento de Ángel Amadeo Labruna (1918), máximo símbolo de la identidad del club.",
+    "opciones": ["25 de mayo", "28 de septiembre", "9 de diciembre"],
+    "correcta": 1
+  },
+  {
+    "id": 222,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué nombre oficial lleva el histórico estadio conocido mundialmente como 'El Monumental'?",
+    "respuesta_resumida": "Estadio Mâs Monumental (Estadio Antonio Vespucio Liberti).",
+    "respuesta_ampliada": "Bautizado históricamente en honor al presidente Antonio Vespucio Liberti que impulsó su construcción, el estadio adoptó la denominación 'Mâs Monumental' tras la modernización y acuerdo de naming de su infraestructura.",
+    "opciones": ["Estadio Alberto J. Armando", "Estadio Antonio Vespucio Liberti / Mâs Monumental", "Estadio Pedro Bidegain"],
+    "correcta": 1
+  },
+  {
+    "id": 223,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué emblemático lema o frase popular sintetiza la exigencia estética histórica del hincha de River a su equipo?",
+    "respuesta_resumida": "'Ganar, gustar y golear' (El paladar negro).",
+    "respuesta_ampliada": "La identidad cultural del hincha de River no exige únicamente la victoria, sino conseguirla mediante un fútbol vistoso, ofensivo y de alta jerarquía técnica.",
+    "opciones": ["Ganar a cualquier precio", "'Ganar, gustar y golear' (El paladar negro)", "Defender el resultado a toda costa"],
+    "correcta": 1
+  },
+  {
+    "id": 224,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué imponente obra artística y escultura de bronce fue inaugurada en las inmediaciones del Monumental para homenajear a Marcelo Gallardo?",
+    "respuesta_resumida": "La estatua gigante de bronce de Marcelo Gallardo levantando la Copa Libertadores.",
+    "respuesta_ampliada": "Fundida con llaves y objetos de bronce aportados por miles de hinchas, la colosal estatua reconoce el ciclo del DT más ganador de la historia del club.",
+    "opciones": ["Un busto de mármol en el vestuario", "La estatua gigante de bronce levantando la Copa Libertadores", "Un mural fotográfico temporal"],
+    "correcta": 1
+  },
+  {
+    "id": 225,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué hito de ingeniería y capacidad transformó al Mâs Monumental en el estadio con mayor aforo de toda Sudamérica?",
+    "respuesta_resumida": "La eliminación de la pista de atletismo y la creación de nuevas plateas bajas cercanas al campo.",
+    "respuesta_ampliada": "Las históricas obras iniciadas en 2020 permitieron bajar el campo de juego, construir tribunas nuevas pegadas a los límites de la cancha y elevar la capacidad a más de 84.000 espectadores.",
+    "opciones": ["La construcción de una segunda bandeja flotante", "La eliminación de la pista de atletismo y las nuevas tribunas bajas", "La colocación de un techo retráctil completo"],
+    "correcta": 1
+  },
+{
+    "id": 226,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué importante museo temático funciona en las instalaciones del estadio para repasar la historia del club?",
+    "respuesta_resumida": "El Museo River.",
+    "respuesta_ampliada": "Inaugurado como uno de los museos deportivos más modernos del mundo, el Museo River alberga trofeos, camisetas históricas, instalaciones audiovisuales y la máquina del tiempo de la institución.",
+    "opciones": ["El Salón de las Copas", "El Museo River", "La Galería del Deporte"],
+    "correcta": 1
+  },
+  {
+    "id": 227,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué apodo popular adoptó históricamente la afición y el club tras el estilo elegante desplegado en la era profesional?",
+    "respuesta_resumida": "'Los Millonarios'.",
+    "respuesta_ampliada": "El apodo surgió en la década de 1930 tras las rutilantes contrataciones de figuras como Carlos Peucelle y Bernabé Ferreyra abonadas en elevadas sumas de dinero para la época.",
+    "opciones": ["Los Diablos", "'Los Millonarios'", "Los Académicos"],
+    "correcta": 1
+  },
+  {
+    "id": 228,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué importante rol social e institucional cumple la Universidad River Plate y su sistema educativo integral?",
+    "respuesta_resumida": "Brindar formación académica completa desde nivel inicial hasta universitario dentro del club.",
+    "respuesta_ampliada": "River Plate es pionero en la región al contar con jardín, escuela primaria, secundaria y el Instituto Universitario River Plate (IURP) en sus propias instalaciones.",
+    "opciones": ["Capacitación exclusiva para deportistas profesionales", "Educación integral desde nivel inicial hasta universitario dentro de la institución", "Cursos exclusivamente a distancia"],
+    "correcta": 1
+  },
+  {
+    "id": 229,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué récord Guinness estableció la hinchada de River en 2012 al desplegar una bandera gigante por las calles de Buenos Aires?",
+    "respuesta_resumida": "'La bandera más larga del mundo' (casi 8 kilómetros de longitud).",
+    "respuesta_ampliada": "Confeccionada con el aporte de hinchas de todo el mundo, la bandera unió el antiguo predio de Tagle y Libertador con el estadio Monumental movilizando a más de 100.000 personas.",
+    "opciones": ["El trapo más pesado del continente", "'La bandera más larga del mundo' (casi 8 kilómetros)", "La bandera con más escudos bordados"],
+    "correcta": 1
+  },
+  {
+    "id": 230,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué canción o melodía tradicional entonan las tribunas para recibir al equipo en las noches de Copa Libertadores?",
+    "respuesta_resumida": "Cánticos tradicionales acompañados de un colorido despliegue de humo, luces y tirantes.",
+    "respuesta_ampliada": "Los recibimientos en el Monumental se caracterizan por espectáculos pirotécnicos autorizados, mosaicos gigantes en las plateas y un aliento ensordecedor que enmarca las noches continentales.",
+    "opciones": ["Un himno en silencio absoluto", "Cánticos tradicionales con mosaicos, tirantes y un marco de luces y humo", "Música instrumental de altavoces exclusivamente"],
+    "correcta": 1
+  },
+  {
+    "id": 231,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué célebre periodista, locutor y relator deportivo popularizó históricamente frases emblemáticas y relatos inolvidables de las hazañas riverplatenses?",
+    "respuesta_resumida": "Relatores históricos y voces del fútbol argentino identificadas con la pasión riverplatense.",
+    "respuesta_ampliada": "A lo largo de las décadas, las transmisiones radiales y televisivas contaron con grandes voces de la locución que inmortalizaron goles y vueltas olímpicas en la memoria del hincha.",
+    "opciones": ["Voces sin trascendencia mediática", "Relatores históricos que inmortalizaron las hazañas del club", "Periodistas extranjeros exclusivamente"],
+    "correcta": 1
+  },
+  {
+    "id": 232,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué nombre lleva la histórica tribuna popular local del estadio Monumental donde se ubica la parte más eufórica de la hinchada?",
+    "respuesta_resumida": "La tribuna Omar Sívori (antigua Tribuna Almirante Brown).",
+    "respuesta_ampliada": "Rebautizada en homenaje a la leyenda Enrique Omar Sívori (cuya transferencia al fútbol italiano financió la construcción de dicha cabecera), es el corazón del aliento popular en Núñez.",
+    "opciones": ["Tribuna San Martín", "Tribuna Omar Sívori", "Tribuna Belgrano"],
+    "correcta": 1
+  },
+  {
+    "id": 233,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué otra cabecera del estadio Monumental rinde tributo a un legendario arquero e ídolo de la institución?",
+    "respuesta_resumida": "La tribuna Amadeo Carrizo (cabecera Centenario / Carrizo).",
+    "respuesta_ampliada": "La tribuna Centenario rinde homenaje a la memoria de Amadeo Carrizo, una de las máximas glorias y pionero del arco mundial surgido de las entrañas de River Plate.",
+    "opciones": ["Tribuna Ubaldo Fillol", "Tribuna Amadeo Carrizo", "Tribuna Franco Armani"],
+    "correcta": 1
+  },
+  {
+    "id": 234,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué disciplina social y deportiva polideportiva destaca dentro del predio del club además del fútbol profesional?",
+    "respuesta_resumida": "Básquetbol, vóley, hockey sobre césped, natación y decenas de deportes federados.",
+    "respuesta_ampliada": "River Plate es una de las instituciones polideportivas más grandes del continente, albergando miles de deportistas federados en múltiples disciplinas de alta competencia.",
+    "opciones": ["Únicamente fútbol profesional", "Básquetbol, vóley, hockey, natación y decenas de deportes federados", "Deportes de invierno exclusivamente"],
+    "correcta": 1
+  },
+  {
+    "id": 235,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué evento cultural de magnitud internacional suele albergar el Mâs Monumental por su imponente capacidad e infraestructura?",
+    "respuesta_resumida": "Recitales de las bandas y artistas musicales más importantes del mundo.",
+    "respuesta_ampliada": "El Monumental es el templo del rock y la música en Argentina, habiendo recibido a íconos mundiales como The Rolling Stones, Paul McCartney, Madonna, Coldplay y Taylor Swift.",
+    "opciones": ["Torneos de ajedrez únicamente", "Recitales de las bandas y artistas musicales más importantes del mundo", "Exposiciones ganaderas anuales"],
+    "correcta": 1
+  },
+  {
+    "id": 236,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué estatua de bronce también rinde homenaje en el club a su máximo símbolo y goleador de todos los tiempos?",
+    "respuesta_resumida": "La estatua de Ángel Amadeo Labruna.",
+    "respuesta_ampliada": "Ubicada en el ingreso al Museo River, la colosal estatua de bronce de Ángel Labruna inmortaliza su característica posición de taco y su figura como el mayor icono de la historia millonaria.",
+    "opciones": ["La estatua de Norberto Alonso", "La estatua de Ángel Amadeo Labruna", "El busto de Enzo Francescoli"],
+    "correcta": 1
+  },
+  {
+    "id": 237,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué importante centro de entrenamiento de alto rendimiento posee el club en Ezeiza para la preparación del primer equipo?",
+    "respuesta_resumida": "El predio 'River Camp'.",
+    "respuesta_ampliada": "Ubicado en Ezeiza, el River Camp cuenta con canchas de primer nivel, hotelería, tecnología de vanguardia y gimnasios de última generación dedicados al plantel profesional y juveniles.",
+    "opciones": ["Predio La Candela", "El predio 'River Camp'", "Complejo Deportivo de Alto Rendimiento Sur"],
+    "correcta": 1
+  },
+  {
+    "id": 238,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué significado tiene la 'Fundación River Plate' dentro del compromiso social y solidario de la institución?",
+    "respuesta_resumida": "Promover el desarrollo integral de niños y jóvenes en situación de vulnerabilidad mediante el deporte.",
+    "respuesta_ampliada": "La Fundación River desarrolla programas educativos, deportivos y comunitarios en todo el país, fomentando valores de inclusión y apoyo social.",
+    "opciones": ["Un ente exclusivo para la compra de futbolistas", "Promover el desarrollo integral de jóvenes vulnerables mediante el deporte", "Una empresa de viajes internacionales"],
+    "correcta": 1
+  },
+  {
+    "id": 239,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué características tienen los Mosaicos temáticos que realiza la hinchada en las plateas del Monumental antes de partidos decisivos?",
+    "respuesta_resumida": "Murales humanos formados con cartulinas de colores con siglas, copas o leyendas históricas.",
+    "respuesta_ampliada": "Coordinados por la Subcomisión del Hincha, miles de espectadores levantan cartulinas en las tribunas San Martín y Belgrano para componer imágenes e inscripciones impresionantes.",
+    "opciones": ["Pinturas permanentes en el cemento", "Murales humanos formados con cartulinas con siglas, copas o leyendas", "Banderas publicitarias de sponsors"],
+    "correcta": 1
+  },
+  {
+    "id": 240,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué representa el estadio Mâs Monumental para la Selección Argentina de Fútbol?",
+    "respuesta_resumida": "La 'Casa de la Selección', donde se consagró Campeón del Mundo en 1978.",
+    "respuesta_ampliada": "Además de albergar la final del Mundial 1978 donde Argentina alzó su primera copa, el Monumental es el estadio donde la Selección ha disputado la mayor cantidad de partidos oficiales de su historia.",
+    "opciones": ["Un estadio neutral de uso ocasional", "La 'Casa de la Selección' y sede de la coronación mundial de 1978", "Una cancha alternativa prohibida por FIFA"],
+    "correcta": 1
+  },
+  {
+    "id": 241,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué impacto cultural generó en la hinchada de River la adopción del apodo 'Los Millonarios' a partir de los años 30?",
+    "respuesta_resumida": "La asociación de la institución con la elegancia, el buen gusto y las grandes inversiones en jerarquía.",
+    "respuesta_ampliada": "Aunque el apodo nació de incorporaciones estelares en el profesionalismo inicial, con los años se transformó en un símbolo de la exigencia estética y la categoría del club.",
+    "opciones": ["Un rechazo generalizado de los socios", "La asociación del club con la elegancia, el buen gusto y la jerarquía", "Una denominación prohibida por la AFA"],
+    "correcta": 1
+  },
+  {
+    "id": 242,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué significado emocional tiene para el simpatizante de River la frase histórica 'El más grande'?",
+    "respuesta_resumida": "La síntesis de su supremacía en títulos, historia, convocatoria y aporte al fútbol mundial.",
+    "respuesta_ampliada": "La consigna 'El más grande' resume el orgullo institucional sustentado en su palmarés, su caudal societario y la huella imborrable de sus máximas glorias.",
+    "opciones": ["Un lema comercial pasajero", "La síntesis de su supremacía en títulos, historia y convocatoria", "Una estadística de carácter secundario"],
+    "correcta": 1
+  },
+  {
+    "id": 243,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué rol fundamental cumplen las peñas y filiales oficiales de River Plate en el interior y exterior del país?",
+    "respuesta_resumida": "Federalizar la pasión riverplatense y nuclear a los hinchas en cada rincón del planeta.",
+    "respuesta_ampliada": "Las filiales no solo son puntos de encuentro para ver los partidos, sino motores de solidaridad, cultura y sentido de pertenencia institucional en todo el mundo.",
+    "opciones": ["Centros de entrenamiento profesional exclusivamente", "Puntos de encuentro y federalización de la pasión riverplatense", "Oficinas administrativas de venta de indumentaria"],
+    "correcta": 1
+  },
+  {
+    "id": 244,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué característica arquitectónica destaca al estadio Mâs Monumental frente a cualquier otro escenario de la región?",
+    "respuesta_resumida": "Su gran escala olímpica y su reciente cercanía inmersiva al campo de juego con tribunas bajas.",
+    "respuesta_ampliada": "Con la modernización tecnológica, el anillo continuo de plateas y su impresionante aforo, el Monumental combina la historia de sus 8 décadas con la vanguardia de los mejores estadios del mundo.",
+    "opciones": ["Un aforo reducido a 20.000 espectadores", "Una escala colosal y cercanía inmersiva al campo tras las obras modernas", "Un techo corredizo de lona plástica"],
+    "correcta": 1
+  },
+  {
+    "id": 245,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué importancia tiene la preservación del patrimonio histórico y trofeos en el Museo River?",
+    "respuesta_resumida": "Inmortalizar la memoria colectiva y transmitir el legado de generación en generación.",
+    "respuesta_ampliada": "El museo permite que socios, hinchas y turistas de todo el planeta recorran la línea de tiempo dorada de la institución mediante tecnología interactiva y reliquias originales.",
+    "opciones": ["Exhibir artículos de otros clubes", "Inmortalizar la memoria colectiva y transmitir el legado institucional", "Un depósito sin acceso público"],
+    "correcta": 1
+  },
+  {
+    "id": 246,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué simboliza el escudo de la banda roja cruzando el pecho en la identidad cultural del hincha riverplatense?",
+    "respuesta_resumida": "Un emblema de orgullo, pertenencia inquebrantable y distinción estética.",
+    "respuesta_ampliada": "Llevar los colores rojo y blanco con la banda diagonal representa la adopción de una filosofía deportiva basada en la elegancia, el buen juego y la gloria.",
+    "opciones": ["Un uniforme provisorio sin significado", "Un emblema de orgullo, pertenencia y distinción estética", "Una imitación de diseños ajenos al fútbol"],
+    "correcta": 1
+  },
+  {
+    "id": 247,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Cómo se manifiesta el fervor popular de la hinchada de River en los momentos institucionales más difíciles?",
+    "respuesta_resumida": "Con un apoyo incondicional, llenando estadios y batiendo récords históricos de concurrencia.",
+    "respuesta_ampliada": "La respuesta de la masa societaria en las circunstancias más adversas ha demostrado una fidelidad y un sentido de pertenencia únicos en el deporte argentino.",
+    "opciones": ["Abandono masivo de la institución", "Un apoyo incondicional, llenando estadios y batiendo récords de concurrencia", "Cierre definitivo de las instalaciones"],
+    "correcta": 1
+  },
+  {
+    "id": 248,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué trascendencia social posee la inclusión de actividades educativas y culturales dentro de la estructura de River Plate?",
+    "respuesta_resumida": "Consolidar un club social formador de personas íntegras además de deportistas de elite.",
+    "respuesta_ampliada": "La premisa institucional combina la excelencia en el deporte profesional con la formación académica y humana de miles de niños y jóvenes en sus establecimientos educativos.",
+    "opciones": ["Una actividad secundaria sin relevancia", "Consolidar un club formador de personas íntegras y deportistas de elite", "Exclusión de socios infantiles"],
+    "correcta": 1
+  },
+  {
+    "id": 249,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Qué significado adquiere el estadio Mâs Monumental como epicentro cultural y deportivo de la Ciudad de Buenos Aires?",
+    "respuesta_resumida": "Un punto neurálgico de espectáculos masivos, turismo internacional y orgullo nacional.",
+    "respuesta_ampliada": "El complejo de Núñez es una postal obligada de la capital argentina, albergando tanto hitos deportivos históricos de la selección como los eventos musicales más convocantes del planeta.",
+    "opciones": ["Un predio aislado sin movimiento urbano", "Un punto neurálgico de espectáculos masivos, turismo y orgullo nacional", "Una zona residencial exclusiva"],
+    "correcta": 1
+  },
+  {
+    "id": 250,
+    "categoria": "Cultura, Hincha y Monumentalidades",
+    "pregunta": "¿Cuál es la síntesis definitiva de la identidad, la cultura y la grandeza histórica del Club Atlético River Plate?",
+    "respuesta_resumida": "El templo del buen fútbol, la pasión popular inagotable y un legado de gloria eterna sin fronteras.",
+    "respuesta_ampliada": "Desde sus humildes orígenes en el barrio de la Dársena Sur hasta la actualidad como gigante global, River Plate encarna una escuela de jerarquía, elegancia y vocación ofensiva imborrable.",
+    "opciones": ["Una institución efímera sin arraigo popular", "El templo del buen fútbol, la pasión inagotable y un legado de gloria eterna", "Un club enfocado exclusivamente en resultados estadísticos"],
+    "correcta": 1
+  }
+]

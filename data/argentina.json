@@ -1,0 +1,2261 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se fundó la Argentine Association Football League (AAFL), precursora de la AFA?",
+    "respuesta_resumida": "1893 (21 de febrero).",
+    "respuesta_ampliada": "El 21 de febrero de 1893, el escocés Alejandro Watson Hutton fundó la Argentine Association Football League (AAFL) en Buenos Aires, considerada el origen institucional de la actual Asociación del Fútbol Argentino (AFA).",
+    "opciones": ["21 de febrero de 1893", "25 de mayo de 1901", "16 de mayo de 1902"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es reconocido históricamente como el 'Padre del Fútbol Argentino'?",
+    "respuesta_resumida": "Alejandro Watson Hutton.",
+    "respuesta_ampliada": "Alejandro Watson Hutton fue un educador escocés que introdujo la enseñanza sistemática del fútbol en el Buenos Aires English High School y fundó en 1893 la liga oficial que dio origen a la AFA.",
+    "opciones": ["Alejandro Watson Hutton", "Thomas Hogg", "Jorge Brown"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Contra qué selección disputó Argentina su primer partido internacional oficial?",
+    "respuesta_resumida": "Contra Uruguay, en 1902.",
+    "respuesta_ampliada": "El 20 de julio de 1902, en el estadio Paso del Molino de Montevideo, Argentina enfrentó a Uruguay en el primer partido internacional oficial fuera de las islas británicas, imponiéndose por 6 a 0.",
+    "opciones": ["Uruguay", "Brasil", "Chile"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el resultado del primer partido oficial de la Selección Argentina en 1902?",
+    "respuesta_resumida": "Victoria de Argentina 6 a 0.",
+    "respuesta_ampliada": "En aquel histórico encuentro en Montevideo disputado el 20 de julio de 1902, Argentina goleó 6-0 a Uruguay con tantos de Dickinson, Arímalo (en contra), Morgan, Carve Urioste, Anderson y Jorge Brown.",
+    "opciones": ["6 a 0 a favor de Argentina", "3 a 2 a favor de Argentina", "1 a 1"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién anotó el primer gol oficial en la historia de la Selección Argentina?",
+    "respuesta_resumida": "Charles Dickinson.",
+    "respuesta_ampliada": "A los 3 minutos del primer tiempo del partido ante Uruguay del 20 de julio de 1902, Charles Dickinson marcó el primer gol oficial de la historia del combinado nacional argentino.",
+    "opciones": ["Charles Dickinson", "Jorge Brown", "Juan Nelusco Perinetti"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué color era la camiseta que utilizó Argentina en sus primeros partidos oficiales entre 1902 y 1908?",
+    "respuesta_resumida": "Celeste liso con cuello y puños blancos.",
+    "respuesta_ampliada": "Antes de adoptar los bastones celestes y blancos en 1908, la Selección Argentina disputó sus primeros encuentros oficiales vistiendo una camiseta de color celeste liso con detalles blancos.",
+    "opciones": ["Celeste liso", "Blanca con banda azul", "Azul marino con cuello rojo"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año estrenó la Selección Argentina su tradicional camiseta a bastones celestes y blancos?",
+    "respuesta_resumida": "En 1908.",
+    "respuesta_ampliada": "La icónica camiseta a franjas verticales celestes y blancas se estrenó el 13 de septiembre de 1908 en un partido ante Uruguay por la Copa Newton disputado en Buenos Aires, con victoria argentina por 2-1.",
+    "opciones": ["1908", "1902", "1916"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer trofeo oficial ganado por la Selección Argentina?",
+    "respuesta_resumida": "La Copa Lipton (1906).",
+    "respuesta_ampliada": "Tras empatar la primera edición en 1905, Argentina conquistó su primer título oficial el 15 de agosto de 1906 al derrotar 2-0 a Uruguay en Montevideo por la Copa Lipton.",
+    "opciones": ["Copa Lipton (1906)", "Copa Newton (1908)", "Campeonato Sudamericano (1921)"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año adoptó la entidad rectora el nombre definitivo de Asociación del Fútbol Argentino (AFA)?",
+    "respuesta_resumida": "En 1934.",
+    "respuesta_ampliada": "El 3 de noviembre de 1934 se fusionaron la Asociación Argentina de Football y la Liga Argentina de Football (profesional), dando nacimiento a la Asociación del Football Argentino, luego castellanizada como AFA.",
+    "opciones": ["1934", "1912", "1946"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se afilió la asociación argentina a la FIFA?",
+    "respuesta_resumida": "En 1912.",
+    "respuesta_ampliada": "En 1912 la entidad argentina se convirtió en la primera asociación sudamericana en afiliarse formalmente a la FIFA, cuatro años antes de la fundación de la CONMEBOL.",
+    "opciones": ["1912", "1904", "1924"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué rol cumplió Argentina en la fundación de la CONMEBOL en 1916?",
+    "respuesta_resumida": "Fue uno de los 4 miembros fundadores en Buenos Aires.",
+    "respuesta_ampliada": "El 9 de julio de 1916, coincidiendo con el centenario de la Independencia argentina y el primer Campeonato Sudamericano en Buenos Aires, Argentina, Uruguay, Brasil y Chile fundaron la CONMEBOL.",
+    "opciones": ["Miembro fundador en Buenos Aires", "Se sumó diez años después", "Fue sede pero no participó"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el capitán de la Selección Argentina en los primeros años del siglo XX y símbolo del club Alumni?",
+    "respuesta_resumida": "Jorge Gibson Brown.",
+    "respuesta_ampliada": "Jorge Brown fue el gran referente y capitán del seleccionado argentino entre 1902 y 1914, liderando a la generación surgida del legendario Alumni Athletic Club.",
+    "opciones": ["Jorge Gibson Brown", "Ernesto Brown", "Américo Tesoriere"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año jugó Argentina su primer partido oficial contra Brasil?",
+    "respuesta_resumida": "En 1914.",
+    "respuesta_ampliada": "El primer enfrentamiento oficial entre Argentina y Brasil ocurrió el 20 de septiembre de 1914 en el estadio de Gimnasia y Esgrima de Buenos Aires, con triunfo argentino por 3 a 0.",
+    "opciones": ["1914", "1902", "1920"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ganó Argentina su primer Campeonato Sudamericano (actual Copa América)?",
+    "respuesta_resumida": "En 1921.",
+    "respuesta_ampliada": "Disputado en Buenos Aires en octubre de 1921, Argentina obtuvo su primer título continental de manera invicta tras vencer a Brasil, Paraguay y Uruguay sin recibir goles.",
+    "opciones": ["1921", "1916", "1925"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó la Selección Argentina en 1928 en Ámsterdam?",
+    "respuesta_resumida": "Su debut olímpico, ganando la medalla de plata.",
+    "respuesta_ampliada": "En los Juegos Olímpicos de Ámsterdam 1928, Argentina realizó su primera gira intercontinental oficial y alcanzó la final, obteniendo la medalla de plata tras caer en el desempate ante Uruguay.",
+    "opciones": ["Debutó y ganó la medalla de plata", "Ganó la medalla de oro", "Fue eliminada en primera ronda"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año participó Argentina en su primera Copa Mundial de la FIFA?",
+    "respuesta_resumida": "En 1930, en Uruguay.",
+    "respuesta_ampliada": "Argentina fue una de las 13 selecciones participantes en la primera Copa del Mundo disputada en Montevideo en julio de 1930, alcanzando el subcampeonato tras caer 4-2 en la final ante el anfitrión Uruguay.",
+    "opciones": ["1930 (Uruguay)", "1934 (Italia)", "1950 (Brasil)"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el primer director técnico de la Selección Argentina en una Copa del Mundo (1930)?",
+    "respuesta_resumida": "Francisco Olazar (junto a Juan José Tramutola).",
+    "respuesta_ampliada": "En el Mundial de Uruguay 1930, la conducción técnica estuvo a cargo de Francisco Olazar como entrenador principal acompañado por Juan José Tramutola como preparador técnico.",
+    "opciones": ["Francisco Olazar", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el goleador de Argentina y del primer Mundial de 1930 con 8 tantos?",
+    "respuesta_resumida": "Guillermo Stábile.",
+    "respuesta_ampliada": "Conocido como 'El Filtrador', Guillermo Stábile anotó 8 goles en apenas 4 partidos en Uruguay 1930, consagrándose como el primer máximo artillero en la historia de los mundiales.",
+    "opciones": ["Guillermo Stábile", "Carlos Peucelle", "Manuel Ferreira"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué equipo amateur provino la mayor base de jugadores de la Selección Argentina entre 1902 y 1911?",
+    "respuesta_resumida": "Alumni Athletic Club.",
+    "respuesta_ampliada": "Alumni, el equipo fundado por exalumnos del Buenos Aires English High School y diez veces campeón argentino, aportó la columna vertebral del seleccionado nacional durante toda su primera década.",
+    "opciones": ["Alumni Athletic Club", "Lomas Athletic", "Belgrano Athletic"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué evento de 1924 dio origen al apodo de 'gol olímpico' en un partido de la Selección Argentina?",
+    "respuesta_resumida": "Un gol directo de córner de Cesáreo Onzari a Uruguay.",
+    "respuesta_ampliada": "El 2 de octubre de 1924, en un amistoso en Buenos Aires ante Uruguay (reciente campeón olímpico en París), el delantero argentino Cesáreo Onzari convirtió directamente desde el tiro de esquina, bautizando la jugada como 'gol olímpico'.",
+    "opciones": ["Gol de córner de Cesáreo Onzari a Uruguay", "Un gol de chilena en Ámsterdam 1928", "Un tiro libre de Raimundo Orsi"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué estadio se disputó el histórico partido del 'gol olímpico' de 1924?",
+    "respuesta_resumida": "En el estadio de Sportivo Barracas.",
+    "respuesta_ampliada": "El encuentro entre Argentina y Uruguay del 2 de octubre de 1924 se jugó en el estadio de Sportivo Barracas, en Buenos Aires, el recinto más importante del país antes de la construcción de los grandes estadios de cemento.",
+    "opciones": ["Estadio de Sportivo Barracas", "Estadio Monumental", "El Gasómetro"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué Argentina no participó en los Mundiales de 1938, 1950 y 1954?",
+    "respuesta_resumida": "Por desacuerdos institucionales y conflictos con la FIFA y asociaciones vecinas.",
+    "respuesta_ampliada": "En 1938 Argentina desistió en protesta porque la FIFA rompió la alternancia entre Europa y Sudamérica; en 1950 se retiró por diferencias con la federación brasileña y en 1954 no se inscribió durante el aislamiento futbolístico de la época.",
+    "opciones": ["Por desacuerdos institucionales con FIFA y federaciones", "Porque no logró clasificar en eliminatorias", "Por sanciones disciplinarias"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el entrenador que dirigió más años de forma continua a la Selección Argentina entre 1939 y 1958?",
+    "respuesta_resumida": "Guillermo Stábile.",
+    "respuesta_ampliada": "Tras su etapa como goleador en 1930, Guillermo Stábile asumió como técnico en 1939 y condujo al seleccionado durante casi dos décadas, ganando seis Campeonatos Sudamericanos.",
+    "opciones": ["Guillermo Stábile", "César Luis Menotti", "Carlos Salvador Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué famosa delantera de River Plate conformó la base ofensiva de la Selección Argentina en la década de 1940?",
+    "respuesta_resumida": "La Máquina.",
+    "respuesta_ampliada": "Jugadores legendarios de 'La Máquina' como José Manuel Moreno, Adolfo Pedernera, Ángel Labruna y Félix Loustau integraron el seleccionado argentino que dominó los Campeonatos Sudamericanos de 1941, 1945, 1946 y 1947.",
+    "opciones": ["La Máquina", "Los Carasucias", "Los Matadores"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se incorporó el escudo oficial de la AFA sobre el pecho de la camiseta argentina?",
+    "respuesta_resumida": "En 1958 (Mundial de Suecia).",
+    "respuesta_ampliada": "Durante las primeras cinco décadas, la camiseta albiceleste no llevaba escudo en el pecho; recién en la Copa del Mundo de Suecia 1958 comenzó a utilizarse de forma regular la insignia oficial de la AFA.",
+    "opciones": ["1958", "1930", "1978"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Mundiales de la FIFA ha ganado la Selección Argentina Mayor?",
+    "respuesta_resumida": "3 títulos mundiales (1978, 1986 y 2022).",
+    "respuesta_ampliada": "Argentina se consagró campeona del mundo en tres oportunidades: como anfitriona en Argentina 1978, en México 1986 bajo la capitanía de Diego Maradona y en Qatar 2022 liderada por Lionel Messi.",
+    "opciones": ["3 (1978, 1986 y 2022)", "2 (1978 y 1986)", "4 (1930, 1978, 1986 y 2022)"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos de Copa América (incluyendo los antiguos Campeonatos Sudamericanos) posee Argentina?",
+    "respuesta_resumida": "16 títulos (máxima ganadora histórica del torneo).",
+    "respuesta_ampliada": "Con la consagración en Estados Unidos 2024, Argentina alcanzó los 16 trofeos continentales (1921, 1925, 1927, 1929, 1937, 1941, 1945, 1946, 1947, 1955, 1957, 1959, 1991, 1993, 2021 y 2024), superando a Uruguay (15).",
+    "opciones": ["16 títulos", "15 títulos", "14 títulos"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué logro histórico único obtuvo Argentina en la década de 1940 en el Campeonato Sudamericano?",
+    "respuesta_resumida": "Fue la única selección tricampeona consecutiva (1945, 1946 y 1947).",
+    "respuesta_ampliada": "Entre 1945 (Chile), 1946 (Argentina) y 1947 (Ecuador), la Selección Argentina conquistó tres ediciones seguidas del torneo continental, récord que ninguna otra selección sudamericana ha igualado.",
+    "opciones": ["Única tricampeona consecutiva (1945-1946-1947)", "Ganó cinco ediciones seguidas", "Obtuvo el título sin jugar la final"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue el resultado de la final del Mundial de Argentina 1978 frente a Países Bajos?",
+    "respuesta_resumida": "Argentina 3 - Países Bajos 1 (en tiempo suplementario).",
+    "respuesta_ampliada": "Tras igualar 1-1 en los 90 minutos con gol de Mario Kempes y empate agónico de Nanninga, Argentina se impuso 3-1 en el alargue con otro tanto de Kempes y uno de Daniel Bertoni.",
+    "opciones": ["3 a 1 en tiempo suplementario", "2 a 1 en tiempo reglamentario", "3 a 2 en penales"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue el marcador de la final del Mundial de México 1986 donde Argentina venció a Alemania Federal?",
+    "respuesta_resumida": "Argentina 3 - Alemania Federal 2.",
+    "respuesta_ampliada": "Con goles de José Luis Brown y Jorge Valdano, Argentina ganaba 2-0; Alemania empató con tantos de Rummenigge y Völler, pero a los 83 minutos Jorge Burruchaga selló el 3-2 definitivo tras pase de Maradona.",
+    "opciones": ["3 a 2", "2 a 0", "4 a 2"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se definió la final del Mundial de Qatar 2022 entre Argentina y Francia?",
+    "respuesta_resumida": "Empate 3-3 y victoria argentina 4-2 en los penales.",
+    "respuesta_ampliada": "Tras empatar 2-2 en los 90 minutos y 3-3 en el suplementario (goles de Messi x2 y Di María; Mbappé x3), Emiliano 'Dibu' Martínez atajó un penal y Gonzalo Montiel convirtió el disparo decisivo para el 4-2.",
+    "opciones": ["Empate 3-3 y 4-2 en penales", "Victoria 3-2 en tiempo extra", "Empate 2-2 y 5-4 en penales"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Argentina la primera edición de la Copa FIFA Confederaciones (entonces Copa Rey Fahd)?",
+    "respuesta_resumida": "En 1992, en Arabia Saudita.",
+    "respuesta_ampliada": "Dirigida por Alfio Basile, Argentina conquistó la edición inaugural disputada en Riad en octubre de 1992 al derrotar 4-0 a Costa de Marfil en semifinales y 3-1 a Arabia Saudita en la final.",
+    "opciones": ["1992", "1995", "2005"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas veces ganó Argentina la Copa de Campeones CONMEBOL-UEFA (conocida como Finalissima)?",
+    "respuesta_resumida": "2 veces (1993 y 2022).",
+    "respuesta_ampliada": "Argentina ganó las dos ediciones disputadas en las que participó: en 1993 en Mar del Plata venciendo por penales a Dinamarca (Copa Artemio Franchi) y en 2022 en Wembley goleando 3-0 a Italia.",
+    "opciones": ["2 veces (1993 y 2022)", "1 vez (2022)", "3 veces (1985, 1993 y 2022)"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué Juegos Olímpicos ganó la Selección Argentina sus dos medallas de oro en fútbol masculino?",
+    "respuesta_resumida": "En Atenas 2004 y Pekín 2008.",
+    "respuesta_ampliada": "Con Marcelo Bielsa en Atenas 2004 (ganando todos los partidos sin recibir goles) y con Sergio Batista en Pekín 2008, Argentina obtuvo el bicampeonato olímpico consecutivo.",
+    "opciones": ["Atenas 2004 y Pekín 2008", "Ámsterdam 1928 y Atlanta 1996", "Barcelona 1992 y Atenas 2004"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la racha invicta más extensa en la historia de la Selección Argentina Mayor?",
+    "respuesta_resumida": "36 partidos invicta (entre 2019 y 2022).",
+    "respuesta_ampliada": "Bajo la conducción de Lionel Scaloni, Argentina permaneció 36 partidos oficiales sin derrotas desde julio de 2019 hasta noviembre de 2022, superando el récord anterior de 31 encuentros del ciclo de Alfio Basile (1991-1993).",
+    "opciones": ["36 partidos invicta", "31 partidos invicta", "40 partidos invicta"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué famosa delantera argentina brilló en el Campeonato Sudamericano de Lima 1957?",
+    "respuesta_resumida": "Los Carasucias (Corbatta, Maschio, Angelillo, Sívori y Cruz).",
+    "respuesta_ampliada": "Con un fútbol ofensivo y desfachatado, el quinteto integrado por Oreste Corbatta, Humberto Maschio, Antonio Angelillo, Omar Sívori y Osvaldo Cruz ganó el Sudamericano de 1957 marcando 25 goles en 6 partidos.",
+    "opciones": ["Los Carasucias", "La Máquina", "Los Professores"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Argentina la Copa de las Naciones en Brasil, considerada un hito antes de los mundiales?",
+    "respuesta_resumida": "En 1964.",
+    "respuesta_ampliada": "Invitada por el 50.º aniversario de la confederación brasileña, Argentina ganó de manera invicta la Copa de las Naciones 1964 derrotando a Portugal, al local Brasil (3-0 con Pelé en cancha) y a Inglaterra.",
+    "opciones": ["1964", "1959", "1970"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién anotó el gol del triunfo 1-0 de Argentina sobre Brasil en la final de la Copa América 2021?",
+    "respuesta_resumida": "Ángel Di María.",
+    "respuesta_ampliada": "A los 22 minutos del primer tiempo en el Maracaná, Ángel Di María recibió un pase largo de Rodrigo De Paul y definió por encima del arquero Ederson para darle a Argentina el título tras 28 años.",
+    "opciones": ["Ángel Di María", "Lionel Messi", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién convirtió el gol decisivo en la final de la Copa América 2024 frente a Colombia?",
+    "respuesta_resumida": "Lautaro Martínez (en tiempo suplementario).",
+    "respuesta_ampliada": "A los 112 minutos del tiempo extra en Miami, Lautaro Martínez recibió una asistencia de Giovani Lo Celso y definió cruzado para sellar el 1-0 y consagrarse además goleador del torneo con 5 tantos.",
+    "opciones": ["Lautaro Martínez", "Julián Álvarez", "Nicolás González"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué ciclo de la Selección Argentina igualó la triple corona de España (Copa América 2021, Mundial 2022 y Copa América 2024)?",
+    "respuesta_resumida": "La era de Lionel Scaloni (2021-2024).",
+    "respuesta_ampliada": "Al ganar la Copa América 2021, el Mundial de Qatar 2022 y la Copa América 2024 (sumando además la Finalissima 2022), Argentina se convirtió en la primera selección americana en lograr esa seguidilla oficial.",
+    "opciones": ["El ciclo de Lionel Scaloni", "El ciclo de Alfio Basile", "El ciclo de Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada a favor de la Selección Argentina en un partido oficial?",
+    "respuesta_resumida": "12 a 0 frente a Ecuador (en 1942).",
+    "respuesta_ampliada": "El 22 de enero de 1942, durante el Campeonato Sudamericano disputado en Montevideo, Argentina venció 12-0 a Ecuador con cinco goles de José Manuel Moreno y cuatro de Herminio Masantonio.",
+    "opciones": ["12 a 0 contra Ecuador (1942)", "11 a 0 contra Venezuela (1975)", "9 a 1 contra Colombia (1945)"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada de Argentina en una Copa Mundial de la FIFA?",
+    "respuesta_resumida": "6 a 0 (logrado dos veces: ante Perú en 1978 y Serbia y Montenegro en 2006).",
+    "respuesta_ampliada": "Argentina ganó 6-0 en dos mundiales: el 21 de junio de 1978 frente a Perú en Rosario y el 16 de junio de 2006 ante Serbia y Montenegro en Gelsenkirchen (con el recordado gol de 25 toques de Esteban Cambiasso).",
+    "opciones": ["6 a 0 (ante Perú 1978 y Serbia 2006)", "6 a 1 (ante Estados Unidos 1930)", "5 a 0 (ante Jamaica 1998)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos mundiales Sub-20 ha ganado la Selección Argentina, siendo la máxima campeona de la categoría?",
+    "respuesta_resumida": "6 títulos mundiales Sub-20.",
+    "respuesta_ampliada": "Argentina lidera el palmarés histórico de la Copa Mundial Sub-20 con 6 conquistas: Japón 1979, Qatar 1995, Malasia 1997, Argentina 2001, Países Bajos 2005 y Canadá 2007.",
+    "opciones": ["6 títulos", "5 títulos", "4 títulos"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito lograron Argentina y Brasil en el Mundial de 1930 respecto a los semifinalistas?",
+    "respuesta_resumida": "Argentina fue la primera selección en alcanzar una final mundialista junto a Uruguay.",
+    "respuesta_ampliada": "En la edición inaugural de Uruguay 1930, Argentina ganó su grupo con puntaje ideal y goleó 6-1 a Estados Unidos en semifinales para disputar el primer partido decisivo de la historia de los mundiales.",
+    "opciones": ["Alcanzó la primera final mundialista de la historia", "Fue eliminada en cuartos de final", "Compartió el primer puesto con Uruguay"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En cuántas finales de Copa Mundial de la FIFA ha participado la Selección Argentina?",
+    "respuesta_resumida": "En 6 finales (1930, 1978, 1986, 1990, 2014 y 2022).",
+    "respuesta_ampliada": "Argentina disputó seis finales mundialistas: ganó tres (1978, 1986 y 2022) y obtuvo el subcampeonato en otras tres (1930 ante Uruguay, 1990 y 2014 ante Alemania).",
+    "opciones": ["6 finales", "5 finales", "4 finales"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién fue elegido mejor jugador (Balón de Oro) en cada uno de los tres mundiales ganados por Argentina?",
+    "respuesta_resumida": "Mario Kempes (1978), Diego Maradona (1986) y Lionel Messi (2022).",
+    "respuesta_ampliada": "En las tres conquistas mundialistas argentinas, su máxima figura fue distinguida como el mejor futbolista del certamen; Messi además es el único jugador en ganarlo dos veces (2014 y 2022).",
+    "opciones": ["Kempes (1978), Maradona (1986) y Messi (2022)", "Passarella, Valdano y Di María", "Fillol, Ruggeri y Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué selección cortó el invicto de 36 partidos de Argentina en el debut de Qatar 2022?",
+    "respuesta_resumida": "Arabia Saudita (2 a 1).",
+    "respuesta_ampliada": "El 22 de noviembre de 2022 en Lusail, Arabia Saudita sorprendió venciendo 2-1 a Argentina tras ir perdiendo 1-0, derrota tras la cual el equipo de Scaloni ganó los seis partidos siguientes hasta ser campeón.",
+    "opciones": ["Arabia Saudita", "México", "Polonia"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué jugador argentino anotó dos goles en la final de la Copa América 1993 para darle el título a Argentina?",
+    "respuesta_resumida": "Gabriel Omar Batistuta.",
+    "respuesta_ampliada": "El 4 de julio de 1993 en Guayaquil, Gabriel Batistuta marcó los dos tantos en la victoria 2-1 sobre México que significó el bicampeonato continental bajo la dirección de Alfio Basile.",
+    "opciones": ["Gabriel Batistuta", "Claudio Caniggia", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué torneo de 1960 Argentina obtuvo su único título oficial de carácter panamericano?",
+    "respuesta_resumida": "El Campeonato Panamericano de Fútbol de 1960 (en Costa Rica).",
+    "respuesta_ampliada": "Disputado en San José de Costa Rica en marzo de 1960 entre selecciones de toda América, Argentina se consagró campeona superando a Brasil, México y el anfitrión Costa Rica.",
+    "opciones": ["Campeonato Panamericano 1960", "Juegos Panamericanos 1951", "Copa América 1959"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas ediciones consecutivas de la Copa Mundial disputó Argentina de manera ininterrumpida desde 1974 hasta 2026?",
+    "respuesta_resumida": "14 clasificaciones consecutivas (1974 a 2026).",
+    "respuesta_ampliada": "Tras su ausencia en México 1970, Argentina clasificó sin interrupciones a todas las Copas del Mundo desde Alemania 1974 hasta la edición de 2026 en Norteamérica.",
+    "opciones": ["14 participaciones consecutivas", "10 participaciones consecutivas", "12 participaciones consecutivas"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio es considerado históricamente la 'Casa de la Selección Argentina' por haber albergado la mayor cantidad de partidos oficiales?",
+    "respuesta_resumida": "El Estadio Monumental (Antonio Vespucio Liberti).",
+    "respuesta_ampliada": "Inaugurado en 1938 en el barrio porteño de Núñez, el Estadio Monumental es el recinto donde la Selección Argentina disputó más encuentros oficiales y donde conquistó el Mundial de 1978 y las Copas América de 1946, 1959 y 1987.",
+    "opciones": ["Estadio Monumental", "La Bombonera", "Estadio Mario Alberto Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio se disputó la final de la Copa Mundial de 1978 donde Argentina se consagró campeona por primera vez?",
+    "respuesta_resumida": "En el Estadio Monumental de Buenos Aires.",
+    "respuesta_ampliada": "El 25 de junio de 1978, ante más de 71.000 espectadores en el Estadio Monumental, Argentina derrotó 3 a 1 en tiempo suplementario a los Países Bajos y levantó su primera Copa del Mundo.",
+    "opciones": ["Estadio Monumental", "Estadio Gigante de Arroyito", "Estadio José Amalfitani"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio disputó Argentina toda la segunda fase del Mundial 1978 (incluido el histórico 6-0 ante Perú)?",
+    "respuesta_resumida": "En el Estadio Gigante de Arroyito, en Rosario.",
+    "respuesta_ampliada": "Durante la Copa Mundial de 1978, la Selección Argentina jugó los tres encuentros de la segunda ronda en el Estadio Gigante de Arroyito de Rosario Central: victoria 2-0 a Polonia, empate 0-0 con Brasil y goleada 6-0 a Perú.",
+    "opciones": ["Estadio Gigante de Arroyito (Rosario)", "Estadio Chateau Carreras (Córdoba)", "Estadio Malvinas Argentinas (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio se jugó el primer partido oficial de la Selección Argentina en 1902?",
+    "respuesta_resumida": "En el estadio Paso del Molino, en Montevideo.",
+    "respuesta_ampliada": "El encuentro inaugural de la historia de la Selección Argentina frente a Uruguay el 20 de julio de 1902 se disputó en la antigua cancha del Albion Football Club en Paso del Molino, Montevideo.",
+    "opciones": ["Paso del Molino (Montevideo)", "Parque Central (Montevideo)", "Sportivo Barracas (Buenos Aires)"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el primer estadio en territorio argentino donde jugó la Selección Mayor?",
+    "respuesta_resumida": "La cancha de la Sociedad Hípica Argentina (Palermo), en 1903.",
+    "respuesta_ampliada": "El 13 de septiembre de 1903, Argentina disputó su primer encuentro como local en el campo de la Sociedad Hípica Argentina, en el barrio de Palermo, Buenos Aires, cayendo 3-2 ante Uruguay.",
+    "opciones": ["Sociedad Hípica Argentina (Palermo)", "Estadio de Gimnasia y Esgrima (GEBA)", "Estadio Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio fue sede principal de la Selección Argentina durante los Campeonatos Sudamericanos de 1916 y 1929?",
+    "respuesta_resumida": "El viejo Gasómetro de Avenida La Plata (San Lorenzo).",
+    "respuesta_ampliada": "Inaugurado en 1916, el histórico Gasómetro de Boedo fue escenario de innumerables jornadas de la Selección Argentina, incluyendo la consagración en el Campeonato Sudamericano de 1929.",
+    "opciones": ["El Viejo Gasómetro (Boedo)", "Estadio Libertadores de América", "Estadio Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio mexicano Argentina levantó la Copa del Mundo en 1986 y jugó el inolvidable partido ante Inglaterra?",
+    "respuesta_resumida": "En el Estadio Azteca de Ciudad de México.",
+    "respuesta_ampliada": "En el mítico Estadio Azteca, Argentina disputó los cuartos de final ante Inglaterra (con la 'Mano de Dios' y el 'Gol del Siglo'), la semifinal ante Bélgica y la gran final frente a Alemania Federal el 29 de junio de 1986.",
+    "opciones": ["Estadio Azteca (Ciudad de México)", "Estadio Jalisco (Guadalajara)", "Estadio Olímpico Universitario"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio de Qatar se consagró Argentina campeona del mundo en 2022?",
+    "respuesta_resumida": "En el Estadio Icónico de Lusail.",
+    "respuesta_ampliada": "El 18 de diciembre de 2022, en el Estadio de Lusail ante 88.966 espectadores, Argentina empató 3-3 con Francia y venció 4-2 en los penales para obtener su tercera estrella mundial.",
+    "opciones": ["Estadio Icónico de Lusail", "Estadio 974", "Estadio Al Bayt"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio de Brasil conquistó Argentina la Copa América 2021 cortando 28 años sin títulos?",
+    "respuesta_resumida": "En el Estadio Maracaná de Río de Janeiro.",
+    "respuesta_ampliada": "El 10 de julio de 2021, con gol de Ángel Di María ante Brasil, Argentina ganó 1-0 en el mítico Estadio Maracaná y volvió a gritar campeón oficial a nivel mayor.",
+    "opciones": ["Estadio Maracaná (Río de Janeiro)", "Estadio Mineirão (Belo Horizonte)", "Arena Corinthians (San Pablo)"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio inglés ganó Argentina la Finalissima 2022 ante Italia?",
+    "respuesta_resumida": "En el Estadio de Wembley (Londres).",
+    "respuesta_ampliada": "El 1 de junio de 2022, en el renovado Estadio de Wembley en Londres, Argentina goleó 3-0 a Italia con tantos de Lautaro Martínez, Ángel Di María y Paulo Dybala.",
+    "opciones": ["Estadio de Wembley (Londres)", "Old Trafford (Mánchester)", "Anfield (Liverpool)"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llama el predio oficial de entrenamiento y concentración de las Selecciones Argentinas?",
+    "respuesta_resumida": "Predio Lionel Andrés Messi (en Ezeiza).",
+    "respuesta_ampliada": "Ubicado en Ezeiza, provincia de Buenos Aires, el complejo inaugurado en 1989 fue rebautizado oficialmente en marzo de 2023 como Predio 'Lionel Andrés Messi' en homenaje al capitán campeón del mundo.",
+    "opciones": ["Predio Lionel Andrés Messi (Ezeiza)", "Predio Diego Armando Maradona", "Complejo Deportivo AFA Núñez"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio de Estados Unidos ganó Argentina la Copa América 2024?",
+    "respuesta_resumida": "En el Hard Rock Stadium de Miami.",
+    "respuesta_ampliada": "El 14 de julio de 2024, en el Hard Rock Stadium de Miami Gardens, Argentina derrotó 1-0 a Colombia con gol de Lautaro Martínez en tiempo suplementario y conquistó su 16.ª Copa América.",
+    "opciones": ["Hard Rock Stadium (Miami)", "MetLife Stadium (Nueva Jersey)", "Rose Bowl (Pasadena)"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio de Buenos Aires jugaba habitualmente la Selección Argentina entre 1909 y 1916?",
+    "respuesta_resumida": "En el estadio de Gimnasia y Esgrima de Buenos Aires (GEBA).",
+    "respuesta_ampliada": "La cancha de GEBA en Palermo fue el principal escenario internacional de la Selección Argentina en la década de 1910, albergando la Copa Centenario Revolución de Mayo de 1910 y el Sudamericano de 1916.",
+    "opciones": ["Estadio de GEBA (Palermo)", "Estadio Presidente Perón", "Estadio Alberto J. Armando"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio jugó Argentina el recordado partido de Eliminatorias bajo una lluvia torrencial ante Perú en 2009?",
+    "respuesta_resumida": "En el Estadio Monumental (con gol agónico de Martín Palermo).",
+    "respuesta_ampliada": "El 10 de octubre de 2009, bajo un diluvio histórico y viento huracanado en el Monumental, Martín Palermo anotó a los 92 minutos el 2-1 frente a Perú que encaminó la clasificación a Sudáfrica 2010.",
+    "opciones": ["Estadio Monumental", "La Bombonera", "Estadio Gigante de Arroyito"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio argentino se disputó la final de la Copa América 2011?",
+    "respuesta_resumida": "En el Estadio Monumental de Buenos Aires.",
+    "respuesta_ampliada": "Aunque Argentina quedó eliminada en cuartos de final en Santa Fe ante Uruguay, el Estadio Monumental fue la sede de la final de la Copa América 2011 donde Uruguay venció 3-0 a Paraguay.",
+    "opciones": ["Estadio Monumental", "Estadio Único de La Plata", "Estadio Mario Alberto Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio argentino jugó la Selección frente a Brasil en septiembre de 2009 por las Eliminatorias para Sudáfrica 2010?",
+    "respuesta_resumida": "En el Estadio Gigante de Arroyito (Rosario).",
+    "respuesta_ampliada": "El 5 de septiembre de 2009, por pedido del cuerpo técnico encabezado por Diego Maradona, Argentina recibió a Brasil en el Gigante de Arroyito de Rosario, cayendo 3 a 1.",
+    "opciones": ["Estadio Gigante de Arroyito (Rosario)", "Estadio Mario Alberto Kempes (Córdoba)", "Estadio Malvinas Argentinas (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio fue escenario del debut absoluto de Lionel Messi en la Selección Mayor en 2005?",
+    "respuesta_resumida": "El Estadio Ferenc Puskás de Budapest (Hungría).",
+    "respuesta_ampliada": "El 17 de agosto de 2005, en el antiguo estadio Ferenc Puskás de Budapest, Lionel Messi ingresó a los 63 minutos en un amistoso ante Hungría, siendo expulsado apenas segundos después.",
+    "opciones": ["Estadio Ferenc Puskás (Budapest)", "Estadio Monumental (Buenos Aires)", "Camp Nou (Barcelona)"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio se disputó el primer partido oficial de la historia de los Mundiales que jugó Argentina en 1930?",
+    "respuesta_resumida": "En el Estadio Gran Parque Central de Montevideo.",
+    "respuesta_ampliada": "El 15 de julio de 1930, Argentina debutó en la Copa del Mundo derrotando 1-0 a Francia con gol de tiro libre de Luis Monti en el Estadio Gran Parque Central del Club Nacional de Football.",
+    "opciones": ["Estadio Gran Parque Central (Montevideo)", "Estadio Centenario (Montevideo)", "Estadio Pocitos (Montevideo)"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio uruguayo se jugó la primera final de una Copa del Mundo entre Uruguay y Argentina en 1930?",
+    "respuesta_resumida": "En el Estadio Centenario de Montevideo.",
+    "respuesta_ampliada": "Construido especialmente para el certamen, el Estadio Centenario albergó la final del 30 de julio de 1930 donde Uruguay superó 4 a 2 a Argentina.",
+    "opciones": ["Estadio Centenario (Montevideo)", "Estadio Gran Parque Central", "Estadio Belvedere"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio se jugó el recordado empate 2-2 entre Argentina y Perú en 1969 que dejó a la Selección fuera del Mundial de México 1970?",
+    "respuesta_resumida": "En La Bombonera (Estadio Alberto J. Armando).",
+    "respuesta_ampliada": "El 31 de agosto de 1969, en La Bombonera, Argentina necesitaba ganar para clasificar a México 1970 pero empató 2-2 ante el Perú dirigido por Didí, sufriendo su única eliminación en cancha de un Mundial.",
+    "opciones": ["La Bombonera", "Estadio Monumental", "El Cilindro de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio argentino goleó la Selección 6-0 a Bolivia en octubre de 2024 con triplete de Lionel Messi?",
+    "respuesta_resumida": "En el Estadio Monumental (Buenos Aires).",
+    "respuesta_ampliada": "El 15 de octubre de 2024, ante un Estadio Monumental colmado con más de 84.000 espectadores tras su remodelación, Argentina venció 6-0 a Bolivia por Eliminatorias con tres goles y dos asistencias de Messi.",
+    "opciones": ["Estadio Monumental", "Estadio Único Madre de Ciudades", "Estadio Mario Alberto Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el estadio del interior del país donde la Selección Argentina jugó mayor cantidad de partidos internacionales?",
+    "respuesta_resumida": "El Estadio Mario Alberto Kempes (ex Chateau Carreras) de Córdoba.",
+    "respuesta_ampliada": "Inaugurado para el Mundial 1978, el Estadio Mario Alberto Kempes de la ciudad de Córdoba es la sede provincial más utilizada por la Selección Mayor tanto en amistosos como en Copas América y Eliminatorias.",
+    "opciones": ["Estadio Mario Alberto Kempes (Córdoba)", "Estadio Malvinas Argentinas (Mendoza)", "Estadio Bicentenario (San Juan)"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio argentino debutó Diego Armando Maradona en la Selección Mayor en febrero de 1977?",
+    "respuesta_resumida": "En La Bombonera (ante Hungría).",
+    "respuesta_ampliada": "El 27 de febrero de 1977, con apenas 16 años, Diego Maradona ingresó por Leopoldo Jacinto Luque en el triunfo 5-1 de Argentina sobre Hungría en La Bombonera.",
+    "opciones": ["La Bombonera", "Estadio Monumental", "Estadio José Amalfitani"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio fue sede de la final de la Copa América 1987 disputada en Argentina?",
+    "respuesta_resumida": "El Estadio Monumental de Buenos Aires.",
+    "respuesta_ampliada": "El 12 de julio de 1987, el Estadio Monumental recibió la final de la Copa América donde Uruguay venció 1-0 a Chile, un día después de que Argentina cayera 2-1 ante Colombia en el partido por el tercer puesto.",
+    "opciones": ["Estadio Monumental", "Estadio Gigante de Arroyito", "Estadio Chateau Carreras"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio italiano jugó Argentina la final del Mundial de Italia 1990 ante Alemania Federal?",
+    "respuesta_resumida": "En el Estadio Olímpico de Roma.",
+    "respuesta_ampliada": "El 8 de julio de 1990, en el Estadio Olímpico de Roma, Argentina disputó su segunda final mundialista consecutiva cayendo 1-0 frente a Alemania Federal tras un polémico penal convertido por Andreas Brehme.",
+    "opciones": ["Estadio Olímpico de Roma", "Estadio San Paolo (Nápoles)", "Estadio Giuseppe Meazza (Milán)"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico más antiguo de selecciones en América y fuera de las islas británicas?",
+    "respuesta_resumida": "El Clásico del Río de la Plata (Argentina vs. Uruguay).",
+    "respuesta_ampliada": "Disputado ininterrumpidamente desde el 20 de julio de 1902, Argentina vs. Uruguay es el duelo entre selecciones con más enfrentamientos oficiales en la historia del fútbol mundial.",
+    "opciones": ["Argentina vs. Uruguay", "Argentina vs. Brasil", "Argentina vs. Chile"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina popularmente al enfrentamiento entre las selecciones de Argentina y Brasil?",
+    "respuesta_resumida": "El Superclásico de las Américas.",
+    "respuesta_ampliada": "Argentina y Brasil protagonizan una de las rivalidades más importantes del planeta, habiéndose enfrentado en finales de Copa América, Copa Confederaciones y en cuatro ediciones de la Copa Mundial (1974, 1978, 1982 y 1990).",
+    "opciones": ["Superclásico de las Américas", "Clásico del Río de la Plata", "Clásico del Pacífico"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del histórico partido entre Argentina y Brasil en los octavos de final del Mundial de Italia 1990?",
+    "respuesta_resumida": "Victoria de Argentina 1 a 0 (con gol de Claudio Caniggia).",
+    "respuesta_ampliada": "El 24 de junio de 1990 en Turín, tras resistir los ataques brasileños, Diego Maradona eludió a varios rivales y asistió a Claudio Caniggia, quien gambeteó al arquero Taffarel para marcar el inolvidable 1-0.",
+    "opciones": ["1 a 0 a favor de Argentina", "2 a 1 a favor de Argentina", "0 a 0 y victoria por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué hito histórico logró Argentina en noviembre de 2023 al vencer 1-0 a Brasil en el Estadio Maracaná?",
+    "respuesta_resumida": "Le quitó a Brasil su invicto histórico como local en Eliminatorias Sudamericanas.",
+    "respuesta_ampliada": "El 21 de noviembre de 2023, con un cabezazo de Nicolás Otamendi, Argentina derrotó 1-0 a Brasil en Río de Janeiro, propinándole la primera derrota en casa de toda su historia en Eliminatorias (tras 64 partidos invicto).",
+    "opciones": ["Le quitó el invicto histórico de local en Eliminatorias", "Lo eliminó de la Copa América", "Fue la mayor goleada en Río de Janeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentina sobre Brasil?",
+    "respuesta_resumida": "6 a 1 (en 1940, en Buenos Aires).",
+    "respuesta_ampliada": "El 5 de marzo de 1940, en el viejo estadio de San Lorenzo por la Copa Roca, Argentina goleó 6-1 a Brasil con tres tantos de Carlos Peucelle, dos de Herminio Masantonio y uno de Emilio Baldonedo.",
+    "opciones": ["6 a 1 (en 1940)", "4 a 1 (en 2025)", "5 a 1 (en 1939)"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección es el rival al que Argentina enfrentó en más finales de la Copa Mundial de la FIFA?",
+    "respuesta_resumida": "Alemania (3 finales: 1986, 1990 y 2014).",
+    "respuesta_ampliada": "Argentina y Alemania protagonizan la final más repetida en la historia de los mundiales: Argentina ganó en México 1986 (3-2) y Alemania se impuso en Italia 1990 (1-0) y Brasil 2014 (1-0).",
+    "opciones": ["Alemania (3 finales)", "Brasil (2 finales)", "Uruguay (2 finales)"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué mundial se originó la fuerte rivalidad futbolística entre Argentina e Inglaterra?",
+    "respuesta_resumida": "En el Mundial de Inglaterra 1966.",
+    "respuesta_ampliada": "En los cuartos de final de Wembley 1966, el capitán argentino Antonio Rattín fue expulsado por el árbitro alemán Rudolf Kreitlein en un partido muy friccionado que Inglaterra ganó 1-0, marcando el inicio de una rivalidad histórica.",
+    "opciones": ["Inglaterra 1966", "México 1986", "Francia 1998"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se resolvió el duelo entre Argentina e Inglaterra en los octavos de final del Mundial de Francia 1998?",
+    "respuesta_resumida": "Empate 2-2 y victoria argentina 4-3 en los penales.",
+    "respuesta_ampliada": "El 30 de junio de 1998 en Saint-Étienne, tras igualar 2-2 en tiempo reglamentario (goles de Batistuta y Zanetti), el arquero Carlos Roa atajó dos penales para darle el pase a cuartos a Argentina.",
+    "opciones": ["Empate 2-2 y 4-3 en penales", "Victoria 2-1 en tiempo suplementario", "Victoria 1-0 con gol de Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuántas veces se enfrentaron Argentina y Países Bajos en instancias decisivas de Copas del Mundo?",
+    "respuesta_resumida": "En 5 mundiales (1974, 1978, 1998, 2014 y 2022).",
+    "respuesta_ampliada": "Argentina y Países Bajos mantienen un historial intenso en mundiales: tras caer en 1974 y 1998, Argentina ganó la final de 1978 y eliminó por penales a los neerlandeses tanto en semifinales de 2014 como en cuartos de final de 2022.",
+    "opciones": ["En 5 mundiales", "En 3 mundiales", "En 2 mundiales"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección derrotó a Argentina en las finales consecutivas de la Copa América 2015 y 2016?",
+    "respuesta_resumida": "Chile (ambas definiciones por penales).",
+    "respuesta_ampliada": "Tanto en Santiago de Chile (2015) como en la Copa América Centenario en Estados Unidos (2016), Argentina y Chile empataron 0-0 tras 120 minutos y la selección trasandina se impuso en la tanda de penales.",
+    "opciones": ["Chile", "Brasil", "Uruguay"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué mundial Argentina eliminó a Uruguay en octavos de final con gol de Pedro Pasculli?",
+    "respuesta_resumida": "En el Mundial de México 1986.",
+    "respuesta_ampliada": "El 16 de junio de 1986 en Puebla, Argentina y Uruguay disputaron su único cruce mundialista desde la final de 1930, con victoria albiceleste por 1-0 gracias al tanto de Pedro Pablo Pasculli.",
+    "opciones": ["México 1986", "Italia 1990", "Argentina 1978"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó la recordada semifinal del Mundial de Italia 1990 entre Argentina y el anfitrión Italia?",
+    "respuesta_resumida": "Empate 1-1 y victoria de Argentina 4-3 en los penales (en Nápoles).",
+    "respuesta_ampliada": "El 3 de julio de 1990 en el estadio San Paolo de Nápoles, Claudio Caniggia empató el gol inicial de Schillaci y Sergio Goycochea atajó dos penales para eliminar al equipo local.",
+    "opciones": ["Empate 1-1 y 4-3 en penales", "Victoria 2-1 en suplementario", "Victoria 1-0 en los 90 minutos"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué trofeo amistoso histórico disputaron Argentina y Uruguay entre 1905 y 1992?",
+    "respuesta_resumida": "La Copa Lipton (y también la Copa Newton).",
+    "respuesta_ampliada": "Donada por el magnate escocés Thomas Lipton en 1905, la Copa Lipton se disputó en 29 ediciones entre Argentina y Uruguay, con 18 conquistas para el seleccionado argentino.",
+    "opciones": ["Copa Lipton y Copa Newton", "Copa Roca", "Copa Dittborn"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se llamaba el trofeo bilateral que disputaban históricamente Argentina y Brasil desde 1914?",
+    "respuesta_resumida": "La Copa Roca (luego reemplazada por el Superclásico de las Américas).",
+    "respuesta_ampliada": "Instituida en 1914 por el expresidente argentino Julio Argentino Roca, la Copa Roca se jugó en 11 ediciones hasta 1976 antes de dar paso al Superclásico de las Américas en 2011.",
+    "opciones": ["Copa Roca", "Copa Chevalier Boutell", "Copa Rosa Chevallier"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En cuántas ediciones de la Copa Mundial se enfrentaron Argentina y Nigeria en fase de grupos?",
+    "respuesta_resumida": "En 5 mundiales (1994, 2002, 2010, 2014 y 2018).",
+    "respuesta_ampliada": "Argentina y Nigeria protagonizaron el cruce de fase de grupos más repetido en la era moderna de los mundiales, con cinco victorias argentinas en los cinco enfrentamientos.",
+    "opciones": ["En 5 mundiales", "En 3 mundiales", "En 4 mundiales"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección fue rival de Argentina en el debut mundialista de 1930, en 1978, en octavos de 2018 y en la final de 2022?",
+    "respuesta_resumida": "Francia.",
+    "respuesta_ampliada": "El historial mundialista entre Argentina y Francia suma cuatro duelos memorables: triunfos argentinos en 1930 (1-0), 1978 (2-1) y la final de 2022 (3-3 y penales), y victoria francesa en octavos de 2018 (4-3).",
+    "opciones": ["Francia", "Italia", "Bélgica"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué resultado obtuvo Argentina ante Brasil en marzo de 2025 en el Estadio Monumental por las Eliminatorias 2026?",
+    "respuesta_resumida": "Goleada de Argentina 4 a 1.",
+    "respuesta_ampliada": "El 25 de marzo de 2025 en Buenos Aires, el día que selló su clasificación al Mundial 2026, Argentina goleó 4-1 a Brasil con tantos de Julián Álvarez, Enzo Fernández, Alexis Mac Allister y Giuliano Simeone.",
+    "opciones": ["4 a 1 a favor de Argentina", "2 a 0 a favor de Argentina", "3 a 1 a favor de Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección eliminó a Argentina en los cuartos de final del Mundial de Alemania 2006?",
+    "respuesta_resumida": "Alemania (por penales, tras empatar 1-1).",
+    "respuesta_ampliada": "El 30 de junio de 2006 en Berlín, Roberto Ayala abrió el marcador para Argentina, Miroslav Klose empató a diez minutos del final y Alemania ganó 4-2 en la definición desde los doce pasos.",
+    "opciones": ["Alemania", "Inglaterra", "Portugal"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección sorprendió a Argentina venciendo 1-0 en el partido inaugural del Mundial de Italia 1990?",
+    "respuesta_resumida": "Camerún.",
+    "respuesta_ampliada": "El 8 de junio de 1990 en Milán, Camerún derrotó 1-0 a la selección campeona defensora con gol de cabeza de François Omam-Biyik, pese a terminar el encuentro con nueve jugadores.",
+    "opciones": ["Camerún", "Rumania", "Unión Soviética"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del partido entre Argentina y México en la fase de grupos del Mundial de Qatar 2022?",
+    "respuesta_resumida": "Victoria de Argentina 2 a 0 (goles de Messi y Enzo Fernández).",
+    "respuesta_ampliada": "El 26 de noviembre de 2022 en Lusail, en un partido clave tras la derrota ante Arabia Saudita, Lionel Messi abrió el marcador con un remate rasante desde afuera del área y Enzo Fernández selló el 2-0 con un golazo al ángulo.",
+    "opciones": ["2 a 0 a favor de Argentina", "1 a 0 a favor de Argentina", "3 a 1 a favor de Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué instancia del Mundial de Brasil 2014 Argentina eliminó a Bélgica después de 24 años sin llegar a semifinales?",
+    "respuesta_resumida": "En cuartos de final (victoria 1-0 con gol de Gonzalo Higuaín).",
+    "respuesta_ampliada": "El 5 de julio de 2014 en Brasilia, un temprano gol de volea de Gonzalo Higuaín a los 8 minutos permitió a Argentina vencer 1-0 a Bélgica y regresar a una semifinal mundialista por primera vez desde 1990.",
+    "opciones": ["Cuartos de final (1-0)", "Octavos de final (2-1)", "Semifinal (2-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección sudamericana eliminó a Argentina por penales en la Copa América 2011 disputada en suelo argentino?",
+    "respuesta_resumida": "Uruguay (en Santa Fe).",
+    "respuesta_ampliada": "El 16 de julio de 2011 en el estadio de Colón de Santa Fe, Argentina y Uruguay empataron 1-1 y la Celeste avanzó por penales (5-4) rumbo a su 15.º título continental.",
+    "opciones": ["Uruguay", "Brasil", "Paraguay"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué selección venció 5-0 a Argentina en el Estadio Monumental en septiembre de 1993 por las Eliminatorias?",
+    "respuesta_resumida": "Colombia.",
+    "respuesta_ampliada": "El 5 de septiembre de 1993, Colombia derrotó 5-0 a Argentina en Buenos Aires, cortando un invicto de seis años como local y obligando a la Albiceleste a jugar el repechaje ante Australia para clasificar a Estados Unidos 1994.",
+    "opciones": ["Colombia", "Brasil", "Chile"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se definió la recordada semifinal de la Copa América 2021 entre Argentina y Colombia?",
+    "respuesta_resumida": "Empate 1-1 y victoria argentina 3-2 en los penales (con tres atajadas de Dibu Martínez).",
+    "respuesta_ampliada": "El 6 de julio de 2021 en Brasilia, tras empatar 1-1 en los 90 minutos, Emiliano Martínez atajó tres disparos en la tanda de penales y clasificó a Argentina a la final del Maracaná.",
+    "opciones": ["Empate 1-1 y 3-2 en penales", "Victoria 2-1 en los 90 minutos", "Victoria 1-0 con gol de Messi"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Contra qué selección jugó Argentina el partido de repechaje intercontinental para clasificar al Mundial de Estados Unidos 1994?",
+    "respuesta_resumida": "Contra Australia (empate 1-1 en Sídney y triunfo 1-0 en Buenos Aires).",
+    "respuesta_ampliada": "Con el regreso de Diego Maradona al seleccionado, Argentina empató 1-1 en Sídney y ganó 1-0 en el Monumental con gol de Gabriel Batistuta en noviembre de 1993 para asegurar su boleto a Estados Unidos 1994.",
+    "opciones": ["Australia", "Nueva Zelanda", "Costa Rica"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos disputados en la historia de la Selección Argentina Mayor?",
+    "respuesta_resumida": "Lionel Messi (con más de 200 partidos oficiales) [1.2.5].",
+    "respuesta_ampliada": "Desde su debut en agosto de 2005 hasta su despedida oficial en 2026, Lionel Messi superó ampliamente el récord previo de Javier Mascherano (147), estableciendo una marca histórica superior a los 205 encuentros con la Selección Absoluta [1.2.5, 1.4.4].",
+    "opciones": ["Lionel Messi", "Javier Mascherano", "Javier Zanetti"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo goleador histórico de la Selección Argentina Mayor?",
+    "respuesta_resumida": "Lionel Messi (126 goles) [1.2.5].",
+    "respuesta_ampliada": "En junio de 2016 Lionel Messi superó los 54 tantos de Gabriel Batistuta y continuó ampliando la marca hasta alcanzar los 126 goles oficiales con la Selección Mayor [1.2.5].",
+    "opciones": ["Lionel Messi", "Gabriel Batistuta", "Sergio Agüero"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el capitán y máxima figura de Argentina en la conquista del Mundial de México 1986?",
+    "respuesta_resumida": "Diego Armando Maradona.",
+    "respuesta_ampliada": "Diego Maradona disputó 91 partidos y anotó 34 goles en la Selección Mayor; en México 1986 marcó 5 tantos y dio 5 asistencias, ganando por unanimidad el Balón de Oro del torneo.",
+    "opciones": ["Diego Armando Maradona", "Daniel Passarella", "Jorge Valdano"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el goleador y Balón de Oro de la Copa Mundial de Argentina 1978?",
+    "respuesta_resumida": "Mario Alberto Kempes (6 goles).",
+    "respuesta_ampliada": "Conocido como 'El Matador', Mario Kempes anotó 6 goles en la fase final de Argentina 1978 (dos ante Polonia, dos ante Perú y dos en la final frente a Países Bajos), consagrándose campeón, goleador y mejor jugador.",
+    "opciones": ["Mario Alberto Kempes", "Leopoldo Jacinto Luque", "René Houseman"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el capitán de la Selección Argentina que levantó la primera Copa del Mundo en 1978?",
+    "respuesta_resumida": "Daniel Alberto Passarella.",
+    "respuesta_ampliada": "El defensor central Daniel Passarella capitaneó al equipo campeón en 1978 y también integró el plantel campeón en México 1986, siendo el único futbolista argentino bicampeón del mundo.",
+    "opciones": ["Daniel Passarella", "Ubaldo Fillol", "Américo Gallego"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué futbolista argentino anotó goles en las finales de los Juegos Olímpicos 2008, Copa América 2021, Finalissima 2022 y Mundial 2022?",
+    "respuesta_resumida": "Ángel Di María [1.3.1, 1.3.2].",
+    "respuesta_ampliada": "Ángel Di María disputó 145 partidos y marcó 31 goles con la Selección Mayor entre 2008 y 2024, convirtiéndose en el único jugador en anotar en finales olímpica, continental, intercontinental y mundial [1.3.1, 1.3.2].",
+    "opciones": ["Ángel Di María", "Lionel Messi", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el arquero titular de Argentina en los Mundiales de 1974, 1978 y 1982, figura clave en el título de 1978?",
+    "respuesta_resumida": "Ubaldo Matildo 'El Pato' Fillol.",
+    "respuesta_ampliada": "Considerado uno de los mejores arqueros de la historia del fútbol, Ubaldo Fillol atajó un penal decisivo ante Polonia y fue la muralla del equipo campeón de 1978.",
+    "opciones": ["Ubaldo Matildo Fillol", "Nery Pumpido", "Sergio Goycochea"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino se convirtió en héroe de los penales en el Mundial de Italia 1990 y las Copas América 1991 y 1993?",
+    "respuesta_resumida": "Sergio Goycochea.",
+    "respuesta_ampliada": "Tras ingresar por la lesión de Nery Pumpido en Italia 1990, Sergio Goycochea atajó penales en cuartos de final ante Yugoslavia y en semifinales ante Italia, repitiendo su eficacia en la Copa América 1993.",
+    "opciones": ["Sergio Goycochea", "Nery Pumpido", "Carlos Roa"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino ganó dos veces consecutivas el Premio The Best de la FIFA y el Trofeo Yashin tras brillar en Qatar 2022 y la Copa América 2024?",
+    "respuesta_resumida": "Emiliano 'Dibu' Martínez.",
+    "respuesta_ampliada": "Con sus atajadas decisivas en las tandas de penales ante Colombia (2021), Países Bajos, Francia (2022) y Ecuador (2024), además de su tapada a Kolo Muani en el minuto 123, 'Dibu' Martínez marcó una época en el arco albiceleste.",
+    "opciones": ["Emiliano 'Dibu' Martínez", "Sergio Romero", "Franco Armani"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién ocupó durante más de una década el puesto de segundo máximo goleador histórico de Argentina con 54 tantos (y 56 contando partidos no oficiales)?",
+    "respuesta_resumida": "Gabriel Omar Batistuta.",
+    "respuesta_ampliada": "Conocido como 'Batigol', Gabriel Batistuta anotó 10 goles en tres mundiales (1994, 1998 y 2002) y fue figura fundamental en las conquistas de las Copas América de 1991 y 1993.",
+    "opciones": ["Gabriel Batistuta", "Hernán Crespo", "Gonzalo Higuaín"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista argentino disputó 147 partidos con la Selección Mayor y ganó dos medallas de oro olímpicas (2004 y 2008)?",
+    "respuesta_resumida": "Javier Mascherano [1.4.4, 1.4.7].",
+    "respuesta_ampliada": "Apodado 'El Jefecito', Javier Mascherano jugó cuatro mundiales (2006, 2010, 2014 y 2018) y fue el emblema defensivo del equipo subcampeón en Brasil 2014 [1.4.3].",
+    "opciones": ["Javier Mascherano", "Esteban Cambiasso", "Fernando Redondo"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral derecho argentino disputó 145 partidos con la Selección Mayor entre 1994 y 2011?",
+    "respuesta_resumida": "Javier 'Pupi' Zanetti.",
+    "respuesta_ampliada": "Javier Zanetti ostentó durante años el récord absoluto de presencias en la Selección Argentina con 145 partidos oficiales, participando en los Mundiales de 1998 y 2002.",
+    "opciones": ["Javier Zanetti", "Roberto Ayala", "Juan Pablo Sorín"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino es el tercer máximo goleador histórico de la Selección Mayor con 41 tantos?",
+    "respuesta_resumida": "Sergio 'Kun' Agüero.",
+    "respuesta_ampliada": "Sergio Agüero convirtió 41 goles en 101 partidos con la Selección Mayor, integrando el plantel campeón de la Copa América 2021 además de ganar dos Mundiales Sub-20 y el oro olímpico en 2008.",
+    "opciones": ["Sergio 'Kun' Agüero", "Hernán Crespo", "Carlos Tevez"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central capitaneó a la Selección en 63 partidos y disputó 115 encuentros entre 1994 y 2007?",
+    "respuesta_resumida": "Roberto Fabián Ayala.",
+    "respuesta_ampliada": "Conocido como 'El Ratón', Roberto Ayala fue referente de la defensa argentina en tres mundiales (1998, 2002 y 2006) y campeón olímpico en Atenas 2004.",
+    "opciones": ["Roberto Ayala", "Walter Samuel", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor campeón del mundo en 1986 y bicampeón de América (1991 y 1993) fue uno de los caudillos históricos de la zaga argentina?",
+    "respuesta_resumida": "Oscar Ruggeri.",
+    "respuesta_ampliada": "Apodado 'El Cabezón', Oscar Ruggeri jugó 97 partidos con la Selección Argentina, disputó tres mundiales (1986, 1990 y 1994) y capitaneó al equipo campeón de la Copa América 1993.",
+    "opciones": ["Oscar Ruggeri", "José Luis Brown", "Néstor Sensini"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué futbolista argentino fue apodado 'El Charro' y brilló en la década de 1940 ganando tres Campeonatos Sudamericanos?",
+    "respuesta_resumida": "José Manuel Moreno.",
+    "respuesta_ampliada": "Considerado por muchos historiadores como el jugador más completo de su época, José Manuel Moreno marcó 19 goles en 34 partidos con la Selección Argentina.",
+    "opciones": ["José Manuel Moreno", "Adolfo Pedernera", "Ángel Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho de Racing Club fue ídolo popular de la Selección Argentina en las décadas de 1950 y 1960 por su gambeta?",
+    "respuesta_resumida": "Oreste Omar Corbatta.",
+    "respuesta_ampliada": "Apodado 'El Loco', Oreste Corbatta ganó los Campeonatos Sudamericanos de 1957 y 1959 y disputó el Mundial de Suecia 1958, dejando una huella imborrable por su habilidad en la raya.",
+    "opciones": ["Oreste Omar Corbatta", "René Houseman", "Ermindo Onega"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué número 10 de Independiente y de la Selección Argentina fue campeón del mundo en 1978 y 1986?",
+    "respuesta_resumida": "Ricardo Enrique Bochini.",
+    "respuesta_ampliada": "Ídolo máximo de Independiente, Ricardo Bochini integró el plantel campeón del mundo en México 1986, ingresando en la semifinal frente a Bélgica para tirar paredes con Diego Maradona.",
+    "opciones": ["Ricardo Enrique Bochini", "Norberto Alonso", "Osvaldo Ardiles"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino anotó 35 goles en 64 partidos con la Selección y fue el máximo artillero de las Eliminatorias para Alemania 2006?",
+    "respuesta_resumida": "Hernán Crespo.",
+    "respuesta_ampliada": "Hernán Crespo ocupa el cuarto lugar en la tabla histórica de goleadores de la Selección Argentina, habiendo disputado los Mundiales de 1998, 2002 y 2006.",
+    "opciones": ["Hernán Crespo", "Gonzalo Higuaín", "Claudio López"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino marcó 31 goles en 75 partidos y fue pieza clave en la campaña subcampeona del Mundial de Brasil 2014?",
+    "respuesta_resumida": "Gonzalo 'Pipita' Higuaín.",
+    "respuesta_ampliada": "Gonzalo Higuaín anotó un triplete ante Corea del Sur en Sudáfrica 2010 y el gol decisivo ante Bélgica en cuartos de final de Brasil 2014.",
+    "opciones": ["Gonzalo Higuaín", "Carlos Tevez", "Diego Milito"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué futbolista argentino ganó la medalla de oro en Atenas 2004 siendo el goleador del torneo olímpico con 8 tantos?",
+    "respuesta_resumida": "Carlos Tevez.",
+    "respuesta_ampliada": "Conocido como 'El Apache', Carlos Tevez disputó 76 partidos con la Selección Mayor, jugó los Mundiales de 2006 y 2010 y fue la máxima figura del oro olímpico de 2004.",
+    "opciones": ["Carlos Tevez", "Javier Saviola", "Andrés D'Alessandro"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central fue el motor del mediocampo campeón de Scaloni en 2021, 2022 y 2024, apodado 'El Motorcito'?",
+    "respuesta_resumida": "Rodrigo De Paul.",
+    "respuesta_ampliada": "Rodrigo De Paul se convirtió en el socio inseparable de Lionel Messi dentro de la cancha, dando la asistencia del título en el Maracaná en 2021 y siendo titular indiscutido en Qatar 2022 y la Copa América 2024.",
+    "opciones": ["Rodrigo De Paul", "Leandro Paredes", "Giovani Lo Celso"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central disputó más de 120 partidos con la Selección y fue pilar defensivo en la Copa América 2021, Mundial 2022 y Copa América 2024?",
+    "respuesta_resumida": "Nicolás Otamendi.",
+    "respuesta_ampliada": "Conocido como 'El General', Nicolás Otamendi jugó todos los minutos del Mundial de Qatar 2022 y superó el centenar de presencias con la camiseta albiceleste.",
+    "opciones": ["Nicolás Otamendi", "Cristian 'Cuti' Romero", "Marcos Rojo"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el arquero símbolo de la Selección Argentina durante la década de 1920, famoso por sus actuaciones en los Sudamericanos de 1921 y 1925?",
+    "respuesta_resumida": "Américo Tesoriere.",
+    "respuesta_ampliada": "Ídolo de Boca Juniors, Américo Tesoriere fue el primer gran arquero ídolo popular de la Selección Argentina, manteniendo su valla invicta en todo el Sudamericano de 1921.",
+    "opciones": ["Américo Tesoriere", "Ángel Bossio", "Antonio Roma"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero cordobés apodado 'La Araña' marcó 4 goles en el Mundial de Qatar 2022 y fue campeón de América en 2021 y 2024?",
+    "respuesta_resumida": "Julián Álvarez.",
+    "respuesta_ampliada": "Julián Álvarez se ganó la titularidad durante el Mundial de Qatar 2022 anotando ante Polonia, Australia y un doblete memorable frente a Croacia en semifinales.",
+    "opciones": ["Julián Álvarez", "Lautaro Martínez", "Paulo Dybala"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico que condujo a la Selección Argentina a ganar su primera Copa del Mundo en 1978?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "Asumió en 1974 tras el Mundial de Alemania, reestructuró el trabajo de selecciones juveniles y mayores, y conquistó el Mundial de Argentina 1978 y el Mundial Juvenil de Japón 1979.",
+    "opciones": ["César Luis Menotti", "Carlos Salvador Bilardo", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a la Selección Argentina campeona del mundo en México 1986 y subcampeona en Italia 1990?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "Conocido como 'El Narigón' o 'El Doctor', Carlos Bilardo implementó un innovador esquema táctico (3-5-2) alrededor de Diego Maradona, logrando el título en 1986 y el subcampeonato en 1990.",
+    "opciones": ["Carlos Salvador Bilardo", "César Luis Menotti", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién es el entrenador más ganador de títulos oficiales con la Selección Argentina Mayor en la era moderna?",
+    "respuesta_resumida": "Lionel Scaloni (4 títulos: Copa América 2021, Finalissima 2022, Mundial 2022 y Copa América 2024).",
+    "respuesta_ampliada": "Lionel Scaloni asumió inicialmente de forma interina en 2018 y construyó un ciclo histórico que conquistó cuatro trofeos oficiales consecutivos y mantuvo un invicto de 36 partidos.",
+    "opciones": ["Lionel Scaloni", "Guillermo Stábile", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico ganó más títulos oficiales en toda la historia de la Selección Argentina contando los antiguos Campeonatos Sudamericanos?",
+    "respuesta_resumida": "Guillermo Stábile (6 Campeonatos Sudamericanos y 1 Campeonato Panamericano).",
+    "respuesta_ampliada": "Entre 1939 y 1958, Guillermo Stábile dirigió 127 partidos oficiales y conquistó los Sudamericanos de 1941, 1945, 1946, 1947, 1955 y 1957, además del Panamericano de 1960 en un breve regreso.",
+    "opciones": ["Guillermo Stábile", "Lionel Scaloni", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó el bicampeonato de Copa América en 1991 y 1993, la Copa Confederaciones 1992 y la Copa Artemio Franchi 1993?",
+    "respuesta_resumida": "Alfio 'Coco' Basile.",
+    "respuesta_ampliada": "Durante su primer ciclo entre 1991 y 1994, Alfio Basile obtuvo cuatro títulos oficiales y logró una marca de 31 partidos invicto.",
+    "opciones": ["Alfio Basile", "Daniel Passarella", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a la Selección Argentina en el Mundial de Francia 1998 y obtuvo la medalla de plata olímpica en Atlanta 1996?",
+    "respuesta_resumida": "Daniel Alberto Passarella.",
+    "respuesta_ampliada": "Tras dirigir a River Plate, Daniel Passarella asumió en 1994 y lideró el proceso clasificatorio y mundialista de Francia 1998, alcanzando los cuartos de final.",
+    "opciones": ["Daniel Passarella", "Marcelo Bielsa", "José Néstor Pékerman"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Argentina en las Eliminatorias récord rumbo a Corea-Japón 2002 y ganó la primera medalla de oro olímpica en Atenas 2004?",
+    "respuesta_resumida": "Marcelo Bielsa.",
+    "respuesta_ampliada": "Conocido como 'El Loco', Marcelo Bielsa lideró una de las mejores eliminatorias sudamericanas de la historia (43 puntos sobre 54) y coronó su ciclo con el oro olímpico invicto en Atenas 2004.",
+    "opciones": ["Marcelo Bielsa", "José Pékerman", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó tres Mundiales Sub-20 con Argentina (1995, 1997 y 2001) y luego dirigió a la Selección Mayor en Alemania 2006?",
+    "respuesta_resumida": "José Néstor Pékerman.",
+    "respuesta_ampliada": "José Pékerman revolucionó las divisiones juveniles de la AFA desde 1994, formó a la base de jugadores de las siguientes dos décadas y condujo a la Mayor hasta cuartos de final en Alemania 2006.",
+    "opciones": ["José Néstor Pékerman", "Hugo Tocalli", "Francisco Ferraro"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador llevó a Argentina a la final del Mundial de Brasil 2014 tras 24 años sin superar los cuartos de final?",
+    "respuesta_resumida": "Alejandro Sabella.",
+    "respuesta_ampliada": "Conocido como 'Pachorra', Alejandro Sabella dirigió entre 2011 y 2014, consolidó un equipo sólido alrededor de Lionel Messi y alcanzó el subcampeonato mundial en el Maracaná.",
+    "opciones": ["Alejandro Sabella", "Sergio Batista", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico de la Selección Argentina durante el Mundial de Sudáfrica 2010?",
+    "respuesta_resumida": "Diego Armando Maradona.",
+    "respuesta_ampliada": "Diego Maradona asumió como entrenador de la Selección Mayor en noviembre de 2008, logró la agónica clasificación en Montevideo y condujo al equipo hasta cuartos de final en Sudáfrica 2010.",
+    "opciones": ["Diego Armando Maradona", "Sergio Batista", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Argentina en las dos finales consecutivas de Copa América en 2015 y 2016?",
+    "respuesta_resumida": "Gerardo 'Tata' Martino.",
+    "respuesta_ampliada": "Tras dirigir a Newell's Old Boys y al FC Barcelona, Gerardo Martino condujo a la Selección Argentina entre 2014 y 2016, alcanzando dos finales continentales sin derrotas en tiempo reglamentario.",
+    "opciones": ["Gerardo Martino", "Edgardo Bauza", "Jorge Sampaoli"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó la medalla de oro en los Juegos Olímpicos de Pekín 2008 y luego dirigió a la Selección Mayor en la Copa América 2011?",
+    "respuesta_resumida": "Sergio 'Checho' Batista.",
+    "respuesta_ampliada": "Campeón mundial como jugador en 1986, Sergio Batista condujo al seleccionado Sub-23 campeón olímpico en Pekín 2008 y estuvo al frente de la Selección Mayor entre 2010 y 2011.",
+    "opciones": ["Sergio Batista", "Julio Olarticoechea", "Nery Pumpido"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a la Selección Argentina en la Copa Mundial de Rusia 2018?",
+    "respuesta_resumida": "Jorge Sampaoli.",
+    "respuesta_ampliada": "Jorge Sampaoli asumió en 2017 durante la recta final de las Eliminatorias, logró el boleto en Quito y dirigió al equipo en Rusia 2018 hasta la eliminación en octavos de final ante Francia.",
+    "opciones": ["Jorge Sampaoli", "Edgardo Bauza", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a la Selección Argentina en el Mundial de Alemania Federal 1974?",
+    "respuesta_resumida": "Vladislao Cap.",
+    "respuesta_ampliada": "Tras la clasificación obtenida en el ciclo de Enrique Omar Sívori, Vladislao Cap condujo al seleccionado argentino en la Copa del Mundo de 1974, alcanzando la segunda fase.",
+    "opciones": ["Vladislao Cap", "Enrique Omar Sívori", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué recordado técnico dirigió a Argentina en los Mundiales de Chile 1962 e Inglaterra 1966?",
+    "respuesta_resumida": "Juan Carlos 'Toto' Lorenzo.",
+    "respuesta_ampliada": "Juan Carlos Lorenzo estuvo al frente del seleccionado nacional en dos Copas del Mundo consecutivas, alcanzando los cuartos de final en Inglaterra 1966.",
+    "opciones": ["Juan Carlos Lorenzo", "Osvaldo Zubeldía", "José María Minella"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentina en la Copa de las Naciones de 1964 donde venció a Brasil, Portugal e Inglaterra?",
+    "respuesta_resumida": "José María Minella.",
+    "respuesta_ampliada": "Histórico entrenador de River Plate, José María Minella condujo a la Selección Argentina entre 1964 y 1965, logrando el prestigioso título invicto en territorio brasileño.",
+    "opciones": ["José María Minella", "Renato Cesarini", "Adolfo Pedernera"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el entrenador que dirigió a Argentina en las Eliminatorias de 1969 cuando quedó fuera del Mundial de México 1970?",
+    "respuesta_resumida": "Adolfo Pedernera.",
+    "respuesta_ampliada": "A pesar de haber sido una de las máximas glorias como futbolista en la década de 1940, Adolfo Pedernera asumió de urgencia en 1969 y no logró evitar la eliminación ante Perú en La Bombonera.",
+    "opciones": ["Adolfo Pedernera", "Humberto Maschio", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Argentina en el Campeonato Sudamericano de Buenos Aires 1959 (I) donde la Selección salió campeona invicta?",
+    "respuesta_resumida": "El triunvirato integrado por Victorio Spinetto, José Della Torre y José Barreiro.",
+    "respuesta_ampliada": "Tras la salida de Guillermo Stábile luego del Mundial 1958, la AFA designó una dupla/triunvirato técnico que devolvió rápidamente a Argentina al título continental en abril de 1959.",
+    "opciones": ["Victorio Spinetto, José Della Torre y José Barreiro", "Guillermo Stábile", "Helenio Herrera"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo a la Selección Sub-20 campeona mundial en Canadá 2007 y también dirigió a la Mayor entre 2016 y 2017?",
+    "respuesta_resumida": "Hugo Tocalli (Sub-20 2007) y Edgardo Bauza (Mayor 2016-2017).",
+    "respuesta_ampliada": "Hugo Tocalli fue el continuador de la escuela juvenil de Pékerman ganando Canadá 2007, mientras que Edgardo 'Patón' Bauza dirigió ocho partidos de la Mayor durante las Eliminatorias para Rusia 2018.",
+    "opciones": ["Edgardo Bauza (en la Mayor 2016-2017)", "Gerardo Martino", "Jorge Sampaoli"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolistas integraron el cuerpo técnico principal de Lionel Scaloni en las conquistas de 2021, 2022 y 2024?",
+    "respuesta_resumida": "Pablo Aimar, Walter Samuel y Roberto Ayala.",
+    "respuesta_ampliada": "Junto al preparador físico Luis Martín y el entrenador de arqueros Martín Tocalli, Lionel Scaloni conformó un cuerpo técnico integrado por tres exjugadores históricos del seleccionado nacional.",
+    "opciones": ["Pablo Aimar, Walter Samuel y Roberto Ayala", "Javier Mascherano, Gabriel Heinze y Hernán Crespo", "Juan Sebastián Verón, Ariel Ortega y Javier Zanetti"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a la Selección Argentina en el primer Campeonato Sudamericano disputado en Buenos Aires en 1916?",
+    "respuesta_resumida": "No hubo director técnico formal (la alineación la definía la comisión de selección de la AFA).",
+    "respuesta_ampliada": "En las primeras décadas del fútbol argentino, la figura del director técnico aún no existía como tal y los equipos eran seleccionados por dirigentes o por el propio capitán dentro del campo.",
+    "opciones": ["No existía el cargo de DT (definía una comisión)", "Alejandro Watson Hutton", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a la Selección Argentina en el Mundial de Italia 1934?",
+    "respuesta_resumida": "Felipe Pascucci.",
+    "respuesta_ampliada": "Ante la negativa de los clubes profesionales argentinos de ceder jugadores, el técnico italiano radicado en Argentina Felipe Pascucci viajó con un plantel amateur que cayó 3-2 ante Suecia en su único encuentro.",
+    "opciones": ["Felipe Pascucci", "Francisco Olazar", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el técnico que dirigió a la Selección Sub-20 campeona mundial en Países Bajos 2005 con Lionel Messi como figura?",
+    "respuesta_resumida": "Francisco Ferraro.",
+    "respuesta_ampliada": "Francisco 'Pancho' Ferraro condujo al seleccionado Sub-20 que conquistó el quinto título mundial juvenil en Utrecht en julio de 2005, con Lionel Messi como goleador y Balón de Oro.",
+    "opciones": ["Francisco Ferraro", "José Pékerman", "Hugo Tocalli"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo a la Selección Argentina en los Juegos Olímpicos de Ámsterdam 1928 donde ganó la medalla de plata?",
+    "respuesta_resumida": "José Lago Millán.",
+    "respuesta_ampliada": "El español radicado en Argentina José Lago Millán fue el encargado de dirigir la delegación argentina en los Juegos Olímpicos de 1928, alcanzando la final ante Uruguay.",
+    "opciones": ["José Lago Millán", "Francisco Olazar", "Ángel Vázquez"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico dirigió a Argentina en la Copa América 1989 en Brasil, donde el equipo obtuvo el tercer puesto?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "Como preparación rumbo a Italia 1990, Carlos Bilardo dirigió al seleccionado en la Copa América de Brasil 1989, presentando por primera vez juntos a Diego Maradona y Claudio Caniggia.",
+    "opciones": ["Carlos Salvador Bilardo", "Alfio Basile", "César Luis Menotti"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántas ediciones de la Copa Mundial de la FIFA disputó en total la Selección Argentina hasta 2026?",
+    "respuesta_resumida": "19 participaciones mundialistas (de 23 ediciones disputadas).",
+    "respuesta_ampliada": "Argentina estuvo presente en 19 Copas del Mundo (1930, 1934, 1958, 1962, 1966, y de forma ininterrumpida desde 1974 hasta 2026), ausentándose únicamente en 1938, 1950, 1954 y 1970.",
+    "opciones": ["19 participaciones", "17 participaciones", "21 participaciones"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántas ediciones de la Copa América (incluyendo los Campeonatos Sudamericanos) ha disputado Argentina?",
+    "respuesta_resumida": "44 participaciones (ganando 16 títulos y siendo subcampeona 14 veces).",
+    "respuesta_ampliada": "Desde la edición inaugural de 1916 en Buenos Aires, Argentina participó en 44 de las 48 ediciones disputadas del torneo de selecciones más antiguo del mundo, subiendo al podio en 35 ocasiones.",
+    "opciones": ["44 participaciones", "40 participaciones", "48 participaciones"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa FIFA Confederaciones participó la Selección Argentina?",
+    "respuesta_resumida": "En 3 ediciones (1992, 1995 y 2005).",
+    "respuesta_ampliada": "Argentina ganó la edición inaugural de 1992 en Arabia Saudita y alcanzó la final en las otras dos oportunidades en que participó: 1995 (cayó ante Dinamarca) y 2005 (cayó ante Brasil).",
+    "opciones": ["3 ediciones (1992, 1995 y 2005)", "2 ediciones (1992 y 2005)", "4 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional amistoso de gran prestigio disputó Argentina en 1980 en Montevideo junto a todos los campeones mundiales hasta ese momento?",
+    "respuesta_resumida": "La Copa de Oro de Campeones Mundiales (Mundialito 1980).",
+    "respuesta_ampliada": "Organizado en Uruguay para celebrar los 50 años del primer Mundial, reunió a Uruguay, Argentina, Brasil, Italia, Alemania Federal y Países Bajos (en reemplazo de Inglaterra); Argentina venció 2-1 a Alemania y empató 1-1 con Brasil.",
+    "opciones": ["Mundialito 1980 (Copa de Oro)", "Copa Kirin 1980", "Copa del Atlántico 1976"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántas veces fue Argentina sede de la Copa América / Campeonato Sudamericano?",
+    "respuesta_resumida": "9 veces (1916, 1921, 1925, 1929, 1937, 1946, 1959, 1987 y 2011).",
+    "respuesta_ampliada": "Argentina es el país que más veces organizó el certamen continental a lo largo de la historia, consagrándose campeona como anfitriona en seis de esas nueve ediciones.",
+    "opciones": ["9 veces", "7 veces", "5 veces"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el único Campeonato Sudamericano que se disputó en dos sedes diferentes en el mismo año calendario?",
+    "respuesta_resumida": "El de 1959 (el primero en Argentina en marzo-abril y el segundo en Ecuador en diciembre).",
+    "respuesta_ampliada": "En 1959 se jugaron dos torneos oficiales: el primero en Buenos Aires (ganado por Argentina) y un certamen extraordinario en Guayaquil en diciembre (ganado por Uruguay).",
+    "opciones": ["1959 (Argentina y Ecuador)", "1945 (Chile y Brasil)", "1975 (Sin sede fija)"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué Copa América Argentina anotó 25 goles en apenas 6 partidos (un promedio superior a 4 tantos por encuentro)?",
+    "respuesta_resumida": "En el Campeonato Sudamericano de Lima 1957.",
+    "respuesta_ampliada": "Con la delantera de 'Los Carasucias', Argentina goleó 8-2 a Colombia, 3-0 a Ecuador, 4-0 a Uruguay, 6-2 a Chile y 3-0 a Brasil en una exhibición histórica de fútbol ofensivo.",
+    "opciones": ["Lima 1957", "Montevideo 1942", "Buenos Aires 1946"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional ganó Argentina en 1910 en Buenos Aires para celebrar el centenario de la Revolución de Mayo?",
+    "respuesta_resumida": "La Copa Centenario Revolución de Mayo (antecedente directo de la Copa América).",
+    "respuesta_ampliada": "Disputada entre Argentina, Uruguay y Chile en mayo y junio de 1910, fue el primer torneo internacional sudamericano con más de dos selecciones y fue conquistado por Argentina.",
+    "opciones": ["Copa Centenario Revolución de Mayo", "Copa Lipton", "Copa América Inaugural"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué mundial Argentina superó por primera vez una fase de grupos fuera de Sudamérica?",
+    "respuesta_resumida": "En el Mundial de Inglaterra 1966.",
+    "respuesta_ampliada": "Tras caer en primera ronda en Italia 1934, Suecia 1958 y Chile 1962, Argentina avanzó invicta en su grupo en Inglaterra 1966 tras vencer a España y Suiza y empatar con Alemania Federal.",
+    "opciones": ["Inglaterra 1966", "Suecia 1958", "Alemania 1974"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué mundial Argentina ganó sus tres partidos de fase de grupos con puntaje ideal (9 puntos) por primera vez bajo el formato de 3 puntos por victoria?",
+    "respuesta_resumida": "En Francia 1998 (y luego lo repitió en Alemania 2006, Sudáfrica 2010 y Brasil 2014).",
+    "respuesta_ampliada": "En Francia 1998 Argentina venció 1-0 a Japón, 5-0 a Jamaica y 1-0 a Croacia sin recibir goles en toda la primera fase.",
+    "opciones": ["Francia 1998", "Estados Unidos 1994", "Corea-Japón 2002"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el único Mundial desde 1974 en el que Argentina quedó eliminada en la primera fase?",
+    "respuesta_resumida": "Corea-Japón 2002.",
+    "respuesta_ampliada": "Pese a llegar como una de las grandes favoritas tras arrasar en las Eliminatorias, Argentina venció 1-0 a Nigeria, cayó 1-0 ante Inglaterra y empató 1-1 frente a Suecia, quedando tercera en el grupo.",
+    "opciones": ["Corea-Japón 2002", "Estados Unidos 1994", "Rusia 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional ganó Argentina en 1993 en Mar del Plata enfrentando al campeón de la Eurocopa (Dinamarca)?",
+    "respuesta_resumida": "La Copa Artemio Franchi (actual Finalissima).",
+    "respuesta_ampliada": "El 24 de febrero de 1993 en el estadio José María Minella de Mar del Plata, en el último título de Diego Maradona con la Selección, Argentina empató 1-1 con Dinamarca y ganó 5-4 en los penales.",
+    "opciones": ["Copa Artemio Franchi 1993", "Copa Kirin 1992", "Copa Rey Fahd 1992"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos medallas olímpicas en total obtuvo la Selección Argentina de fútbol masculino a lo largo de la historia?",
+    "respuesta_resumida": "4 medallas (2 de oro en 2004 y 2008; 2 de plata en 1928 y 1996).",
+    "respuesta_ampliada": "Argentina subió cuatro veces al podio olímpico: plata en Ámsterdam 1928 y Atlanta 1996, y oro consecutivo en Atenas 2004 y Pekín 2008.",
+    "opciones": ["4 medallas (2 de oro y 2 de plata)", "3 medallas (2 de oro y 1 de plata)", "2 medallas de oro"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año comenzó a disputarse el formato actual de Eliminatorias Sudamericanas de 'todos contra todos' en el que Argentina participó desde su inicio?",
+    "respuesta_resumida": "En 1996 (rumbo al Mundial de Francia 1998).",
+    "respuesta_ampliada": "Hasta el Mundial de Estados Unidos 1994 las Eliminatorias Sudamericanas se jugaban divididas en grupos; a partir del ciclo 1996-1997 se instauró la liga única de todos contra todos.",
+    "opciones": ["1996 (rumbo a Francia 1998)", "1992 (rumbo a EE.UU. 1994)", "2000 (rumbo a Corea-Japón 2002)"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué ediciones de las Eliminatorias Sudamericanas 'todos contra todos' terminó Argentina en el primer puesto de la tabla?",
+    "respuesta_resumida": "En 4 ocasiones (2002, 2014, 2022 y 2026).",
+    "respuesta_ampliada": "Argentina lideró la tabla general sudamericana rumbo a Corea-Japón 2002 (con Bielsa), Brasil 2014 (con Sabella) y en los dos ciclos consecutivos de Lionel Scaloni hacia Qatar 2022 y Norteamérica 2026.",
+    "opciones": ["2002, 2014, 2022 y 2026", "1998, 2006 y 2022", "Solo en 2002 y 2026"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo juvenil sudamericano otorga clasificación directa al Mundial Sub-20 y Argentina ha ganado en 5 oportunidades?",
+    "respuesta_resumida": "El Campeonato Sudamericano Sub-20 (Juventud de América).",
+    "respuesta_ampliada": "Argentina conquistó el Sudamericano Sub-20 en 1967, 1997, 1999, 2003 y 2015, además de ser la máxima campeona mundial de la categoría con 6 títulos.",
+    "opciones": ["Campeonato Sudamericano Sub-20", "Torneo Preolímpico Sub-23", "Copa Esperanzas de Toulon"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos títulos del Torneo Preolímpico Sudamericano Sub-23 ha ganado Argentina?",
+    "respuesta_resumida": "5 títulos (1960, 1964, 1980, 2004 y 2020).",
+    "respuesta_ampliada": "Con cinco consagraciones, Argentina es una de las selecciones más exitosas en la historia del Torneo Preolímpico organizado por la CONMEBOL.",
+    "opciones": ["5 títulos", "3 títulos", "2 títulos"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué selección venció a Argentina en la final de la Copa Confederaciones 2005 disputada en Frankfurt, Alemania?",
+    "respuesta_resumida": "Brasil (4 a 1).",
+    "respuesta_ampliada": "El 29 de junio de 2005, en la antesala del Mundial de Alemania 2006, Brasil derrotó 4-1 a la Argentina dirigida por José Pékerman en la final del certamen.",
+    "opciones": ["Brasil", "Alemania", "México"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa América debutó el sistema de cuartos de final con eliminación directa tras la fase de grupos?",
+    "respuesta_resumida": "En Ecuador 1993 (donde Argentina se consagró campeona).",
+    "respuesta_ampliada": "Con la incorporación por primera vez de dos selecciones invitadas de CONCACAF (México y Estados Unidos) para completar 12 equipos, Ecuador 1993 estrenó los cuartos de final y coronó a Argentina.",
+    "opciones": ["Ecuador 1993", "Chile 1991", "Uruguay 1995"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos Juegos Panamericanos ganó la Selección Argentina en fútbol masculino (récord absoluto del certamen)?",
+    "respuesta_resumida": "7 medallas de oro panamericanas.",
+    "respuesta_ampliada": "Argentina lidera ampliamente el medallero histórico del fútbol masculino en los Juegos Panamericanos con 7 oros (1951, 1955, 1959, 1971, 1995, 2003 y 2019).",
+    "opciones": ["7 medallas de oro", "5 medallas de oro", "4 medallas de oro"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué mundial Argentina disputó cuatro definiciones por penales a lo largo de toda su historia mundialista, ganando 6 de 7 tandas?",
+    "respuesta_resumida": "Es la selección con más tandas de penales ganadas en la historia de los Mundiales (6 victorias en 7 definiciones).",
+    "respuesta_ampliada": "Argentina ganó por penales ante Yugoslavia e Italia (1990), Inglaterra (1998), Países Bajos (2014), y Países Bajos y Francia (2022), cayendo únicamente ante Alemania (2006).",
+    "opciones": ["6 victorias en 7 tandas (récord mundial)", "5 victorias en 6 tandas", "4 victorias en 5 tandas"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional ganó la Selección Argentina Sub-20 en 1979 con Diego Maradona y Ramón Díaz como figuras?",
+    "respuesta_resumida": "La Copa Mundial Juvenil de Japón 1979.",
+    "respuesta_ampliada": "Dirigida por César Luis Menotti, la Selección Juvenil ganó todos sus partidos en Tokio y derrotó 3-1 a la Unión Soviética en la final el 7 de septiembre de 1979.",
+    "opciones": ["Mundial Juvenil Japón 1979", "Torneo de Toulon 1975", "Sudamericano Sub-20 1979"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué Copa América Argentina anotó 11 goles en los tres partidos de fase de grupos sin recibir ninguno en contra en 2024?",
+    "respuesta_resumida": "En la Copa América 2024 (5 goles en fase de grupos y solo 1 recibido en todo el torneo).",
+    "respuesta_ampliada": "En Estados Unidos 2024, Argentina ganó su grupo con puntaje ideal (2-0 a Canadá, 1-0 a Chile y 2-0 a Perú) y apenas recibió un gol en todo el certamen (ante Ecuador en cuartos de final).",
+    "opciones": ["Recibió solo 1 gol en todo el torneo de 2024", "Recibió 4 goles en fase de grupos", "Empató dos partidos en primera ronda"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el único torneo oficial en el que Argentina y Brasil compartieron la organización de una Copa América antes de la pandemia de 2020?",
+    "respuesta_resumida": "Habían sido designados coanfitriones para la edición 2020 (finalmente jugada en Brasil en 2021).",
+    "respuesta_ampliada": "Originalmente la Copa América 2020 iba a disputarse en doble sede entre Argentina y Colombia, pero debido a las restricciones sanitarias de 2021 se trasladó íntegramente a Brasil, donde Argentina fue campeona.",
+    "opciones": ["Iba a ser coanfitriona con Colombia en 2020", "Fue coanfitriona con Uruguay en 1967", "Fue coanfitriona con Chile en 1991"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año la Selección Argentina Sub-17 obtuvo su mejor actuación histórica en un Mundial de la categoría (tercer puesto)?",
+    "respuesta_resumida": "En 1991, 1995 y 2003 (tres veces tercer puesto).",
+    "respuesta_ampliada": "Siendo el único trofeo FIFA masculino que aún le resta conquistar a la AFA, la Selección Sub-17 alcanzó el podio mundial en Italia 1991, Ecuador 1995 y Finlandia 2003.",
+    "opciones": ["1991, 1995 y 2003 (tercer puesto)", "1997 (subcampeona)", "2001 (campeona)"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de La Mosca Tsé-Tsé se convirtió en el himno popular de la hinchada argentina durante el Mundial de Qatar 2022?",
+    "respuesta_resumida": "«Muchachos, ahora nos volvimos a ilusionar».",
+    "respuesta_ampliada": "Adaptada por el hincha Fernando Romero sobre la música de 'Muchachos, esta noche me emborracho' de La Mosca, la canción sonó en cada estadio de Qatar, en los festejos de todo el país y fue cantada por el propio plantel campeón.",
+    "opciones": ["Muchachos, ahora nos volvimos a ilusionar", "Brasil, decime qué se siente", "Volveremos a ser campeones"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de cancha fue el emblema de la hinchada argentina durante el Mundial de Brasil 2014?",
+    "respuesta_resumida": "«Brasil, decime qué se siente».",
+    "respuesta_ampliada": "Con la melodía de 'Bad Moon Rising' de Creedence Clearwater Revival, este cántico retumbó en todos los estadios brasileños durante 2014 recordando el triunfo de Italia 1990 con gol de Caniggia.",
+    "opciones": ["Brasil, decime qué se siente", "Muchachos, ahora nos volvimos a ilusionar", "Vamos, vamos Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué clásico cántico de aliento nació en el Mundial de Argentina 1978 y sigue sonando en cada partido de la Selección?",
+    "respuesta_resumida": "«¡Vamos, vamos, Argentina! ¡Vamos, vamos, a ganar!».",
+    "respuesta_ampliada": "Popularizado masivamente en las tribunas durante la Copa Mundial de 1978 con la música de la canción 'Contagiate mi alegría', se convirtió en el grito de guerra tradicional de la Selección Nacional.",
+    "opciones": ["Vamos, vamos, Argentina", "El que no salta es un inglés", "Volveremos, volveremos"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo tradicional de la Selección Argentina por los colores de su camiseta?",
+    "respuesta_resumida": "La Albiceleste.",
+    "respuesta_ampliada": "El término 'Albiceleste' (blanco y celeste) identifica tanto a la camiseta titular a bastones verticales como a la identidad visual de todos los seleccionados nacionales de la AFA.",
+    "opciones": ["La Albiceleste", "La Celeste y Blanca", "La Scaloneta"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Con qué apodo popular se bautizó al ciclo de la Selección Argentina conducido por Lionel Scaloni entre 2021 y 2024?",
+    "respuesta_resumida": "La Scaloneta.",
+    "respuesta_ampliada": "Nacido como una broma en redes sociales y programas deportivos durante la Copa América 2021, el apodo 'La Scaloneta' fue adoptado con orgullo por los hinchas y jugadores tras conquistar el Maracaná y Qatar 2022.",
+    "opciones": ["La Scaloneta", "La Menottista", "La Máquina Albiceleste"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿De qué color ha sido históricamente la camiseta alternativa (suplente) clásica de la Selección Argentina?",
+    "respuesta_resumida": "Azul marino (o azul oscuro).",
+    "respuesta_ampliada": "Desde mediados del siglo XX, el azul marino se consolidó como la casaca alternativa tradicional de Argentina, con la que disputó partidos históricos como los cuartos de final de México 1986 ante Inglaterra.",
+    "opciones": ["Azul marino", "Negra", "Roja"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿De qué color inédito fue la camiseta alternativa que Argentina utilizó en el Mundial de Qatar 2022 frente a Polonia?",
+    "respuesta_resumida": "Violeta (inspirada en la igualdad de género y el Sol de Mayo).",
+    "respuesta_ampliada": "Por primera vez en su historia, Argentina vistió una camiseta suplente de color violeta con detalles plateados en el triunfo 2-0 ante Polonia el 30 de noviembre de 2022.",
+    "opciones": ["Violeta", "Verde", "Gris plata"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué premio otorgó la FIFA a los simpatizantes de la Selección Argentina en la gala The Best 2022?",
+    "respuesta_resumida": "El Premio FIFA a la Mejor Afición (FIFA Fan Award).",
+    "respuesta_ampliada": "La FIFA distinguió a la hinchada argentina por su masiva presencia y aliento incondicional en Qatar 2022 y por la histórica movilización de más de 5 millones de personas en Buenos Aires durante los festejos del título.",
+    "opciones": ["Premio FIFA a la Mejor Afición", "Premio Fair Play", "Premio al Mejor Espectáculo"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿En qué monumento emblemático de la Ciudad de Buenos Aires se concentran históricamente los festejos populares de la Selección Argentina?",
+    "respuesta_resumida": "En el Obelisco porteño (Avenida 9 de Julio y Corrientes).",
+    "respuesta_ampliada": "Desde 1978 hasta las caravanas de 2021, 2022 y 2024, el Obelisco es el punto de encuentro nacional donde millones de hinchas celebran los títulos de la Selección.",
+    "opciones": ["El Obelisco", "Plaza de Mayo", "Puente de la Mujer"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso baile de festejo de Emiliano 'Dibu' Martínez tras atajar penales se volvió ícono cultural en 2021 y 2022?",
+    "respuesta_resumida": "El baile de hombros de 'Dibu' tras atajar el penal decisivo a Francia (y ante Colombia en 2021).",
+    "respuesta_ampliada": "Tras contener el remate de Kingsley Coman en la final de Qatar 2022, 'Dibu' Martínez realizó un espontáneo bailecito mirando a la tribuna argentina que fue replicado por chicos y grandes en todo el mundo.",
+    "opciones": ["El baile de hombros de Dibu Martínez", "El Topo Gigio", "El baile del robot"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué emblema oficial se sumó encima del escudo de la AFA tras la consagración en Qatar 2022?",
+    "respuesta_resumida": "La tercera estrella dorada (coronando las de 1978 y 1986).",
+    "respuesta_ampliada": "Tras ganar la final en Lusail el 18 de diciembre de 2022, el escudo de la AFA incorporó tres estrellas dispuestas en triángulo representando los tres campeonatos mundiales.",
+    "opciones": ["La tercera estrella dorada", "Un laurel olímpico", "El Sol de Mayo"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso gesto realizó Lionel Messi frente al banco de suplentes de Países Bajos en Qatar 2022 homenajeando a Juan Román Riquelme?",
+    "respuesta_resumida": "El festejo del 'Topo Gigio' (manos detrás de las orejas).",
+    "respuesta_ampliada": "Tras convertir su penal en los cuartos de final de Qatar 2022, Messi celebró frente al técnico Louis van Gaal llevando ambas manos a sus orejas, emulando el clásico festejo de Riquelme.",
+    "opciones": ["El festejo del Topo Gigio", "Besarse el escudo", "Señalar el cielo con ambos índices"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión de Lionel Messi tras el partido ante Países Bajos en 2022 se transformó en remeras, tazas y murales en toda Argentina?",
+    "respuesta_resumida": "«¿Qué mirás, bobo? Andá pa' allá».",
+    "respuesta_ampliada": "Pronunciada en plena entrevista televisiva en zona mixta tras la tensión del cruce de cuartos de final, la frase se viralizó instantáneamente como parte del folclore mundialista argentino.",
+    "opciones": ["¿Qué mirás, bobo? Andá pa' allá", "Que la sigan chupando", "No te la puedo creer"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de Rodrigo Bueno dedicada a Diego Maradona suena habitualmente en los estadios cuando juega la Selección?",
+    "respuesta_resumida": "«La Mano de Dios».",
+    "respuesta_ampliada": "Compuesta por Alejandro Romero e interpretada por Rodrigo en el año 2000, 'La Mano de Dios' se convirtió en un clásico emotivo en la previa y entretiempo de los partidos de Argentina.",
+    "opciones": ["La Mano de Dios", "Maradó", "Live is Life"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué tema musical utilizó la FIFA como canción oficial del Mundial de Argentina 1978?",
+    "respuesta_resumida": "«La Marcha del Mundial '78» (compuesta por Ennio Morricone).",
+    "respuesta_ampliada": "El célebre compositor italiano Ennio Morricone creó la música oficial de Argentina 1978, acompañada en Argentina por la popular marcha cantada 'Argentina, aquí está el Mundial'.",
+    "opciones": ["La Marcha del Mundial '78 (Ennio Morricone)", "Un'estate italiana", "La Copa de la Vida"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué detalle especial llevaba la camiseta titular de Argentina en el Mundial de Qatar 2022 en la parte trasera del cuello?",
+    "respuesta_resumida": "El Sol de Mayo de la bandera nacional.",
+    "respuesta_ampliada": "El diseño de la casaca campeona en 2022 incluyó un Sol de Mayo dorado en la nuca y franjas en la espalda que simulaban la bandera argentina flameando.",
+    "opciones": ["El Sol de Mayo", "Las Islas Malvinas", "La fecha 1893"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuántas personas aproximadamente salieron a las calles de Buenos Aires el 20 de diciembre de 2022 para recibir a los campeones del mundo?",
+    "respuesta_resumida": "Más de 5 millones de personas (la mayor movilización popular en la historia argentina).",
+    "respuesta_ampliada": "La caravana desde el predio de Ezeiza hacia el centro porteño congregó a más de 5 millones de hinchas, obligando a completar el tramo final en helicóptero ante la multitud que colmó autopistas y avenidas.",
+    "opciones": ["Más de 5 millones de personas", "Alrededor de 1 millón de personas", "2 millones de personas"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cábala histórica del plantel de Carlos Bilardo en México 1986 es recordada por todos los futboleros argentinos?",
+    "respuesta_resumida": "No cambiar de asiento en el micro, escuchar la misma canción de Sergio Denis ('Gigante, chiquito') y comer caramelos antes de salir.",
+    "respuesta_ampliada": "El ciclo de 1986 quedó marcado por innumerables cábalas colectivas, como escuchar el casete de Sergio Denis camino al Estadio Azteca y repetir exactamente los mismos recorridos y ubicaciones.",
+    "opciones": ["Escuchar a Sergio Denis en el micro y repetir asientos", "Usar siempre medias al revés", "Entrar siempre caminando hacia atrás"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cántico de la hinchada argentina surgió durante la Copa América 2024 celebrando el bicampeonato continental y el título mundial?",
+    "respuesta_resumida": "La actualización de «Muchachos» celebrando la tercera estrella y la final ganada en el Maracaná.",
+    "respuesta_ampliada": "Durante Estados Unidos 2024, los hinchas actualizaron la letra de 'Muchachos' para celebrar que la tercera copa ya estaba en casa y recordar las consagraciones ante Brasil y Francia.",
+    "opciones": ["La versión actualizada de Muchachos con la tercera estrella", "Himno a la Alegría", "La Cumbia de los Trapos"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué gesto simbólico caracterizó los festejos de Ángel Di María en cada gol importante con la Selección?",
+    "respuesta_resumida": "Formar un corazón con sus manos.",
+    "respuesta_ampliada": "El festejo formando un corazón con los dedos se volvió la marca registrada de 'Fideo' Di María en goles memorables como los de Pekín 2008, Suiza 2014, el Maracaná 2021 y Lusail 2022.",
+    "opciones": ["Formar un corazón con las manos", "Hacer la venia militar", "Señalar el nombre en su espalda"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué prenda tradicional de la cultura árabe le colocó el Emir de Qatar a Lionel Messi antes de levantar la Copa del Mundo en 2022?",
+    "respuesta_resumida": "Un 'Besht' (túnica negra transparente con bordes dorados).",
+    "respuesta_ampliada": "En la ceremonia de premiación en Lusail, el emir Tamim bin Hamad Al Thani vistió a Messi con un Besht, prenda reservada en el mundo árabe para líderes y grandes celebraciones, creando una postal histórica.",
+    "opciones": ["Un Besht (túnica ceremonial)", "Un turbante blanco", "Una medalla real"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental argentina estrenada en 2023 retrató desde adentro la conquista de Qatar 2022 y se convirtió en la más vista del año en el país?",
+    "respuesta_resumida": "«Muchachos, la película de la gente» (narrada por Guillermo Francella).",
+    "respuesta_ampliada": "Estrenada en diciembre de 2023 con relatos de Hernán Casciari en la voz de Guillermo Francella, superó el millón de espectadores en cines reviviendo la pasión de los hinchas en todo el mundo.",
+    "opciones": ["Muchachos, la película de la gente", "Elijo Creer", "Sean Eternos"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál fue el lema viral de esperanza que acompañó a los hinchas argentinos durante todo el Mundial de Qatar 2022?",
+    "respuesta_resumida": "«Elijo creer» (junto con «Anulo mufa»).",
+    "respuesta_ampliada": "A través de coincidencias históricas entre 1986 y 2022, la frase 'Elijo creer' y la respuesta preventiva 'Anulo mufa' se convirtieron en parte cotidiana del lenguaje popular argentino durante noviembre y diciembre de 2022.",
+    "opciones": ["Elijo creer / Anulo mufa", "Hasta el final", "Todo o nada"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de Queen quedó asociada para siempre al calentamiento previo de Diego Maradona con la Selección?",
+    "respuesta_resumida": "«Live is Life» (de Opus, en la semifinal de Copa UEFA 1989, adoptada también en los homenajes de la Selección).",
+    "respuesta_ampliada": "Aunque ocurrió con el Napoli en Múnich, el baile haciendo jueguitos al ritmo de 'Live is Life' se incorporó como ritual emotivo en los estadios argentinos antes de los partidos de la Selección tras 2020.",
+    "opciones": ["Live is Life", "We Are the Champions", "Bohemian Rhapsody"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día fue declarado feriado nacional en Argentina para celebrar la obtención de la tercera Copa del Mundo en 2022?",
+    "respuesta_resumida": "El martes 20 de diciembre de 2022.",
+    "respuesta_ampliada": "Mediante decreto nacional, el 20 de diciembre de 2022 fue declarado feriado para permitir que millones de argentinos participaran en el recibimiento histórico a los campeones del mundo.",
+    "opciones": ["Martes 20 de diciembre de 2022", "Lunes 19 de diciembre de 2022", "Domingo 18 de diciembre de 2022"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en el partido inaugural del Mundial de Uruguay 1930 se jugaron un tiempo con una pelota argentina y el otro con una uruguaya?",
+    "respuesta_resumida": "Porque ninguna de las dos selecciones quería ceder su balón oficial para la final.",
+    "respuesta_ampliada": "En la final del 30 de julio de 1930 en Montevideo, la FIFA resolvió el desacuerdo sorteando los balones: el primer tiempo se jugó con la pelota argentina ('Tiento', terminando 2-1 para Argentina) y el segundo con la uruguaya ('T-Model', ganando Uruguay 4-2).",
+    "opciones": ["Por desacuerdo sobre qué balón oficial usar", "Porque se pinchó la primera pelota en el entretiempo", "Por una regla experimental de la FIFA"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo consiguió la utilería argentina las camisetas azules con las que Maradona anotó los dos goles históricos ante Inglaterra en México 1986?",
+    "respuesta_resumida": "Las compraron de urgencia en una tienda deportiva de Ciudad de México y les cosieron escudos y números a mano.",
+    "respuesta_ampliada": "Como Carlos Bilardo consideró que las camisetas suplentes de algodón eran demasiado pesadas para el calor del mediodía mexicano, mandó al utilero Rubén Moschella a recorrer tiendas hasta hallar unas remeras azules livianas, a las que empleadas del club América les cosieron escudos de la AFA y números plateados de fútbol americano.",
+    "opciones": ["Las compraron de urgencia en una tienda y les cosieron escudos", "Las prestó la selección de México", "Las enviaron en avión desde Buenos Aires esa misma mañana"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué Argentina jugó contra Francia en el Mundial de 1978 con una camiseta verde y blanca a rayas en Mar del Plata?",
+    "respuesta_resumida": "Porque ambos equipos llevaron camisetas similares y Argentina usó las del club local Kimberley.",
+    "respuesta_ampliada": "El 6 de junio de 1978, ante la confusión televisiva en blanco y negro entre la casaca albiceleste y la azul francesa, el árbitro pidió cambiar de indumentaria y Argentina disputó el partido con las camisetas verdes y blancas del Club Atlético Kimberley de Mar del Plata.",
+    "opciones": ["Usó camisetas del club Kimberley de Mar del Plata", "Fue un homenaje ecológico", "Extraviaron el equipaje en el viaje"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito ocurrió en el partido debut de Argentina en el Mundial de Suecia 1958 frente a Alemania Federal?",
+    "respuesta_resumida": "Argentina tuvo que jugar con las camisetas amarillas del club local IFK Malmö.",
+    "respuesta_ampliada": "Debido a que la AFA solo había llevado el juego titular celeste y blanco y la FIFA consideró que se confundía con el blanco de Alemania, Argentina pidió prestadas las casacas amarillas del club sueco IFK Malmö, cayendo 3 a 1.",
+    "opciones": ["Jugó con camisetas amarillas del club sueco IFK Malmö", "Jugó con las camisetas dadas vuelta al revés", "El partido se suspendió por falta de indumentaria"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué el defensor José Luis 'Tata' Brown jugó el final de la final de México 1986 con un agujero hecho a mordiscones en su camiseta?",
+    "respuesta_resumida": "Para meter el pulgar y sostener su brazo derecho tras sufrir una luxación de hombro.",
+    "respuesta_ampliada": "Tras chocar en el segundo tiempo ante Alemania Federal y luxarse el hombro derecho, el 'Tata' Brown se negó a salir reemplazado, rompió el pecho de su camiseta para enganchar el dedo pulgar como cabestrillo y terminó jugando los 90 minutos.",
+    "opciones": ["Para enganchar el pulgar tras luxarse el hombro", "Por un tirón de un delantero alemán", "Por una cábala del entretiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con la pelota de la final de México 1986 tras el pitazo final del árbitro Romualdo Arppi Filho?",
+    "respuesta_resumida": "Nery Pumpido la pateó con todas sus fuerzas hacia lo alto de la tribuna del Estadio Azteca.",
+    "respuesta_ampliada": "En pleno festejo por el 3-2 ante Alemania, el arquero Nery Pumpido revoleó el balón hacia las gradas del Azteca; décadas después fue recuperado por un coleccionista mexicano y subastado.",
+    "opciones": ["Nery Pumpido la pateó a lo alto de la tribuna", "Carlos Bilardo la escondió debajo de su saco", "Se la quedó el árbitro brasileño"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase legendaria le dijo Javier Mascherano a Sergio 'Chiquito' Romero antes de la tanda de penales ante Países Bajos en Brasil 2014?",
+    "respuesta_resumida": "«Hoy te convertís en héroe».",
+    "respuesta_ampliada": "Antes de iniciar los penales de la semifinal en San Pablo el 9 de julio de 2014, Mascherano tomó del rostro a Romero y pronunció esa frase que quedó inmortalizada tras las dos atajadas del arquero.",
+    "opciones": ["Hoy te convertís en héroe", "No te tires antes", "Este partido es nuestro"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curiosa táctica utilizó el arquero Sergio Goycochea en el Mundial de Italia 1990 antes de las tandas de penales?",
+    "respuesta_resumida": "Orinar en el campo de juego rodeado por sus compañeros por cábala.",
+    "respuesta_ampliada": "Antes de los penales ante Yugoslavia en cuartos de final, Goycochea sintió necesidad de ir al baño sin poder salir del campo y sus compañeros lo rodearon en el círculo central; como atajó y ganaron, repitió el ritual en semifinales ante Italia.",
+    "opciones": ["Orinar en el campo rodeado por sus compañeros como cábala", "Cambiar los guantes entre cada penal", "Darle la espalda al ejecutante hasta el silbato"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en el recordado partido del Mundial de Estados Unidos 1994 entre Argentina y Nigeria con el llamado 'bidón' o botella?",
+    "respuesta_resumida": "No fue en 1994, sino en Italia 1990 ante Brasil, donde el jugador brasileño Branco acusó haber tomado agua de un bidón que lo mareó.",
+    "respuesta_ampliada": "Durante el encuentro de octavos de final en Turín el 24 de junio de 1990, mientras atendían a Pedro Troglio, el lateral brasileño Branco bebió de una botella verde del cuerpo médico argentino y luego denunció sentir somnolencia.",
+    "opciones": ["Ocurrió en Italia 1990 ante Brasil (caso Branco)", "Ocurrió en Francia 1998 ante Inglaterra", "Ocurrió en Corea 2002 ante Suecia"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio protagonizó el capitán Antonio Rattín tras ser expulsado en Wembley en el Mundial de Inglaterra 1966?",
+    "respuesta_resumida": "Se sentó en la alfombra roja reservada a la Reina Isabel II y estrujó el banderín inglés.",
+    "respuesta_ampliada": "En protesta por lo que consideró un arbitraje parcial en su expulsión ante Inglaterra, Rattín demoró varios minutos en abandonar el campo, se sentó en la alfombra real y retorció el banderín del córner con la bandera británica.",
+    "opciones": ["Se sentó en la alfombra real y estrujó el banderín inglés", "Se llevó la pelota debajo de la camiseta", "Se negó a saludar al capitán Bobby Moore"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué al arquero argentino Ángel Bossio lo apodaban 'La Maravilla Elástica' tras los Juegos Olímpicos de Ámsterdam 1928?",
+    "respuesta_resumida": "Por sus espectaculares voladas y estiradas acrobáticas que asombraron a la prensa europea.",
+    "respuesta_ampliada": "En la primera presentación oficial de un arquero argentino en Europa en 1928, las atajadas volando de palo a palo de Ángel Bossio causaron sensación entre los periodistas neerlandeses y franceses.",
+    "opciones": ["Por sus estiradas acrobáticas en Ámsterdam 1928", "Porque jugaba con guantes de goma", "Porque atajaba penales con los pies"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cuánto tiempo duró el debut absoluto de Lionel Messi en la Selección Mayor en agosto de 2005?",
+    "respuesta_resumida": "Apenas 47 segundos (fue expulsado al intentar soltarse de un agarrón de camiseta).",
+    "respuesta_ampliada": "En Budapest ante Hungría, Messi ingresó a los 63 minutos y en su primera corrida el defensor Vilmos Vanczák lo tomó de la camiseta; al manotear para soltarse, el árbitro Markus Merk interpretó agresión y le mostró la tarjeta roja directa.",
+    "opciones": ["47 segundos (expulsado en su primera jugada)", "15 minutos", "Todo el segundo tiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto espontáneo realizó el técnico Alejandro Sabella en los cuartos de final de Brasil 2014 ante Bélgica que se volvió meme mundial?",
+    "respuesta_resumida": "Se inclinó hacia atrás casi perdiendo el equilibrio tras un tiro en el travesaño de Gonzalo Higuaín.",
+    "respuesta_ampliada": "Luego de una jugada individual espectacular de Higuaín cuyo remate dio en el horizontal, Sabella cerró los ojos y se fue de espaldas hacia el banco de suplentes como si se desmayara de la emoción.",
+    "opciones": ["Se inclinó hacia atrás casi desmayándose tras un tiro en el travesaño", "Salió corriendo a festejar un gol anulado", "Se cayó sentado sobre una heladera portátil"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió a la Copa del Mundo original mientras el plantel argentino daba la vuelta olímpica en Lusail en diciembre de 2022?",
+    "respuesta_resumida": "Un par de hinchas argentinos infiltrados en el campo le entregaron a Messi una réplica casi idéntica de la copa.",
+    "respuesta_ampliada": "Durante varios minutos de los festejos en el césped de Lusail, Lionel Messi levantó y dio la vuelta con una réplica artesanal llevada por una pareja de hinchas argentinos, hasta que Ángel Di María le advirtió que el trofeo auténtico estaba en otro sector.",
+    "opciones": ["Messi levantó durante minutos una réplica llevada por hinchas", "Se rompió la base de malaquita en el festejo", "La guardaron por error en el vestuario francés"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo se demoró 10 minutos el inicio del partido entre Argentina y Países Bajos en la final del Mundial de 1978?",
+    "respuesta_resumida": "Por la protesta del equipo argentino ante un yeso en la muñeca del jugador neerlandés René van de Kerkhof.",
+    "respuesta_ampliada": "Antes del pitazo inicial en el Monumental, el capitán Daniel Passarella reclamó ante el árbitro Sergio Gonella que el vendaje rígido de Van de Kerkhof era peligroso, obligando al jugador neerlandés a recubrirlo con gomaespuma.",
+    "opciones": ["Por un reclamo argentino sobre el yeso en la muñeca de Van de Kerkhof", "Por la caída de papelitos que tapaban las líneas del área", "Por un corte de luz en las torres del Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué promesa de Carlos Bilardo a sus jugadores tras ganar la final de México 1986 se hizo célebre por su obsesión táctica?",
+    "respuesta_resumida": "Amenazó con renunciar en el vestuario porque Alemania les había hecho dos goles de pelota parada.",
+    "respuesta_ampliada": "En lugar de celebrar eufóricamente tras vencer 3-2 a Alemania en la final, Bilardo ingresó enojado al vestuario reprochando haber recibido dos goles de córner a pesar de haberlo practicado toda la semana.",
+    "opciones": ["Amenazó con renunciar por los dos goles de pelota parada recibidos", "Les pidió jugar un amistoso al día siguiente", "Se negó a subir al avión con la copa"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió durante el vuelo de regreso de la Selección Argentina desde Roma en julio de 1990 tras perder la final ante Alemania?",
+    "respuesta_resumida": "El avión tuvo que aterrizar de emergencia en las islas de Cabo Verde por falta de combustible.",
+    "respuesta_ampliada": "Debido a un fuerte viento en contra sobre el océano Atlántico y el sobrepeso del equipaje, el vuelo chárter de Aerolíneas Argentinas realizó una escala no programada en la isla de Sal (Cabo Verde) antes de continuar hacia Buenos Aires.",
+    "opciones": ["Aterrizó de emergencia en Cabo Verde para cargar combustible", "Fue escoltado por aviones caza sobre el Atlántico", "Desvió su ruta hacia Madrid por tormenta"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó la célebre frase de Diego Maradona 'La Mano de Dios' tras el partido ante Inglaterra en 1986?",
+    "respuesta_resumida": "La pronunció en la conferencia de prensa posterior al partido para explicar el primer gol.",
+    "respuesta_ampliada": "Consultado por los periodistas sobre si había convertido el gol con la mano ante el arquero Peter Shilton, Maradona respondió con picardía que el gol había sido marcado 'un poco con la cabeza de Maradona y otro poco con la mano de Dios'.",
+    "opciones": ["En la conferencia de prensa posterior al partido ante Inglaterra", "En una entrevista radial antes de viajar a México", "En el entretiempo frente a las cámaras de televisión"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso incidente ocurrió con el partido de Eliminatorias entre Brasil y Argentina en San Pablo en septiembre de 2021?",
+    "respuesta_resumida": "El partido fue suspendido a los 5 minutos por el ingreso de agentes sanitarios brasileños al campo de juego.",
+    "respuesta_ampliada": "El 5 de septiembre de 2021, autoridades de la agencia sanitaria ANVISA interrumpieron el encuentro alegando irregularidades migratorias de cuatro futbolistas argentinos provenientes de Inglaterra; finalmente la FIFA dio por suspendido definitivamente el cotejo.",
+    "opciones": ["Fue suspendido a los 5 minutos por agentes sanitarios en cancha", "Se jugó sin árbitro asistente por un corte de tránsito", "Se suspendió por invasión de abejas en el arco"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué futbolista argentino jugó una final de Copa América (1991) con los botines prestados por un compañero tras olvidar los suyos?",
+    "respuesta_resumida": "Claudio Caniggia (o en 1986 Jorge Valdano, quien jugó la final con botines nuevos sin ablandar).",
+    "respuesta_ampliada": "En las concentraciones de la Selección abundan historias de calzado improvisado, como en el Sudamericano de 1955 en Chile cuando varios jugadores debieron cambiar sus tapones de cuero en el entretiempo por la humedad del césped.",
+    "opciones": ["Cambiar tapones de cuero de emergencia en el entretiempo en 1955", "Jugar descalzo el segundo tiempo", "Usar zapatillas de tenis en el césped"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con la camiseta número 10 de Diego Maradona en el Mundial de Estados Unidos 1994 tras el partido ante Nigeria?",
+    "respuesta_resumida": "Fue su último partido oficial en Copas del Mundo tras dar positivo en el control antidopaje.",
+    "respuesta_ampliada": "El 25 de junio de 1994 en Boston, tras vencer 2-1 a Nigeria, una enfermera tomó de la mano a Maradona en el campo para llevarlo al control antidopaje, episodio tras el cual Diego pronunció su histórica frase 'Me cortaron las piernas'.",
+    "opciones": ["Fue su último partido mundialista tras el control antidopaje en Boston", "La intercambió con Pelé en la tribuna", "La subastó al terminar el encuentro"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord curioso ostenta el delantero Martín Palermo en un partido oficial de la Selección Argentina en la Copa América 1999?",
+    "respuesta_resumida": "Erró tres penales en el mismo partido (frente a Colombia).",
+    "respuesta_ampliada": "El 4 de julio de 1999 en Luque, Paraguay, Martín Palermo falló tres tiros desde el punto penal en la derrota 3-0 ante Colombia, ingresando al Libro Guinness de los Récords por esa marca inédita a nivel de selecciones.",
+    "opciones": ["Errar tres penales en un mismo partido ante Colombia", "Anotar tres goles de cabeza en cinco minutos", "Ser expulsado antes de entrar a la cancha"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué el partido entre Argentina y Perú en el Mundial de 1978 se jugó en horario nocturno mientras Brasil jugaba más temprano?",
+    "respuesta_resumida": "Porque el reglamento de la FIFA en 1978 no obligaba aún a jugar en simultáneo la última fecha de grupos.",
+    "respuesta_ampliada": "El 21 de junio de 1978, Brasil venció 3-1 a Polonia por la tarde y Argentina salió a jugar por la noche en Rosario sabiendo que necesitaba ganar por cuatro goles de diferencia, imponiéndose finalmente por 6 a 0.",
+    "opciones": ["El reglamento de 1978 no exigía partidos simultáneos en la última fecha", "Por un corte de energía en Rosario durante la tarde", "Por pedido de la televisión europea"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le dijo Lionel Scaloni a su cuerpo técnico instantes después de que Gonzalo Montiel convirtiera el penal campeón en Qatar 2022?",
+    "respuesta_resumida": "Se quedó sentado en silencio mirando el campo antes de romper en llanto abrazado a Leandro Paredes.",
+    "respuesta_ampliada": "Mientras todo el plantel corría hacia el arco de Montiel, Scaloni permaneció unos segundos inmóvil en el banco procesando la consagración, imagen que recorrió el mundo por su serenidad y emoción contenida.",
+    "opciones": ["Permaneció sentado en silencio unos segundos antes de llorar", "Salió corriendo hasta el córner con la bandera", "Se arrodilló en el centro del campo"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curiosidad une las fechas de nacimiento de los tres directores técnicos campeones del mundo con Argentina (Menotti, Bilardo y Scaloni)?",
+    "respuesta_resumida": "Todos nacieron en provincias del interior del país (Santa Fe y Buenos Aires) y ninguno en la Capital Federal.",
+    "respuesta_ampliada": "César Luis Menotti nació en Rosario (Santa Fe), Carlos Salvador Bilardo en La Plata (Buenos Aires) y Lionel Scaloni en Pujato (Santa Fe), consolidando la tradición federal del fútbol argentino.",
+    "opciones": ["Los tres nacieron fuera de la Capital Federal (Rosario, La Plata y Pujato)", "Los tres nacieron el mismo mes", "Los tres jugaron en el mismo club"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club argentino es conocido mundialmente como 'El Semillero del Mundo' y formó a Diego Maradona, Fernando Redondo, Juan Román Riquelme y Esteban Cambiasso?",
+    "respuesta_resumida": "Asociación Atlética Argentinos Juniors.",
+    "respuesta_ampliada": "Desde su predio en La Paternal, Argentinos Juniors nutrió históricamente a las selecciones juveniles y mayores de Argentina con figuras de talla mundial.",
+    "opciones": ["Argentinos Juniors", "River Plate", "Newell's Old Boys"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿En qué club rosarino dio sus primeros pasos infantiles Lionel Messi antes de viajar a Barcelona?",
+    "respuesta_resumida": "En Newell's Old Boys (luego de iniciarse en el club barrial Grandoli).",
+    "respuesta_ampliada": "Nacido en Rosario en 1987, Lionel Messi jugó en las divisiones infantiles de Newell's Old Boys entre 1994 y 1999 (integrando la recordada 'Máquina del 87') antes de partir a España.",
+    "opciones": ["Newell's Old Boys", "Rosario Central", "Central Córdoba de Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club rosarino surgieron Ángel Di María, Giovani Lo Celso y Cristian 'Kily' González?",
+    "respuesta_resumida": "De Rosario Central.",
+    "respuesta_ampliada": "Las divisiones inferiores de Rosario Central en la ciudad deportiva de Granadero Baigorria formaron a grandes figuras de la Selección Argentina como Ángel Di María, Giovani Lo Celso y César Luis Menotti.",
+    "opciones": ["Rosario Central", "Newell's Old Boys", "Tiro Federal"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club argentino formó en sus inferiores a seis jugadores del plantel campeón del mundo en Qatar 2022 (Julián Álvarez, Enzo Fernández, Gonzalo Montiel, Exequiel Palacios, Germán Pezzella y Guido Rodríguez)?",
+    "respuesta_resumida": "Club Atlético River Plate.",
+    "respuesta_ampliada": "La cantera de River Plate aportó la mayor cantidad de futbolistas formados en sus divisiones inferiores dentro del plantel campeón en Qatar 2022.",
+    "opciones": ["River Plate", "Boca Juniors", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club surgieron Emiliano 'Dibu' Martínez y Sergio 'Kun' Agüero?",
+    "respuesta_resumida": "De Club Atlético Independiente.",
+    "respuesta_ampliada": "Tanto el arquero bicampeón de América y campeón mundial 'Dibu' Martínez como el delantero Sergio Agüero se formaron en las divisiones juveniles de Independiente en Villa Domínico.",
+    "opciones": ["Independiente", "Racing Club", "Lanús"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club de Avellaneda surgieron Rodrigo De Paul, Lautaro Martínez y Marcos Acuña (este último consolidado allí antes de emigrar)?",
+    "respuesta_resumida": "De Racing Club (academia formativa de Rodrigo De Paul y Lautaro Martínez).",
+    "respuesta_ampliada": "El predio Tita Mattiussi de Racing Club formó a dos piezas esenciales de 'La Scaloneta': Rodrigo De Paul y Lautaro Martínez.",
+    "opciones": ["Racing Club", "Independiente", "Arsenal de Sarandí"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club argentino surgieron Leandro Paredes, Nahuel Molina y Alexis Mac Allister (en sus inicios profesionales)?",
+    "respuesta_resumida": "Boca Juniors (cantera de Leandro Paredes y Nahuel Molina; Alexis Mac Allister surgió de Argentinos Juniors y jugó en Boca).",
+    "respuesta_ampliada": "Boca Juniors aportó a la Selección campeona de 2022 a dos jugadores surgidos de su cantera: Leandro Paredes y Nahuel Molina.",
+    "opciones": ["Boca Juniors", "Vélez Sarsfield", "San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club cordobés formó en sus inferiores a Cristian 'Cuti' Romero?",
+    "respuesta_resumida": "Club Atlético Belgrano de Córdoba.",
+    "respuesta_ampliada": "Nacido en Córdoba, Cristian 'Cuti' Romero se formó y debutó en primera división con la camiseta de Belgrano antes de dar el salto al fútbol europeo y consolidarse como zaguero titular de la Selección.",
+    "opciones": ["Belgrano de Córdoba", "Talleres de Córdoba", "Instituto de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club cordobés surgió Paulo Dybala antes de pasar al fútbol italiano?",
+    "respuesta_resumida": "De Instituto Atlético Central Córdoba.",
+    "respuesta_ampliada": "Oriundo de Laguna Larga, Paulo Dybala brilló en las inferiores y en el primer equipo de Instituto de Córdoba en la temporada 2011-2012 antes de emigrar al Palermo de Italia.",
+    "opciones": ["Instituto de Córdoba", "Talleres de Córdoba", "Belgrano de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿En qué localidad de la provincia de Santa Fe nació Lionel Scaloni, además de surgir futbolísticamente de Newell's Old Boys?",
+    "respuesta_resumida": "En Pujato (provincia de Santa Fe).",
+    "respuesta_ampliada": "Lionel Scaloni nació en Pujato, una localidad cercana a Rosario, y se formó en las divisiones inferiores de Newell's Old Boys, integrando luego la Selección Sub-20 campeona mundial en Malasia 1997.",
+    "opciones": ["Pujato (Santa Fe)", "Casilda (Santa Fe)", "Rafaela (Santa Fe)"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista nacido en Madrid (España) eligió representar a la Selección Argentina por su madre argentina y fue campeón de la Copa América 2024?",
+    "respuesta_resumida": "Alejandro Garnacho (junto a otros jóvenes llamados 'Europibes' como Nicolás Paz y Valentín Carboni).",
+    "respuesta_ampliada": "A través del programa de detección de talentos en Europa impulsado por la AFA, jugadores nacidos en el exterior con raíces argentinas como Alejandro Garnacho y Nicolás Paz se sumaron al proceso de la Selección Mayor.",
+    "opciones": ["Alejandro Garnacho", "Marcos Senesi", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino surgido de River Plate fue goleador y figura del Mundial Sub-20 de Argentina 2001 con 11 goles en 7 partidos?",
+    "respuesta_resumida": "Javier Saviola.",
+    "respuesta_ampliada": "Conocido como 'El Conejito', Javier Saviola rompió el récord histórico de goles en un mismo Mundial Sub-20 en Buenos Aires 2001 y luego disputó el Mundial Mayor de Alemania 2006.",
+    "opciones": ["Javier Saviola", "Andrés D'Alessandro", "Maximiliano Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club argentino surgieron Nicolás Otamendi y Thiago Almada?",
+    "respuesta_resumida": "De Club Atlético Vélez Sarsfield.",
+    "respuesta_ampliada": "La Villa Olímpica de Vélez Sarsfield formó tanto al experimentado defensor Nicolás Otamendi como al mediocampista ofensivo Thiago Almada, ambos campeones del mundo en Qatar 2022.",
+    "opciones": ["Vélez Sarsfield", "Ferro Carril Oeste", "San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club de la provincia de Buenos Aires formó en sus divisiones juveniles a Jorge Burruchaga y Ricardo Bochini?",
+    "respuesta_resumida": "Independiente (y Jorge Burruchaga se inició en Arsenal de Sarandí antes de pasar a Independiente).",
+    "respuesta_ampliada": "Ambos campeones del mundo en México 1986 brillaron en Independiente, club histórico proveedor de grandes talentos a la Selección Nacional.",
+    "opciones": ["Independiente", "Banfield", "Quilmes"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club formó en sus inferiores a Juan Sebastián Verón, Juan Foyth y Gerónimo Rulli?",
+    "respuesta_resumida": "Estudiantes de La Plata.",
+    "respuesta_ampliada": "La escuela formativa de Estudiantes de La Plata en City Bell aportó a figuras históricas como Juan Sebastián Verón y a campeones mundiales de 2022 como Juan Foyth y Gerónimo Rulli.",
+    "opciones": ["Estudiantes de La Plata", "Gimnasia y Esgrima La Plata", "Defensa y Justicia"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista surgido de Boca Juniors fue capitán del seleccionado Sub-20 campeón en Malasia 1997 y figura en el Mundial de Alemania 2006?",
+    "respuesta_resumida": "Juan Román Riquelme (junto a Esteban Cambiasso, Walter Samuel, Pablo Aimar y Lionel Scaloni en aquel Sub-20).",
+    "respuesta_ampliada": "Aquel plantel juvenil dirigido por José Pékerman en 1997 es considerado una de las camadas más talentosas en la historia del semillero argentino.",
+    "opciones": ["Juan Román Riquelme", "Carlos Tevez", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿De qué club del sur del Gran Buenos Aires surgieron Nicolás Tagliafico y Javier Zanetti (quien jugó allí antes de pasar a Inter)?",
+    "respuesta_resumida": "Club Atlético Banfield (cantera de Nicolás Tagliafico).",
+    "respuesta_ampliada": "El lateral izquierdo bicampeón de América y campeón mundial Nicolás Tagliafico se formó y debutó en primera división en Banfield.",
+    "opciones": ["Banfield", "Lanús", "Temperley"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo campeón del mundo en Qatar 2022 surgió de las divisiones inferiores de Ferro Carril Oeste?",
+    "respuesta_resumida": "Marcos 'Huevo' Acuña.",
+    "respuesta_ampliada": "Nacido en Zapala (Neuquén), Marcos Acuña se formó en Ferro Carril Oeste en Caballito, luego brilló en Racing Club y emigró a Europa antes de consagrarse con la Selección.",
+    "opciones": ["Marcos Acuña", "Nicolás Tagliafico", "Lisandro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿En qué club argentino se formó el defensor central Lisandro Martínez antes de consolidarse en Defensa y Justicia?",
+    "respuesta_resumida": "En Newell's Old Boys.",
+    "respuesta_ampliada": "Oriundo de Gualeguay (Entre Ríos), Lisandro Martínez hizo todas las divisiones inferiores en Newell's Old Boys de Rosario antes de pasar a Defensa y Justicia, Ajax y Manchester United.",
+    "opciones": ["Newell's Old Boys", "Rosario Central", "Colón de Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué club de Boedo formó en sus divisiones inferiores a Ángel Correa, campeón del mundo en Qatar 2022 y de América en 2021?",
+    "respuesta_resumida": "Club Atlético San Lorenzo de Almagro.",
+    "respuesta_ampliada": "Ángel Correa surgió de la cantera de San Lorenzo, con el que ganó la Copa Libertadores 2014 antes de iniciar una extensa trayectoria en el Atlético de Madrid y la Selección Argentina.",
+    "opciones": ["San Lorenzo", "Huracán", "Platense"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué ciudad de la provincia de Buenos Aires es la cuna natal de Emiliano 'Dibu' Martínez?",
+    "respuesta_resumida": "Mar del Plata.",
+    "respuesta_ampliada": "Nacido en Mar del Plata en 1992, 'Dibu' Martínez jugó en clubes locales antes de sumarse a las inferiores de Independiente y partir muy joven al Arsenal de Inglaterra.",
+    "opciones": ["Mar del Plata", "Bahía Blanca", "Tandil"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué localidad bonaerense es el lugar de nacimiento de Lautaro Martínez?",
+    "respuesta_resumida": "Bahía Blanca.",
+    "respuesta_ampliada": "Lautaro Martínez nació en Bahía Blanca, se inició en el club Liniers de esa ciudad y luego completó su formación en Racing Club.",
+    "opciones": ["Bahía Blanca", "Olavarría", "Junín"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Cuántos jugadores del plantel campeón de Qatar 2022 habían pasado previamente por las selecciones juveniles (Sub-17 o Sub-20) de la AFA?",
+    "respuesta_resumida": "23 de los 26 futbolistas convocados.",
+    "respuesta_ampliada": "La estructura formativa de selecciones juveniles de la AFA fue la base directa del título mundial en 2022, ya que casi la totalidad del plantel había vestido la camiseta argentina en categorías menores.",
+    "opciones": ["23 de los 26 jugadores", "15 de los 26 jugadores", "10 de los 26 jugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué premio individual de la FIFA ganó Lionel Messi en 8 oportunidades (récord absoluto mundial), gran parte impulsado por sus logros con la Selección?",
+    "respuesta_resumida": "El Balón de Oro (2009, 2010, 2011, 2012, 2015, 2019, 2021 y 2023).",
+    "respuesta_ampliada": "Sus conquistas de la Copa América 2021 y el Mundial de Qatar 2022 fueron determinantes para que Lionel Messi obtuviera su séptimo y octavo Balón de Oro.",
+    "opciones": ["El Balón de Oro (8 veces)", "El Premio Puskás (8 veces)", "La Bota de Oro (8 veces)"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué provincia argentina aportó la mayor cantidad de jugadores (incluyendo a Messi, Di María, Scaloni, Armani, Correa, Lo Celso y Foyth) al ciclo campeón 2021-2024?",
+    "respuesta_resumida": "La provincia de Santa Fe (junto con la provincia de Buenos Aires).",
+    "respuesta_ampliada": "Con Rosario y localidades vecinas como Pujato, Calchín (Córdoba) y el Gran Buenos Aires como grandes usinas de talento, la provincia de Santa Fe fue protagonista central de la tercera estrella.",
+    "opciones": ["Provincia de Santa Fe", "Provincia de Mendoza", "Provincia de Tucumán"],
+    "correcta": 0
+  }
+]
+
+
+
+
+
+
+
+
+

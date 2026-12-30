@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se fundó el club Rosario Central?",
+    "respuesta_resumida": "1889 (24 de diciembre).",
+    "respuesta_ampliada": "Fue fundado el 24 de diciembre de 1889 por trabajadores del Ferrocarril Central Argentino en Rosario, provincia de Santa Fe, convirtiéndose en uno de los clubes decanos del fútbol sudamericano.",
+    "opciones": ["24 de diciembre de 1889", "15 de noviembre de 1905", "25 de mayo de 1901"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Con qué nombre nació originalmente la institución?",
+    "respuesta_resumida": "Central Argentine Railway Athletic Club.",
+    "respuesta_ampliada": "Nació bajo la denominación en inglés Central Argentine Railway Athletic Club, ya que la mayoría de los socios iniciales y directivos eran de origen británico o empleados del ferrocarril.",
+    "opciones": ["Rosario Central Football Club", "Central Argentine Railway Athletic Club", "Ferrocarril Central Athletic"],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el primer presidente de Central?",
+    "respuesta_resumida": "Colin Bain Calder.",
+    "respuesta_ampliada": "El escocés Colin Bain Calder fue elegido como el primer presidente de la institución en la histórica reunión fundacional del 24 de diciembre de 1889.",
+    "opciones": ["Colin Bain Calder", "Miguel Green", "Harry Hayes"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año adoptó el club su nombre actual de 'Club Atlético Rosario Central'?",
+    "respuesta_resumida": "1903.",
+    "respuesta_ampliada": "En 1903, en una asamblea histórica impulsada por Miguel Green, se decidió castellanizar el nombre del club y abrir la membresía a toda la comunidad rosarina.",
+    "opciones": ["1895", "1903", "1910"],
+    "correcta": 1
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál era la profesión u ocupación de los fundadores del club?",
+    "respuesta_resumida": "Obreros y empleados del Ferrocarril Central Argentino.",
+    "respuesta_ampliada": "Los fundadores eran obreros, técnicos y empleados administrativos del Ferrocarril Central Argentino que buscaban una actividad recreativa.",
+    "opciones": ["Comerciantes del centro de Rosario", "Obreros y empleados del Ferrocarril Central Argentino", "Estudiantes universitarios de derecho"],
+    "correcta": 1
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuáles fueron los primeros colores de la camiseta de Central?",
+    "respuesta_resumida": "Rojo y blanco a cuadrados.",
+    "respuesta_ampliada": "La primera indumentaria que utilizó la institución consistía en una camiseta dividida en cuatro cuadrados grandes alternando los colores rojo y blanco.",
+    "opciones": ["Rojo y blanco a cuadrados", "Azul y amarillo a bastones", "Negro y blanco a rayas verticales"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se adoptaron los colores definitivos azul y amarillo?",
+    "respuesta_resumida": "1904.",
+    "respuesta_ampliada": "En 1904, tras varias discusiones sobre la identidad del club, se optó definitivamente por el azul marino y el amarillo oro a bastones verticales.",
+    "opciones": ["1899", "1904", "1912"],
+    "correcta": 1
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el apodo más famoso de los hinchas y del equipo de Rosario Central?",
+    "respuesta_resumida": "Canallas.",
+    "respuesta_ampliada": "El apodo popular e identitario por excelencia es Canalla (o Los Canallas), el cual asumieron con orgullo con el paso de las décadas.",
+    "opciones": ["Los Leprosos", "Los Canallas", "Los Académicos"],
+    "correcta": 1
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué se les conoce como 'Canallas'?",
+    "respuesta_resumida": "Por negarse a jugar un partido a beneficio de enfermos de lepra en los años 1920.",
+    "respuesta_ampliada": "Según la tradición popular, en la década de 1920 el Hospital Carrasco organizó un partido benéfico. Central declinó la invitación, originando el mote por parte del periodismo y rivales.",
+    "opciones": ["Por un altercado histórico con la policía local", "Por negarse a jugar un partido a beneficio de enfermos de lepra en los años 1920", "Por robar un campeonato en la época amateur"],
+    "correcta": 1
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se incorporó Rosario Central a los torneos oficiales de la AFA?",
+    "respuesta_resumida": "1939.",
+    "respuesta_ampliada": "Junto a su clásico rival, Rosario Central se incorporó a los torneos nacionales organizados por la Asociación del Fútbol Argentino (AFA) en 1939.",
+    "opciones": ["1931", "1939", "1945"],
+    "correcta": 1
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ganó Central su primer título local en la era amateur (Liga Rosarina)?",
+    "respuesta_resumida": "1908 (Copa Nicasio Vila).",
+    "respuesta_ampliada": "En 1908 conquistó la Copa Nicasio Vila de la Liga Rosarina de Fútbol, marcando el inicio de su hegemonía en los torneos locales.",
+    "opciones": ["1902", "1908", "1915"],
+    "correcta": 1
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el legendario delantero que anotó más de 200 goles en la era amateur para Central?",
+    "respuesta_resumida": "Harry Hayes.",
+    "respuesta_ampliada": "Harry Hayes es la máxima leyenda de la era amateur auriazul; delantero potente que convirtió más de 200 goles entre las décadas de 1900 y 1920.",
+    "opciones": ["Harry Hayes", "Waldino Aguirre", "Rubén Bravo"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué torneo internacional oficial compitió Central por primera vez en su historia?",
+    "respuesta_resumida": "Copa de Honor Cousenier (1916).",
+    "respuesta_ampliada": "Disputó la final de la Copa de Honor Cousenier de 1916 frente a Nacional de Montevideo en Uruguay.",
+    "opciones": ["Copa Aldao 1912", "Copa de Honor Cousenier (1916)", "Copa Libertadores 1971"],
+    "correcta": 1
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer título oficial a nivel nacional de AFA obtenido por Central en la era amateur?",
+    "respuesta_resumida": "Copa Ibarguren 1915.",
+    "respuesta_ampliada": "Se coronó campeón de la Copa Dr. Carlos Ibarguren 1915 tras vencer en la final al campeón porteño Racing Club por 3-1.",
+    "opciones": ["Copa Competencia 1913", "Copa Ibarguren 1915", "Copa Beccar Varela 1920"],
+    "correcta": 1
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórico jugador de Central fue capitán de la selección argentina en los años 20?",
+    "respuesta_resumida": "Zenón Díaz / Octavio Díaz.",
+    "respuesta_ampliada": "Múltiples referentes rosarinos marcaron época siendo capitanes de la Selección Nacional vistiendo la camiseta auriazul.",
+    "opciones": ["Zenón Díaz", "Ubaldo Fillol", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué año descendió Central por primera vez en el profesionalismo?",
+    "respuesta_resumida": "1941.",
+    "respuesta_ampliada": "Descendió a la Segunda División en 1941 tras terminar en la última posición del torneo de Primera División de la AFA.",
+    "opciones": ["1935", "1941", "1950"],
+    "correcta": 1
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos descensos ha sufrido Rosario Central a lo largo de su historia profesional?",
+    "respuesta_resumida": "4 descensos (1941, 1950, 1984 y 2010).",
+    "respuesta_ampliada": "A lo largo de su trayectoria profesional en AFA ha sufrido cuatro descensos, logrando retornar en todas las ocasiones.",
+    "opciones": ["2 descensos", "4 descensos", "6 descensos"],
+    "correcta": 1
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Central retornar rápidamente a Primera tras su primer descenso?",
+    "respuesta_resumida": "1942.",
+    "respuesta_ampliada": "Tuvo un paso fugaz por la segunda categoría, consagrándose campeón de Primera B en 1942 y regresando inmediatamente.",
+    "opciones": ["1942", "1948", "1952"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue la época de oro del fútbol rosarino previa a la profesionalización en AFA?",
+    "respuesta_resumida": "Décadas de 1910 y 1920.",
+    "respuesta_ampliada": "En las décadas de 1910 y 1920, la Liga Rosarina demostró un nivel técnico similar al porteño, ganando múltiples Copas Nacionales.",
+    "opciones": ["Décadas de 1910 y 1920", "Década de 1950", "Década de 1980"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué presidente dirigió la institución durante la década de los 70 logrando múltiples títulos?",
+    "respuesta_resumida": "Víctor Vesco.",
+    "respuesta_ampliada": "Víctor José Vesco estuvo al frente de la comisión directiva durante décadas y bajo su liderazgo institucional el club logró sus títulos de 1971, 1973, 1980 y 1987.",
+    "opciones": ["Osvaldo Newbery", "Víctor Vesco", "Pablo Scarabino"],
+    "correcta": 1
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año celebró Rosario Central su centenario?",
+    "respuesta_resumida": "1989.",
+    "respuesta_ampliada": "Cumplió los 100 años de vida el 24 de diciembre de 1989, celebrándolo con festejos masivos en las calles de Rosario.",
+    "opciones": ["1979", "1989", "1999"],
+    "correcta": 1
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer partido oficial que disputó Central en la era profesional de AFA (1939)?",
+    "respuesta_resumida": "Contra Huracán (2-2).",
+    "respuesta_ampliada": "Debutó formalmente en los campeonatos regulares de AFA el 19 de marzo de 1939 empatando 2-2 frente a Huracán en Parque Patricios.",
+    "opciones": ["Contra River Plate (0-1)", "Contra Huracán (2-2)", "Contra Boca Juniors (1-1)"],
+    "correcta": 1
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Contra qué equipo debutó Central en Primera División en 1939?",
+    "respuesta_resumida": "Huracán.",
+    "respuesta_ampliada": "Se midió frente al Club Atlético Huracán en Buenos Aires, marcando el estreno de los equipos de Rosario en la máxima categoría.",
+    "opciones": ["San Lorenzo", "Huracán", "Independiente"],
+    "correcta": 1
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué famoso poema/cuento de Roberto Fontanarrosa rinde homenaje a la pasión por Central?",
+    "respuesta_resumida": "'19 de diciembre de 1971'.",
+    "respuesta_ampliada": "Es una obra maestra de la literatura futbolística donde relata la odisea de un grupo de hinchas para raptar a un anciano cábala.",
+    "opciones": ["'19 de diciembre de 1971'", "El área de mis amores", "Memorias de un puntero izquierdo"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué afamado escritor e humorista gráfico rosarino era ferviente hincha de Central?",
+    "respuesta_resumida": "Roberto 'El Negro' Fontanarrosa.",
+    "respuesta_ampliada": "Roberto Fontanarrosa, humorista gráfico y escritor rosarino de proyección internacional, fue embajador cultural y fanático icónico del club.",
+    "opciones": ["Aldo Pignanelli", "Roberto 'El Negro' Callejón", "Roberto 'El Negro' Fontanarrosa"],
+    "correcta": 2
+  },
+  {
+    "id": 26,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año ganó Rosario Central su primer campeonato de Primera División de AFA?",
+    "respuesta_resumida": "1971 (Torneo Nacional).",
+    "respuesta_ampliada": "Se coronó campeón el 22 de diciembre de 1971 al derrotar en la final a San Lorenzo por 2-1, siendo el primer equipo del interior en lograrlo.",
+    "opciones": ["1968", "1971", "1975"],
+    "correcta": 1
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién era el director técnico del equipo campeón de 1971?",
+    "respuesta_resumida": "Ángel Labruna.",
+    "respuesta_ampliada": "La mítica figura del fútbol argentino Ángel Amadeo Labruna fue el entrenador que condujo al equipo hacia su primer título nacional.",
+    "opciones": ["César Luis Menotti", "Ángel Labruna", "Carlos Griguol"],
+    "correcta": 1
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿A qué rival venció Rosario Central en la semifinal del Nacional de 1971?",
+    "respuesta_resumida": "Newell's Old Boys (1-0).",
+    "respuesta_ampliada": "Derrotó a su clásico rival por 1-0 el 19 de diciembre de 1971 en el Estadio Monumental, en uno de los partidos más recordados.",
+    "opciones": ["Boca Juniors", "Newell's Old Boys", "Racing Club"],
+    "correcta": 1
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién convirtió el famoso gol de 'palomita' en la semifinal de 1971?",
+    "respuesta_resumida": "Aldo Pedro Poy.",
+    "respuesta_ampliada": "Aldo Pedro Poy se zambulló en el aire para conectar de cabeza un centro de José Jorge González, convirtiendo el histórico tanto.",
+    "opciones": ["Mario Kempes", "Aldo Pedro Poy", "Roberto Gramajo"],
+    "correcta": 1
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Dónde se jugó la famosa semifinal contra Newell's Old Boys en 1971?",
+    "respuesta_resumida": "Estadio Monumental de River Plate (Buenos Aires).",
+    "respuesta_ampliada": "Se disputó en cancha neutral en el Estadio Monumental de Núñez ante una multitud de hinchas rosarinos.",
+    "opciones": ["Estadio La Bombonera", "Estadio Monumental de River Plate", "Estadio Chateau Carreras"],
+    "correcta": 1
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Contra qué equipo jugó Central la final del Nacional 1971 para consagrarse campeón?",
+    "respuesta_resumida": "San Lorenzo de Almagro.",
+    "respuesta_ampliada": "Enfrentó a San Lorenzo en cancha neutral, ganando 2-1 con goles de Roberto Gramajo y Carlos Colman.",
+    "opciones": ["Independiente", "San Lorenzo de Almagro", "Vélez Sarsfield"],
+    "correcta": 1
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién marcó el gol de la victoria en la final de 1971?",
+    "respuesta_resumida": "Carlos Colman.",
+    "respuesta_ampliada": "Carlos Colman anotó el tanto decisivo tras asistencia de Poy para dar vuelta el marcador ante San Lorenzo.",
+    "opciones": ["Carlos Colman", "Ángel Landucci", "José Jorge González"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año obtuvo Rosario Central su segundo título de Primera División?",
+    "respuesta_resumida": "1973 (Torneo Nacional).",
+    "respuesta_ampliada": "Se consagró campeón del Torneo Nacional 1973 en un triangular final inolvidable superando a Atlanta y San Lorenzo.",
+    "opciones": ["1973", "1977", "1980"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién era el entrenador en el título del Campeonato Nacional 1973?",
+    "respuesta_resumida": "Carlos Timoteo Griguol.",
+    "respuesta_ampliada": "Carlos Timoteo Griguol inició su brillante carrera guiando a un recordado equipo conocido como 'Los Picapiedras'.",
+    "opciones": ["Ángel Zof", "Carlos Timoteo Griguol", "Alfio Basile"],
+    "correcta": 1
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año ganó Rosario Central el Torneo Nacional con Ángel Tulio Zof como DT por primera vez?",
+    "respuesta_resumida": "1980 (Torneo Nacional).",
+    "respuesta_ampliada": "En el Torneo Nacional de 1980 ('La Sinfónica'), Ángel Tulio Zof conquistó su primer título como DT de Central.",
+    "opciones": ["1980", "1983", "1987"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Qué récord único logró Rosario Central entre 1985 y 1987?",
+    "respuesta_resumida": "Salir campeón de Primera B (1985) y salir campeón de Primera División (1986/87) de forma consecutiva.",
+    "respuesta_ampliada": "Es el único club en la historia del fútbol argentino en ascender y salir campeón de la máxima categoría de forma inmediata.",
+    "opciones": ["Ganar la Libertadores invicto", "Salir campeón de Primera B (1985) y salir campeón de Primera División (1986/87) consecutivo", "Mantener la valla invicta todo el torneo"],
+    "correcta": 1
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año salió campeón Central del Torneo de Primera División tras ascender en la temporada previa?",
+    "respuesta_resumida": "Campeonato 1986/1987.",
+    "respuesta_ampliada": "Se consagró en mayo de 1987 al igualar 1-1 frente a Tigre con gol de penal de Omar Arnaldo Palma.",
+    "opciones": ["Campeonato 1985/1986", "Campeonato 1986/1987", "Campeonato 1989/1990"],
+    "correcta": 1
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién era el director técnico del histórico equipo campeón 1986/1987?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "'Don Ángel' Tulio Zof consolidó su estatuto de leyenda al dirigir al equipo que logró la proeza del ascenso y campeonato.",
+    "opciones": ["Carlos Griguol", "Ángel Tulio Zof", "Pedro Marchetta"],
+    "correcta": 1
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién fue el máximo goleador de Central en la campaña del título 1986/1987?",
+    "respuesta_resumida": "Omar Arnaldo Palma (20 goles).",
+    "respuesta_ampliada": "'El Negro' Palma fue la figura absoluta del torneo, no solo como conductor sino siendo el máximo artillero con 20 conquistas.",
+    "opciones": ["Edgardo Bauza", "Omar Arnaldo Palma", "Juan Antonio Pizzi"],
+    "correcta": 1
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año ganó Rosario Central la Copa Conmebol?",
+    "respuesta_resumida": "1995 (19 de diciembre).",
+    "respuesta_ampliada": "Conquistó su primer título internacional oficial el 19 de diciembre de 1995, fecha emblemática para el hincha canalla.",
+    "opciones": ["1992", "1995", "1998"],
+    "correcta": 1
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿A qué equipo remontó un 0-4 en la final de la Copa Conmebol 1995 para salir campeón?",
+    "respuesta_resumida": "Atlético Mineiro de Brasil.",
+    "respuesta_ampliada": "Perdió 4-0 en Belo Horizonte, pero en una hazaña épica igualó la serie 4-0 en Arroyito y se impuso por penales.",
+    "opciones": ["Santos", "Atlético Mineiro de Brasil", "Sao Paulo"],
+    "correcta": 1
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién atajó los penales decisivos en la final de la Copa Conmebol 1995?",
+    "respuesta_resumida": "Roberto 'Tito' Bonano.",
+    "respuesta_ampliada": "El arquero Roberto Bonano fue la figura de la tanda de penales deteniendo ejecuciones clave.",
+    "opciones": ["Gastón Sessa", "Roberto 'Tito' Bonano", "Hernán Castellanos"],
+    "correcta": 1
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién fue el director técnico en la obtención de la Copa Conmebol 1995?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Una vez más, Don Ángel Tulio Zof estuvo al mando técnico, añadiendo la Conmebol a sus logros dorados.",
+    "opciones": ["Miguel Ángel Russo", "Ángel Tulio Zof", "Eduardo Coudet"],
+    "correcta": 1
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año ganó Rosario Central la Copa Argentina?",
+    "respuesta_resumida": "2018.",
+    "respuesta_ampliada": "Obtuvo la Copa Argentina 2018 tras disputar varias finales, quebrando una racha sin títulos oficiales.",
+    "opciones": ["2015", "2018", "2021"],
+    "correcta": 1
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿A qué equipo derrotó en la final de la Copa Argentina 2018?",
+    "respuesta_resumida": "Gimnasia y Esgrima La Plata.",
+    "respuesta_ampliada": "Empataron 1-1 en los 90 minutos y Central se impuso por 4-1 en los penales en Mendoza.",
+    "opciones": ["River Plate", "Gimnasia y Esgrima La Plata", "Lanús"],
+    "correcta": 1
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién era el DT de Central cuando ganó la Copa Argentina 2018?",
+    "respuesta_resumida": "Edgardo 'El Patón' Bauza.",
+    "respuesta_ampliada": "El ídolo Edgardo Bauza regresó al club como DT para sacarlo campeón, logrando título tanto como jugador y entrenador.",
+    "opciones": ["Paolo Montero", "Edgardo 'El Patón' Bauza", "Coudet"],
+    "correcta": 1
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿En qué año ganó Central la Copa de la Liga Profesional?",
+    "respuesta_resumida": "2023.",
+    "respuesta_ampliada": "Se consagró campeón de la Copa de la Liga el 16 de diciembre de 2023 en Santiago del Estero.",
+    "opciones": ["2022", "2023", "2024"],
+    "correcta": 1
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿A qué equipo venció en la final de la Copa de la Liga 2023?",
+    "respuesta_resumida": "Platense (1-0).",
+    "respuesta_ampliada": "Venció 1-0 a Platense con gol de Maximiliano Lovera en el Estadio Madre de Ciudades.",
+    "opciones": ["Platense (1-0)", "Racing Club", "Huracán"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Quién era el director técnico del equipo campeón en 2023?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo concretó su consagración definitiva al llevarlo a ganar la Copa de la Liga en su quinto ciclo.",
+    "opciones": ["Carlos Tevez", "Miguel Ángel Russo", "Kily González"],
+    "correcta": 1
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos Históricos",
+    "pregunta": "¿Cuántos títulos oficiales de Primera División de AFA tiene Rosario Central?",
+    "respuesta_resumida": "4 títulos de Liga (Nacional 1971, 1973, 1980 y Campeonato 1986/87).",
+    "respuesta_ampliada": "Suma 4 torneos de Liga de Primera División AFA, además de copas nacionales oficiales.",
+    "opciones": ["2 títulos de Liga", "4 títulos de Liga", "6 títulos de Liga"],
+    "correcta": 1
+  },
+  {
+    "id": 51,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cómo se llama oficialmente el estadio de Rosario Central?",
+    "respuesta_resumida": "Estadio Gigante de Arroyito.",
+    "respuesta_ampliada": "Se denomina popularmente y en registros oficiales Estadio Gigante de Arroyito, uno de los escenarios más icónicos.",
+    "opciones": ["Estadio Dr. Lisandro de la Torre", "Estadio Gigante de Arroyito", "Estadio Monumental de Rosario"],
+    "correcta": 1
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿En qué barrio de la ciudad de Rosario se encuentra ubicado el estadio?",
+    "respuesta_resumida": "Barrio Arroyito.",
+    "respuesta_ampliada": "Está emplazado en el barrio Arroyito, en la zona norte de la ciudad de Rosario, a orillas del río Paraná.",
+    "opciones": ["Barrio Pichincha", "Barrio Arroyito", "Barrio Fisherton"],
+    "correcta": 1
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿En qué año se inauguró el estadio en su ubicación actual de Arroyito?",
+    "respuesta_resumida": "1926 (14 de noviembre).",
+    "respuesta_ampliada": "Se inauguró formalmente el 14 de noviembre de 1926 en un clásico ante Newell's Old Boys.",
+    "opciones": ["1918", "1926", "1935"],
+    "correcta": 1
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué río bordea las cercanías del estadio Gigante de Arroyito?",
+    "respuesta_resumida": "Río Paraná.",
+    "respuesta_ampliada": "Se sitúa a escasos metros del majestuoso Río Paraná, lo que le otorga una vista y entorno geográfico característico.",
+    "opciones": ["Río Salado", "Río Paraná", "Río Carcarañá"],
+    "correcta": 1
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Para qué gran evento internacional fue remodelado y ampliado el estadio en la década de 1970?",
+    "respuesta_resumida": "Copa Mundial de Fútbol Argentina 1978.",
+    "respuesta_ampliada": "Fue elegido como subsede de la Copa del Mundo de 1978, sometiéndose a una remodelación completa.",
+    "opciones": ["Copa América 1987", "Copa Mundial de Fútbol Argentina 1978", "Juegos Panamericanos"],
+    "correcta": 1
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cuántos partidos se jugaron en el Gigante de Arroyito durante el Mundial de Argentina 1978?",
+    "respuesta_resumida": "6 partidos.",
+    "respuesta_ampliada": "Albergó un total de 6 encuentros mundialistas: tres de primera fase y tres de segunda fase.",
+    "opciones": ["3 partidos", "6 partidos", "8 partidos"],
+    "correcta": 1
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué selección campeona del mundo jugó partidos de fase de grupos y segunda ronda en Arroyito en 1978?",
+    "respuesta_resumida": "La Selección Argentina.",
+    "respuesta_ampliada": "Argentina disputó sus tres choques claves de segunda ronda en Arroyito frente a Polonia, Brasil y Perú.",
+    "opciones": ["Selección de Brasil", "La Selección Argentina", "Selección de Italia"],
+    "correcta": 1
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué delantero estrella argentino marcó goles en el Gigante de Arroyito durante el Mundial '78?",
+    "respuesta_resumida": "Mario Alberto Kempes.",
+    "respuesta_ampliada": "El exdelantero canalla Mario Kempes convirtió goles vitales frente a Polonia y Perú en su propia ex cancha.",
+    "opciones": ["Daniel Passarella", "Mario Alberto Kempes", "Leopoldo Luque"],
+    "correcta": 1
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cuál es la capacidad aproximada del estadio Gigante de Arroyito tras sus últimas reformas?",
+    "respuesta_resumida": "Aproximadamente 48.000 espectadores.",
+    "respuesta_ampliada": "Supera los 48.000 espectadores tras las remodelaciones iniciadas que unificaron la bandeja inferior y bajaron el campo de juego.",
+    "opciones": ["35.000 espectadores", "48.000 espectadores", "60.000 espectadores"],
+    "correcta": 1
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué importante partido de Eliminatorias Sudamericanas jugó la Selección Argentina contra Brasil en Arroyito en 2009?",
+    "respuesta_resumida": "Argentina vs. Brasil (Eliminatorias Mundial 2010).",
+    "respuesta_ampliada": "En septiembre de 2009, bajo la dirección técnica de Diego Maradona, la Selección Argentina recibió a Brasil en Arroyito.",
+    "opciones": ["Argentina vs. Brasil (Eliminatorias Mundial 2010)", "Argentina vs. Uruguay (Copa América)", "Argentina vs. Colombia (Amistoso)"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué emblemático grupo o artista musical internacional tocó en el Gigante de Arroyito?",
+    "respuesta_resumida": "Queen (1981).",
+    "respuesta_ampliada": "La mítica banda británica Queen, liderada por Freddie Mercury, brindó un concierto masivo el 6 de marzo de 1981.",
+    "opciones": ["The Rolling Stones", "Queen (1981)", "The Beatles"],
+    "correcta": 1
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿En qué calles/avenidas principales se encuentra delimitado el predio del estadio?",
+    "respuesta_resumida": "Bulevar Avellaneda, Avenida Génova, Paseo Ribereño y Cordiviola.",
+    "respuesta_ampliada": "Su perímetro comprende el Bulevar Avellaneda, la calle Cordiviola, la Avenida Génova y la costa del Río Paraná.",
+    "opciones": ["Bulevar Avellaneda, Génova, Paseo Ribereño y Cordiviola", "Av. Pellegrini y Corrientes", "Av. Belgrano y San Martín"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cómo se llama la tribuna popular donde habitualmente se ubica la barra principal?",
+    "respuesta_resumida": "Popular Norte.",
+    "respuesta_ampliada": "Tradicionalmente la hinchada con más aliento y las agrupaciones se ubican en la cabecera popular Norte.",
+    "opciones": ["Popular Sur", "Popular Norte", "Platea Alta"],
+    "correcta": 1
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cómo se conoce popularmente a la platea que da la espalda al río Paraná?",
+    "respuesta_resumida": "Platea Cordiviola.",
+    "respuesta_ampliada": "Se le conoce como Platea Cordiviola debido a que corre paralela a la calle con dicho nombre.",
+    "opciones": ["Platea Alta Este", "Platea Cordiviola", "Platea Ribereña"],
+    "correcta": 1
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué obra importante de remodelación se realizó en el estadio entre fines de 2023 y principios de 2024?",
+    "respuesta_resumida": "Bajada de la cancha, eliminación de foso y ampliación de capacidad.",
+    "respuesta_ampliada": "Se bajó el nivel del campo de juego en varios metros, eliminando los viejos fosos perimetrales e incrementando la capacidad.",
+    "opciones": ["Techado total del estadio", "Bajada de la cancha, eliminación de foso y ampliación", "Construcción de una tercera bandeja superior"],
+    "correcta": 1
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Se quitaron los fosos perimetrales en las últimas reformas del Gigante de Arroyito?",
+    "respuesta_resumida": "Sí.",
+    "respuesta_ampliada": "Con las reformas realizadas, los antiguos fosos de agua fueron completamente tapados e integrados al terreno.",
+    "opciones": ["Sí", "No", "Solo se redujeron a la mitad"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué se encuentra ubicado debajo de una de las tribunas del estadio?",
+    "respuesta_resumida": "El Caribe Canalla y dependencias del club.",
+    "respuesta_ampliada": "Debajo de sus tribunas y en su entorno inmediato funcionan piletas, gimnasios y el complejo 'Caribe Canalla'.",
+    "opciones": ["Un estacionamiento subterráneo comercial", "El Caribe Canalla y dependencias del club", "Un centro de prensa internacional permanente"],
+    "correcta": 1
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿En qué año albergó Arroyito la final de la Copa Conmebol?",
+    "respuesta_resumida": "1995 (y también 1998).",
+    "respuesta_ampliada": "Fue sede de las finales internacionales de la Copa Conmebol de 1995 y 1998.",
+    "opciones": ["1995 y 1998", "2001 y 2005", "1988 y 1991"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cuántas veces albergó la Selección Argentina partidos oficiales en el Gigante de Arroyito?",
+    "respuesta_resumida": "En más de 10 ocasiones.",
+    "respuesta_ampliada": "A lo largo de la historia la Selección disputó partidos de Copa del Mundo, Copas América y Eliminatorias.",
+    "opciones": ["Solo 2 veces", "En más de 10 ocasiones", "Nunca fue local oficial"],
+    "correcta": 1
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué mito o leyenda urbana existe sobre el ambiente y el sonido dentro del Gigante de Arroyito?",
+    "respuesta_resumida": "La cercanía de las tribunas y su acústica hacen 'latir' el estadio.",
+    "respuesta_ampliada": "Jugadores propios y rivales coinciden en que su arquitectura genera una acústica envolvente que hace retumbar el piso.",
+    "opciones": ["Tiene un sistema de amplificación oculto", "La cercanía de las tribunas y su acústica hacen 'latir' el estadio", "Está construido sobre una antigua caverna"],
+    "correcta": 1
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿El estadio de Central es propiedad del club o municipal?",
+    "respuesta_resumida": "Propiedad privada del club.",
+    "respuesta_ampliada": "Es patrimonio legítimo e indivisible del Club Atlético Rosario Central.",
+    "opciones": ["Propiedad privada del club", "Es propiedad de la Municipalidad de Rosario", "Pertenece al Gobierno de la Provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Qué otro predio deportivo o de entrenamiento importante posee Rosario Central en las afueras de la ciudad?",
+    "respuesta_resumida": "Predio de Arroyo Seco.",
+    "respuesta_ampliada": "Posee el Complejo Deportivo Arroyo Seco, un predio de alto rendimiento que incluye hotel y canchas reglamentarias.",
+    "opciones": ["Predio de Funes", "Predio de Arroyo Seco", "Complejo San Lorenzo"],
+    "correcta": 1
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Dónde queda el predio 'Arroyo Seco' de Rosario Central?",
+    "respuesta_resumida": "En la localidad de Arroyo Seco (30 km al sur de Rosario).",
+    "respuesta_ampliada": "Se ubica sobre la autopista Rosario-Buenos Aires a unos 30 kilómetros de la ciudad.",
+    "opciones": ["En la ciudad de Santa Fe", "En la localidad de Arroyo Seco (30 km al sur de Rosario)", "En Villa Gobernador Gálvez"],
+    "correcta": 1
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Cómo se llama el predio de divisiones inferiores e infantiles ubicado en Granadero Baigorria?",
+    "respuesta_resumida": "Ciudad Deportiva de Granadero Baigorria.",
+    "respuesta_ampliada": "La 'Ciudad Deportiva' está ubicada al norte del Gran Rosario y es la cuna histórica del semillero canalla.",
+    "opciones": ["Ciudad Deportiva de Granadero Baigorria", "Predio San Jerónimo", "Complejo Malvinas"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio Gigante de Arroyito",
+    "pregunta": "¿Tiene Rosario Central subsedes sociales dentro de la ciudad de Rosario?",
+    "respuesta_resumida": "Sí (Sede Central, Cruce Alberdi, etc.).",
+    "respuesta_ampliada": "Cuenta con múltiples instalaciones como la Sede Social del centro, la Subsede Cruce Alberdi y la Subsede Británica.",
+    "opciones": ["Sí", "No", "Solo posee el estadio principal"],
+    "correcta": 0
+  },
+  {
+    "id": 76,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Contra qué equipo disputa Rosario Central el Clásico Rosarino?",
+    "respuesta_resumida": "Club Atlético Newell's Old Boys.",
+    "respuesta_ampliada": "Disputa la máxima rivalidad de la ciudad frente a Newell's Old Boys, uno de los derbis más apasionados del mundo.",
+    "opciones": ["Central Córdoba de Rosario", "Club Atlético Newell's Old Boys", "Tiro Federal"],
+    "correcta": 1
+  },
+  {
+    "id": 77,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo se le conoce popularmente al partido entre Central y Newell's?",
+    "respuesta_resumida": "El Clásico Rosarino.",
+    "respuesta_ampliada": "Es catalogado simplemente como El Clásico Rosarino, dividiendo deportivamente a toda la población de la ciudad.",
+    "opciones": ["El Superclásico del Interior", "El Clásico Rosarino", "El Derbi del Paraná"],
+    "correcta": 1
+  },
+  {
+    "id": 78,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cuál de los dos equipos rosarinos domina el historial del clásico en el profesionalismo?",
+    "respuesta_resumida": "Rosario Central.",
+    "respuesta_ampliada": "Rosario Central mantiene una ventaja histórica a favor en el historial oficial de partidos ganados en el profesionalismo de AFA.",
+    "opciones": ["Rosario Central", "Newell's Old Boys", "Están empatados exactamente"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué año se jugó el primer clásico rosarino de la historia?",
+    "respuesta_resumida": "1905 (18 de junio).",
+    "respuesta_ampliada": "Se disputó el 18 de junio de 1905 por la Copa Pinasco de la Liga Rosarina de Fútbol.",
+    "opciones": ["1895", "1905 (18 de junio)", "1912"],
+    "correcta": 1
+  },
+  {
+    "id": 80,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién ganó el primer clásico rosarino oficial?",
+    "respuesta_resumida": "Newell's Old Boys (1-0).",
+    "respuesta_ampliada": "Aquel primer encuentro fundacional finalizó con victoria para Newell's por 1-0.",
+    "opciones": ["Rosario Central", "Newell's Old Boys", "Empate 0 a 0"],
+    "correcta": 1
+  },
+  {
+    "id": 81,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Por qué se originó el apodo de 'Canallas' y 'Leprosos'?",
+    "respuesta_resumida": "Por la negativa de Central a jugar un beneficio para un lazareto y la aceptación de Newell's.",
+    "respuesta_ampliada": "En los años 20 se organizó un partido benéfico. Newell's aceptó y fue apodado 'Leprosos'; Central declinó y fue tildado de 'Canallas'.",
+    "opciones": ["Por los colores de sus camisetas iniciales", "Por la negativa de Central a un beneficio benéfico y la aceptación del rival", "Por incidentes en las tribunas en 1915"],
+    "correcta": 1
+  },
+  {
+    "id": 82,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué se conmemora cada 19 de diciembre entre los hinchas de Central?",
+    "respuesta_resumida": "La Palomita de Poy (1971) y la Copa Conmebol (1995).",
+    "respuesta_ampliada": "Es la fecha patria para el pueblo canalla: se recuerda la 'Palomita de Poy' y la remontada de la Conmebol.",
+    "opciones": ["La fundación del club y el primer título", "La Palomita de Poy (1971) y la Copa Conmebol (1995)", "El aniversario del estadio de Arroyito"],
+    "correcta": 1
+  },
+  {
+    "id": 83,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué año y partido se produjo la famosa 'Palomita de Poy'?",
+    "respuesta_resumida": "19 de diciembre de 1971 en la semifinal del Torneo Nacional.",
+    "respuesta_ampliada": "Ocurrió en el Estadio Monumental durante la semifinal del Torneo Nacional 1971 entre Central y Newell's.",
+    "opciones": ["1971 en semifinal de Nacional", "1973 en la final", "1980 en el clásico local"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién tiró el centro para la palomita de Aldo Pedro Poy en 1971?",
+    "respuesta_resumida": "José Jorge 'El Negro' González.",
+    "respuesta_ampliada": "El mítico lateral uruguayo José Jorge González envió el centro desde el costado derecho que terminó en el vuelo de Poy.",
+    "opciones": ["Omar Palma", "José Jorge 'El Negro' González", "Roberto Gramajo"],
+    "correcta": 1
+  },
+  {
+    "id": 85,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién era el arquero de Newell's en la semifinal del 71?",
+    "respuesta_resumida": "Carlos Fenoy.",
+    "respuesta_ampliada": "Carlos Alfredo Fenoy custodiaba la portería del conjunto rojinegro cuando Poy convirtió de cabeza.",
+    "opciones": ["Norberto Scoponi", "Carlos Fenoy", "José Yudica"],
+    "correcta": 1
+  },
+  {
+    "id": 86,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cuál ha sido la mayor goleada de Rosario Central a Newell's en el profesionalismo de AFA?",
+    "respuesta_resumida": "4 a 0 (en 1964 y 1997).",
+    "respuesta_ampliada": "En la era profesional de AFA destacan los triunfos contundentes por 4-0 tanto en 1964 como en 1997.",
+    "opciones": ["6 a 0", "4 a 0 (en 1964 y 1997)", "5 a 1"],
+    "correcta": 1
+  },
+  {
+    "id": 87,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué año se dio el famoso partido suspendido por falta de jugadores del rival ganando Central 4-0?",
+    "respuesta_resumida": "23 de noviembre de 1997.",
+    "respuesta_ampliada": "Central ganaba 4-0 y el rival sufrió expulsiones que dejaron al equipo con menos jugadores reglamentarios, suspendiendo el cotejo.",
+    "opciones": ["15 de octubre de 1990", "23 de noviembre de 1997", "12 de diciembre de 2005"],
+    "correcta": 1
+  },
+  {
+    "id": 88,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué recordado clásico eliminatorio por Copa Sudamericana ganó Rosario Central en 2005?",
+    "respuesta_resumida": "La serie de Copa Sudamericana 2005 (1-0 en Arroyito).",
+    "respuesta_ampliada": "Central eliminó a su clásico rival tras empatar de visitante y ganar 1-0 en el Gigante de Arroyito.",
+    "opciones": ["Copa Conmebol 1998", "Copa Sudamericana 2005", "Supercopa 1994"],
+    "correcta": 1
+  },
+  {
+    "id": 89,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién marcó el gol del triunfo en el clásico de la Copa Sudamericana 2005?",
+    "respuesta_resumida": "Germán 'Pirulo' Rivarola.",
+    "respuesta_ampliada": "'Pirulo' Rivarola remató de zurda tras un rebote y desató el delirio canalla el 29 de agosto de 2005.",
+    "opciones": ["Marco Ruben", "Germán 'Pirulo' Rivarola", "Emanuel Villa"],
+    "correcta": 1
+  },
+  {
+    "id": 90,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador o DT histórico destaca por su invicto prolongado en clásicos rosarinos?",
+    "respuesta_resumida": "Miguel Ángel Russo (como director técnico).",
+    "respuesta_ampliada": "Miguel Ángel Russo ostenta una racha histórica impresionante dirigiendo clásicos sin conocer la derrota.",
+    "opciones": ["Ángel Zof", "Miguel Ángel Russo (como director técnico)", "Edgardo Bauza"],
+    "correcta": 1
+  },
+  {
+    "id": 91,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién es el máximo goleador histórico de Rosario Central en los clásicos en torneos de AFA?",
+    "respuesta_resumida": "Edgardo Bauza (9 goles).",
+    "respuesta_ampliada": "En torneos regulares de AFA, el 'Patón' Edgardo Bauza encabeza la tabla de goleadores históricos ante el rival de toda la vida.",
+    "opciones": ["Mario Kempes", "Edgardo Bauza (9 goles)", "Marco Ruben"],
+    "correcta": 1
+  },
+  {
+    "id": 92,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué técnico dirigió la mayor cantidad de clásicos rosarinos con una racha invicta notable?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Mantiene un récord histórico excepcional al frente del primer equipo auriazul en los derbis de la ciudad.",
+    "opciones": ["Carlos Griguol", "Miguel Ángel Russo", "Eduardo Coudet"],
+    "correcta": 1
+  },
+  {
+    "id": 93,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cuál fue el resultado del clásico rosarino jugado por la Copa Argentina 2018 a puertas cerradas en Sarandí?",
+    "respuesta_resumida": "Rosario Central 2 - Newell's 1.",
+    "respuesta_ampliada": "El 1 de noviembre de 2018, en cancha de Arsenal y sin público, Central ganó 2-1 con goles de Herrera y Zampedri.",
+    "opciones": ["Rosario Central 1 - Newell's 0", "Rosario Central 2 - Newell's 1", "Empate 2 a 2 y penales"],
+    "correcta": 1
+  },
+  {
+    "id": 94,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Quién convirtió un gol de taco memorable en aquel clásico de Copa Argentina 2018?",
+    "respuesta_resumida": "Germán Herrera.",
+    "respuesta_ampliada": "'El Chaqueño' Herrera anticipó en un tiro de esquina y la desvió de taco en el aire para abrir el marcador.",
+    "opciones": ["Fernando Zampedri", "Germán Herrera", "Cervoni"],
+    "correcta": 1
+  },
+  {
+    "id": 95,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué año se jugó el primer clásico rosarino por Copa Libertadores?",
+    "respuesta_resumida": "1975.",
+    "respuesta_ampliada": "Compartieron grupo en la Copa Libertadores 1975, disputando un desempate para acceder a semifinales que ganó Central.",
+    "opciones": ["1971", "1975", "2001"],
+    "correcta": 1
+  },
+  {
+    "id": 96,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿En qué torneo internacional se enfrentaron por primera vez fuera del ámbito nacional?",
+    "respuesta_resumida": "Copa Libertadores 1975.",
+    "respuesta_ampliada": "Su primer choque en la esfera continental tuvo lugar en la edición de 1975 del máximo certamen de CONMEBOL.",
+    "opciones": ["Copa Conmebol", "Copa Libertadores 1975", "Copa Sudamericana"],
+    "correcta": 1
+  },
+  {
+    "id": 97,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué jugador anotó un recordado gol olímpico en un clásico rosarino para Central?",
+    "respuesta_resumida": "Carlos Aimar.",
+    "respuesta_ampliada": "El emblemático 'Cai' Aimar convirtió de tiro de esquina directo en los años 70 en el Gigante de Arroyito.",
+    "opciones": ["Carlos Aimar", "Omar Palma", "Vitamina Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué destacados jueces de AFA han dirigido múltiples clásicos rosarinos de máxima tensión?",
+    "respuesta_resumida": "Árbitros de trayectoria internacional de AFA (ej. Héctor Baldassi).",
+    "respuesta_ampliada": "Distintos jueces con pergaminos mundialistas han estado al frente de los partidos más calientes de la ciudad.",
+    "opciones": ["Árbitros de trayectoria internacional de AFA", "Jueces invitados de Europa", "Árbitros locales de liga menor"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Cómo se llama la organización de hinchas que recrea anualmente la Palomita de Poy?",
+    "respuesta_resumida": "La OCAL.",
+    "respuesta_ampliada": "La OCAL (Organización Canalla contra el Analfabetismo) recrea anualmente la jugada con Aldo Pedro Poy.",
+    "opciones": ["La OCAL", "Peña Los Canallas del Mundo", "Agrupación Histórica Arroyito"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "El Clásico Rosarino",
+    "pregunta": "¿Qué busca registrar la OCAL con la recreación anual de la palomita?",
+    "respuesta_resumida": "Convertirla en la jugada de gol más festejada ininterrumpidamente del mundo.",
+    "respuesta_ampliada": "Se han hecho gestiones ante organizaciones de récords para certificar el festejo anual como único en el planeta.",
+    "opciones": ["Un récord Guinness al gol más rápido", "Convertirla en la jugada de gol más festejada ininterrumpidamente del mundo", "Un premio cinematográfico internacional"],
+    "correcta": 1
+  },
+  {
+    "id": 101,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién es el máximo goleador histórico de Rosario Central en el profesionalismo de AFA?",
+    "respuesta_resumida": "Marco Ruben (105 goles).",
+    "respuesta_ampliada": "Marco Ruben superó la marca histórica profesional alcanzando 105 conquistas oficiales vistiendo la auriazul.",
+    "opciones": ["Mario Kempes", "Marco Ruben (105 goles)", "Juan Antonio Pizzi"],
+    "correcta": 1
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién es el jugador con más partidos disputados en la historia de Rosario Central?",
+    "respuesta_resumida": "José Jorge 'El Negro' González (521 partidos).",
+    "respuesta_ampliada": "El uruguayo José Jorge González disputó 521 partidos oficiales en Central entre 1966 y 1978.",
+    "opciones": ["Paulo Ferrari", "José Jorge 'El Negro' González (521 partidos)", "Edgardo Bauza"],
+    "correcta": 1
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿En qué club debutó profesionalmente Mario Alberto Kempes antes de brillar en Central?",
+    "respuesta_resumida": "Instituto de Córdoba.",
+    "respuesta_ampliada": "Debutó en Instituto en 1972 y llegó a Rosario Central en 1974, donde se consagró como figura mundial.",
+    "opciones": ["Talleres de Córdoba", "Instituto de Córdoba", "Belgrano"],
+    "correcta": 1
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuántos goles marcó Mario Kempes en Rosario Central?",
+    "respuesta_resumida": "94 goles.",
+    "respuesta_ampliada": "Anotó 94 goles en 123 partidos oficiales en el club entre 1974 y 1976.",
+    "opciones": ["54 goles", "94 goles", "120 goles"],
+    "correcta": 1
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién fue el 'Trinche' Carlovich y qué vínculo tuvo con Rosario Central?",
+    "respuesta_resumida": "Mito del fútbol rosarino formado en las inferiores de Central.",
+    "respuesta_ampliada": "Leyenda bohemia del fútbol; realizó las divisiones inferiores en Central y debutó en Primera en 1969.",
+    "opciones": ["Un goleador histórico de los años 80", "Mito del fútbol rosarino formado en las inferiores de Central", "Un entrenador extranjero campeón"],
+    "correcta": 1
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué ídolo de Central con la camiseta número 10 era conocido como 'El Negro'?",
+    "respuesta_resumida": "Omar Arnaldo Palma.",
+    "respuesta_ampliada": "Omar Arnaldo Palma es una de las máximas figuras y cerebros del mediocampo auriazul de todos los tiempos.",
+    "opciones": ["Omar Arnaldo Palma", "Kily González", "Vitamina Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuántos títulos oficiales ganó Omar Palma vistiendo la camiseta de Central?",
+    "respuesta_resumida": "3 títulos oficiales (Nacional 80, Primera 86/87 y Conmebol 95).",
+    "respuesta_ampliada": "Es el único futbolista que participó y ganó tres consagraciones mayores en tres décadas distintas.",
+    "opciones": ["1 título", "2 títulos", "3 títulos oficiales"],
+    "correcta": 2
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué puesto ocupaba Edgardo 'El Patón' Bauza en la cancha?",
+    "respuesta_resumida": "Defensor central (zaguero).",
+    "respuesta_ampliada": "Ocupaba la posición de marcador central, destacando por su imponente juego aéreo y su extraordinaria cuota goleadora.",
+    "opciones": ["Mediocampista central", "Defensor central (zaguero)", "Delantero de área"],
+    "correcta": 1
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuántos goles convirtió el 'Patón' Bauza siendo defensor en Central?",
+    "respuesta_resumida": "82 goles.",
+    "respuesta_ampliada": "Anotó 82 goles oficiales, ubicándose entre los defensores más goleadores de la historia del fútbol mundial.",
+    "opciones": ["45 goles", "82 goles", "110 goles"],
+    "correcta": 1
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué delantero apodado 'El Chacho' brilló como jugador y luego fue DT del club?",
+    "respuesta_resumida": "Eduardo Coudet.",
+    "respuesta_ampliada": "'El Chacho' Coudet brilló como carismático volante en los 90/2000 y luego lideró al equipo como DT entre 2015 y 2016.",
+    "opciones": ["Eduardo Coudet", "Juan Antonio Pizzi", "Paulo Ferrari"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué jugador formado en Central fue subcampeón del mundo en 2014 y campeón en Qatar 2022?",
+    "respuesta_resumida": "Ángel Di María.",
+    "respuesta_ampliada": "'Fideo' Di María se formó en la cantera canalla y alcanzó la gloria máxima con la Selección Argentina.",
+    "opciones": ["Giovani Lo Celso", "Ángel Di María", "Franco Cervi"],
+    "correcta": 1
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿En qué año debutó Ángel Di María en la primera de Rosario Central?",
+    "respuesta_resumida": "2005 (14 de diciembre).",
+    "respuesta_ampliada": "Debutó en Primera División el 14 de diciembre de 2005 frente a Independiente con solo 17 años.",
+    "opciones": ["2003", "2005", "2007"],
+    "correcta": 1
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién hizo debutar a Ángel Di María en la Primera de Central?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Fue promovido y enviado a la cancha por primera vez por el mítico Don Ángel Tulio Zof.",
+    "opciones": ["Miguel Ángel Russo", "Ángel Tulio Zof", "Edgardo Bauza"],
+    "correcta": 1
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué delantero se convirtió en el máximo goleador histórico profesional con 105 tantos?",
+    "respuesta_resumida": "Marco Ruben.",
+    "respuesta_ampliada": "Ídolo contemporáneo, capitán y máximo artillero en el profesionalismo con la camiseta auriazul.",
+    "opciones": ["Marco Ruben", "César Delgado", "Luciano Figueroa"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuántos ciclos tuvo Marco Ruben en Rosario Central?",
+    "respuesta_resumida": "3 ciclos.",
+    "respuesta_ampliada": "Tuvo su debut juvenil, su regreso estelar en 2015 y sus vueltas para cerrar su carrera como máximo goleador histórico.",
+    "opciones": ["1 ciclo", "2 ciclos", "3 ciclos"],
+    "correcta": 2
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién fue Paulo Ferrari y qué puesto ocupaba?",
+    "respuesta_resumida": "Lateral derecho e ídolo del club.",
+    "respuesta_ampliada": "'El Loncho' disputó más de 300 partidos ocupando el lateral derecho y siendo capitán en múltiples campañas.",
+    "opciones": ["Arquero histórico", "Lateral derecho e ídolo del club", "Delantero goleador"],
+    "correcta": 1
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué famoso arquero apodado 'Fatu' fue héroe en la tanda de penales en la Copa de la Liga 2023?",
+    "respuesta_resumida": "Jorge 'Fatu' Broun.",
+    "respuesta_ampliada": "Jorge Broun fue figura excluyente atajando penales clave en las tandas eliminatorias camino al título.",
+    "opciones": ["Mauricio Caranta", "Jorge 'Fatu' Broun", "Hernán Galíndez"],
+    "correcta": 1
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué mediocampista uruguayo con gran pegada de tiro libre era apodado 'Polillita' en los 90?",
+    "respuesta_resumida": "Rubén Da Silva.",
+    "respuesta_ampliada": "El uruguayo Rubén Fernando Da Silva brilló por su clase y goles determinantes entre 1995 y 1998.",
+    "opciones": ["Rubén Da Silva", "Paolo Montero", "José Albornoz"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién fue el 'Kily' González y qué rol desempeñó en Central?",
+    "respuesta_resumida": "Referente de cantera, jugador de Selección y DT de Primera.",
+    "respuesta_ampliada": "Surgió de las inferiores, tuvo brillante paso por Europa, volvió como jugador y dirigió la Primera entre 2020 y 2022.",
+    "opciones": ["Referente de cantera, jugador de Selección y DT de Primera", "Presidente del club en los años 90", "Preparador físico histórico"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué histórico arquero atajó en Central en los 70 y fue campeón mundial en 1978?",
+    "respuesta_resumida": "Héctor 'Chocolate' Baley.",
+    "respuesta_ampliada": "Héctor Baley custodió el arco canalla y formó parte del plantel campeón del mundo de César Luis Menotti.",
+    "opciones": ["Ubaldo Fillol", "Héctor 'Chocolate' Baley", "Luis Islas"],
+    "correcta": 1
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién era el arquero del equipo campeón de la Conmebol 1995?",
+    "respuesta_resumida": "Roberto 'Tito' Bonano.",
+    "respuesta_ampliada": "Roberto Bonano ocupó la valla en aquella gesta histórica convirtiéndose en héroe en los penales decisivos.",
+    "opciones": ["Roberto 'Tito' Bonano", "Alejandro Lanari", "Abbondanzieri"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué jugador apodado 'Vitamina' brilló en el mediocampo en la década del 90?",
+    "respuesta_resumida": "Pablo 'Vitamina' Sánchez.",
+    "respuesta_ampliada": "Talentoso volante creativo que formó parte del plantel campeón de la Copa Conmebol 1995.",
+    "opciones": ["Pablo 'Vitamina' Sánchez", "Marcelo Toscanelli", "Gordillo"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuál fue el vínculo de César Luis Menotti con Rosario Central?",
+    "respuesta_resumida": "Se formó como futbolista y debutó profesionalmente en el club.",
+    "respuesta_ampliada": "'El Flaco' Menotti surgió de las inferiores de Rosario Central como delantero a comienzos de la década de 1960.",
+    "opciones": ["Fue únicamente director técnico en los años 90", "Se formó como futbolista y debutó profesionalmente en el club", "Fue presidente honorario de la institución"],
+    "correcta": 1
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué defensor central apodado 'Cata' jugó en Rosario Central entre 2003 y 2005?",
+    "respuesta_resumida": "Daniel 'Cata' Díaz.",
+    "respuesta_ampliada": "Tuvo una destacada etapa en Rosario Central antes de ser transferido al fútbol internacional y a Boca.",
+    "opciones": ["Daniel 'Cata' Díaz", "Fabricio Coloccini", "Claudio Úbeda"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué delantero apodado 'Chelito' surgió de las inferiores a principios de los 2000?",
+    "respuesta_resumida": "César 'Chelito' Delgado.",
+    "respuesta_ampliada": "Atrevido puntero formado en la cantera canalla que deslumbró entre 2001 y 2003 antes de su salto a Europa.",
+    "opciones": ["César 'Chelito' Delgado", "Luciano Figueroa", "Ezequiel González"],
+    "correcta": 0
+  },
+  {
+    "id": 126,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué jugador internacional colombiano brilló en la delantera de Central a mediados de los 2000?",
+    "respuesta_resumida": "Teófilo Gutiérrez.",
+    "respuesta_ampliada": "'Teo' Gutiérrez aportó su jerarquía y cuota goleadora en el frente de ataque auriazul en su respectiva temporada.",
+    "opciones": ["Faustino Asprilla", "Teófilo Gutiérrez", "Víctor Hugo Aristizábal"],
+    "correcta": 1
+  },
+  {
+    "id": 127,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién es conocido respetuosamente como 'Don Ángel' en la historia del banquillo auriazul?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Se le conoce respetuosamente como 'Don Ángel' Tulio Zof por su hidalguía, don de gente y trayectoria insuperable.",
+    "opciones": ["Ángel Labruna", "Ángel Tulio Zof", "Ángel Cappa"],
+    "correcta": 1
+  },
+  {
+    "id": 128,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Quién encabeza la nómina de goleadores extranjeros del profesionalismo en Central?",
+    "respuesta_resumida": "Rubén 'Polillita' Da Silva.",
+    "respuesta_ampliada": "El volante uruguayo lidera la estadística histórica de anotadores extranjeros con la camiseta auriazul.",
+    "opciones": ["Rubén 'Polillita' Da Silva", "Jaminton Campaz", "Paolo Montero"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué referentes portaron la cinta de capitán del primer equipo en la campaña del título 2023?",
+    "respuesta_resumida": "Jorge Broun y Carlos Quintana.",
+    "respuesta_ampliada": "El experimentado arquero Jorge Broun y el defensor Carlos Quintana lideraron al grupo con la jineta de capitán.",
+    "opciones": ["Marco Ruben y Paulo Ferrari", "Jorge Broun y Carlos Quintana", "Damián Musto y Vecchio"],
+    "correcta": 1
+  },
+  {
+    "id": 130,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Cuántos goles oficiales anotó Mario Kempes durante su paso por Rosario Central?",
+    "respuesta_resumida": "94 goles en 123 partidos.",
+    "respuesta_ampliada": "Su promedio y eficacia goleadora entre 1974 y 1976 lo catapultaron directo a la Selección Argentina.",
+    "opciones": ["60 goles", "94 goles en 123 partidos", "150 goles"],
+    "correcta": 1
+  },
+  {
+    "id": 131,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué delantero histórico de la era amateur marcó más de 200 goles?",
+    "respuesta_resumida": "Harry Hayes.",
+    "respuesta_ampliada": "Harry Hayes es el máximo exponente de la era amateur del club, acumulando más de dos centenares de anotaciones.",
+    "opciones": ["Harry Hayes", "Enrique Colla", "Antonio Beronga"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿En qué año se retiró oficialmente como jugador Omar Arnaldo Palma en Central?",
+    "respuesta_resumida": "1998.",
+    "respuesta_ampliada": "Tras una carrera repleta de gloria y títulos, 'El Negro' Palma colgó los botines vistiendo la camiseta auriazul.",
+    "opciones": ["1992", "1995", "1998"],
+    "correcta": 2
+  },
+  {
+    "id": 133,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué rol fundamental tuvo Aldo Pedro Poy en la historia moderna del club?",
+    "respuesta_resumida": "Autor del gol de palomita más celebrado de los clásicos rosarinos.",
+    "respuesta_ampliada": "Su conquista en el Monumental en 1971 se convirtió en el hito folclórico más grande del fútbol argentino.",
+    "opciones": ["Presidente de la institución en los 80", "Autor del gol de palomita más celebrado de los clásicos rosarinos", "Primer director técnico campeón internacional"],
+    "correcta": 1
+  },
+  {
+    "id": 134,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué característica destacaba el juego de José Jorge González (lateral uruguayo)?",
+    "respuesta_resumida": "Firmeza defensiva, despliegue físico y récord de presencias (521 partidos).",
+    "respuesta_ampliada": "Fue puntal indiscutido de la defensa durante más de una década dorada del club.",
+    "opciones": ["Exclusivamente juego ofensivo sin marca", "Firmeza defensiva, despliegue físico y récord de presencias", "Especialista en ejecución de penales"],
+    "correcta": 1
+  },
+  {
+    "id": 135,
+    "categoria": "Leyendas y Jugadores Históricos",
+    "pregunta": "¿Qué jugadores formados en la cantera obtuvieron medalla de oro olímpica o campeonatos mundiales mayores?",
+    "respuesta_resumida": "Ángel Di María, César Delgado, Cristian González, entre otros.",
+    "respuesta_ampliada": "El semillero canalla ha aportado talentos de exportación que ganaron todo con la Albiceleste.",
+    "opciones": ["Ángel Di María y César Delgado", "Únicamente jugadores formados en Buenos Aires", "Ninguno de relevancia internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Quién es el director técnico con más partidos dirigidos en la historia de Rosario Central?",
+    "respuesta_resumida": "Ángel Tulio Zof (608 partidos).",
+    "respuesta_ampliada": "Ostenta el récord absoluto con 608 encuentros oficiales dirigidos en el banco auriazul.",
+    "opciones": ["Carlos Griguol", "Ángel Tulio Zof (608 partidos)", "Miguel Ángel Russo"],
+    "correcta": 1
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Cuántos ciclos dirigió Ángel Tulio Zof a Rosario Central?",
+    "respuesta_resumida": "9 ciclos.",
+    "respuesta_ampliada": "Tuvo 9 etapas distintas al frente del equipo profesional a lo largo de más de tres décadas.",
+    "opciones": ["3 ciclos", "6 ciclos", "9 ciclos"],
+    "correcta": 2
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Cuántos títulos oficiales ganó Ángel Tulio Zof como entrenador de Rosario Central?",
+    "respuesta_resumida": "3 títulos oficiales (Nacional 1980, Primera 1986/87 y Conmebol 1995).",
+    "respuesta_ampliada": "Es el entrenador más ganador de la historia del club con tres consagraciones de máximo nivel.",
+    "opciones": ["1 título", "2 títulos", "3 títulos oficiales"],
+    "correcta": 2
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué famoso DT campeón del mundo con Argentina dirigió a Rosario Central en 2002?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "El 'Flaco' Menotti tuvo su ciclo como entrenador de su club de origen en la temporada 2002.",
+    "opciones": ["Carlos Bilardo", "César Luis Menotti", "Alfio Basile"],
+    "correcta": 1
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué DT sacó campeón a Central en el Nacional 1971?",
+    "respuesta_resumida": "Ángel Amadeo Labruna.",
+    "respuesta_ampliada": "Labruna condujo al plantel que ganó el histórico primer campeonato Nacional para la institución.",
+    "opciones": ["Ángel Amadeo Labruna", "Ángel Zof", "Timoteo Griguol"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué técnico dirigió a Central en el campeonato obtenido en 1973?",
+    "respuesta_resumida": "Carlos Timoteo Griguol.",
+    "respuesta_ampliada": "Griguol armó un equipo inolvidable táctica y físicamente impecable para lograr el título del 73.",
+    "opciones": ["Carlos Timoteo Griguol", "Miguel Ignomiriello", "César Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué entrenador logró el ascenso en 1985 y el campeonato de Primera en 1987?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Don Ángel condujo ambas campañas consagratorias en años consecutivos logrando una marca irrepetible.",
+    "opciones": ["Miguel Ángel Russo", "Ángel Tulio Zof", "Edgardo Bauza"],
+    "correcta": 1
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Quién fue el director técnico del equipo que ascendió a Primera División en 2013?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Russo asumió en un momento delicado y logró el retorno a Primera en mayo de 2013.",
+    "opciones": ["Juan Antonio Pizzi", "Miguel Ángel Russo", "Paulo Foiani"],
+    "correcta": 1
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué DT llevó a Rosario Central a tres finales consecutivas de Copa Argentina (2014, 2015, 2016)?",
+    "respuesta_resumida": "Miguel Ángel Russo (2014) y Eduardo Coudet (2015, 2016).",
+    "respuesta_ampliada": "Russo llegó a la final de 2014, mientras que 'El Chacho' Coudet dirigió al equipo en las finales de 2015 y 2016.",
+    "opciones": ["Ángel Zof y Carlos Tevez", "Miguel Ángel Russo y Eduardo Coudet", "Edgardo Bauza y Kily González"],
+    "correcta": 1
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué extécnico de la selección argentina debutó como DT profesional dirigiendo a Central en 2022?",
+    "respuesta_resumida": "Carlos Tevez.",
+    "respuesta_ampliada": "Carlos Tevez tuvo su primera experiencia como director técnico profesional dirigiendo a Rosario Central durante 2022.",
+    "opciones": ["Diego Maradona", "Carlos Tevez", "Javier Mascherano"],
+    "correcta": 1
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Quién era el DT de Rosario Central en la histórica campaña de la Copa Libertadores 2001 (semifinalista)?",
+    "respuesta_resumida": "Edgardo 'El Patón' Bauza.",
+    "respuesta_ampliada": "Bauza guió a Central hasta las semifinales del certamen continental en una memorable actuación.",
+    "opciones": ["Miguel Ángel Russo", "Edgardo 'El Patón' Bauza", "Ángel Zof"],
+    "correcta": 1
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué DT clasificó a Central a la Copa Libertadores 2016 con un fútbol ofensivo elogiado?",
+    "respuesta_resumida": "Eduardo Coudet.",
+    "respuesta_ampliada": "Bajo la conducción del 'Chacho' Coudet, Central desplegó un fútbol ofensivo de alto vuelo aplaudido a nivel continental.",
+    "opciones": ["Eduardo Coudet", "Paolo Montero", "Leonardo Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Quién fue el DT en la victoria sobre Newell's en los cuartos de final de la Copa Argentina 2018?",
+    "respuesta_resumida": "Edgardo Bauza.",
+    "respuesta_ampliada": "El 'Patón' Bauza dirigió tácticamente al equipo en la victoria 2-1 a puertas cerradas en Sarandí.",
+    "opciones": ["Leonardo Fernández", "Edgardo Bauza", "Kily González"],
+    "correcta": 1
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Quién dirigió al equipo que salió campeón de la Copa Conmebol 1995?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Don Ángel firmó la hazaña remontando el 0-4 ante Atlético Mineiro en la noche inolvidable del 19 de diciembre.",
+    "opciones": ["Carlos Griguol", "Ángel Tulio Zof", "Miguel Russo"],
+    "correcta": 1
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué estilo de trabajo caracterizaba los cuerpos técnicos de Ángel Tulio Zof en Central?",
+    "respuesta_resumida": "Manejo paternal del grupo, lectura táctica precisa y promoción de juveniles.",
+    "respuesta_ampliada": "Lograba potenciar al máximo el talento individual amalgamándolo con el sentido de pertenencia por la camiseta.",
+    "opciones": ["Exclusivamente rigor físico sin contacto con el balón", "Manejo paternal del grupo, lectura táctica precisa y promoción de juveniles", "Juego ultradefensivo basado en faltas"],
+    "correcta": 1
+  },
+  {
+    "id": 151,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué entrenador logró el título de la Copa de la Liga 2023?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Russo estampó su nombre en la historia grande del club consiguiendo la Copa de la Liga 2023 tras vencer a Platense.",
+    "opciones": ["Carlos Tevez", "Miguel Ángel Russo", "Kily González"],
+    "correcta": 1
+  },
+  {
+    "id": 152,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿En qué año asumió Miguel Ángel Russo su primer ciclo como DT de Central?",
+    "respuesta_resumida": "1997.",
+    "respuesta_ampliada": "Asumió por primera vez en 1997, comenzando un vínculo afectivo e histórico de cinco ciclos con la institución.",
+    "opciones": ["1992", "1997", "2002"],
+    "correcta": 1
+  },
+  {
+    "id": 153,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Cuántos ciclos como DT ha tenido Miguel Ángel Russo en Rosario Central?",
+    "respuesta_resumida": "5 ciclos.",
+    "respuesta_ampliada": "Ha vuelto al banco auriazul en cinco etapas distintas, dejando un legado imborrable en el club.",
+    "opciones": ["2 ciclos", "3 ciclos", "5 ciclos"],
+    "correcta": 2
+  },
+  {
+    "id": 154,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué DT promovió a una gran camada de juveniles a mediados de los 90 ('Los Carasucias')?",
+    "respuesta_resumida": "Ángel Tulio Zof.",
+    "respuesta_ampliada": "Promovió a una camada excepcional de jóvenes talentos de la cantera como Carbonari, Coudet y Vitamina Sánchez.",
+    "opciones": ["Ángel Tulio Zof", "Miguel Russo", "Timoteo Griguol"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Directores Técnicos Emblemáticos",
+    "pregunta": "¿Qué exjugador campeón de América con River dirigió a Central en 2007?",
+    "respuesta_resumida": "Leonardo Astrada.",
+    "respuesta_ampliada": "Leonardo 'El Jefe' Astrada tuvo un paso como director técnico del primer equipo en el año 2007.",
+    "opciones": ["Néstor Gorosito", "Leonardo Astrada", "Américo Gallego"],
+    "correcta": 1
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Cuántas veces ha participado Rosario Central en la Copa Libertadores de América?",
+    "respuesta_resumida": "Más de 10 participaciones históricas.",
+    "respuesta_ampliada": "Es uno de los equipos del interior argentino con mayor presencia histórica en el máximo torneo continental.",
+    "opciones": ["Solo 2 veces", "Más de 10 participaciones históricas", "Nunca participó"],
+    "correcta": 1
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿En qué año disputó Rosario Central su primera Copa Libertadores?",
+    "respuesta_resumida": "1971.",
+    "respuesta_ampliada": "Clasificó por primera vez tras ser subcampeón del Torneo Nacional 1970, debutando internacionalmente en 1971.",
+    "opciones": ["1968", "1971", "1975"],
+    "correcta": 1
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Cuál ha sido la mejor actuación de Rosario Central en la Copa Libertadores?",
+    "respuesta_resumida": "Semifinalista (1975 y 2001).",
+    "respuesta_ampliada": "Alcanzó la instancia de semifinales en dos oportunidades memorables: en 1975 y en 2001.",
+    "opciones": ["Campeón invicto", "Semifinalista (1975 y 2001)", "Subcampeón de América"],
+    "correcta": 1
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿En qué años exactos llegó Rosario Central a las semifinales de la Copa Libertadores?",
+    "respuesta_resumida": "1975 y 2001.",
+    "respuesta_ampliada": "En 1975 integró la fase semifinal triangular y en 2001 cayó en semis ante Cruz Azul de México.",
+    "opciones": ["1971 y 1978", "1975 y 2001", "1995 y 1998"],
+    "correcta": 1
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿A qué equipo brasileño eliminó Central en octavos de final de la Libertadores 2016?",
+    "respuesta_resumida": "Gremio de Porto Alegre.",
+    "respuesta_ampliada": "Superó brillantemente a Gremio ganando 1-0 en Brasil y 3-0 en el Gigante de Arroyito con exhibición de fútbol.",
+    "opciones": ["Flamengo", "Gremio de Porto Alegre", "Santos"],
+    "correcta": 1
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Contra qué equipo quedó eliminado Central en cuartos de final de la Libertadores 2016?",
+    "respuesta_resumida": "Atlético Nacional de Medellín.",
+    "respuesta_ampliada": "Tras ganar 1-0 en Rosario, cayó 3-1 en Colombia con un gol agónico en un final dramático.",
+    "opciones": ["Atlético Nacional de Medellín", "Boca Juniors", "Palmeiras"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Cuál es la mayor goleada a favor de Central en un partido de Copa Libertadores?",
+    "respuesta_resumida": "6 a 0 (frente a Universitario de Perú en 2001).",
+    "respuesta_ampliada": "Derrotó 6-0 a Universitario de Deportes de Perú en Arroyito por la fase de grupos de la Copa Libertadores 2001.",
+    "opciones": ["4 a 0", "6 a 0 (frente a Universitario de Perú en 2001)", "8 a 1"],
+    "correcta": 1
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Qué título internacional oficial posee Rosario Central en sus vitrinas?",
+    "respuesta_resumida": "Copa Conmebol 1995.",
+    "respuesta_ampliada": "Es el primer y único club del interior de la Argentina en ganar un título internacional oficial de CONMEBOL.",
+    "opciones": ["Copa Sudamericana", "Copa Conmebol 1995", "Recopa Sudamericana"],
+    "correcta": 1
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿En qué año fue subcampeón de la Copa Conmebol Rosario Central por segunda vez?",
+    "respuesta_resumida": "1998.",
+    "respuesta_ampliada": "Llegó nuevamente a la final del certamen continental en 1998, cayendo en la serie decisiva.",
+    "opciones": ["1996", "1998", "2000"],
+    "correcta": 1
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Contra qué equipo perdió la final de la Copa Conmebol 1998?",
+    "respuesta_resumida": "Santos de Brasil.",
+    "respuesta_ampliada": "Perdió 1-0 en Vila Belmiro e igualó 0-0 en el Gigante de Arroyito, quedando el título en manos del brasileño.",
+    "opciones": ["Sao Paulo", "Santos de Brasil", "Corinthians"],
+    "correcta": 1
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿En qué torneo internacional compitió Central en el año 2021 llegando a cuartos de final?",
+    "respuesta_resumida": "Copa Sudamericana 2021.",
+    "respuesta_ampliada": "Tuvo una gran actuación en la Copa Sudamericana 2021 avanzando hasta los cuartos de final.",
+    "opciones": ["Copa Libertadores", "Copa Sudamericana 2021", "Copa Suruga Bank"],
+    "correcta": 1
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿A qué rival de la ciudad eliminó Central en un torneo internacional oficial en 2005?",
+    "respuesta_resumida": "Newell's Old Boys (Copa Sudamericana 2005).",
+    "respuesta_ampliada": "Lo eliminó en la fase preliminar de la Copa Sudamericana 2005 tras ganar 1-0 la vuelta en Arroyito.",
+    "opciones": ["Newell's Old Boys", "Central Córdoba", "Tiro Federal"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Cuántas finales de Copa Conmebol disputó Rosario Central en su historia?",
+    "respuesta_resumida": "2 finales (1995 y 1998).",
+    "respuesta_ampliada": "Disputó la final en dos ediciones, coronándose campeón en 1995 y obteniendo el subcampeonato en 1998.",
+    "opciones": ["1 final", "2 finales (1995 y 1998)", "4 finales"],
+    "correcta": 1
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Contra qué clase de rivales sudamericanos forjó sus goleadas históricas en torneos internacionales?",
+    "respuesta_resumida": "Equipos de Perú, Venezuela y Chile en fases de grupos.",
+    "respuesta_ampliada": "Central ha dejado goleadas memorables frente a diversos conjuntos continentales en condición de local.",
+    "opciones": ["Equipos de Perú, Venezuela y Chile en fases de grupos", "Exclusivamente ante equipos europeos", "Únicamente frente a brasileños y argentinos"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Qué recordado partido internacional jugó Central contra el Sao Paulo en la Libertadores 2004?",
+    "respuesta_resumida": "Octavos de final de la Copa Libertadores 2004.",
+    "respuesta_ampliada": "Ganó 1-0 en Arroyito pero cayó por penales en el Morumbí tras perder 2-1 la vuelta.",
+    "opciones": ["Fase de grupos", "Octavos de final de la Copa Libertadores 2004", "Final continental"],
+    "correcta": 1
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿A qué equipo de México enfrentó Central en las semifinales de la Copa Libertadores 2001?",
+    "respuesta_resumida": "Cruz Azul.",
+    "respuesta_ampliada": "Quedó eliminado frente a Cruz Azul tras caer 2-0 en México y empatar 3-3 en un emotivo partido en Rosario.",
+    "opciones": ["América de México", "Cruz Azul", "Tigres UANL"],
+    "correcta": 1
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Qué jugadores lideraron la tabla de goleadores de Central en la Copa Conmebol 1995?",
+    "respuesta_resumida": "Rubén Da Silva y Horacio Carbonari.",
+    "respuesta_ampliada": "Horacio Carbonari y Rubén Da Silva comandaron el ataque canalla anotando goles decisivos en el torneo.",
+    "opciones": ["Rubén Da Silva y Horacio Carbonari", "Marco Ruben y Mario Kempes", "Poy y Coudet"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Ha jugado Rosario Central la Copa Sudamericana en distintas décadas?",
+    "respuesta_resumida": "Sí, en múltiples ediciones.",
+    "respuesta_ampliada": "Ha participado con protagonismo en varias ediciones de la Copa Sudamericana a lo largo del siglo XXI.",
+    "opciones": ["Sí, en múltiples ediciones", "No, jamás la disputó", "Solo una vez en su historia"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿A qué torneo clasificó Central tras ganar la Copa de la Liga 2023?",
+    "respuesta_resumida": "Copa Libertadores 2024.",
+    "respuesta_ampliada": "La obtención del título de la Copa de la Liga le otorgó el boleto directo a la fase de grupos de la Copa Libertadores.",
+    "opciones": ["Copa Sudamericana", "Copa Libertadores 2024", "Mundial de Clubes"],
+    "correcta": 1
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales y Copas",
+    "pregunta": "¿Qué tipo de torneos amistosos internacionales organizaba Central en su estadio en los años 70?",
+    "respuesta_resumida": "Cuadrangulares internacionales con selecciones y clubes extranjeros.",
+    "respuesta_ampliada": "Central organizaba históricos torneos recibiendo a equipos de primer nivel mundial en Arroyito.",
+    "opciones": ["Cuadrangulares internacionales con selecciones y clubes extranjeros", "Partidos benéficos de exhibición local", "Torneos relámpago juveniles"],
+    "correcta": 0
+  },
+  {
+    "id": 176,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué significan las siglas C.A.R.C.?",
+    "respuesta_resumida": "Club Atlético Rosario Central.",
+    "respuesta_ampliada": "Es el acrónimo oficial e institucional de la entidad fundacional.",
+    "opciones": ["Centro Atlítico Rosarino Central", "Club Atlético Rosario Central", "Comisión Atlética Rosario Central"],
+    "correcta": 1
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Quién compuso la marcha oficial del club 'En el barrio de Arroyito...'?",
+    "respuesta_resumida": "Laercio de Almeida.",
+    "respuesta_ampliada": "La famosa marcha oficial fue creada por Laercio de Almeida en la década de 1940.",
+    "opciones": ["Roberto Fontanarrosa", "Laercio de Almeida", "Fito Páez"],
+    "correcta": 1
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué personaje caricaturesco representa al hincha canalla según la obra de Fontanarrosa?",
+    "respuesta_resumida": "El personaje 'El Canalla'.",
+    "respuesta_ampliada": "La figura humana del 'Canalla' creada por Fontanarrosa es el ícono indiscutido de la cultura popular del club.",
+    "opciones": ["El Canario Furia", "El personaje 'El Canalla'", "Don Arroyito"],
+    "correcta": 1
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cómo reflejaba Fontanarrosa su amor por Rosario Central en sus escritos?",
+    "respuesta_resumida": "A través del humor gráfico, cuentos y relatos de tribuna inmortales.",
+    "respuesta_ampliada": "Inmortalizó las costumbres, cábalas y la mística barrial del hincha canalla en sus obras literarias.",
+    "opciones": ["A través de ensayos políticos", "A través del humor gráfico, cuentos y relatos de tribuna inmortales", "Escribiendo biografías de dirigentes"],
+    "correcta": 1
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué publicaciones o revistas acompañaron históricamente al hincha canalla?",
+    "respuesta_resumida": "Revistas partidarias, fanzines y publicaciones humorísticas de la OCAL.",
+    "respuesta_ampliada": "A lo largo de los años surgieron medios gráficos partidarios y culturales dedicados íntegramente a la pasión auriazul.",
+    "opciones": ["Revistas partidarias, fanzines y publicaciones humorísticas de la OCAL", "Diarios de tirada nacional general", "Boletines oficiales de AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿En qué fecha se celebra el 'Día del Hincha de Rosario Central'?",
+    "respuesta_resumida": "23 de noviembre.",
+    "respuesta_ampliada": "Se conmemora cada 23 de noviembre recordando la movilización masiva y el histórico partido de 1997.",
+    "opciones": ["24 de diciembre", "23 de noviembre", "19 de diciembre"],
+    "correcta": 1
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Por qué se eligió el 23 de noviembre como Día del Hincha?",
+    "respuesta_resumida": "En conmemoración al clásico de 1997 y la fidelidad popular.",
+    "respuesta_ampliada": "Los simpatizantes adoptaron la fecha para festejar la pasión y demostración de amor incondicional a los colores.",
+    "opciones": ["Por el aniversario de la inauguración del estadio", "En conmemoración al clásico de 1997 y la fidelidad popular", "Por el día de la obtención de la Copa Conmebol"],
+    "correcta": 1
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cómo se denomina popularmente a la barra brava u organización principal de la hinchada?",
+    "respuesta_resumida": "Los Guerreros.",
+    "respuesta_ampliada": "'Los Guerreros' es el nombre que identifica a la agrupación principal que ocupa la tribuna popular norte.",
+    "opciones": ["La Barra del Gigante", "Los Guerreros", "La Furia Auriazul"],
+    "correcta": 1
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué artistas de la música popular argentina manifiestan abiertamente su fanatismo por Central?",
+    "respuesta_resumida": "Exponentes de la música tropical y del rock rosarino (ej. Mario Luis, Baglietto).",
+    "respuesta_ampliada": "Múltiples figuras de la cultura musical nacional confiesan con orgullo su devoción canalla.",
+    "opciones": ["Exponentes de la música tropical y del rock rosarino", "Artistas internacionales de música electrónica", "Músicos sin arraigo local"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué reconocido actor argentino de cine y televisión es confeso hincha de Central?",
+    "respuesta_resumida": "Darío Grandinetti.",
+    "respuesta_ampliada": "El prestigioso actor Darío Grandinetti es un ferviente y conocido simpatizante de Rosario Central.",
+    "opciones": ["Ricardo Darín", "Darío Grandinetti", "Guillermo Francella"],
+    "correcta": 1
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué periodista y conductor de televisión rosarino fallecido en 2022 era fanático confeso de Central?",
+    "respuesta_resumida": "Gerardo Rozín.",
+    "respuesta_ampliada": "Gerardo Rozín manifestaba con alegría su amor por Rosario Central en cada programa televisivo.",
+    "opciones": ["Jorge Lanata", "Gerardo Rozín", "Alejandro Fantino"],
+    "correcta": 1
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué referentes del rock nacional como Fito Páez tienen vínculo afectivo con la ciudad y el club?",
+    "respuesta_resumida": "Fito Páez (emblema de la trova rosarina y simpatía auriazul).",
+    "respuesta_ampliada": "El rosarino Fito Páez ha expresado públicamente su simpatía por los colores de la institución.",
+    "opciones": ["Fito Páez", "Charly García", "Andrés Calamaro"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cuál es el color tradicional de la camiseta alternativa de Rosario Central?",
+    "respuesta_resumida": "Amarilla o blanca con detalles azules.",
+    "respuesta_ampliada": "Históricamente la indumentaria de recambio ha alternado entre modelos amarillos vibrantes o blancos.",
+    "opciones": ["Negra con vivos rojos", "Amarilla o blanca con detalles azules", "Azul oscura lisa"],
+    "correcta": 1
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué diseños especiales ha lucido el club en sus camisetas alternativas conmemorativas?",
+    "respuesta_resumida": "Modelos tributo a hitos históricos, banderas y colores tradicionales.",
+    "respuesta_ampliada": "Se han lanzado camisetas edición especial rindiendo homenaje a títulos, leyendas y símbolos populares.",
+    "opciones": ["Modelos conmemorativos de hitos históricos", "Diseños basados en selecciones europeas", "Camisetas sin patrocinadores ni escudo"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué marca deportiva viste al primer equipo de Rosario Central en el período actual?",
+    "respuesta_resumida": "Umbro.",
+    "respuesta_ampliada": "La firma internacional Umbro es la encargada de proveer la indumentaria oficial al club.",
+    "opciones": ["Adidas", "Umbro", "Nike"],
+    "correcta": 1
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cómo se le denomina cariñosamente al sistema de inferiores del club?",
+    "respuesta_resumida": "El Semillero Canalla.",
+    "respuesta_ampliada": "Reconocido a nivel mundial por promover incontables talentos hacia las selecciones nacionales y Europa.",
+    "opciones": ["La Cantera de Oro", "El Semillero Canalla", "La Academia Rosarina"],
+    "correcta": 1
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué emblema lleva la camiseta oficial en el pecho?",
+    "respuesta_resumida": "El escudo con los bastones azul y amarillo y las siglas C.A.R.C.",
+    "respuesta_ampliada": "Lleva el blasón institucional con los colores auriazules característicos y las siglas grabadas.",
+    "opciones": ["Una estrella dorada gigante", "El escudo con los bastones azul y amarillo y las siglas C.A.R.C.", "Un mapa de la ciudad de Rosario"],
+    "correcta": 1
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cuál es la frase tradicional que identifica el orgullo histórico de la institución?",
+    "respuesta_resumida": "'Central, la cuna del fútbol'.",
+    "respuesta_ampliada": "Expresión popular que enaltece la identidad futbolística arraigada en la ciudad de Rosario.",
+    "opciones": ["'Central, la cuna del fútbol'", "'Orgullo de la Provincia'", "'El más grande del Litoral'"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué comodidades posee el predio de Arroyo Seco para el plantel profesional?",
+    "respuesta_resumida": "Hotel de concentración de primer nivel y canchas de entrenamiento.",
+    "respuesta_ampliada": "El complejo cuenta con infraestructura hotelera exclusiva para que los futbolistas realicen pretemporadas.",
+    "opciones": ["Un estadio para 20.000 espectadores", "Hotel de concentración de primer nivel y canchas de entrenamiento", "Un centro comercial abierto al público"],
+    "correcta": 1
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué rol cumple Rosario Central en el desarrollo del fútbol femenino en AFA?",
+    "respuesta_resumida": "Es pionero en el interior profesionalizando la disciplina e ingresando a torneos AFA.",
+    "respuesta_ampliada": "Cuenta con planteles competitivos en la máxima categoría del fútbol femenino nacional.",
+    "opciones": ["Es pionero en el interior profesionalizando la disciplina e ingresando a AFA", "No posee divisiones femeninas federadas", "Participa solo en torneos amistosos barriales"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿En qué categoría compite el equipo de fútbol femenino de Rosario Central?",
+    "respuesta_resumida": "Primera División A de AFA.",
+    "respuesta_ampliada": "Disputa el torneo de la máxima división del fútbol femenino argentino.",
+    "opciones": ["Primera División A de AFA", "Torneo Regional B", "Liga Amateur Rosarina"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué disciplinas deportivas amateurs impulsa activamente el club además del fútbol?",
+    "respuesta_resumida": "Básquet, vóley, hockey sobre césped, fútsal y patinaje.",
+    "respuesta_ampliada": "Como club atlético integral, fomenta múltiples deportes federados en sus instalaciones.",
+    "opciones": ["Únicamente ajedrez y natación", "Básquet, vóley, hockey sobre césped, fútsal y patinaje", "Automovilismo y boxeo profesional"],
+    "correcta": 1
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Cómo se denominan los canales oficiales de venta de indumentaria del club?",
+    "respuesta_resumida": "Tienda Oficial Rosario Central.",
+    "respuesta_ampliada": "Dispone de locales físicos en la sede y el estadio, además de plataforma web de comercio electrónico.",
+    "opciones": ["Tienda Oficial Rosario Central", "Mercado Canalla Store", "Boutique Auriazul"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué personalidades del ámbito gastronómico o cultural expresan su fanatismo canalla?",
+    "respuesta_resumida": "Chefs, cocineros y referentes culturales de la región.",
+    "respuesta_ampliada": "Distintos personajes públicos vinculados a la cocina y el arte manifiestan su amor por los colores auriazules.",
+    "opciones": ["Chefs, cocineros y referentes culturales de la región", "Celebridades extranjeras sin vínculo con Argentina", "Dirigentes políticos de otros países"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura, Símbolos, Hinchada y Curiosidades",
+    "pregunta": "¿Qué significa el lema 'Central es Rosario' para sus simpatizantes?",
+    "respuesta_resumida": "El profundo arraigo popular y la identidad barrial unida a la historia del club.",
+    "respuesta_ampliada": "Representa el orgullo de ser una de las expresiones populares más masivas y auténticas de la ciudad.",
+    "opciones": ["Que el club es dueño de la municipalidad", "El profundo arraigo popular y la identidad barrial unida a la historia del club", "Que no existen otros clubes en la región"],
+    "correcta": 1
+  },
+  {
+    "id": 201,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cómo se titulaba el famoso cuento de Roberto Fontanarrosa sobre la odisea de los hinchas de Central en 1971?",
+    "respuesta_resumida": "'19 de diciembre de 1971'.",
+    "respuesta_ampliada": "Una obra maestra de la literatura futbolística donde se relata la patriada de un grupo de amigos para conseguir una cábala humana.",
+    "opciones": ["19 de diciembre de 1971", "La final eterna de Arroyito", "El día que fuimos campeones"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué ritual o festejo mundialmente famoso realizan los hinchas de Central cada 19 de diciembre?",
+    "respuesta_resumida": "La recreación de la palomita de Aldo Poy.",
+    "respuesta_ampliada": "Socios y simpatizantes recrean el histórico gol de palomita en peñas y reuniones de todo el mundo.",
+    "opciones": ["La quema de fuegos artificiales en el Monumental", "La recreación de la palomita de Aldo Poy", "Una caravana náutica por el Río Paraná"],
+    "correcta": 1
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué organismo cultural fundado por hinchas canallas gestó la recreación anual del gol de Poy?",
+    "respuesta_resumida": "La OCAL.",
+    "respuesta_ampliada": "La OCAL (Organización Canalla Contra el Analfabetismo) institucionalizó la ceremonia anual de la palomita.",
+    "opciones": ["La OCAL (Organización Canalla Contra el Analfabetismo)", "El círculo de poetas de Arroyito", "La peña literaria del Gigante"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿En qué lugares del mundo se ha llegado a recrear la palomita de Poy por parte de la OCAL?",
+    "respuesta_resumida": "En múltiples ciudades de Europa, América y Asia.",
+    "respuesta_ampliada": "La ceremonia se ha replicado en diversos rincones del planeta durante los viajes de sus integrantes.",
+    "opciones": ["Únicamente en la ciudad de Rosario", "En Buenos Aires y Córdoba exclusivamente", "En múltiples ciudades de Europa, América y Asia"],
+    "correcta": 2
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué leyenda urbana existía sobre los partidos jugados por la selección en Arroyito en el Mundial '78?",
+    "respuesta_resumida": "La presión intimidante y cercana de las tribunas sobre los rivales.",
+    "respuesta_ampliada": "La arquitectura compacta de sus tribunas hacía sentir el aliento y la presión ambiental de forma abrumadora.",
+    "opciones": ["Que el césped estaba fabricado con tecnología británica", "La presión intimidante y cercana de las tribunas sobre los rivales", "Que el estadio flotaba sobre las napas del Paraná"],
+    "correcta": 1
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué anécdota existía sobre el diseño del vestuario visitante en partidos decisivos del Gigante?",
+    "respuesta_resumida": "Se diseñó con un clima austero para incomodar al contrincante.",
+    "respuesta_ampliada": "Formaba parte del folklore de época para generar un ambiente hostil a los equipos visitantes de jerarquía.",
+    "opciones": ["Que carecía totalmente de iluminación artificial", "Se diseñó con un clima austero para incomodar al contrincante", "Que estaba decorado con fotos de hinchas rivales"],
+    "correcta": 1
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué escritor nacional célebre frecuentaba las charlas de café en Rosario hablando de la mística canalla?",
+    "respuesta_resumida": "Roberto Fontanarrosa.",
+    "respuesta_ampliada": "El Negro Fontanarrosa compartía amistosamente tertulias donde el fútbol y Central eran ejes centrales.",
+    "opciones": ["Jorge Luis Borges", "Roberto Fontanarrosa", "Adolfo Bioy Casares"],
+    "correcta": 1
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cómo respondía habitualmente Fontanarrosa cuando le consultaban sobre su amor incondicional por Central?",
+    "respuesta_resumida": "Con anécdotas cargadas de humor y sentido de pertenencia barrial.",
+    "respuesta_ampliada": "Utilizaba su pluma y su gracia característica para retratar la fidelidad del hincha de tablón.",
+    "opciones": ["Asegurando que el fútbol era solo un juego", "Con anécdotas cargadas de humor y sentido de pertenencia barrial", "Afirmando que simpatizaba con dos equipos"],
+    "correcta": 1
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué hito estadístico convirtió a Central en leyenda tras el paso de la B a la A en los 80?",
+    "respuesta_resumida": "Ser el único equipo en ascender y ser campeón de Primera en la temporada siguiente.",
+    "respuesta_ampliada": "La proeza deportiva de 1985-1987 no tiene antecedentes similares en el profesionalismo de AFA.",
+    "opciones": ["Ganar invicto todos los partidos del torneo", "Ser el único equipo en ascender y ser campeón de Primera en la temporada siguiente", "Golear a todos los grandes como visitante"],
+    "correcta": 1
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué se dice popularmente sobre el carácter sufrido pero fiel del hincha de Central?",
+    "respuesta_resumida": "Que forjó su identidad superando adversidades con alegría y pasión inquebrantable.",
+    "respuesta_ampliada": "La mística canalla se alimenta de la resiliencia y el festejo popular incondicional en las buenas y en las malas.",
+    "opciones": ["Que abandonan al equipo ante malos resultados", "Que forjó su identidad superando adversidades con alegría y pasión inquebrantable", "Que prefieren empates aburridos a victorias"],
+    "correcta": 1
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué episodio insólito ocurrió en la final de la Conmebol 1995 en Belo Horizonte antes de la revancha?",
+    "respuesta_resumida": "Central sufrió una dura derrota 4-0 considerada lapidaria por la prensa.",
+    "respuesta_ampliada": "El abultado marcador en Brasil parecía sentenciar la serie, generando un clima épico previo a la vuelta.",
+    "opciones": ["El avión del plantel se extravió", "Central sufrió una dura derrota 4-0 considerada lapidaria por la prensa", "El partido se suspendió por disturbios"],
+    "correcta": 1
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cómo vivió el pueblo canalla las horas previas a la revancha contra Atlético Mineiro en Arroyito?",
+    "respuesta_resumida": "Con un banderazo masivo y una fe ciega en dar vuelta la historia.",
+    "respuesta_ampliada": "El Gigante lució colmado y con un clima de ebullición única pocas veces visto en el fútbol sudamericano.",
+    "opciones": ["Con resignación y poca asistencia", "Con un banderazo masivo y una fe ciega en dar vuelta la historia", "Exigiendo la renuncia del cuerpo técnico"],
+    "correcta": 1
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué jugador clave convirtió uno de los goles de cabeza en esa histórica remontada de 1995?",
+    "respuesta_resumida": "Horacio 'Petaco' Carbonari.",
+    "respuesta_ampliada": "El defensor central anotó goles cruciales que encendieron la ilusión de toda la hinchada.",
+    "opciones": ["Rubén Da Silva", "Horacio 'Petaco' Carbonari", "Marco Ruben"],
+    "correcta": 1
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué hizo la hinchada al finalizar la tanda de penales que consagró a Central campeón internacional?",
+    "respuesta_resumida": "Invadió el campo de juego en un festejo histórico que duró toda la madrugada.",
+    "respuesta_ampliada": "El pueblo canalla desbordó las instalaciones y celebró en las fuentes y calles de Rosario hasta el amanecer.",
+    "opciones": ["Se retiró en silencio por respeto al rival", "Invadió el campo de juego en un festejo histórico que duró toda la madrugada", "Organizó una marcha institucional"],
+    "correcta": 1
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué cántico tradicional identifica el fervor inigualable de la hinchada auriazul?",
+    "respuesta_resumida": "Temas basados en la marcha oficial y aliento constante.",
+    "respuesta_ampliada": "Las canciones de la tribuna transmiten la alegría barrial y el apoyo incondicional al equipo.",
+    "opciones": ["Canciones importadas de ligas europeas", "Temas basados en la marcha oficial y aliento constante", "Cánticos mudos con aplausos sincronizados"],
+    "correcta": 1
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cuál es la postal típica de los murales callejeros en los barrios de Rosario?",
+    "respuesta_resumida": "Pinturas de azul y amarillo en cada rincón como muestra de soberanía popular.",
+    "respuesta_ampliada": "Los colores auriazules decoran paredes, esquinas y postes en cada barrio de la ciudad.",
+    "opciones": ["Son repintados solo por orden municipal", "Pinturas de azul y amarillo en cada rincón como muestra de soberanía popular", "Solo se encuentran en los alrededores del estadio"],
+    "correcta": 1
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué particularidad exhibe el sentimiento del hincha en cuanto al orgullo por sus orígenes ferroviarios?",
+    "respuesta_resumida": "Reivindica con orgullo la génesis obrera y británica de los fundadores del ferrocarril.",
+    "respuesta_ampliada": "La historia laboral de los fundadores forma parte esencial de la identidad cultural del club.",
+    "opciones": ["Oculta sus orígenes fundacionales", "Reivindica con orgullo la génesis obrera y británica de los fundadores del ferrocarril", "Renueva sus colores institucionales cada lustro"],
+    "correcta": 1
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cómo se vincula el humor gráfico argentino con la identidad del hincha de Central?",
+    "respuesta_resumida": "A través del costumbrismo y la pasión retratada por plumas como la de Fontanarrosa.",
+    "respuesta_ampliada": "El humor y la literatura popular han retratado como nadie la idiosincrasia del simpatizante canalla.",
+    "opciones": ["A través de tiras cómicas de ciencia ficción", "A través del costumbrismo y la pasión retratada por plumas como la de Fontanarrosa", "Mediante sátiras políticas ajenas al deporte"],
+    "correcta": 1
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué frase célebre dejó grabado el Negro Fontanarrosa sobre el valor de ser hincha de Central?",
+    "respuesta_resumida": "Reflexiones sobre la fidelidad absoluta a los colores en las buenas y en las malas.",
+    "respuesta_ampliada": "Sus textos reflejan que la pasión por Central trasciende cualquier resultado deportivo circunstancial.",
+    "opciones": ["Que el fútbol es lo menos importante", "Reflexiones sobre la fidelidad absoluta a los colores en las buenas y en las malas", "Que prefería el automovilismo"],
+    "correcta": 1
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué impacto generó en la ciudad la obtención de la Copa de la Liga 2023?",
+    "respuesta_resumida": "Una marea amarilla y azul desbordó las calles de Rosario celebrando hasta el amanecer.",
+    "respuesta_ampliada": "La consagración en Santiago del Estero provocó festejos masivos en el Monumento a la Bandera y toda la región.",
+    "opciones": ["Un festejo moderado por el clima", "Una marea amarilla y azul desbordó las calles de Rosario celebrando hasta el amanecer", "Una celebración exclusiva en el estadio"],
+    "correcta": 1
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué costumbre repiten los hinchas en las inmediaciones del Gigante antes de partidos importantes?",
+    "respuesta_resumida": "Realizar recibimientos multitudinarios con color, banderas y pirotecnia.",
+    "respuesta_ampliada": "El banderazo y el recibimiento al plantel forman parte del ritual sagrado del hincha canalla.",
+    "opciones": ["Guardar silencio absoluto hasta el minuto diez", "Realizar recibimientos multitudinarios con color, banderas y pirotecnia", "Ver el partido individualmente en sus casas"],
+    "correcta": 1
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué significa para el hincha ver triunfar a jugadores surgidos de las inferiores?",
+    "respuesta_resumida": "Un orgullo inmenso al ver reflejado el trabajo de la cantera en el campo de juego.",
+    "respuesta_ampliada": "Existe una conexión especial y un valor supremo cuando los juveniles de la casa se consagran ídolos.",
+    "opciones": ["Un detalle menor sin importancia", "Un orgullo inmenso al ver reflejado el trabajo de la cantera en el campo de juego", "Una preferencia por contratar extranjeros"],
+    "correcta": 1
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Cómo se denominan los núcleos de simpatizantes organizados en distintas provincias y países?",
+    "respuesta_resumida": "Peñas oficiales de Rosario Central.",
+    "respuesta_ampliada": "Las peñas federales e internacionales nuclean a la comunidad canalla manteniendo viva la pasión en cada rincón.",
+    "opciones": ["Filiales itinerantes sin reconocimiento", "Peñas oficiales de Rosario Central", "Agrupaciones de fútbol recreativo"],
+    "correcta": 1
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué rol cumple la sede social histórica de la calle Mitre en Rosario?",
+    "respuesta_resumida": "Es el corazón administrativo y de atención al socio en el centro de la ciudad.",
+    "respuesta_ampliada": "Concentra trámites societarios, atención al público y actividades institucionales céntricas.",
+    "opciones": ["Funciona exclusivamente como museo", "Es el corazón administrativo y de atención al socio en el centro de la ciudad", "Se utiliza solo para eventos nocturnos"],
+    "correcta": 1
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas del Fútbol Argentino",
+    "pregunta": "¿Qué estilo futbolístico identifica históricamente el paladar del hincha de Central?",
+    "respuesta_resumida": "Garra, buen trato de pelota, vocación ofensiva y entrega total.",
+    "respuesta_ampliada": "El simpatizante valora tanto el esfuerzo aguerrido como la jerarquía técnica y el buen fútbol en ataque.",
+    "opciones": ["Un planteo estrictamente defensivo", "Garra, buen trato de pelota, vocación ofensiva y entrega total", "Un juego lento y especulativo"],
+    "correcta": 1
+  },
+  {
+    "id": 226,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué máxima figura mundial campeona del mundo en Qatar 2022 se formó en Central?",
+    "respuesta_resumida": "Ángel Di María.",
+    "respuesta_ampliada": "'Fideo' Di María dio sus primeros pasos en la cantera canalla antes de conquistar el mundo con la Selección.",
+    "opciones": ["Lionel Messi", "Ángel Di María", "Julián Álvarez"],
+    "correcta": 1
+  },
+  {
+    "id": 227,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué rol cumplió Ángel Di María en las finales disputadas con la Selección Argentina?",
+    "respuesta_resumida": "Anotó goles decisivos en casi todas las finales consagratorias.",
+    "respuesta_ampliada": "Marcó en la final olímpica de Beijing 2008, en la Copa América 2021, en la Finalissima y en el Mundial de Qatar 2022.",
+    "opciones": ["Fue suplente sin minutos", "Anotó goles decisivos en casi todas las finales consagratorias", "Desempeñó funciones defensivas exclusivas"],
+    "correcta": 1
+  },
+  {
+    "id": 228,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué otro destacado delantero mundialista surgido de Central brilló en Europa en los 70?",
+    "respuesta_resumida": "Mario Alberto Kempes.",
+    "respuesta_ampliada": "El 'Matador' Kempes llevó sus goles de Rosario a Europa, consagrándose leyenda mundial con la Selección.",
+    "opciones": ["Mario Alberto Kempes", "Gabriel Batistuta", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿En qué club europeo de primer nivel brilló Mario Kempes tras su paso por Central?",
+    "respuesta_resumida": "Valencia CF de España.",
+    "respuesta_ampliada": "Se convirtió en ídolo absoluto e histórico goleador del Valencia CF en la Liga española.",
+    "opciones": ["Juventus de Italia", "Valencia CF de España", "Bayern Múnich de Alemania"],
+    "correcta": 1
+  },
+  {
+    "id": 230,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué entrenador campeón del mundo en 1978 se formó como jugador en la cantera auriazul?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "El 'Flaco' Menotti se formó como delantero en Rosario Central antes de marcar época como DT campeón mundial.",
+    "opciones": ["Carlos Bilardo", "César Luis Menotti", "Enzo Trossero"],
+    "correcta": 1
+  },
+  {
+    "id": 231,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué legado táctico dejó la escuela futbolística de César Luis Menotti a nivel global?",
+    "respuesta_resumida": "Una corriente basada en el buen gusto, la estética y el respeto por el balón.",
+    "respuesta_ampliada": "Su filosofía priorizó siempre el juego asociado, el talento individual y la vocación ofensiva.",
+    "opciones": ["El pragmatismo defensivo extremo", "Una corriente basada en el buen gusto, la estética y el respeto por el balón", "El juego físico basado en faltas tácticas"],
+    "correcta": 1
+  },
+  {
+    "id": 232,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué defensor central e ídolo de Central desarrolló una gran carrera como DT internacional?",
+    "respuesta_resumida": "Edgardo 'El Patón' Bauza.",
+    "respuesta_ampliada": "El 'Patón' Bauza conquistó títulos continentales dirigiendo a diversos clubes de Sudamérica y el mundo.",
+    "opciones": ["Edgardo 'El Patón' Bauza", "Daniel Passarella", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué títulos internacionales de clubes ganó Edgardo Bauza como director técnico?",
+    "respuesta_resumida": "Copa Libertadores con LDU de Quito y San Lorenzo.",
+    "respuesta_ampliada": "Se consagró campeón de la Copa Libertadores al mando de equipos de Ecuador y Argentina.",
+    "opciones": ["Copa Sudamericana con Boca", "Copa Libertadores con LDU de Quito y San Lorenzo", "Recopa con River Plate"],
+    "correcta": 1
+  },
+  {
+    "id": 234,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué mediocampista figura de los 90, formado en Central, tuvo exitosa trayectoria en Europa?",
+    "respuesta_resumida": "Cristian 'Kily' González.",
+    "respuesta_ampliada": "El 'Kily' brilló en ligas europeas de elite como la española e italiana y en la Selección Argentina.",
+    "opciones": ["Cristian 'Kily' González", "Diego Simeone", "Juan Sebastián Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué delantero veloz surgido en Arroyito brilló en México y Europa a comienzos de los 2000?",
+    "respuesta_resumida": "César 'Chelito' Delgado.",
+    "respuesta_ampliada": "Deslumbró con su habilidad y velocidad, siendo transferido al fútbol internacional con suceso.",
+    "opciones": ["Luciano Figueroa", "César 'Chelito' Delgado", "Mauro Rosales"],
+    "correcta": 1
+  },
+  {
+    "id": 236,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué goleador surgido de la cantera canalla tuvo un paso destacado por el Villarreal de España?",
+    "respuesta_resumida": "Luciano Figueroa.",
+    "respuesta_ampliada": "'Lucho' Figueroa ratificó su gran olfato goleador en el fútbol europeo y la Selección.",
+    "opciones": ["Luciano Figueroa", "Marco Ruben", "Germán Herrera"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué talentoso volante ofensivo surgido en Central brilló en PSG, Tottenham y la Selección?",
+    "respuesta_resumida": "Giovani Lo Celso.",
+    "respuesta_ampliada": "Giovani Lo Celso se formó en la cantera canalla y desarrolló una destacada carrera en la elite europea.",
+    "opciones": ["Giovani Lo Celso", "Ángel Di María", "Franco Cervi"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué extremo surgido en Central fue transferido al Benfica de Portugal y el fútbol europeo?",
+    "respuesta_resumida": "Franco Cervi.",
+    "respuesta_ampliada": "Cervi dio el salto internacional directo desde Rosario Central hacia el fútbol portugués.",
+    "opciones": ["Franco Cervi", "Facundo Buonanotte", "Alejo Véliz"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué joven volante ofensivo surgido recientemente en Central dio el salto a la Premier League?",
+    "respuesta_resumida": "Facundo Buonanotte (Brighton).",
+    "respuesta_ampliada": "El talentoso juvenil fue transferido al fútbol inglés tras destacarse en la primera auriazul.",
+    "opciones": ["Facundo Buonanotte", "Ignacio Malcorra", "Jaminton Campaz"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué delantero potente formado en la cantera fue transferido al Tottenham de la Premier League?",
+    "respuesta_resumida": "Alejo Véliz.",
+    "respuesta_ampliada": "Alejo Véliz protagonizó una venta millonaria al fútbol inglés tras destacarse con goles en Central.",
+    "opciones": ["Alejo Véliz", "Marco Ruben", "Claudio Riaño"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué reconocimiento internacional posee el semillero de divisiones inferiores de Rosario Central?",
+    "respuesta_resumida": "Es considerado uno de los centros formativos de talentos más prolíficos del continente.",
+    "respuesta_ampliada": "Incontables futbolistas de jerarquía internacional han surgido de sus estructuras formativas.",
+    "opciones": ["Un centro enfocado exclusivamente en defensa", "Es considerado uno de los centros formativos de talentos más prolíficos del continente", "Una academia privada sin vínculo con el club"],
+    "correcta": 1
+  },
+  {
+    "id": 242,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué significa que los campeones del mundo lleven el ADN formativo de Central por el planeta?",
+    "respuesta_resumida": "Un orgullo incalculable que enaltece la historia de la institución a escala global.",
+    "respuesta_ampliada": "La presencia de campeones formados en Arroyito ratifica la vigencia y calidad de su escuela futbolística.",
+    "opciones": ["Un hecho anecdótico sin relevancia", "Un orgullo incalculable que enaltece la historia de la institución a escala global", "Una responsabilidad comercial obligatoria"],
+    "correcta": 1
+  },
+  {
+    "id": 243,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué defensores centrales formados en Central triunfaron en Europa y la selección?",
+    "respuesta_resumida": "Fabricio Coloccini y otros referentes defensivos de exportación.",
+    "respuesta_ampliada": "La zaga central auriazul también ha aportado nombres de jerarquía al mercado internacional.",
+    "opciones": ["Fabricio Coloccini", "Walter Samuel", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué director técnico histórico del club exportó su sabiduría táctica al fútbol internacional?",
+    "respuesta_resumida": "Miguel Ángel Russo (con pasos en clubes de Colombia, Chile, España, etc.).",
+    "respuesta_ampliada": "Russo ha dirigido exitosamente a nivel internacional en diversos países de Sudamérica.",
+    "opciones": ["Miguel Ángel Russo", "Ángel Labruna", "Leonardo Astrada"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué representa para un juvenil de las inferiores de Central debutar en el Gigante de Arroyito?",
+    "respuesta_resumida": "El cumplimiento de un sueño gestado desde la infancia en el club.",
+    "respuesta_ampliada": "Es la coronación del esfuerzo cotidiano en las divisiones formativas ante su gente.",
+    "opciones": ["Un trámite administrativo", "El cumplimiento de un sueño gestado desde la infancia en el club", "Una oportunidad menor de emigrar"],
+    "correcta": 1
+  },
+  {
+    "id": 246,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Cómo valoran los clubes europeos a los futbolistas formados en la escuela rosarina?",
+    "respuesta_resumida": "Por su temperamento, técnica individual, inteligencia táctica y capacidad de adaptación.",
+    "respuesta_ampliada": "El jugador formado en Rosario destaca por su carácter competitivo y su ductilidad táctica en Europa.",
+    "opciones": ["Exclusivamente por coraje físico", "Por su temperamento, técnica individual, inteligencia táctica y capacidad de adaptación", "Por su facilidad para ligas menores"],
+    "correcta": 1
+  },
+  {
+    "id": 247,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Qué rol juegan las instalaciones de Granadero Baigorria en este éxito formativo?",
+    "respuesta_resumida": "Son el vivero diario donde se perfeccionan técnica y humanamente las promesas.",
+    "respuesta_ampliada": "La Ciudad Deportiva ofrece el entorno ideal para el desarrollo integral de los juveniles.",
+    "opciones": ["Un espacio secundario sin uso profesional", "Son el vivero diario donde se perfeccionan técnica y humanamente las promesas", "Un centro exclusivo para extranjeros"],
+    "correcta": 1
+  },
+  {
+    "id": 248,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Cuántos jugadores formados en Central han integrado planteles campeones del mundo?",
+    "respuesta_resumida": "Referentes históricos en 1978 y 2022 (Kempes, Menotti, Di María, etc.).",
+    "respuesta_ampliada": "El club ostenta el orgullo de tener campeones mundiales formados íntegramente en su cantera.",
+    "opciones": ["Ninguno en la historia", "Referentes históricos en 1978 y 2022", "Únicamente en torneos juveniles"],
+    "correcta": 1
+  },
+  {
+    "id": 249,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Cuál es la vigencia actual del semillero canalla en el fútbol moderno?",
+    "respuesta_resumida": "Continúa exportando permanentemente joyas jóvenes a las principales ligas del mundo.",
+    "respuesta_ampliada": "La estructura formativa se mantiene activa generando constantemente futbolistas de jerarquía internacional.",
+    "opciones": ["Ha disminuido su producción notablemente", "Continúa exportando permanentemente joyas jóvenes a las principales ligas del mundo", "Se dedica exclusivamente al mercado local"],
+    "correcta": 1
+  },
+  {
+    "id": 250,
+    "categoria": "Efecto Semillero de Técnicos y Jugadores en el Mundo",
+    "pregunta": "¿Cuál es la conclusión definitiva del aporte histórico de Rosario Central al fútbol nacional y mundial?",
+    "respuesta_resumida": "Es una usina inextinguible de pasión, títulos, ídolos legendarios y talento exportado al mundo.",
+    "respuesta_ampliada": "Su legado institucional y deportivo engrandece el fútbol sudamericano de manera indiscutida.",
+    "opciones": ["Una institución enfocada en torneos regionales", "Una entidad tradicional sin proyección", "Es una usina inextinguible de pasión, títulos, ídolos legendarios y talento exportado al mundo"],
+    "correcta": 2
+  }
+]

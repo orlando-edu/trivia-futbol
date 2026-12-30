@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Tigre?",
+    "respuesta_resumida": "El 3 de agosto de 1902.",
+    "respuesta_ampliada": "Fundado en el partido de Tigre (zona norte del Gran Buenos Aires) bajo el nombre inicial de 'Club Atlético Juventud del Tigre', adoptó su denominación definitiva como Club Atlético Tigre el 17 de septiembre de 1911.",
+    "opciones": ["3 de agosto de 1902", "27 de septiembre de 1902", "1 de enero de 1910"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente y fundador principal del Club Atlético Tigre en agosto de 1902?",
+    "respuesta_resumida": "José Dellagiovanna.",
+    "respuesta_ampliada": "José Dellagiovanna encabezó a los doce jóvenes fundadores en Tigre y hoy el estadio del club en Victoria lleva su nombre en homenaje eterno.",
+    "opciones": ["José Dellagiovanna", "Ezequiel Melaraña", "Sergio Massa"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'El Matador' con el que se identifica a Tigre en el fútbol argentino?",
+    "respuesta_resumida": "Fue acuñado en 1945 por la revista deportiva 'El Gráfico', tras una campaña extraordinaria en la Segunda División donde Tigre arrasó a sus rivales con un juego ofensivo implacable para ascender a Primera División.",
+    "respuesta_ampliada": "Desde 1945 tanto el club como sus hinchas son conocidos en todo el país como 'El Matador' (y 'Los Matadores de Victoria').",
+    "opciones": ["Acuñado por la revista El Gráfico en 1945 por su campaña arrolladora hacia Primera División", "Por un torero español que jugó en el club en 1890", "Por una película de ciencia ficción"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué colores y diseño tradicional identifican la camiseta titular del Club Atlético Tigre?",
+    "respuesta_resumida": "Camiseta azul francia con una franja horizontal roja en el pecho.",
+    "respuesta_ampliada": "Los colores azul y rojo fueron adoptados en sus primeros años y constituyen una de las combinaciones más tradicionales de la zona norte del Gran Buenos Aires.",
+    "opciones": ["Camiseta azul francia con una franja horizontal roja en el pecho", "Camiseta verde y blanca a rayas", "Camiseta amarilla y negra"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Tigre su estadio propio en la localidad de Victoria ('El Monumental de Victoria')?",
+    "respuesta_resumida": "El 20 de septiembre de 1936 (Estadio José Dellagiovanna).",
+    "respuesta_ampliada": "Ubicado en Avenida Presidente Perón 2650 (Victoria, partido de San Fernando), lleva el nombre de su fundador José Dellagiovanna y fue inaugurado en un encuentro amistoso ante Boca Juniors.",
+    "opciones": ["20 de septiembre de 1936", "3 de agosto de 1902", "2 de junio de 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Tigre por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1912 (debutando en la máxima categoría en 1913 y siendo en 1931 uno de los 18 clubes fundadores del profesionalismo en la Liga Argentina de Football).",
+    "respuesta_ampliada": "Tigre es uno de los 18 miembros fundadores del fútbol profesional argentino de 1931.",
+    "opciones": ["1912 (debutando en 1913 y fundador del profesionalismo en 1931)", "1953", "2007"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el primer título oficial de Primera División (copa nacional de AFA) conquistado por el Club Atlético Tigre en su historia?",
+    "respuesta_resumida": "La Copa de la Superliga Argentina 2019 (conquistada el 2 de junio de 2019 en Córdoba venciendo 2 a 0 a Boca Juniors bajo la dirección técnica de Néstor Gorosito).",
+    "respuesta_ampliada": "Aquel triunfo histórico en el Estadio Mario Alberto Kempes ante Boca Juniors otorgó a Tigre su primera estrella oficial en la máxima categoría del fútbol argentino.",
+    "opciones": ["Copa de la Superliga 2019 (venciendo 2-0 a Boca Juniors en Córdoba)", "Copa Libertadores 2019", "Copa Intercontinental 1994"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica final internacional disputó Tigre en diciembre de 2012?",
+    "respuesta_resumida": "La final de la Copa Sudamericana 2012 frente al São Paulo FC de Brasil (tras empatar 0 a 0 en La Bombonera en la ida y disputar la revancha en el Estadio Morumbí de São Paulo el 12 de diciembre de 2012, consagrándose subcampeón de América).",
+    "respuesta_ampliada": "Dirigido por Néstor Gorosito, Tigre alcanzó su primera final continental eliminando a Argentinos Juniors, Deportivo Quito, Cerro Porteño y Millonarios de Bogotá.",
+    "opciones": ["Final de la Copa Sudamericana 2012 frente al São Paulo FC", "Final de la Copa Intercontinental 1986", "Final de la Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En cuántas ocasiones se consagró Tigre subcampeón de Primera División en torneos cortos del fútbol argentino bajo la dirección técnica de Diego Cagna?",
+    "respuesta_resumida": "En 2 oportunidades consecutivas: subcampeón del Torneo Apertura 2007 (con 34 puntos apenas regresado de la Primera B Nacional) y subcampeón del Torneo Apertura 2008 (igualando el primer puesto con Boca Juniors y San Lorenzo con 39 puntos y disputando el recordado triangular final).",
+    "respuesta_ampliada": "Aquel equipo liderado por Carlos Luna, Martín Morel, Román Martínez, Diego Castaño y Daniel Islas marcó el renacimiento glorioso del club en Primera División.",
+    "opciones": ["2 veces: Torneo Apertura 2007 y Torneo Apertura 2008", "Ninguna vez", "10 veces seguidas"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Tigre en toda la era profesional con 112 goles oficiales?",
+    "respuesta_resumida": "Carlos Ariel 'El Chino' Luna (112 goles oficiales en 316 partidos en tres ciclos con el Matador: 2004-2005, 2008-2012 y 2014-2021).",
+    "respuesta_ampliada": "Goleador del Torneo Clausura 2012 y máximo ídolo contemporáneo de Victoria, Carlos Luna tiene una estatua homenaje en el estadio.",
+    "opciones": ["Carlos 'El Chino' Luna (112 goles oficiales)", "Juan Marvezzi (116 goles)", "Mateo Retegui (35 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario delantero de Tigre de los años 30 y 40 anotó 116 goles oficiales en 173 partidos en Primera División (récord absoluto de goles en Primera División del club)?",
+    "respuesta_resumida": "Juan Andrés Marvezzi (116 goles oficiales en Primera División entre 1937 y 1943, además de ser goleador histórico de la Selección Argentina en la Copa América 1941 con 5 tantos en un mismo partido ante Ecuador).",
+    "respuesta_ampliada": "Juan Marvezzi es el máximo artillero de Tigre en la Primera División de AFA.",
+    "opciones": ["Juan Andrés Marvezzi (116 goles en Primera División)", "Bernabé Ferreyra", "Arsenio Erico"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Tigre con 392 presencias?",
+    "respuesta_resumida": "Adolfo Heisinger (392 partidos oficiales entre 1914 y 1929, seguido en la era contemporánea por Martín Galmarini con 391 partidos oficiales en cuatro ciclos).",
+    "respuesta_ampliada": "Martín 'El Patito' Galmarini disputó 391 partidos oficiales en Tigre conquistando 4 títulos oficiales (B Metropolitana 2004/05, Copa de la Superliga 2019 y Primera Nacional 2021).",
+    "opciones": ["Adolfo Heisinger (392 partidos) y Martín Galmarini (391 partidos)", "Carlos Luna (316 partidos)", "Diego Castaño (280 partidos)"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuáles son los clásicos rivales históricos de Tigre en la zona norte del Gran Buenos Aires?",
+    "respuesta_resumida": "El Club Atlético Platense (en el clásico histórico de la Zona Norte) y el Club Atlético Chacarita Juniors (en un duelo de enorme rivalidad metropolitana).",
+    "respuesta_ampliada": "También mantiene rivalidades zonales con Club Atlético San Miguel, Deportivo Morón y Nueva Chicago.",
+    "opciones": ["Club Atlético Platense y Club Atlético Chacarita Juniors", "Newell's y Rosario Central", "Talleres y Belgrano"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón del mundo con la Selección Argentina en México 1986 fue formado en las divisiones inferiores de Tigre?",
+    "respuesta_resumida": "Enrique 'El Negro' Enrique (formado en Lanús) no, en Tigre se formaron grandes figuras internacionales como Bernabé Ferreyra ('La Fiera', surgido de Tigre entre 1927 y 1931 antes de ser vendido en cifra récord mundial a River Plate), Rodolfo Arruabarrena (oriundo de Tigre), Sebastián Prediger y Mateo Retegui (goleador de la Liga Profesional 2022 con Tigre e internacional con la Selección de Italia).",
+    "respuesta_ampliada": "Bernabé Ferreyra debutó en Primera División con la camiseta de Tigre en 1927 antes de convertirse en leyenda goleadora del fútbol argentino.",
+    "opciones": ["Bernabé Ferreyra (1927-1931) y Mateo Retegui", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué notable hazaña logró Tigre en la Copa Libertadores 2020 disputando el máximo certamen continental estando en la Primera Nacional (Segunda División)?",
+    "respuesta_resumida": "Por haberse consagrado campeón de la Copa de la Superliga 2019 tras haber descendido por promedios semanas antes, Tigre disputó la fase de grupos de la Copa Libertadores 2020 frente a Palmeiras, Guaraní y Bolívar militando en la Segunda División argentina.",
+    "respuesta_ampliada": "Fue el primer club argentino en toda la historia en disputar la fase de grupos de la Copa Libertadores militando en la categoría de ascenso.",
+    "opciones": ["Disputó la fase de grupos de la Copa Libertadores 2020 estando en la Primera Nacional", "Ganó la Champions League", "Renunció a jugar el torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha logró Tigre el título de la Primera Nacional 2021 para regresar a Primera División bajo la conducción de Diego Martínez?",
+    "respuesta_resumida": "El 22 de noviembre de 2021 (venciendo 1 a 0 a Barracas Central en la final disputada en el Estadio Florencio Sola de Banfield con un golazo desde fuera del área de Cristian Zabala).",
+    "respuesta_ampliada": "Apenas unos meses después, en mayo de 2022, ese mismo equipo de Diego Martínez eliminó a River Plate en el Monumental y alcanzó la final de la Copa de la Liga Profesional 2022.",
+    "opciones": ["22 de noviembre de 2021 (venciendo 1-0 a Barracas Central con gol de Cristian Zabala)", "3 de agosto de 1902", "15 de junio de 1995"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social y el Estadio José Dellagiovanna del Club Atlético Tigre?",
+    "respuesta_resumida": "En Avenida Presidente Perón 2650, localidad de Victoria (partido de San Fernando, zona norte del Gran Buenos Aires, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Aunque el club nació en el partido vecino de Tigre en 1902, en 1936 inauguró su estadio definitivo en la localidad de Victoria.",
+    "opciones": ["Avenida Presidente Perón 2650 (Victoria, San Fernando, Buenos Aires)", "Avenida Juan B. Justo 9200 (Liniers)", "Calle 25 de Mayo 1351 (Tucumán)"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el moderno predio de entrenamiento y formación de divisiones inferiores de Tigre en la zona norte?",
+    "respuesta_resumida": "Predio Deportivo 'Nito San Andrés' (ubicado en Rincón de Milberg, partido de Tigre, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Cuenta con canchas profesionales, gimnasio, concentración y espacio formativo para todas las categorías juveniles del Matador.",
+    "opciones": ["Predio Deportivo Nito San Andrés (Rincón de Milberg, Tigre)", "Estancia Chica", "Villa Olímpica"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de AFA (entre Primera División y categorías de ascenso) conquistó Tigre en toda su historia?",
+    "respuesta_resumida": "9 títulos oficiales de AFA (1 título de Primera División: Copa de la Superliga 2019; y 8 títulos oficiales de ascenso: Segunda División 1912, Segunda División 1945, Primera B 1953, Primera B 1979, Torneo Clausura Primera B 1994, Torneo Apertura Primera B Metropolitana 2004, Torneo Clausura Primera B Metropolitana 2005 y Primera Nacional 2021).",
+    "respuesta_ampliada": "Los bicampeonatos de Primera B Metropolitana 2004/05 bajo la conducción de Ricardo Caruso Lombardi impulsaron su regreso definitivo a los primeros planos nacionales.",
+    "opciones": ["9 títulos oficiales de AFA (Copa de la Superliga 2019 más 8 títulos de ascenso)", "Ningún título oficial", "35 títulos de Primera División"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero argentino brilló en Tigre en 2022-2023 anotando 35 goles oficiales y siendo goleador de la Liga Profesional 2022 antes de ser convocado a la Selección Nacional de Italia?",
+    "respuesta_resumida": "Mateo Retegui.",
+    "respuesta_ampliada": "Mateo Retegui se consagró goleador de la Liga Profesional 2022 con 19 tantos vistiendo la camiseta azul y roja de Tigre antes de emigrar a la Serie A italiana.",
+    "opciones": ["Mateo Retegui", "Carlos Luna", "Juan Marvezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué director técnico condujo a Tigre en 2007 a regresar a Primera División tras 27 años y lograr dos subcampeonatos consecutivos en el Apertura 2007 y Apertura 2008?",
+    "respuesta_resumida": "Diego Sebastián Cagna.",
+    "respuesta_ampliada": "Diego Cagna dirigió a Tigre entre 2007 y 2009 logrando el ascenso en la Promoción ante Nueva Chicago en junio de 2007 y peleando dos campeonatos de Primera División hasta el último partido.",
+    "opciones": ["Diego Cagna", "Néstor Gorosito", "Ricardo Caruso Lombardi"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro director técnico condujo a Tigre tanto a la final de la Copa Sudamericana 2012 como a conquistar la Copa de la Superliga 2019?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito.",
+    "respuesta_ampliada": "Néstor Gorosito es el entrenador más exitoso de la historia moderna de Tigre.",
+    "opciones": ["Néstor Gorosito", "Diego Martínez", "Carlos Bianchi"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario arquero argentino apodado 'El Tarzán' atajó en Tigre en los años 50 antes de ser gloria de Independiente?",
+    "respuesta_resumida": "Osvaldo Toribio Cruz / Antonio Roma / Julio Elías Musimessi (el célebre 'Arquero Cantor' de la Selección Argentina, atajó en Tigre en 1960) y Amadeo Carrizo / Daniel Islas (arquero ídolo de los subcampeonatos de 2007 y 2008).",
+    "respuesta_ampliada": "Julio Elías Musimessi y Daniel Islas dejaron un recuerdo imborrable en el arco de Victoria.",
+    "opciones": ["Julio Elías Musimessi y Daniel Islas", "Ubaldo Fillol", "Emiliano Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro deporte federado además del fútbol tiene gran tradición en el Club Atlético Tigre?",
+    "respuesta_resumida": "El futsal, el básquetbol, el vóley, el hockey sobre césped, la natación y el remo (ligado a la tradición náutica del Delta del Tigre).",
+    "respuesta_ampliada": "Su complejo social en Victoria y Rincón de Milberg reúne miles de socios de toda la zona norte.",
+    "opciones": ["Futsal, básquetbol, vóley, hockey sobre césped y natación", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el lugar del Club Atlético Tigre en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Matador de Victoria: 124 años de pasión azul y roja, campeón de Primera División, finalista de América y orgullo de la Zona Norte».",
+    "respuesta_ampliada": "Fundado el 3 de agosto de 1902, Tigre es emblema indiscutido de la zona norte del Gran Buenos Aires.",
+    "opciones": ["El Matador de Victoria: campeón de Primera División, finalista de América y orgullo de Zona Norte", "El Rey de Copas de Avellaneda", "El club más joven de la Patagonia"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales organizados por la AFA conquistó el Club Atlético Tigre en toda su historia?",
+    "respuesta_resumida": "9 títulos oficiales de AFA (1 título de Primera División: Copa de la Superliga 2019; y 8 títulos oficiales de categorías de ascenso: Segunda División 1912, Segunda División 1945, Primera B 1953, Primera B 1979, Torneo Clausura Primera B 1994, Torneo Apertura Primera B Metropolitana 2004, Torneo Clausura Primera B Metropolitana 2005 y Primera Nacional 2021).",
+    "respuesta_ampliada": "A estos 9 títulos oficiales se suman el subcampeonato de la Copa Sudamericana 2012, los subcampeonatos de Primera División en Apertura 2007, Apertura 2008 y Copa de la Liga 2022, y el subcampeonato del Trofeo de Campeones 2019.",
+    "opciones": ["9 títulos oficiales de AFA (Copa de la Superliga 2019 más 8 títulos de ascenso)", "15 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Tigre la Copa de la Superliga Argentina 2019 en Córdoba el 2 de junio de 2019?",
+    "respuesta_resumida": "Tras eliminar sucesivamente a Colón de Santa Fe, Unión de Santa Fe, Racing Club y Atlético Tucumán, venció 2 a 0 a Boca Juniors en la final disputada en el Estadio Mario Alberto Kempes de Córdoba con goles de Federico González de penal y Lucas Janson.",
+    "respuesta_ampliada": "Dirigido por Néstor Gorosito y con Walter Montillo, Lucas Menossi, Sebastián Prediger, Diego Morales y Gonzalo Marinelli en cancha, Tigre logró la primera estrella oficial de Primera División de toda su historia.",
+    "opciones": ["Venció 2-0 a Boca Juniors en Córdoba con goles de Federico González y Lucas Janson", "Ganó por penales ante River Plate", "Salió campeón por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Tigre el campeonato de la Primera Nacional 2021 el 22 de noviembre de 2021 para regresar a Primera División?",
+    "respuesta_resumida": "Ganó la Zona A de la Primera Nacional y venció 1 a 0 a Barracas Central en la final disputada en el Estadio Florencio Sola de Banfield con un golazo desde fuera del área de Cristian Zabala a los 42 minutos del primer tiempo.",
+    "respuesta_ampliada": "Con Diego Martínez como entrenador y Pablo Magnín como goleador del torneo con 22 tantos, el Matador volvió a la máxima categoría.",
+    "opciones": ["Venció 1-0 a Barracas Central en Banfield con golazo de Cristian Zabala", "Ascendió por escritorio", "Empató 0-0 y ganó por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Tigre el ascenso a Primera División en junio de 2007 tras 27 años en las categorías de ascenso?",
+    "respuesta_resumida": "Ganó el Torneo Reducido de la Primera B Nacional 2006/07 (eliminando a Chacarita Juniors y Platense) y venció en ambos partidos de la Promoción a Nueva Chicago (ganando 1-0 en Victoria con gol de Lucas Wilchez y 2-1 como visitante en Mataderos el 25 de junio de 2007 con goles de Diego Castaño y Matías Giménez).",
+    "respuesta_ampliada": "Dirigido por Diego Cagna, aquel ascenso devolvió al Matador a Primera División después de 27 años.",
+    "opciones": ["Venció en ambos partidos de la Promoción a Nueva Chicago (1-0 en Victoria y 2-1 en Mataderos)", "Ganó por penales en Córdoba", "Empató ambos encuentros 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Tigre de manera invicta el bicampeonato de Primera B Metropolitana en la temporada 2004/05 bajo la conducción de Ricardo Caruso Lombardi?",
+    "respuesta_resumida": "Ganó el Torneo Apertura 2004 (con 43 puntos y 17 partidos invicto) y el Torneo Clausura 2005 (consagrándose bicampeón en cancha de Platense en mayo de 2005 con gol de penal de Carlos 'El Chino' Luna) para ascender directamente a la Primera B Nacional sin necesidad de jugar final.",
+    "respuesta_ampliada": "Aquel bicampeonato 2004/05 marcó el punto de partida del renacimiento moderno del club.",
+    "opciones": ["Ganó tanto el Apertura 2004 como el Clausura 2005 consagrándose campeón en cancha de Platense", "Ascendió por invitación", "Perdió ambas finales"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre en la Primera División del fútbol argentino (era profesional de AFA)?",
+    "respuesta_resumida": "7 a 2 frente a Estudiantes de La Plata (en el Campeonato de Primera División de 1938 en Victoria) y 6 a 0 frente a Vélez Sarsfield (en el Campeonato de Primera División de 1937).",
+    "respuesta_ampliada": "En la era contemporánea goleó además 5 a 0 a Argentinos Juniors (en el Torneo Clausura 2012) y 5 a 1 a Huracán (en el Torneo Apertura 2009).",
+    "opciones": ["7 a 2 frente a Estudiantes de La Plata (1938) y 6 a 0 frente a Vélez Sarsfield (1937)", "11 a 0 frente a Boca Juniors", "10 a 0 frente a River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué extraordinaria campaña realizó Tigre en el Torneo Apertura 2008 bajo la dirección de Diego Cagna?",
+    "respuesta_resumida": "Sumó 39 puntos en 19 fechas (12 victorias, 3 empates y 4 derrotas) igualando el primer puesto de la tabla junto a Boca Juniors y San Lorenzo; en el triangular final venció 1-0 a Boca Juniors (gol de Leandro Lázzaro) y quedó segundo por apenas un gol de diferencia tras caer 2-1 ante San Lorenzo.",
+    "respuesta_ampliada": "Con figuras como Martín Morel, Carlos Luna, Leandro Lázzaro, Sebastián Rusculleda, Diego Castaño y Daniel Islas, Tigre estuvo a un solo gol de ganar el campeonato.",
+    "opciones": ["Igualó el primer puesto con 39 puntos y disputó el triangular final venciendo 1-0 a Boca Juniors", "Quedó último sin victorias", "Descendió a Primera B"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delanteros de Tigre se consagraron máximos goleadores de un campeonato de Primera División de AFA?",
+    "respuesta_resumida": "Carlos Ariel 'El Chino' Luna (goleador del Torneo Clausura 2012 con 12 goles) y Mateo Retegui (goleador de la Liga Profesional 2022 con 19 goles).",
+    "respuesta_ampliada": "Ambos artilleros quedaron en la historia grande del club en el siglo XXI.",
+    "opciones": ["Carlos 'El Chino' Luna (Clausura 2012) y Mateo Retegui (Liga Profesional 2022)", "Lionel Messi y Sergio Agüero", "Gabriel Batistuta y Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo llegó Tigre a disputar la final de la Copa de la Liga Profesional 2022 en Córdoba?",
+    "respuesta_resumida": "En el semestre inmediato posterior a ascender de la Primera Nacional, eliminó como visitante a River Plate en el Estadio Monumental (2-1 en cuartos de final con goles de Mateo Retegui y Facundo Colidio) y a Argentinos Juniors por penales en semifinales, cayendo ante Boca Juniors en la final disputada en Córdoba el 22 de mayo de 2022.",
+    "respuesta_ampliada": "Aquel equipo dirigido por Diego Martínez desplegó uno de los juegos colectivos más elogiados del país.",
+    "opciones": ["Eliminó a River Plate en el Monumental (2-1) y a Argentinos Juniors antes de jugar la final en Córdoba", "Clasificó por sorteo", "Ganó por penales ante Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 como visitante en el Estadio Monumental (el 7 de febrero de 2026 por el Torneo Apertura 2026, con goles de Tiago Serrago, David Romero e Ignacio Russo x2) y 3 a 1 (en el Torneo Apertura 2008 en el Estadio Monumental, con doblete de Martín Morel y gol de Leandro Lázzaro).",
+    "respuesta_ampliada": "Tigre es uno de los pocos equipos argentinos que goleó por 4-1 a River Plate en el Estadio Monumental en el siglo XXI, sumado a su triunfo 2-1 en el Monumental en los cuartos de final de la Copa de la Liga 2022.",
+    "opciones": ["4 a 1 en el Estadio Monumental (2026) y 3 a 1 en el Monumental (2008)", "8 a 0 (en 1931)", "7 a 0 (en 1994)"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 (en el Torneo Apertura 2007 en Victoria, con goles de Leandro Lázzaro, Sebastián Ereros y Sebastián Rusculleda) y 3 a 0 (en el Torneo Apertura 2024 en Victoria, con goles de Nehuén Paz, Agustín Cardozo y Sebastián Medina).",
+    "respuesta_ampliada": "Además Tigre venció 2-0 a Boca Juniors en la final de la Copa de la Superliga 2019 en Córdoba y 1-0 en La Bombonera en la Copa de la Liga 2023.",
+    "opciones": ["3 a 0 en Victoria (en 2007 y 2024) más el 2-0 en la final de 2019", "9 a 0 (en 1945)", "8 a 0 (en 2012)"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de Primera División de 1940 en Victoria) y 4 a 1 (en el Torneo Clausura 2008 en Victoria).",
+    "respuesta_ampliada": "También derrotó 2-0 a Independiente en el Estadio Libertadores de América en 2012 y 2013.",
+    "opciones": ["5 a 1 (en 1940) y 4 a 1 (en 2008)", "8 a 0 (en 2019)", "7 a 0 (en 1979)"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Torneo Apertura 2014 en Victoria, con goles de Ariel Nahuelpán / Carlos Luna, Kevin Itabel x2 y Lucas Wilchez).",
+    "respuesta_ampliada": "Además eliminó a Racing Club por 4-2 en los cuartos de final de la Copa de la Superliga 2019.",
+    "opciones": ["4 a 0 en Victoria (en 2014)", "8 a 0 (en 1938)", "7 a 0 (en 2007)"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Clausura 2008 en Victoria, con dobletes de Román Martínez y Martín Morel) y 4 a 0 (en el Campeonato de Primera División de 1932).",
+    "respuesta_ampliada": "En el Nuevo Gasómetro además logró triunfos memorables como el 2-0 en 2014 y el 1-0 en 2011.",
+    "opciones": ["4 a 1 (en 2008) y 4 a 0 (en 1932)", "8 a 0 (en 2019)", "7 a 0 (en 2021)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Campeonato de Segunda División de 1945 cuando recibió el apodo de 'El Matador'?",
+    "respuesta_resumida": "Conquistó el campeonato de Segunda División de 1945 anotando más de 90 goles en el torneo y venciendo con goleadas memorables (como el 6-1 a All Boys y el 5-0 a Quilmes), motivo por el cual la revista 'El Gráfico' bautizó al equipo como 'El Matador'.",
+    "respuesta_ampliada": "Desde 1945 ese apodo identifica para siempre al club de Victoria.",
+    "opciones": ["Campeón de Segunda División 1945 con más de 90 goles, bautizado 'El Matador' por El Gráfico", "Descendió a Primera D", "Empató todos los partidos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué talentoso mediocampista ofensivo apodado 'El Mago' fue el conductor futbolístico de los subcampeonatos de 2007 y 2008?",
+    "respuesta_resumida": "Martín Gerardo Morel (autor de 36 goles oficiales en Tigre entre 2006 y 2010, incluido un doblete histórico en el 3-1 ante River Plate en el Monumental).",
+    "respuesta_ampliada": "Martín Morel es considerado uno de los enganches más queridos en la historia moderna de Victoria.",
+    "opciones": ["Martín Morel", "Walter Montillo", "Lucas Menossi"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué experimentado enganche argentino con pasado en San Lorenzo, Universidad de Chile y la Selección Argentina fue figura y cerebro del Tigre campeón de la Copa de la Superliga 2019?",
+    "respuesta_resumida": "Walter Damián 'La Ardilla' Montillo.",
+    "respuesta_ampliada": "Walter Montillo desplegó una calidad extraordinaria en el ciclo de Néstor Gorosito llevando a Tigre a ganar su primera estrella en Primera División.",
+    "opciones": ["Walter Montillo", "Juan Román Riquelme", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Boca Juniors y consolidado en Tigre brilló junto a Mateo Retegui en la Liga Profesional 2022 antes de ser transferido al Inter de Milán y River Plate?",
+    "respuesta_resumida": "Facundo Colidio (disputó más de 70 partidos oficiales en Tigre entre 2022 y 2023 formando una dupla temible junto a Mateo Retegui).",
+    "respuesta_ampliada": "Facundo Colidio anotó un golazo en el triunfo 2-1 ante River Plate en el Monumental en mayo de 2022.",
+    "opciones": ["Facundo Colidio", "Julián Álvarez", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de Tigre en la conquista histórica de la Copa de la Superliga 2019 ante Boca Juniors en Córdoba?",
+    "respuesta_resumida": "Gonzalo Marinelli (quien además atajó en el título de la Primera Nacional 2021 y en la Copa Libertadores 2020).",
+    "respuesta_ampliada": "Gonzalo Marinelli tuvo intervenciones decisivas en toda la Copa de la Superliga 2019.",
+    "opciones": ["Gonzalo Marinelli", "Daniel Islas", "Javier García"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista central surgido del club fue capitán, goleador desde el mediocampo y figura del Tigre campeón de 2019 y 2021?",
+    "respuesta_resumida": "Lucas Ariel Menossi (formado íntegramente en las divisiones inferiores de Tigre, disputó más de 220 partidos oficiales en el club).",
+    "respuesta_ampliada": "Lucas Menossi formó un mediocampo de lujo junto a Sebastián Prediger y Walter Montillo.",
+    "opciones": ["Lucas Menossi", "Diego Castaño", "Román Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero formado en Boca Juniors defendió el arco de Tigre durante cinco años (2012-2017) disputando más de 130 partidos oficiales en Primera División y Copa Libertadores?",
+    "respuesta_resumida": "Javier Hernán García.",
+    "respuesta_ampliada": "Javier García fue capitán y figura defensiva en las campañas internacionales de 2013 y 2015.",
+    "opciones": ["Javier García", "Sebastián Sosa", "Agustín Orión"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero uruguayo brilló en Tigre en 2012-2013 anotando goles decisivos en la Copa Sudamericana 2012 y la Copa Libertadores 2013?",
+    "respuesta_resumida": "Rubén 'Tito' Ramírez (argentino, goleador en 2013) y Ezequiel Maggiolo / Federico Santander (delantero paraguayo titular de la Selección de Paraguay, goleador de Tigre en la Copa Libertadores 2013).",
+    "respuesta_ampliada": "Federico Santander anotó goles decisivos en aquella recordada Copa Libertadores 2013.",
+    "opciones": ["Federico Santander y Ezequiel Maggiolo", "Luis Suárez", "Edinson Cavani"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué campeonato oficial de Primera B conquistó Tigre en 1979 bajo la conducción de Juan Carlos Montes?",
+    "respuesta_resumida": "El Campeonato de Primera B de 1979 (consagrándose campeón con figuras como Edgardo Paruzzo, Carlos Carrizo, Roberto Carrizo y Héctor Ártico para ascender a Primera División).",
+    "respuesta_ampliada": "Aquel título de 1979 reunió multitudes en Victoria y en todo el norte del Gran Buenos Aires.",
+    "opciones": ["Campeonato de Primera B 1979", "Copa Libertadores 1979", "Copa Intercontinental 1979"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Tigre es el máximo goleador histórico del club en Primera B con 105 goles oficiales?",
+    "respuesta_resumida": "Edgardo Luis Paruzzo (anotó 105 goles oficiales en Tigre entre 1977 y 1989, siendo ídolo máximo del campeonato de Primera B de 1979 y de toda la década de 1980).",
+    "respuesta_ampliada": "Edgardo Paruzzo es el tercer máximo goleador histórico general de Tigre detrás de Juan Marvezzi y Carlos Luna.",
+    "opciones": ["Edgardo Paruzzo (105 goles oficiales)", "Carlos Luna", "Juan Marvezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el palmarés y los hitos modernos de Tigre en el fútbol argentino?",
+    "respuesta_resumida": "«El Matador de Victoria: campeón de Primera División en 2019, subcampeón de América en 2012 y protagonista permanente».",
+    "respuesta_ampliada": "Desde sus títulos de ascenso hasta su conquista nacional ante Boca Juniors en Córdoba, Tigre escribió páginas inolvidables.",
+    "opciones": ["El Matador de Victoria: campeón de Primera División en 2019 y subcampeón de América en 2012", "Ganador de siete Copas Intercontinentales", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio del Club Atlético Tigre?",
+    "respuesta_resumida": "Estadio José Dellagiovanna (conocido popularmente como 'El Monumental de Victoria' o 'El Coliseo de Victoria').",
+    "respuesta_ampliada": "Inaugurado el 20 de septiembre de 1936 en la localidad de Victoria, homenajea a Don José Dellagiovanna, socio fundador y primer presidente del Club Atlético Tigre en agosto de 1902.",
+    "opciones": ["Estadio José Dellagiovanna ('El Monumental de Victoria')", "Estadio Ciudad de Vicente López", "Estadio Diego Armando Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la zona norte del Gran Buenos Aires se encuentra emplazado el Estadio José Dellagiovanna?",
+    "respuesta_resumida": "En Avenida Presidente Perón 2650 (intersección con calles Guido Spano, Bourdieu y General Roca, localidad de Victoria, partido de San Fernando, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Situado a pocas cuadras de la estación Victoria del Ferrocarril Mitre, es el estadio de mayor capacidad de todo el corredor norte del Gran Buenos Aires.",
+    "opciones": ["Avenida Presidente Perón 2650 (Victoria, San Fernando)", "Zufriategui 2021 (Vicente López)", "Gavilán 2151 (La Paternal)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio José Dellagiovanna y qué rival participó del encuentro inaugural?",
+    "respuesta_resumida": "El 20 de septiembre de 1936 frente al Club Atlético Boca Juniors (en un encuentro amistoso de gala donde Boca Juniors ganó 4-0).",
+    "respuesta_ampliada": "Apenas una semana después (el 27 de septiembre de 1936), Tigre disputó allí su primer encuentro oficial por el Campeonato de Primera División frente a Independiente.",
+    "opciones": ["20 de septiembre de 1936 frente a Boca Juniors", "3 de agosto de 1902 frente a River Plate", "2 de junio de 2019 frente a São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio José Dellagiovanna?",
+    "respuesta_resumida": "Alrededor de 26.282 espectadores (con tribunas de hormigón armado en los cuatro costados, plateas techadas y palcos modernos).",
+    "respuesta_ampliada": "Sus tribunas muy cercanas al campo de juego generan una atmósfera vibrante en cada encuentro de Primera División y copas internacionales.",
+    "opciones": ["Alrededor de 26.282 espectadores", "Unos 6.500 espectadores", "Más de 95.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio José Dellagiovanna?",
+    "respuesta_resumida": "Tribuna Popular Local Norte (calle Guido Spano), Tribuna Popular Sur / Visitante (calle General Roca), Platea Oficial Oeste (Avenida Presidente Perón) y Tribuna Este (calle Bourdieu).",
+    "respuesta_ampliada": "La Tribuna Este y las plateas fueron modernizadas íntegramente durante los años 2000 y 2010.",
+    "opciones": ["Popular Norte (Guido Spano), Popular Sur (Roca), Platea Oeste (Perón) y Tribuna Este (Bourdieu)", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Tigre sus partidos como local antes de inaugurar el Estadio José Dellagiovanna de Victoria en 1936?",
+    "respuesta_resumida": "En la antigua cancha ubicada en Rincón de Milberg junto al Río Reconquista (partido de Tigre, donde jugó entre 1913 y 1935, siendo recordado aquel campo como 'La Cancha del Río').",
+    "respuesta_ampliada": "Debido a las frecuentes crecidas del Río Reconquista, el club adquirió los terrenos altos de Victoria para construir el estadio definitivo inaugurado en 1936.",
+    "opciones": ["En Rincón de Milberg junto al Río Reconquista (partido de Tigre)", "En la ciudad de Mar del Plata", "En Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué monumento conmemorativo inaugurado en 2022 recibe a los hinchas en el acceso del Estadio José Dellagiovanna?",
+    "respuesta_resumida": "La estatua homenaje en tamaño real de Carlos Ariel 'El Chino' Luna, máximo goleador histórico del club en la era profesional con 112 goles oficiales (acompañada por el busto del fundador Don José Dellagiovanna).",
+    "respuesta_ampliada": "Carlos Luna estuvo presente en la emotiva ceremonia realizada en Victoria ante miles de hinchas.",
+    "opciones": ["Estatua de Carlos 'El Chino' Luna y busto de José Dellagiovanna", "Una estatua de Cristóbal Colón", "Una réplica del Coliseo romano"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio disputó Tigre como local la final de ida de la Copa Sudamericana 2012 frente al São Paulo FC?",
+    "respuesta_resumida": "En el Estadio Alberto J. Armando ('La Bombonera', debido a que la normativa de CONMEBOL exigía para finales continentales un estadio con capacidad mínima de 40.000 espectadores, superando el aforo del José Dellagiovanna).",
+    "respuesta_ampliada": "Más de 45.000 hinchas de Tigre colmaron La Bombonera aquella noche del 5 de diciembre de 2012 empatando 0-0 ante São Paulo.",
+    "opciones": ["En La Bombonera (por exigencia de aforo mínimo de CONMEBOL de 40.000 espectadores)", "En el Estadio Maracaná de Brasil", "En Tokio"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio José Dellagiovanna?",
+    "respuesta_resumida": "105 metros de largo por 68 metros de ancho.",
+    "respuesta_ampliada": "El campo de juego cuenta con sistema de drenaje y riego automatizado de última generación.",
+    "opciones": ["105 x 68 metros", "90 x 50 metros", "125 x 85 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio José Dellagiovanna en el Torneo Apertura 2007 frente a Boca Juniors?",
+    "respuesta_resumida": "Goleó 3 a 0 a Boca Juniors el 28 de noviembre de 2007 (con goles de Leandro Lázzaro, Sebastián Ereros y Sebastián Rusculleda) en una exhibición inolvidable ante el campeón de América.",
+    "respuesta_ampliada": "Aquella tarde en Victoria encaminó al equipo de Diego Cagna hacia el subcampeonato del Apertura 2007.",
+    "opciones": ["3 a 0 frente a Boca Juniors en noviembre de 2007", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio José Dellagiovanna en el Torneo Clausura 2008 frente a San Lorenzo de Almagro?",
+    "respuesta_resumida": "Goleó 4 a 1 a San Lorenzo el 16 de marzo de 2008 con dobletes de Román Martínez y Martín Morel.",
+    "respuesta_ampliada": "Durante todo 2007 y 2008 el Estadio José Dellagiovanna fue prácticamente inexpugnable.",
+    "opciones": ["4 a 1 frente a San Lorenzo con dobletes de Román Martínez y Martín Morel", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué noche internacional histórica vivió el Estadio José Dellagiovanna el 8 de noviembre de 2012 por los cuartos de final de la Copa Sudamericana?",
+    "respuesta_resumida": "Tigre goleó 4 a 2 a Cerro Porteño de Paraguay (con goles de Mariano Echeverría, Rubén Botta, Federico Santander y Alejandro Donatti) para clasificar por primera vez a las semifinales de América.",
+    "respuesta_ampliada": "Esa noche el Monumental de Victoria vivió una de las mayores fiestas internacionales de su historia.",
+    "opciones": ["4 a 2 frente a Cerro Porteño de Paraguay en cuartos de final de Copa Sudamericana 2012", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de Tigre ('La Barra del Matador')?",
+    "respuesta_resumida": "La Tribuna Popular Local Norte (cabecera de calle Guido Spano).",
+    "respuesta_ampliada": "Desde la cabecera Norte se despliegan los telones azules y rojos en cada encuentro.",
+    "opciones": ["Tribuna Popular Local Norte (calle Guido Spano)", "Platea Oeste Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el Estadio José Dellagiovanna?",
+    "respuesta_resumida": "Columnas de iluminación LED de última generación homologadas por CONMEBOL y AFA.",
+    "respuesta_ampliada": "La iluminación nocturna permite disputar encuentros internacionales de Copa Libertadores y Copa Sudamericana en Victoria.",
+    "opciones": ["Columnas de iluminación LED homologadas por CONMEBOL y AFA", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio José Dellagiovanna frente a Palmeiras de Brasil en febrero de 2013 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 1 a 0 a Palmeiras el 6 de marzo de 2013 en Victoria con gol agónico de Gabriel Peñalba en el minuto 94.",
+    "respuesta_ampliada": "Aquel gol en tiempo de descuento desató la locura en todas las tribunas del José Dellagiovanna.",
+    "opciones": ["1 a 0 frente a Palmeiras de Brasil con gol de Gabriel Peñalba en el minuto 94", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado partido definitorio disputó Tigre en el Estadio José Dellagiovanna en diciembre de 2008 ante Banfield?",
+    "respuesta_resumida": "El 14 de diciembre de 2008 Tigre venció 1 a 0 a Banfield en un José Dellagiovanna colmado (con gol de Martín Morel) para igualar el primer puesto del Torneo Apertura 2008 con 39 puntos y clasificar al triangular final.",
+    "respuesta_ampliada": "Aquella tarde en Victoria quedó grabada entre las más emocionantes de la era Diego Cagna.",
+    "opciones": ["1 a 0 frente a Banfield con gol de Martín Morel para igualar el primer puesto del Apertura 2008", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué gimnasio cubierto e instalaciones deportivas funcionan en la Sede Social anexa al Estadio José Dellagiovanna en Victoria?",
+    "respuesta_resumida": "El Microestadio de futsal, básquetbol y vóley, gimnasio de musculación, canchas auxiliares, confitería social y tienda oficial del club en Avenida Presidente Perón 2650.",
+    "respuesta_ampliada": "Es el epicentro de la vida social de los socios matadores en Victoria.",
+    "opciones": ["Microestadio cubierto de futsal, básquetbol y vóley, gimnasio y sede social", "Un aeropuerto internacional", "Una estación de esquí"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordada goleada oficial logró Tigre en el Estadio José Dellagiovanna frente a Argentinos Juniors en el Torneo Clausura 2012?",
+    "respuesta_resumida": "Goleó 4 a 0 / 5 a 1 (en el Clausura 2012 venció 4-0 con doblete de Carlos 'El Chino' Luna, y en el Apertura 2014 goleó 4-0 a Racing Club).",
+    "respuesta_ampliada": "En 2012 el Matador sumó una campaña extraordinaria peleando tanto el campeonato como la permanencia.",
+    "opciones": ["Goleadas 4-0 ante Argentinos Juniors (2012) y 4-0 ante Racing Club (2014)", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio José Dellagiovanna frente a Boca Juniors en el Torneo Apertura 2024?",
+    "respuesta_resumida": "Venció 3 a 0 a Boca Juniors el 19 de octubre de 2024 en Victoria (con goles de Nehuén Paz, Agustín Cardozo y Sebastián Medina).",
+    "respuesta_ampliada": "Aquella victoria fue una de las mayores goleadas locales de Tigre sobre el conjunto xeneize.",
+    "opciones": ["3 a 0 frente a Boca Juniors en octubre de 2024", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué importante obra de modernización se realizó en la Platea Oficial del Estadio José Dellagiovanna en 2019-2020?",
+    "respuesta_resumida": "La renovación integral de vestuarios, zona mixta, sala de prensa, nuevos palcos VIP y modernización de los accesos sobre Avenida Presidente Perón para cumplir con los estándares internacionales de Copa Libertadores.",
+    "respuesta_ampliada": "Permitió que Tigre disputara como local en Victoria sus encuentros de fase de grupos de la Copa Libertadores 2020.",
+    "opciones": ["Renovación integral de vestuarios, palcos, accesos e iluminación para Copa Libertadores", "Se demolió todo el estadio para hacer un lago", "Se cerró el estadio durante diez años"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordada victoria internacional logró Tigre en Victoria en 2013 por los octavos de final de la Copa Libertadores frente a Olimpia de Paraguay?",
+    "respuesta_resumida": "Venció 2 a 1 al tricampeón de América Olimpia de Paraguay en el Estadio José Dellagiovanna el 30 de abril de 2013 (goles de Gabriel Peñalba y Matías Pérez García).",
+    "respuesta_ampliada": "Aquel triunfo ante Olimpia demostró la jerarquía internacional del Matador en su propia casa.",
+    "opciones": ["2 a 1 frente a Olimpia de Paraguay en octavos de final de Copa Libertadores 2013", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué leyenda goleadora argentina anotó 116 goles en Primera División jugando en el Estadio José Dellagiovanna entre 1937 y 1943?",
+    "respuesta_resumida": "Juan Andrés Marvezzi (máximo goleador histórico de Tigre en la Primera División de AFA).",
+    "respuesta_ampliada": "Juan Marvezzi fue el gran ídolo goleador de los primeros años del Estadio José Dellagiovanna.",
+    "opciones": ["Juan Andrés Marvezzi", "Lionel Messi", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado concierto o evento cultural albergó el Estadio José Dellagiovanna en la zona norte?",
+    "respuesta_resumida": "Recitales multitudinarios de bandas emblemáticas del rock nacional argentino como La Renga, Los Piojos y Patricio Rey y sus Redonditos de Ricota (en los años 90).",
+    "respuesta_ampliada": "Su ubicación estratégica en Victoria lo convirtió en punto de encuentro cultural de la zona norte.",
+    "opciones": ["Recitales de rock nacional como Patricio Rey y sus Redonditos de Ricota, Los Piojos y La Renga", "Solo conciertos de ópera del siglo XVIII", "Nunca se realizaron eventos"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio José Dellagiovanna frente a Independiente en el Torneo Clausura 2008?",
+    "respuesta_resumida": "Goleó 4 a 1 a Independiente en Victoria el 19 de abril de 2008 (con goles de Damián Leyes, Martín Morel, Néstor Ayala y Sebastián Rusculleda).",
+    "respuesta_ampliada": "Aquella goleada confirmó el protagonismo del equipo en Primera División.",
+    "opciones": ["4 a 1 frente a Independiente en abril de 2008", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la mística del Estadio José Dellagiovanna en Victoria?",
+    "respuesta_resumida": "«El Monumental de Victoria: 90 años de rugido azul y rojo en la Zona Norte».",
+    "respuesta_ampliada": "Desde el 20 de septiembre de 1936 hasta hoy, el Estadio José Dellagiovanna es la casa sagrada del Matador.",
+    "opciones": ["El Monumental de Victoria: rugido azul y rojo en la Zona Norte", "La Fortaleza de Arias y Guidi", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico rival histórico de Tigre con el que protagoniza el denominado 'Clásico de la Zona Norte'?",
+    "respuesta_resumida": "El Club Atlético Platense (de Vicente López).",
+    "respuesta_ampliada": "El duelo entre Tigre (Victoria/Tigre) y Platense (Vicente López) es el clásico más tradicional e histórico de todo el corredor norte del Gran Buenos Aires, con enfrentamientos oficiales desde 1915.",
+    "opciones": ["Club Atlético Platense", "Newell's Old Boys", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otro club metropolitano mantiene una fuerte y tradicional rivalidad histórica con Tigre?",
+    "respuesta_resumida": "El Club Atlético Chacarita Juniors (con recordados enfrentamientos tanto en Primera División como en Primera B y Primera B Nacional, además de rivalidades zonales con Club Atlético San Miguel, Deportivo Morón y Nueva Chicago).",
+    "respuesta_ampliada": "Los enfrentamientos entre Tigre y Chacarita Juniors convocaron históricamente multitudes en ambos estadios.",
+    "opciones": ["Club Atlético Chacarita Juniors (junto a San Miguel, Morón y Nueva Chicago)", "Unión y Colón", "Talleres y Belgrano"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Platense en el Clásico de la Zona Norte en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en la Copa de la Liga Profesional 2022 en el Estadio José Dellagiovanna el 18 de marzo de 2022, con goles de Ijiel Protti, Mateo Retegui, Pablo Magnín y Alexis Castro) y 4 a 1 (en el Campeonato de Primera División de 1933).",
+    "respuesta_ampliada": "El 4-0 de marzo de 2022 en Victoria reeditó el Clásico de la Zona Norte en Primera División después de más de cuatro décadas.",
+    "opciones": ["4 a 0 (en marzo de 2022) y 4 a 1 (en 1933)", "9 a 0 (en 1995)", "8 a 0 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el estadio de Platense (Vicente López) en mayo de 2005?",
+    "respuesta_resumida": "El 21 de mayo de 2005 Tigre venció 1 a 0 a Platense en Vicente López con gol de penal de Carlos 'El Chino' Luna para consagrarse bicampeón de la Primera B Metropolitana (ganando Apertura 2004 y Clausura 2005) y ascender directamente a la Primera B Nacional en la cancha de su clásico rival.",
+    "respuesta_ampliada": "Dar la vuelta olímpica y ascender en el estadio del clásico rival de la Zona Norte es uno de los recuerdos más celebrados de la historia moderna de Tigre.",
+    "opciones": ["Venció 1-0 a Platense en Vicente López con gol de Carlos Luna para salir bicampeón y ascender en 2005", "Perdió 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Tigre es el máximo goleador histórico matador frente a Platense en la era profesional?",
+    "respuesta_resumida": "Juan Andrés Marvezzi (anotó 8 goles oficiales frente a Platense en Primera División entre 1937 y 1942).",
+    "respuesta_ampliada": "Juan Marvezzi fue el gran artillero de Tigre en todos los clásicos metropolitanos de fines de los años 30.",
+    "opciones": ["Juan Andrés Marvezzi (8 goles)", "Lionel Messi", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre frente a Boca Juniors el 2 de junio de 2019 en Córdoba para conquistar la Copa de la Superliga?",
+    "respuesta_resumida": "Venció 2 a 0 a Boca Juniors en la final disputada en el Estadio Mario Alberto Kempes de Córdoba (goles de Federico González de penal y Lucas Janson), logrando el primer título oficial de Primera División en la historia del club.",
+    "respuesta_ampliada": "Aquel triunfo ante Boca Juniors en Córdoba desató una caravana histórica hasta Victoria.",
+    "opciones": ["2 a 0 frente a Boca Juniors en Córdoba en la final de la Copa de la Superliga 2019", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre frente a Boca Juniors en La Bombonera el 3 de septiembre de 2023 por la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante a Boca Juniors en La Bombonera con gol de cabeza del defensor paraguayo Abel Luciatti.",
+    "respuesta_ampliada": "A lo largo del siglo XXI Tigre obtuvo múltiples victorias resonantes frente a Boca Juniors tanto en Victoria como en La Bombonera y Córdoba.",
+    "opciones": ["1 a 0 en La Bombonera con gol de cabeza de Abel Luciatti", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre frente a River Plate en el Estadio Monumental el 11 de mayo de 2022 por los cuartos de final de la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante al River Plate de Marcelo Gallardo en el Estadio Monumental (con goles de Mateo Retegui y Facundo Colidio) para eliminarlo del torneo y avanzar a semifinales.",
+    "respuesta_ampliada": "Posteriormente en febrero de 2026 Tigre volvió a imponerse en el Estadio Monumental goleando 4 a 1 a River Plate.",
+    "opciones": ["2 a 1 en el Estadio Monumental en cuartos de final de la Copa de la Liga 2022", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de Primera División de 1940 en Victoria) y 4 a 1 (en el Torneo Clausura 2008 en Victoria).",
+    "respuesta_ampliada": "En 1940 Juan Andrés Marvezzi anotó tres goles en aquella goleada ante Independiente.",
+    "opciones": ["5 a 1 (en 1940) y 4 a 1 (en 2008)", "8 a 0 (en 2019)", "7 a 0 (en 1979)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Torneo Apertura 2014 en Victoria) y la victoria 4 a 2 en el global de los cuartos de final de la Copa de la Superliga 2019 ante el Racing campeón vigente de Eduardo Coudet.",
+    "respuesta_ampliada": "Eliminar al Racing campeón de 2019 fue uno de los pasos clave hacia el título de la Copa de la Superliga.",
+    "opciones": ["4 a 0 en Victoria (en 2014) y eliminación en cuartos de final de Copa de la Superliga 2019", "8 a 0 (en 1938)", "7 a 0 (en 2007)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Clausura 2008 en Victoria) y 4 a 0 (en el Campeonato de Primera División de 1932).",
+    "respuesta_ampliada": "En el Nuevo Gasómetro además venció 2-0 en el Torneo Apertura 2014 con doblete de Lucas Wilchez.",
+    "opciones": ["4 a 1 (en 2008) y 4 a 0 (en 1932)", "8 a 0 (en 2019)", "7 a 0 (en 2021)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club colombiano fue eliminado por Tigre en las semifinales de la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Millonarios Fútbol Club de Bogotá (empataron 0 a 0 en Victoria y 1 a 1 en El Campín de Bogotá el 29 de noviembre de 2012 con gol de cabeza de Mariano Echeverría, clasificando Tigre a la final por gol de visitante).",
+    "respuesta_ampliada": "Aquella clasificación en los 2.600 metros de altura de Bogotá llevó a Tigre a disputar la primera final internacional de su historia.",
+    "opciones": ["Millonarios de Bogotá (por gol de visitante tras empatar 1-1 en El Campín)", "Atlético Nacional", "Independiente Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club paraguayo fue eliminado por Tigre en los cuartos de final de la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Club Cerro Porteño de Asunción (cayó Tigre 1-0 en Paraguay y goleó 4-2 en el Estadio José Dellagiovanna el 8 de noviembre de 2012).",
+    "respuesta_ampliada": "Previamente en octavos de final Tigre había eliminado al Deportivo Quito de Ecuador goleando 4-0 en Victoria.",
+    "opciones": ["Cerro Porteño de Paraguay (4-2 en Victoria)", "Olimpia", "Libertad"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante brasileño enfrentó Tigre en la final de la Copa Sudamericana 2012?",
+    "respuesta_resumida": "São Paulo FC (empataron 0 a 0 en La Bombonera en la ida el 5 de diciembre de 2012 y disputaron la revancha en el Estadio Morumbí de São Paulo el 12 de diciembre de 2012).",
+    "respuesta_ampliada": "Tigre finalizó subcampeón de aquella Copa Sudamericana 2012 en su primera participación internacional oficial.",
+    "opciones": ["São Paulo FC de Brasil", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista argentino vistió las camisetas de Tigre y Platense en el Clásico de la Zona Norte?",
+    "respuesta_resumida": "Algunos jugadores en distintas épocas como Gonzalo Bergessio (surgido de Platense, jugó brevemente en Tigre) o Adrián Gonzáles, aunque los ídolos máximos como Carlos Luna, Martín Galmarini, Juan Marvezzi y Edgardo Paruzzo permanecieron identificados exclusivamente con el Matador.",
+    "respuesta_ampliada": "La identidad azul y roja en Victoria y Tigre es muy marcada.",
+    "opciones": ["Muy pocos futbolistas jugaron en ambos; los ídolos máximos son exclusivos de Tigre", "Comparten el mismo plantel titular", "Nunca jugaron entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Estadio Monumental frente a River Plate el 21 de septiembre de 2008 por el Torneo Apertura?",
+    "respuesta_resumida": "Venció 3 a 1 a River Plate en el Estadio Monumental con dos golazos de Martín Morel y un tanto de Leandro Lázzaro ante el River campeón vigente.",
+    "respuesta_ampliada": "Aquella tarde en Núñez fue uno de los puntos más altos del ciclo de Diego Cagna.",
+    "opciones": ["3 a 1 en el Estadio Monumental con doblete de Martín Morel y gol de Leandro Lázzaro", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club argentino fue eliminado por Tigre en el Torneo Reducido de la Primera B Nacional 2006/07 camino al ascenso a Primera División?",
+    "respuesta_resumida": "Chacarita Juniors en semifinales (cayó Tigre 3-2 en la ida y ganó 1-0 en Victoria con gol de Juan Pablo Pereyra avanzando por ventaja deportiva) y Platense en la final del Reducido (0-0 en Vicente López y triunfo 2-0 en Victoria el 16 de junio de 2007 con goles de Matías Giménez y Martín Galmarini).",
+    "respuesta_ampliada": "Vencer consecutivamente a Chacarita Juniors y Platense antes de superar a Nueva Chicago en la Promoción convirtió aquel ascenso de 2007 en una gesta inolvidable.",
+    "opciones": ["Eliminó sucesivamente a Chacarita Juniors y Platense antes de vencer a Nueva Chicago en la Promoción", "Ascendió por escritorio", "Perdió ambas series"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en Chile en marzo de 2013 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante al Sporting Cristal en Lima (3-1 en Victoria) y empató 2-2 en Santiago de Chile, logrando clasificar a los octavos de final de la Copa Libertadores 2013 en su debut histórico en el certamen.",
+    "respuesta_ampliada": "En aquella Copa Libertadores 2013 Tigre ganó en Lima (1-0 con gol de Rubén Botta) y venció 1-0 a Palmeiras en Victoria.",
+    "opciones": ["Clasificó a octavos de final de la Copa Libertadores 2013 venciendo a Palmeiras y Sporting Cristal", "Perdió todos los partidos por 6-0", "No jugó ningún partido internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre frente a Argentinos Juniors en las semifinales de la Copa de la Liga Profesional 2022?",
+    "respuesta_resumida": "Empataron 1 a 1 en el Estadio Tomás Adolfo Ducó el 15 de mayo de 2022 (gol de Alexis Castro para Tigre) y Tigre ganó 3-1 en la definición por penales con dos atajadas de Gonzalo Marinelli para clasificar a la final.",
+    "respuesta_ampliada": "Previamente en cuartos de final había eliminado a River Plate en el Monumental.",
+    "opciones": ["Empató 1-1 y ganó 3-1 por penales ante Argentinos Juniors", "Perdió 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero argentino anotó dos goles en la histórica goleada 4-1 de Tigre sobre River Plate en el Estadio Monumental en febrero de 2026?",
+    "respuesta_resumida": "Ignacio Russo (anotó un doblete junto a los goles de Tiago Serrago y David Romero en el histórico triunfo 4-1 el 7 de febrero de 2026).",
+    "respuesta_ampliada": "Fue la mayor goleada visitante de Tigre frente a River Plate en el Estadio Monumental en toda su historia.",
+    "opciones": ["Ignacio Russo (doblete), Tiago Serrago y David Romero", "Carlos Luna", "Juan Marvezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en el Torneo Triangular final del Apertura 2008 frente a Boca Juniors?",
+    "respuesta_resumida": "Venció 1 a 0 a Boca Juniors el 23 de diciembre de 2008 en cancha de Racing Club con gol de cabeza de Leandro 'El Tanque' Lázzaro.",
+    "respuesta_ampliada": "Tigre quedó a apenas un gol de diferencia de consagrarse campeón en aquel triangular histórico.",
+    "opciones": ["1 a 0 frente a Boca Juniors con gol de cabeza de Leandro Lázzaro", "Boca Juniors ganó 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Tigre en su debut internacional absoluto en la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Asociación Atlética Argentinos Juniors (ganó Tigre 2-1 en La Paternal y 4-1 en el Estadio José Dellagiovanna en agosto de 2012, global 6-2).",
+    "respuesta_ampliada": "Esa contundente serie ante Argentinos Juniors abrió el camino hasta la final de la Copa Sudamericana 2012.",
+    "opciones": ["Argentinos Juniors (global 6-2)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo venezolano compartió grupo con Tigre en la Copa Libertadores 2020 junto a Palmeiras y Guaraní?",
+    "respuesta_resumida": "Club Bolívar de Bolivia (junto a Palmeiras de Brasil y Guaraní de Paraguay en el Grupo B de la Copa Libertadores 2020).",
+    "respuesta_ampliada": "Tigre disputó esa fase de grupos militando en la Primera Nacional.",
+    "opciones": ["Bolívar de Bolivia, Palmeiras y Guaraní", "Real Madrid y Barcelona", "Bayern Múnich y Borussia Dortmund"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en Victoria frente a Atlético Tucumán en las semifinales de la Copa de la Superliga 2019?",
+    "respuesta_resumida": "Goleó 5 a 0 a Atlético Tucumán en el Estadio José Dellagiovanna el 18 de mayo de 2019 (con goles de Lucas Janson x2, Diego Morales, Juan Ignacio Cavallaro y Walter Montillo) y ganó 1-0 en Tucumán (global 6-0) para clasificar a la final ante Boca Juniors.",
+    "respuesta_ampliada": "Aquel global de 6-0 es la semifinal más amplia en la historia de las copas de liga argentinas.",
+    "opciones": ["5 a 0 en Victoria y 1 a 0 en Tucumán (global 6-0)", "Perdió 4 a 0", "Se definió por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza el temperamento competitivo de Tigre frente a sus clásicos rivales y los grandes del fútbol argentino?",
+    "respuesta_resumida": "«El Matador de Victoria: dueño de la Zona Norte y vencedor en el Monumental, La Bombonera y Córdoba».",
+    "respuesta_ampliada": "Con personalidad ganadora en todos los escenarios, Tigre honra su apodo desde 1945.",
+    "opciones": ["El Matador de Victoria: dueño de la Zona Norte y vencedor en todos los grandes estadios", "Un club exclusivamente amateur", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno y máximo goleador histórico de Tigre en la era contemporánea con 112 goles oficiales?",
+    "respuesta_resumida": "Carlos Ariel 'El Chino' Luna (112 goles oficiales en 316 partidos en tres ciclos con el Matador: 2004-2005, 2008-2012 y 2014-2021).",
+    "respuesta_ampliada": "Goleador del Torneo Clausura 2012, bicampeón del ascenso 2004/05 y campeón de la Copa de la Superliga 2019, tiene una estatua homenaje en el Estadio José Dellagiovanna.",
+    "opciones": ["Carlos 'El Chino' Luna", "Juan Andrés Marvezzi", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario delantero de los años 30 y 40 anotó 116 goles oficiales en 173 partidos en Primera División, siendo el máximo artillero histórico de Tigre en la máxima categoría?",
+    "respuesta_resumida": "Juan Andrés Marvezzi (116 goles oficiales en Primera División entre 1937 y 1943).",
+    "respuesta_ampliada": "Juan Marvezzi brilló también en la Selección Argentina consagrándose goleador de la Copa América 1941.",
+    "opciones": ["Juan Andrés Marvezzi", "Bernabé Ferreyra", "Arsenio Erico"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista y lateral derecho surgido de la zona norte disputó 391 partidos oficiales en cuatro ciclos con Tigre conquistando cuatro títulos oficiales?",
+    "respuesta_resumida": "Martín 'El Patito' Galmarini (391 partidos oficiales entre 2002 y 2022, apenas un encuentro detrás del récord histórico de Adolfo Heisinger de 392 presencias).",
+    "respuesta_ampliada": "Martín Galmarini es el futbolista más laureado de la historia moderna de Tigre con títulos en 2004, 2005, 2019 y 2021.",
+    "opciones": ["Martín Galmarini", "Diego Castaño", "Lucas Menossi"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario delantero apodado 'La Fiera' inició su carrera profesional en Tigre entre 1927 y 1931 anotando 38 goles en 49 partidos antes de protagonizar el pase récord mundial a River Plate?",
+    "respuesta_resumida": "Bernabé Ferreyra.",
+    "respuesta_ampliada": "Bernabé Ferreyra debutó en Primera División con la camiseta de Tigre en 1927 y sus remates potentes rompían redes en Victoria antes de su histórica transferencia de 1932.",
+    "opciones": ["Bernabé Ferreyra", "Juan Marvezzi", "Edgardo Paruzzo"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Tigre anotó 105 goles oficiales entre 1977 y 1989 siendo el ídolo máximo del ascenso de 1979 y de toda la década de 1980?",
+    "respuesta_resumida": "Edgardo Luis Paruzzo.",
+    "respuesta_ampliada": "Edgardo Paruzzo ocupa el podio histórico de goleadores de Tigre junto a Juan Marvezzi y Carlos Luna.",
+    "opciones": ["Edgardo Paruzzo", "Carlos Luna", "Leandro Lázzaro"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche santafesino apodado 'El Mago' fue el conductor futbolístico de los subcampeonatos de Primera División de 2007 y 2008?",
+    "respuesta_resumida": "Martín Gerardo Morel (anotó 36 goles oficiales en Tigre entre 2006 y 2010).",
+    "respuesta_ampliada": "Martín Morel enamoró a Victoria con sus tiros libres, asistencias y golazos ante River Plate, San Lorenzo e Independiente.",
+    "opciones": ["Martín Morel", "Walter Montillo", "Román Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club disputó más de 260 partidos oficiales en Tigre siendo pilar del ascenso de 2007 y de los subcampeonatos de 2007 y 2008?",
+    "respuesta_resumida": "Diego Sebastián Castaño.",
+    "respuesta_ampliada": "Diego Castaño anotó además un gol decisivo en la final de la Promoción ante Nueva Chicago en junio de 2007.",
+    "opciones": ["Diego Castaño", "Sebastián Prediger", "Lucas Menossi"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de Tigre en el ascenso de 2007 y en los históricos subcampeonatos del Apertura 2007 y Apertura 2008?",
+    "respuesta_resumida": "Daniel Andrés Islas (disputó más de 170 partidos oficiales en Tigre entre 2006 y 2012).",
+    "respuesta_ampliada": "Daniel Islas fue capitán y referente indiscutido de la generación dorada dirigida por Diego Cagna.",
+    "opciones": ["Daniel Islas", "Gonzalo Marinelli", "Javier García"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Deportivo Morón y consolidado en Tigre fue figura del subcampeonato de 2007 antes de jugar en Espanyol de Barcelona y Lanús?",
+    "respuesta_resumida": "Román Fernando Martínez (regresó luego a Tigre en 2010-2012 para salvar al equipo del descenso y ser subcampeón del Clausura 2012).",
+    "respuesta_ampliada": "Román Martínez anotó goles memorables en Victoria, incluido un doblete en el 4-1 ante San Lorenzo.",
+    "opciones": ["Román Martínez", "Martín Morel", "Rubén Botta"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero apodado 'El Tanque' fue el goleador y símbolo de entrega del equipo subcampeón del Apertura 2007 y Apertura 2008?",
+    "respuesta_resumida": "Leandro 'El Tanque' Lázzaro (anotó 31 goles oficiales en Tigre entre 2007 y 2010, incluidos goles decisivos ante Boca Juniors y River Plate).",
+    "respuesta_ampliada": "Leandro Lázzaro se ganó el cariño eterno de Victoria por su entrega física y goles en los partidos grandes.",
+    "opciones": ["Leandro Lázzaro", "Carlos Luna", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso zurdo sanjuanino surgido de Tigre fue la gran estrella de la Copa Sudamericana 2012 y Copa Libertadores 2013 antes de ser transferido al Inter de Milán?",
+    "respuesta_resumida": "Rubén Alejandro Botta.",
+    "respuesta_ampliada": "Rubén Botta brilló con sus gambetas y goles tanto en el plano local como en las noches coperas de 2012 y 2013.",
+    "opciones": ["Rubén Botta", "Lucas Wilchez", "Matías Pérez García"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué experimentado enganche argentino fue la gran figura creativa del Tigre campeón de la Copa de la Superliga 2019 bajo la conducción de Néstor Gorosito?",
+    "respuesta_resumida": "Walter Damián 'La Ardilla' Montillo.",
+    "respuesta_ampliada": "Walter Montillo desplegó toda su jerarquía técnica llevando al Matador a ganar su primera estrella en Primera División.",
+    "opciones": ["Walter Montillo", "Diego Morales", "Lucas Menossi"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido en Colón y consolidado en Tigre fue capitán y emblema durante más de cinco años (2018-2023) ganando los títulos de 2019 y 2021?",
+    "respuesta_resumida": "Sebastián Leonardo 'El Perro' Prediger (disputó más de 175 partidos oficiales con la camiseta azul y roja).",
+    "respuesta_ampliada": "Sebastián Prediger levantó como capitán la Copa de la Superliga 2019 y el trofeo de la Primera Nacional 2021.",
+    "opciones": ["Sebastián Prediger", "Diego Castaño", "Lucas Menossi"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino brilló en Tigre entre 2022 y 2023 anotando 35 goles oficiales y consagrándose goleador de la Liga Profesional 2022 con 19 tantos?",
+    "respuesta_resumida": "Mateo Retegui.",
+    "respuesta_ampliada": "Su explosión goleadora en Victoria lo llevó a ser convocado a la Selección Nacional de Italia y transferido a la Serie A.",
+    "opciones": ["Mateo Retegui", "Facundo Colidio", "Pablo Magnín"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán fue pilar de la defensa de Tigre en la final de la Copa Sudamericana 2012 y en los subcampeonatos de 2007 y 2008?",
+    "respuesta_resumida": "Norberto Paparatto (disputó más de 170 partidos oficiales en Tigre) junto a Mariano Echeverría (autor de goles decisivos en la Copa Sudamericana 2012 y Copa Libertadores 2013).",
+    "respuesta_ampliada": "Norberto Paparatto y Mariano Echeverría conformaron una zaga central muy sólida en el ciclo de Gorosito.",
+    "opciones": ["Norberto Paparatto y Mariano Echeverría", "Nicolás Otamendi", "Abel Luciatti"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero extremo surgido de las divisiones inferiores de Tigre anotó el segundo gol en la final de la Copa de la Superliga 2019 ante Boca Juniors y 10 goles en Copa Libertadores con Vélez?",
+    "respuesta_resumida": "Lucas Ezequiel Janson (formado íntegramente en Tigre, disputó más de 100 partidos oficiales en el Matador antes de ser transferido a Vélez Sarsfield).",
+    "respuesta_ampliada": "Lucas Janson es una de las grandes joyas ofensivas surgidas de las divisiones inferiores de Victoria.",
+    "opciones": ["Lucas Janson", "Federico González", "Ijiel Protti"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero anotó 22 goles en la campaña campeona de la Primera Nacional 2021 siendo el máximo artillero del torneo?",
+    "respuesta_resumida": "Pablo Daniel Magnín (anotó 34 goles oficiales en Tigre entre 2020 y 2022 siendo pieza fundamental del ascenso de 2021).",
+    "respuesta_ampliada": "Pablo Magnín lideró la ofensiva del equipo dirigido por Diego Martínez.",
+    "opciones": ["Pablo Magnín", "Mateo Retegui", "Carlos Luna"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo apodado 'Cachete' fue figura de Tigre en dos etapas (2010-2012 y 2017-2021), ganando la Copa de la Superliga 2019 y jugando Copa Libertadores?",
+    "respuesta_resumida": "Diego Alberto 'Cachete' Morales (disputó más de 150 partidos oficiales con la camiseta de Tigre).",
+    "respuesta_ampliada": "Diego Morales fue uno de los futbolistas más desequilibrantes del equipo en la década de 2010.",
+    "opciones": ["Diego 'Cachete' Morales", "Matías Pérez García", "Román Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido íntegramente de las inferiores de Tigre disputó más de 220 partidos oficiales siendo campeón en 2019 y 2021?",
+    "respuesta_resumida": "Lucas Ariel Menossi.",
+    "respuesta_ampliada": "Lucas Menossi es uno de los máximos referentes modernos formados en el Predio Nito San Andrés.",
+    "opciones": ["Lucas Menossi", "Sebastián Prediger", "Agustín Cardozo"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario defensor y capitán de Tigre disputó 392 partidos oficiales entre 1914 y 1929 manteniendo el récord absoluto de presencias del club?",
+    "respuesta_resumida": "Adolfo Heisinger (392 partidos oficiales, símbolo fundacional de las primeras décadas del Matador).",
+    "respuesta_ampliada": "Adolfo Heisinger fue además internacional con la Selección Argentina.",
+    "opciones": ["Adolfo Heisinger", "José Dellagiovanna", "Martín Galmarini"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero anotó el primer gol de penal en la final de la Copa de la Superliga 2019 frente a Boca Juniors en Córdoba?",
+    "respuesta_resumida": "Federico Rafael González.",
+    "respuesta_ampliada": "Federico González fue el goleador del equipo campeón de la Copa de la Superliga 2019.",
+    "opciones": ["Federico González", "Carlos Luna", "Lucas Janson"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de Tigre entre 2018 y 2023 conquistando la Copa de la Superliga 2019 y la Primera Nacional 2021?",
+    "respuesta_resumida": "Gonzalo Marinelli.",
+    "respuesta_ampliada": "Gonzalo Marinelli fue titular en las dos finales ganadas en 2019 y 2021.",
+    "opciones": ["Gonzalo Marinelli", "Daniel Islas", "Javier García"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo surgido de Tigre fue figura del subcampeonato del Apertura 2008 antes de pasar a Racing Club y el fútbol europeo?",
+    "respuesta_resumida": "Sebastián 'El Zurdo' Rusculleda (junto a Matías Giménez, pieza clave del ascenso de 2007 y los subcampeonatos de 2007 y 2008).",
+    "respuesta_ampliada": "Ambos volantes externos dieron enorme dinámica al equipo de Diego Cagna.",
+    "opciones": ["Sebastián Rusculleda y Matías Giménez", "Martín Morel", "Román Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Boca Juniors y oriundo de Tigre fue capitán y emblema de la zona norte antes de brillar en Boca y Villarreal?",
+    "respuesta_resumida": "Rodolfo Martín 'El Vasco' Arruabarrena (nacido en Marcos Paz/Tigre, jugó en Tigre en 2010 cerrando su carrera profesional y luego fue director técnico del club).",
+    "respuesta_ampliada": "Rodolfo Arruabarrena dejó una gran huella tanto dentro como fuera de la cancha en Victoria.",
+    "opciones": ["Rodolfo Arruabarrena", "Martín Galmarini", "Norberto Paparatto"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué leyenda del arco argentino apodado 'El Arquero Cantor' atajó en Tigre en 1960 tras haber sido figura de Boca Juniors y la Selección Argentina?",
+    "respuesta_resumida": "Julio Elías Musimessi.",
+    "respuesta_ampliada": "Julio Elías Musimessi defendió el arco del Matador en la recta final de su ilustre trayectoria.",
+    "opciones": ["Julio Elías Musimessi", "Amadeo Carrizo", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Tigre a conquistar la Copa de la Superliga 2019 (primer título oficial de Primera División en la historia del club) y además lo llevó a disputar la final de la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito.",
+    "respuesta_ampliada": "En dos ciclos inolvidables (2012-2013 y 2019-2020), Néstor Gorosito llevó a Tigre a disputar su primera final internacional en 2012, clasificar a octavos de final de la Copa Libertadores 2013 y ganar la Copa de la Superliga 2019 frente a Boca Juniors.",
+    "opciones": ["Néstor 'Pipo' Gorosito", "Diego Cagna", "Diego Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Tigre al ascenso a Primera División en junio de 2007 tras 27 años y obtuvo dos subcampeonatos consecutivos en el Apertura 2007 y Apertura 2008?",
+    "respuesta_resumida": "Diego Sebastián Cagna (quien también regresó para un segundo ciclo en 2013).",
+    "respuesta_ampliada": "Diego Cagna debutó como entrenador en Tigre en 2007 protagonizando una de las irrupciones más brillantes en la historia del fútbol argentino.",
+    "opciones": ["Diego Cagna", "Ricardo Caruso Lombardi", "Rodolfo Arruabarrena"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Tigre entre 2021 y 2023 conquistando el campeonato de la Primera Nacional 2021 para ascender a Primera División y alcanzando la final de la Copa de la Liga Profesional 2022?",
+    "respuesta_resumida": "Diego Hernán Martínez.",
+    "respuesta_ampliada": "Con un fútbol ofensivo y dinámico liderado por Mateo Retegui, Facundo Colidio, Lucas Menossi y Sebastián Prediger, Diego Martínez marcó una etapa brillante en Victoria.",
+    "opciones": ["Diego Martínez", "Néstor Gorosito", "Sebastián Domínguez"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Tigre en la temporada 2004/05 logrando de manera invicta el bicampeonato de Primera B Metropolitana (Apertura 2004 y Clausura 2005) para ascender a la Primera B Nacional?",
+    "respuesta_resumida": "Ricardo Daniel Caruso Lombardi (quien regresó luego en 2010 y 2017).",
+    "respuesta_ampliada": "Aquel bicampeonato 2004/05 cortó más de una década en la tercera categoría y lanzó al Matador hacia Primera División.",
+    "opciones": ["Ricardo Caruso Lombardi", "Diego Cagna", "Juan Carlos Montes"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exlateral izquierdo de Boca Juniors y la Selección Argentina dirigió a Tigre entre 2011 y 2012 realizando una campaña extraordinaria que salvó al club del descenso y lo llevó al subcampeonato del Clausura 2012?",
+    "respuesta_resumida": "Rodolfo Martín 'El Vasco' Arruabarrena.",
+    "respuesta_ampliada": "Rodolfo Arruabarrena debutó como director técnico en Tigre en enero de 2011 sumando 63 puntos en la temporada 2011/12 (subcampeón del Clausura 2012 con Carlos Luna como goleador del torneo).",
+    "opciones": ["Rodolfo Arruabarrena", "Gabriel Heinze", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Tigre entre 2014 y 2015 consolidando al equipo en Primera División y clasificándolo a la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Gustavo Julio Alfaro.",
+    "respuesta_ampliada": "Bajo la conducción de Gustavo Alfaro, Tigre logró victorias memorables como el 4-0 ante Racing Club en Victoria y el 2-0 ante San Lorenzo en el Nuevo Gasómetro.",
+    "opciones": ["Gustavo Alfaro", "Julio César Falcioni", "Ricardo Zielinski"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Tigre a conquistar el Campeonato de Primera B de 1979 devolviendo al club a Primera División tras más de una década?",
+    "respuesta_resumida": "Juan Carlos Montes.",
+    "respuesta_ampliada": "Con figuras como Edgardo Paruzzo y Carlos Carrizo, Juan Carlos Montes conquistó el título de Primera B de 1979 ante multitudes en la zona norte.",
+    "opciones": ["Juan Carlos Montes", "Victorio Spinetto", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Tigre en 2016 implantando un estilo ofensivo muy elogiado antes de dirigir a Rosario Central y Racing Club?",
+    "respuesta_resumida": "Eduardo Germán 'El Chacho' Coudet (dirigió a Rosario Central, y en Tigre en 2016 dirigió Pedro Troglio, subcampeón mundial en Italia 1990).",
+    "respuesta_ampliada": "Pedro Troglio dirigió a Tigre entre 2016 y 2017 con Carlos Luna y Diego Morales como referentes ofensivos.",
+    "opciones": ["Pedro Troglio", "Eduardo Coudet", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Néstor Gorosito tanto en la final de la Copa Sudamericana 2012 como en el título de la Copa de la Superliga 2019?",
+    "respuesta_resumida": "Profesor Sebastián Somoza (junto a Jorge Borelli y Gustavo Zapata como ayudantes de campo).",
+    "respuesta_ampliada": "El cuerpo técnico de Néstor Gorosito marcó dos de los momentos más gloriosos de la historia del club.",
+    "opciones": ["Profesor Sebastián Somoza, Jorge Borelli y Gustavo Zapata", "Profesor Julio Santella", "Profesor Luis María Bonini"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido de Vélez Sarsfield y la Selección Argentina dirigió a Tigre en 2024 logrando el recordado triunfo 3-0 frente a Boca Juniors en Victoria?",
+    "respuesta_resumida": "Sebastián Enrique Domínguez (debutó como entrenador principal en Tigre en 2024).",
+    "respuesta_ampliada": "Tras su paso por Tigre en 2024 asumió la dirección técnica de Vélez Sarsfield a inicios de 2025.",
+    "opciones": ["Sebastián Domínguez", "Gabriel Heinze", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino asumió la dirección técnica de Tigre en 2025 conduciendo al equipo en la Liga Profesional?",
+    "respuesta_resumida": "Diego Dabove (asumió la dirección técnica de Tigre en enero de 2025 tras dirigir a Godoy Cruz, Argentinos Juniors, San Lorenzo e Instituto).",
+    "respuesta_ampliada": "Diego Dabove implantó un equipo intenso y competitivo en Victoria.",
+    "opciones": ["Diego Dabove", "Carlos Bianchi", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Tigre en 1945 cuando el equipo conquistó el campeonato de Segunda División y recibió el apodo de 'El Matador' por parte de la revista El Gráfico?",
+    "respuesta_resumida": "Aarón Wergifker / Emilio Baldonedo (el recordado exdelantero de Huracán y la Selección Argentina dirigió a Tigre en su etapa dorada de los años 40).",
+    "respuesta_ampliada": "Aquel plantel arrasó en el torneo de Segunda División de 1945 anotando más de 90 goles.",
+    "opciones": ["Emilio Baldonedo y Aarón Wergifker", "Carlos Bilardo", "Osvaldo Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Tigre en 1953 cuando el equipo conquistó el campeonato de Primera B para ascender a Primera División?",
+    "respuesta_resumida": "Fernando Paternoster (subcampeón mundial con la Selección Argentina en Uruguay 1930, condujo a Tigre al título de Primera B de 1953).",
+    "respuesta_ampliada": "Con Fernando Paternoster en el banco, Tigre realizó grandes campañas en Primera División en 1954 y 1955.",
+    "opciones": ["Fernando Paternoster", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Diego Cagna en el ascenso de 2007 y en los dos subcampeonatos de Primera División de 2007 y 2008?",
+    "respuesta_resumida": "Profesor Alejandro Blasco (junto a Marcelo Escudero como ayudante de campo).",
+    "respuesta_ampliada": "La preparación física y presión alta fueron pilares de aquellos equipos subcampeones.",
+    "opciones": ["Profesor Alejandro Blasco y Marcelo Escudero", "Profesor Néstor Bonillo", "Profesor Alfonso Meoni"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Tigre en 2013 sucediendo a Néstor Gorosito y conduciendo al equipo en los octavos de final de la Copa Libertadores ante Olimpia?",
+    "respuesta_resumida": "Fabián Alegre (dirigió a Tigre en 2013-2014 impulsando a juveniles como Lucas Menossi y Kevin Itabel).",
+    "respuesta_ampliada": "Fabián Alegre realizó una destacada labor formativa en las divisiones inferiores del club.",
+    "opciones": ["Fabián Alegre", "Ramón Díaz", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdelantero campeón con River Plate y la Selección Argentina dirigió a Tigre en la década de 1990 logrando el ascenso de 1994?",
+    "respuesta_resumida": "Alberto 'El Beto' Pascutti (dirigió a Tigre en el ascenso a la Primera B Nacional de 1995) y Jorge Ginarte (técnico del título Clausura 1994 de Primera B).",
+    "respuesta_ampliada": "Jorge Ginarte y Alberto Pascutti condujeron los ascensos de mediados de los años 90 en Victoria.",
+    "opciones": ["Jorge Ginarte y Alberto Pascutti", "José Mourinho", "Carlo Ancelotti"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Tigre en 2018 antes del regreso triunfal de Néstor Gorosito?",
+    "respuesta_resumida": "Cristian Ledesma (exmediocampista multicampeón con River Plate y San Lorenzo, debutó como entrenador en Tigre en 2018) y Mariano Echeverría (exdefensor subcampeón de la Copa Sudamericana 2012 con el club, dirigió al equipo a fines de 2018).",
+    "respuesta_ampliada": "Mariano Echeverría dejó luego el cargo a Néstor Gorosito en febrero de 2019.",
+    "opciones": ["Cristian Ledesma y Mariano Echeverría", "Marcelo Bielsa", "Jorge Sampaoli"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Tigre en 2020 durante la histórica participación del club en la fase de grupos de la Copa Libertadores estando en la Primera Nacional?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito (dirigió al equipo en la Copa Libertadores 2020 hasta octubre de 2020).",
+    "respuesta_ampliada": "Gorosito encabezó aquella experiencia única de dirigir en Copa Libertadores militando en Segunda División.",
+    "opciones": ["Néstor Gorosito", "Diego Martínez", "Gustavo Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Tigre en 2023 sucediendo a Diego Martínez antes de la llegada de Lucas Pusineri?",
+    "respuesta_resumida": "Juan Manuel Sara (exfutbolista surgido de Nueva Chicago, dirigió a Tigre en 2023 en la Liga Profesional y la Copa Sudamericana) seguido por Lucas Pusineri a fines de 2023.",
+    "respuesta_ampliada": "Lucas Pusineri logró el recordado triunfo 1-0 en La Bombonera en septiembre de 2023.",
+    "opciones": ["Juan Manuel Sara y Lucas Pusineri", "Carlos Bianchi", "Ramón Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Diego Martínez en el ascenso de 2021 y la final de la Copa de la Liga 2022?",
+    "respuesta_resumida": "Profesor Juan Manuel Conte (junto a Cristian Bardaro y Adrián González como ayudantes de campo).",
+    "respuesta_ampliada": "El cuerpo técnico de Diego Martínez potenció a jóvenes talentos como Mateo Retegui y Facundo Colidio.",
+    "opciones": ["Profesor Juan Manuel Conte, Cristian Bardaro y Adrián González", "Profesor Julio Santella", "Profesor Fernando Signorini"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Tigre en la Primera B Nacional en la temporada 1998/99 realizando una gran campaña con Carlos Luna y Ezequiel Maggiolo?",
+    "respuesta_resumida": "Ricardo Zielinski (antes de dirigir a Belgrano, Racing, Estudiantes y Atlético Tucumán, Ricardo Zielinski dirigió a Tigre en el ascenso en los años 2000) y Salvador Daniele.",
+    "respuesta_ampliada": "Varios entrenadores destacados del fútbol argentino tuvieron etapas formativas en Victoria.",
+    "opciones": ["Ricardo Zielinski y Salvador Daniele", "Alex Ferguson", "Pep Guardiola"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Tigre en 1967 logrando el ascenso a Primera División en el Torneo Reclasificatorio?",
+    "respuesta_resumida": "Armando Renganeschi / Osvaldo Diez (condujeron el ascenso de Tigre a la Primera División en 1967).",
+    "respuesta_ampliada": "Aquel equipo permitió que Tigre regresara a la máxima categoría a fines de los años 60.",
+    "opciones": ["Osvaldo Diez y Armando Renganeschi", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club y récord histórico de presencias modernas dirigió interinamente al plantel profesional tras retirarse en 2022?",
+    "respuesta_resumida": "Martín 'El Patito' Galmarini (integró cuerpos técnicos institucionales y áreas formativas en el club tras colgar los botines en 2022).",
+    "respuesta_ampliada": "Martín Galmarini es sinónimo absoluto de identidad matadora.",
+    "opciones": ["Martín Galmarini", "Carlos Luna", "Juan Marvezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Tigre en el Torneo Clausura 2009 cuando el equipo finalizó quinto consolidando su permanencia y protagonismo en Primera División?",
+    "respuesta_resumida": "Diego Sebastián Cagna (cerró en junio de 2009 su exitoso primer ciclo de dos años y medio en Victoria).",
+    "respuesta_ampliada": "Diego Cagna es uno de los técnicos más queridos por la hinchada de Tigre.",
+    "opciones": ["Diego Cagna", "Néstor Gorosito", "Gustavo Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué tres entrenadores conforman el podio moderno de gloria en el banco de Tigre?",
+    "respuesta_resumida": "Néstor Gorosito (campeón Copa de la Superliga 2019 y subcampeón Copa Sudamericana 2012), Diego Cagna (ascenso 2007 y dos subcampeonatos de Primera División) y Diego Martínez (campeón Primera Nacional 2021 y finalista Copa de la Liga 2022).",
+    "respuesta_ampliada": "Cada uno dejó una huella imborrable en el Estadio José Dellagiovanna.",
+    "opciones": ["Néstor Gorosito, Diego Cagna y Diego Martínez", "Vicente del Bosque, Carlo Ancelotti y Zinedine Zidane", "Arrigo Sacchi, Fabio Capello y Marcello Lippi"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó el Club Atlético Tigre por primera vez en su historia un torneo internacional oficial organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2009 (Copa Sudamericana 2009, debutando el 18 de agosto de 2009 en Victoria venciendo 2 a 1 a San Lorenzo de Almagro con goles de Leandro Lázzaro y José San Román).",
+    "respuesta_ampliada": "Aquella clasificación histórica llegó tras los dos subcampeonatos consecutivos obtenidos bajo la conducción de Diego Cagna en 2007 y 2008.",
+    "opciones": ["2009 (Copa Sudamericana 2009 venciendo 2-1 a San Lorenzo en su debut)", "1931", "2019"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mejor participación internacional histórica alcanzada por Tigre en competiciones oficiales de CONMEBOL?",
+    "respuesta_resumida": "Subcampeón de la Copa Sudamericana 2012 (alcanzando la final continental frente al São Paulo FC de Brasil bajo la dirección técnica de Néstor Gorosito).",
+    "respuesta_ampliada": "Tigre eliminó sucesivamente a Argentinos Juniors, Deportivo Quito de Ecuador, Cerro Porteño de Paraguay y Millonarios de Bogotá antes de disputar la final ante São Paulo.",
+    "opciones": ["Subcampeón de la Copa Sudamericana 2012", "Campeón de la Copa Intercontinental 1994", "Semifinalista de la UEFA Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Tigre?",
+    "respuesta_resumida": "En 2 ediciones (2013 y 2020).",
+    "respuesta_ampliada": "En 2013 alcanzó los octavos de final en su debut histórico tras eliminar a Deportivo Anzoátegui en fase previa y superar un exigente grupo junto a Palmeiras, Libertad y Sporting Cristal.",
+    "opciones": ["2 ediciones (2013 y 2020)", "1 sola edición", "16 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Tigre?",
+    "respuesta_resumida": "En 4 ediciones (2009, 2012, 2015 y 2023).",
+    "respuesta_ampliada": "Fue subcampeón en 2012 y alcanzó los dieciseisavos de final en 2023.",
+    "opciones": ["4 ediciones (2009, 2012, 2015 y 2023)", "Ninguna edición", "15 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué futbolista anotó el primer gol oficial de la historia de Tigre en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "Leandro 'El Tanque' Lázzaro (el 18 de agosto de 2009 a los 4 minutos del primer tiempo en el triunfo 2-1 ante San Lorenzo en el Estadio José Dellagiovanna por Copa Sudamericana).",
+    "respuesta_ampliada": "José San Román anotó el segundo gol de aquella histórica tarde inaugural en Victoria.",
+    "opciones": ["Leandro Lázzaro", "Carlos Luna", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Tigre en competiciones internacionales oficiales de CONMEBOL?",
+    "respuesta_resumida": "Rubén Alejandro Botta y Mariano Echeverría / Federico Santander / Ezequiel Maggiolo / Gabriel Peñalba (Rubén Botta y Mariano Echeverría anotaron 4 goles internacionales oficiales cada uno entre la Copa Sudamericana 2012 y la Copa Libertadores 2013, junto a Federico Santander con 4 goles).",
+    "respuesta_ampliada": "Rubén Botta anotó goles clave ante Cerro Porteño, Sporting Cristal y Deportivo Anzoátegui.",
+    "opciones": ["Rubén Botta, Mariano Echeverría y Federico Santander (4 goles internacionales cada uno)", "Carlos Luna (18 goles internacionales)", "Juan Marvezzi (15 goles internacionales)"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Tigre en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "4 a 0 frente a Deportivo Quito de Ecuador (en los octavos de final de la Copa Sudamericana 2012 en Victoria el 25 de octubre de 2012, remontando el 0-2 de la ida) y 4 a 1 frente a Argentinos Juniors (en la Copa Sudamericana 2012).",
+    "respuesta_ampliada": "En la Copa Sudamericana 2023 goleó también 3-0 a Academia Puerto Cabello en Venezuela.",
+    "opciones": ["4 a 0 frente a Deportivo Quito de Ecuador (2012) y 4 a 1 frente a Argentinos Juniors (2012)", "8 a 0 frente a Real Madrid", "7 a 0 frente a Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo eliminó Tigre a Deportivo Quito de Ecuador en los octavos de final de la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Tras haber perdido 2-0 en la altura de Quito, Tigre desplegó una exhibición ofensiva inolvidable en el Estadio José Dellagiovanna el 25 de octubre de 2012 y goleó 4 a 0 (con goles de Ezequiel Maggiolo, Gastón Díaz, Alejandro Donatti y Rubén Botta de tiro libre en el último minuto) para avanzar a cuartos de final.",
+    "respuesta_ampliada": "Aquella remontada 4-0 es considerada la mejor noche internacional disputada en Victoria.",
+    "opciones": ["Remontó un 0-2 goleando 4-0 en Victoria con gol de tiro libre de Rubén Botta en el cierre", "Ganó por sorteo", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo clasificó Tigre a la final de la Copa Sudamericana 2012 en Bogotá frente a Millonarios?",
+    "respuesta_resumida": "Tras empatar 0 a 0 en Victoria, el 29 de noviembre de 2012 igualó 1 a 1 en el Estadio El Campín de Bogotá (a 2.600 metros de altura) con un gol de cabeza del defensor Mariano Echeverría tras centro de Rubén Botta, avanzando a la final por la regla del gol de visitante.",
+    "respuesta_ampliada": "Más de 1.500 hinchas de Tigre acompañaron al equipo en Bogotá celebrando el pase histórico a la final continental.",
+    "opciones": ["Empató 1-1 en Bogotá con gol de cabeza de Mariano Echeverría avanzando por gol de visitante", "Goleó 5-0 en Colombia", "Ganó por penales en Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué hito histórico único en el fútbol argentino protagonizó Tigre en la Copa Libertadores 2020?",
+    "respuesta_resumida": "Disputó la fase de grupos de la Copa Libertadores 2020 (enfrentando a Palmeiras de Brasil, Guaraní de Paraguay y Bolívar de Bolivia) militando en la Primera Nacional (Segunda División), siendo el primer club argentino de toda la historia en jugar fase de grupos de Copa Libertadores estando en el ascenso.",
+    "respuesta_ampliada": "Obtuvo su boleto continental por haberse consagrado campeón de la Copa de la Superliga 2019 semanas después de haber descendido por el sistema de promedios.",
+    "opciones": ["Primer club argentino en disputar fase de grupos de Copa Libertadores militando en Segunda División", "Ganó la Copa Libertadores invicto sin recibir goles", "Jugó la final en Tokio"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gigante brasileño fue derrotado 1-0 por Tigre en Victoria en marzo de 2013 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Sociedade Esportiva Palmeiras (victoria 1 a 0 de Tigre el 6 de marzo de 2013 en el Estadio José Dellagiovanna con gol agónico de Gabriel Peñalba en el minuto 94).",
+    "respuesta_ampliada": "En aquella fase de grupos de 2013 Tigre también venció 3-1 a Sporting Cristal en Victoria y 1-0 en Lima.",
+    "opciones": ["Palmeiras de Brasil (1-0 en Victoria con gol de Gabriel Peñalba en el minuto 94)", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué tricampeón de América enfrentó Tigre en los octavos de final de la Copa Libertadores 2013?",
+    "respuesta_resumida": "Club Olimpia de Paraguay (Tigre ganó 2 a 1 en Victoria el 30 de abril de 2013 con goles de Gabriel Peñalba y Matías Pérez García, y cayó 2 a 0 en el Estadio Defensores del Chaco de Asunción).",
+    "respuesta_ampliada": "Alcanzar los octavos de final de la Copa Libertadores en su debut absoluto en el certamen fue un logro notable.",
+    "opciones": ["Olimpia de Paraguay (2-1 en Victoria y 0-2 en Asunción)", "Nacional de Montevideo", "Peñarol"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo venezolano fue eliminado por Tigre en la primera fase de la Copa Libertadores 2013 para ingresar a la fase de grupos?",
+    "respuesta_resumida": "Deportivo Anzoátegui (ganó Tigre 2-1 en Victoria con goles de Gabriel Peñalba y Leandro Leguizamón y goleó 3-0 como visitante en Puerto La Cruz con tantos de Rubén Botta, Federico Santander y Ezequiel Maggiolo, global 5-1).",
+    "respuesta_ampliada": "Fue la primera serie ganada por Tigre en la Copa Libertadores de América.",
+    "opciones": ["Deportivo Anzoátegui de Venezuela (global 5-1)", "Caracas FC", "Deportivo Táchira"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Tigre en la histórica campaña subcampeona de la Copa Sudamericana 2012 y en la Copa Libertadores 2013?",
+    "respuesta_resumida": "Damián Albil (titular en toda la Copa Sudamericana 2012) y Javier Hernán García (titular en la Copa Libertadores 2013).",
+    "respuesta_ampliada": "Damián Albil tuvo atajadas determinantes en Bogotá y Buenos Aires durante la Copa Sudamericana 2012.",
+    "opciones": ["Damián Albil (2012) y Javier García (2013)", "Gonzalo Marinelli", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué club brasileño eliminó a Tigre en la Copa Sudamericana 2023 en la ronda previa a octavos de final?",
+    "respuesta_resumida": "Club Libertad de Paraguay (en julio de 2023, tras haber finalizado Tigre segundo en su grupo detrás del São Paulo FC venciendo a Deportes Tolima, Academia Puerto Cabello y jugando gran fútbol).",
+    "respuesta_ampliada": "En aquella Copa Sudamericana 2023 Tigre volvió a visitar el Estadio Morumbí diez años después de la final de 2012.",
+    "opciones": ["Club Libertad de Paraguay (tras compartir grupo con São Paulo y Deportes Tolima)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Tigre en la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Club Atlético Huracán (ganó Huracán 5-2 en Victoria y 1-0 en Parque Patricios en agosto-septiembre de 2015).",
+    "respuesta_ampliada": "Huracán llegaría luego a disputar la final de aquella Copa Sudamericana 2015.",
+    "opciones": ["Huracán", "Independiente", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo peruano compartió grupo con Tigre en la Copa Libertadores 2013 siendo derrotado tanto en Victoria como en Lima?",
+    "respuesta_resumida": "Club Sporting Cristal (Tigre ganó 3-1 en Victoria y 1-0 como visitante en el Estadio Alberto Gallardo de Lima el 18 de abril de 2013 con gol de Rubén Botta).",
+    "respuesta_ampliada": "Esa victoria en Lima aseguró el pase a los octavos de final de la Copa Libertadores.",
+    "opciones": ["Sporting Cristal de Perú (3-1 en Victoria y 1-0 en Lima)", "Alianza Lima", "Universitario"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué defensor central de Tigre anotó goles clave en los cuartos de final ante Cerro Porteño y en la semifinal en Bogotá ante Millonarios en la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Mariano Raúl Echeverría (además de ser capitán en los momentos decisivos de aquella campaña continental).",
+    "respuesta_ampliada": "Mariano Echeverría es uno de los defensores goleadores más recordados de la era moderna en Victoria.",
+    "opciones": ["Mariano Echeverría", "Norberto Paparatto", "Abel Luciatti"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero centrodelantero paraguayo anotó 4 goles internacionales para Tigre en la Copa Libertadores 2013?",
+    "respuesta_resumida": "Federico Javier Santander.",
+    "respuesta_ampliada": "Federico Santander fue pieza fundamental del ataque matador tanto en la fase previa como en la fase de grupos de 2013.",
+    "opciones": ["Federico Santander", "Roque Santa Cruz", "Nelson Haedo Valdez"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino anotó el gol de Tigre en La Paz ante Bolívar en la Copa Libertadores 2020?",
+    "respuesta_resumida": "Carlos Ariel 'El Chino' Luna / Pablo Magnín / Juan Cavallaro (en el encuentro disputado en La Paz en marzo de 2020 antes de la pausa sanitaria).",
+    "respuesta_ampliada": "Pese a militar en Segunda División, Tigre compitió con enorme dignidad en los 3.640 metros de altura de La Paz.",
+    "opciones": ["Plantel conducido por Néstor Gorosito en La Paz y São Paulo en 2020", "Lionel Messi", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista zurdo argentino anotó un golazo de tiro libre en el minuto 90 para sellar la remontada 4-0 ante Deportivo Quito en la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Rubén Alejandro Botta.",
+    "respuesta_ampliada": "Su remate de tiro libre desató el delirio en todo Victoria.",
+    "opciones": ["Rubén Botta", "Walter Montillo", "Martín Morel"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional única ostenta Tigre en toda la zona norte del Gran Buenos Aires?",
+    "respuesta_resumida": "Es el único club de todo el corredor norte del Gran Buenos Aires (Tigre, San Fernando, San Isidro y Vicente López) que disputó una final oficial de CONMEBOL (Copa Sudamericana 2012) y jugó los octavos de final de la Copa Libertadores de América (2013).",
+    "respuesta_ampliada": "Su protagonismo internacional llevó el nombre de Tigre y Victoria a todo el continente.",
+    "opciones": ["Único club de la Zona Norte en disputar una final de CONMEBOL y jugar octavos de Copa Libertadores", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero extremo argentino brilló en la Copa Sudamericana 2023 con Tigre anotando goles ante Academia Puerto Cabello y Deportes Tolima?",
+    "respuesta_resumida": "Blas Armoa (extremo paraguayo titular de la Selección de Paraguay, figura ofensiva de Tigre en 2022-2024) y Mateo Retegui.",
+    "respuesta_ampliada": "Blas Armoa anotó goles decisivos tanto en el plano local como en la Copa Sudamericana 2023.",
+    "opciones": ["Blas Armoa y Mateo Retegui", "Carlos Luna", "Juan Marvezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en Colombia en abril de 2023 por la fase de grupos de la Copa Sudamericana?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante a Deportes Tolima en Ibagué (Colombia) el 20 de abril de 2023 (con goles de Facundo Colidio y Lucas Menossi) remontando el marcador.",
+    "respuesta_ampliada": "Aquel triunfo en Colombia fue clave para avanzar a la siguiente instancia continental.",
+    "opciones": ["2 a 1 frente a Deportes Tolima en Colombia con goles de Facundo Colidio y Lucas Menossi", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase sintetiza el recorrido internacional de Tigre en Sudamérica?",
+    "respuesta_resumida": "«El Matador de América: finalista de la Copa Sudamericana 2012, octavofinalista de la Libertadores y orgullo de la Zona Norte».",
+    "respuesta_ampliada": "Con hazañas en Bogotá, Lima, Puerto La Cruz y Victoria, Tigre dejó su marca continental.",
+    "opciones": ["El Matador de América: finalista de Copa Sudamericana 2012 y octavofinalista de Libertadores", "Nunca jugó fuera de Buenos Aires", "Disputó la final del Mundial de Cricket"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo más emblemático del Club Atlético Tigre y de sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Matador» (y «Los Matadores de Victoria»).",
+    "respuesta_ampliada": "El apodo 'El Matador' fue acuñado en 1945 por la revista deportiva 'El Gráfico' tras la campaña arrolladora en Segunda División con la que Tigre ascendió a Primera División anotando más de 90 goles.",
+    "opciones": ["El Matador (Los Matadores de Victoria)", "El Taladro", "El Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético Tigre?",
+    "respuesta_resumida": "«La Barra del Matador» (y la familia matadora).",
+    "respuesta_ampliada": "Con fuerte arraigo en Victoria, Tigre, San Fernando, Rincón de Milberg y toda la zona norte del Gran Buenos Aires, ocupa tradicionalmente la Tribuna Popular Local Norte del Estadio José Dellagiovanna.",
+    "opciones": ["La Barra del Matador", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la convocatoria y pertenencia geográfica de Tigre en el norte del Gran Buenos Aires?",
+    "respuesta_resumida": "«El Gigante de la Zona Norte: azul y rojo desde 1902».",
+    "respuesta_ampliada": "Su convocatoria abarca desde Vicente López hasta Escobar, Pilar y todo el Delta del Paraná.",
+    "opciones": ["El Gigante de la Zona Norte: azul y rojo desde 1902", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocidas personalidades de la cultura, la televisión y el arte argentino son hinchas fanáticos del Club Atlético Tigre?",
+    "respuesta_resumida": "El recordado actor argentino Antonio Grimau (hincha confeso del Matador), el conductor y periodista televisivo Mariano Peluffo (reconocido fanático de Tigre), el periodista deportivo Diego Fucks ('El Chavo') y el dirigente y expresidente de la Cámara de Diputados Sergio Massa.",
+    "respuesta_ampliada": "Mariano Peluffo y Antonio Grimau expresaron en numerosas ocasiones su pasión por los colores azul y rojo de Victoria.",
+    "opciones": ["Mariano Peluffo, Antonio Grimau y Diego 'Chavo' Fucks", "Frank Sinatra", "Al Pacino"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué legendario cantautor y poeta del tango argentino oriundo de la zona norte estuvo vinculado culturalmente con Tigre y San Fernando?",
+    "respuesta_resumida": "Los compositores y poetas tangueros del Tigre y San Fernando dedicaron tangos y milongas históricas al club desde los años 30, incluyendo el himno oficial 'Adelante Club Atlético Tigre'.",
+    "respuesta_ampliada": "El himno oficial del club acompaña las celebraciones institucionales desde mediados del siglo XX.",
+    "opciones": ["Autores tangueros de la Zona Norte creadores del himno 'Adelante Club Atlético Tigre'", "Ludwig van Beethoven", "Wolfgang Amadeus Mozart"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosos puntos de la zona norte del Gran Buenos Aires son el epicentro tradicional de los festejos de los hinchas de Tigre?",
+    "respuesta_resumida": "La estación de Tigre (Avenida Cazón y Libertador frente al Río Tigre) y la esquina de Avenida Presidente Perón y Guido Spano en Victoria frente al Estadio José Dellagiovanna.",
+    "respuesta_ampliada": "En mayo de 2005, junio de 2007, junio de 2019 y noviembre de 2021, miles de hinchas matadores colmaron la Avenida Cazón en Tigre y las calles de Victoria.",
+    "opciones": ["Avenida Cazón y Libertador en Tigre y Presidente Perón en Victoria", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación del Club Atlético Tigre?",
+    "respuesta_resumida": "El 3 de agosto.",
+    "respuesta_ampliada": "Cada 2 de agosto por la noche los hinchas realizan la tradicional Vigilia Matadora en Victoria esperando la medianoche del 3 de agosto.",
+    "opciones": ["3 de agosto (Vigilia Matadora)", "20 de septiembre", "2 de junio"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Tigre como el 'Día del Hincha de Tigre'?",
+    "respuesta_resumida": "El 2 de junio (en conmemoración de la histórica conquista de la Copa de la Superliga 2019 en Córdoba frente a Boca Juniors el 2 de junio de 2019) junto al 25 de junio (ascenso a Primera División en 2007 tras 27 años).",
+    "respuesta_ampliada": "Ambas fechas de junio representan los mayores hitos modernos de alegría para todo el pueblo matador.",
+    "opciones": ["2 de junio (título de Copa de la Superliga 2019) y 25 de junio (ascenso 2007)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Tigre?",
+    "respuesta_resumida": "Camiseta blanca con una franja horizontal azul y roja en el pecho (o camiseta roja con detalles azules).",
+    "respuesta_ampliada": "Tanto la titular azul con banda roja como la suplente blanca con banda azul y roja mantienen intacta la identidad visual del club.",
+    "opciones": ["Camiseta blanca con franja horizontal azul y roja o camiseta roja con detalles azules", "Camiseta verde y amarilla a cuadros", "Camiseta naranja fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Atlético Tigre?",
+    "respuesta_resumida": "Un escudo clásico de fondo azul francia atravesado horizontalmente por una franja roja con las siglas blancas 'C.A.T.' en el centro y coronado por una estrella dorada que representa su título oficial de Primera División (Copa de la Superliga 2019).",
+    "respuesta_ampliada": "La estrella dorada sobre el escudo fue incorporada tras la histórica consagración en Córdoba en junio de 2019.",
+    "opciones": ["Escudo azul atravesado por franja horizontal roja con siglas C.A.T. y estrella dorada", "Un círculo rojo con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Tigre con el máximo goleador moderno Carlos Ariel 'El Chino' Luna?",
+    "respuesta_resumida": "El número 7 (dorsal histórico con el que anotó 112 goles oficiales en tres ciclos con el club).",
+    "respuesta_ampliada": "La camiseta número 7 de 'El Chino' Luna es venerada en todas las tribunas de Victoria.",
+    "opciones": ["El número 7", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó el histórico capitán moderno Martín 'El Patito' Galmarini en sus 391 partidos oficiales en Tigre?",
+    "respuesta_resumida": "El número 8.",
+    "respuesta_ampliada": "Martín Galmarini es el futbolista con mayor cantidad de presencias modernas del club.",
+    "opciones": ["El número 8", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Tigre suena en cada partido en el Estadio José Dellagiovanna?",
+    "respuesta_resumida": "«Tigre, mi buen amigo, esta campaña volveremos a estar contigo...» / «Dale Matador, que tenemos que ganar, esta banda loca no te deja de alentar...».",
+    "respuesta_ampliada": "El aliento azul y rojo acompaña masivamente al equipo en Victoria y como visitante.",
+    "opciones": ["Tigre, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de La Boca", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte federado además del fútbol tiene gran protagonismo nacional en el Club Atlético Tigre?",
+    "respuesta_resumida": "El futsal masculino y femenino (compitiendo en Primera División de AFA), el básquetbol, el vóley, el hockey sobre césped, la natación, el boxeo y el patín artístico.",
+    "respuesta_ampliada": "Miles de jóvenes de la zona norte practican deportes federados en el club.",
+    "opciones": ["Futsal de AFA, básquetbol, vóley, hockey sobre césped, natación y patín", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente al Club Atlético Tigre?",
+    "respuesta_resumida": "El Tigre / El Matador (simbolizando tanto el nombre de la ciudad fundacional como la garra deportiva de 1945).",
+    "respuesta_ampliada": "La figura del tigre azul y rojo identifica a las categorías juveniles y promocionales del club.",
+    "opciones": ["El Tigre / El Matador", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee el Club Atlético Tigre en la zona norte?",
+    "respuesta_resumida": "Más de 30.000 socios activos al día impulsados por el título de 2019, el ascenso de 2021 y las campañas en Primera División.",
+    "respuesta_ampliada": "Es una de las masas societarias más fieles del Gran Buenos Aires.",
+    "opciones": ["Más de 30.000 socios activos", "Unos 1.200 socios", "Más de 350.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué histórica caravana protagonizaron los hinchas de Tigre en junio de 2019 hacia Córdoba?",
+    "respuesta_resumida": "Más de 20.000 hinchas matadores viajaron en micros, autos particulares y aviones hacia el Estadio Mario Alberto Kempes de Córdoba el 2 de junio de 2019 para presenciar la final de la Copa de la Superliga ante Boca Juniors y celebrar el primer título en Primera División.",
+    "respuesta_ampliada": "La ruta entre Buenos Aires y Córdoba se tiñó de azul y rojo durante todo aquel fin de semana.",
+    "opciones": ["Más de 20.000 hinchas viajaron a Córdoba para presenciar el primer título en Primera División", "Viajaron en submarino", "Nadie asistió a la final"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo geográfico y cultural une al Club Atlético Tigre con dos partidos distintos de la zona norte (Tigre y San Fernando)?",
+    "respuesta_resumida": "El club nació el 3 de agosto de 1902 en el partido de Tigre (donde hoy mantiene su predio de Rincón de Milberg), mientras que su estadio y sede social desde 1936 están ubicados en la localidad de Victoria (partido de San Fernando), uniendo apasionadamente a ambos municipios vecinos.",
+    "respuesta_ampliada": "Por eso Tigre es el club emblema tanto de Tigre como de San Fernando y Victoria.",
+    "opciones": ["Fundado en Tigre en 1902 y radicado en Victoria (San Fernando) desde 1936, uniendo ambos municipios", "Tiene su estadio en la Antártida", "Pertenece a otra provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué documental estrenado en plataformas y cines retrató la conquista de la Copa de la Superliga 2019 y la épica participación de Tigre en la Copa Libertadores estando en el ascenso?",
+    "respuesta_resumida": "«Tigre, Campeón Eterno» y «Del Descenso a la Gloria: La historia del Tigre campeón 2019» (documentales oficiales con testimonios de Néstor Gorosito, Walter Montillo, Carlos Luna, Martín Galmarini y Sebastián Prediger).",
+    "respuesta_ampliada": "Aquella doble historia deportiva de 2019-2020 es única en el fútbol mundial.",
+    "opciones": ["Tigre, Campeón Eterno (documentales sobre la conquista de 2019)", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple el Predio Deportivo Nito San Andrés en Rincón de Milberg para la comunidad del partido de Tigre?",
+    "respuesta_resumida": "Reúne a las divisiones inferiores de AFA, fútbol infantil, fútbol femenino y actividades sociales junto al Delta del Tigre.",
+    "respuesta_ampliada": "Mantiene viva la presencia institucional en el municipio donde nació el club en 1902.",
+    "opciones": ["Centro de formación juvenil y deportiva en Rincón de Milberg (Tigre)", "Una estación ferroviaria abandonada", "Un aeropuerto internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado triunfo logró Tigre en La Bombonera en diciembre de 2012 cuando jugó allí como local la final de ida de la Copa Sudamericana?",
+    "respuesta_resumida": "Más de 45.000 hinchas de Tigre agotaron todas las entradas disponibles y llenaron La Bombonera el 5 de diciembre de 2012 en el empate 0-0 ante São Paulo FC, protagonizando uno de los recibimientos más impresionantes de un club argentino en una final continental.",
+    "respuesta_ampliada": "La fiesta en las tribunas aquella noche fue elogiada en toda Sudamérica.",
+    "opciones": ["Más de 45.000 hinchas de Tigre colmaron La Bombonera en la final de ida de la Copa Sudamericana 2012", "Jugaron a puertas cerradas", "Asistieron solo 200 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Tigre para destacar su fidelidad en todas las categorías del fútbol argentino?",
+    "respuesta_resumida": "«En las buenas y en las malas mucho más: el Matador nunca abandona».",
+    "respuesta_ampliada": "La hinchada de Tigre acompañó tanto en Primera B Metropolitana como en finales de Copa Sudamericana y títulos de Primera División.",
+    "opciones": ["En las buenas y en las malas mucho más: el Matador nunca abandona", "Solo alentamos cuando salimos campeones", "Somos hinchas de un equipo europeo"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cantautor argentino oriundo de San Fernando/Zona Norte compuso canciones dedicadas a la vida ribereña del Tigre y su club?",
+    "respuesta_resumida": "Los músicos y murgas tradicionales de Victoria y Tigre ('Los Matadores de Victoria') acompañan históricamente los festejos populares del club en cada aniversario y vuelta olímpica.",
+    "respuesta_ampliada": "El carnaval y la murga de Victoria forman parte del folclore barrial del estadio.",
+    "opciones": ["Murgas y músicos populares de Victoria y Tigre", "The Rolling Stones", "Queen"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué detalle especial luce en la camiseta oficial de Tigre desde junio de 2019?",
+    "respuesta_resumida": "Una estrella dorada bordada sobre el escudo azul y rojo en conmemoración de la conquista de la Copa de la Superliga Argentina 2019.",
+    "respuesta_ampliada": "Es el símbolo permanente del primer campeonato de Primera División obtenido en Córdoba.",
+    "opciones": ["Una estrella dorada bordada sobre el escudo por la Copa de la Superliga 2019", "Un escudo verde sin letras", "Un dibujo de un pingüino"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva del Club Atlético Tigre desde 1902?",
+    "respuesta_resumida": "«El Matador de Victoria: 124 años de pasión azul y roja, campeón de Primera División y orgullo de la Zona Norte».",
+    "respuesta_ampliada": "Desde aquel 3 de agosto de 1902 hasta hoy, Tigre es símbolo popular de la zona norte bonaerense.",
+    "opciones": ["El Matador de Victoria: pasión azul y roja, campeón de Primera y orgullo de Zona Norte", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué insólita paradoja deportiva vivió Tigre en apenas dos meses entre abril y junio de 2019?",
+    "respuesta_resumida": "A pesar de realizar una campaña brillante en el tramo final con Néstor Gorosito, Tigre descendió a la Primera Nacional por el sistema de promedios en abril de 2019, pero semanas después continuó disputando la Copa de la Superliga 2019, eliminó a Colón, Unión, Racing Club y Atlético Tucumán y venció 2-0 a Boca Juniors en la final de Córdoba el 2 de junio de 2019 para salir campeón de Primera División y clasificar a la Copa Libertadores 2020 estando ya descendido.",
+    "respuesta_ampliada": "Es una de las historias más singulares y celebradas de toda la historia del fútbol mundial.",
+    "opciones": ["Descendió por promedios en abril de 2019 y semanas después venció 2-0 a Boca Juniors en la final de Córdoba para salir campeón y jugar Copa Libertadores", "Ascendió por sorteo sin jugar", "Ganó la Champions League en Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 21 de mayo de 2005 en Vicente López en el partido entre Platense y Tigre por la Primera B Metropolitana?",
+    "respuesta_resumida": "En el estadio de su clásico rival histórico de la Zona Norte, Tigre venció 1 a 0 a Platense con gol de penal de Carlos 'El Chino' Luna para consagrarse bicampeón invicto (ganando tanto el Apertura 2004 como el Clausura 2005) y ascender directamente a la Primera B Nacional dando la vuelta olímpica en casa del clásico rival.",
+    "respuesta_ampliada": "Aquel ascenso bajo la conducción de Ricardo Caruso Lombardi cortó más de una década en la tercera categoría.",
+    "opciones": ["Venció 1-0 a Platense en Vicente López con gol de Carlos Luna para salir bicampeón y ascender en casa del clásico rival", "Platense ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en diciembre de 2008 en el histórico Torneo Triangular final del Apertura 2008 entre Boca Juniors, San Lorenzo y Tigre?",
+    "respuesta_resumida": "Tras igualar el primer puesto con 39 puntos, Tigre cayó 2-1 ante San Lorenzo en el primer partido y en el segundo encuentro venció 1-0 a Boca Juniors el 23 de diciembre de 2008 con gol de cabeza de Leandro Lázzaro; en el tercer encuentro Boca venció 3-1 a San Lorenzo y los tres equipos terminaron empatados con 3 puntos, quedándose Boca con el título por apenas un gol de diferencia sobre Tigre.",
+    "respuesta_ampliada": "Tigre estuvo a un solo gol de dar su primera vuelta olímpica en Primera División en 2008.",
+    "opciones": ["Venció 1-0 a Boca Juniors en el triangular final y quedó segundo por apenas un gol de diferencia", "Perdió todos los partidos por 6-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo surgió el apodo «El Matador» con el que se conoce a Tigre desde 1945?",
+    "respuesta_resumida": "Durante el Campeonato de Segunda División de 1945, Tigre arrasó a todos sus rivales convirtiendo más de 90 goles (incluidas goleadas 6-1 a All Boys, 5-0 a Quilmes y 5-1 a Banfield), lo que llevó a la prestigiosa revista 'El Gráfico' a titular su crónica bautizando al equipo como 'El Matador'.",
+    "respuesta_ampliada": "Desde 1945 el apodo se volvió inseparable de la identidad de Victoria.",
+    "opciones": ["Acuñado por la revista El Gráfico en 1945 tras anotar más de 90 goles para ascender a Primera División", "Por un torero español que fundó el club en 1850", "Por el nombre de un barco pirata"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 25 de octubre de 2012 en el Estadio José Dellagiovanna en los octavos de final de la Copa Sudamericana frente a Deportivo Quito?",
+    "respuesta_resumida": "Tras caer 2-0 en Ecuador, Tigre necesitaba ganar por tres goles en Victoria; ganaba 3-0 (goles de Ezequiel Maggiolo, Gastón Díaz y Alejandro Donatti) hasta que en el minuto 90 Rubén Botta clavó un tiro libre magistral al ángulo para el 4-0 definitivo que clasificó al Matador a cuartos de final.",
+    "respuesta_ampliada": "Aquella remontada 4-0 encendió el camino hasta la final de la Copa Sudamericana 2012.",
+    "opciones": ["Remontó un 0-2 ganando 4-0 con un golazo de tiro libre de Rubén Botta en el minuto 90", "Deportivo Quito ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord goleador individual inolvidable estableció el delantero de Tigre Juan Andrés Marvezzi en la Copa América de 1941 con la Selección Argentina?",
+    "respuesta_resumida": "Siendo futbolista titular de Tigre, el 16 de febrero de 1941 anotó 5 goles en un mismo partido en el triunfo 6-1 de la Selección Argentina frente a Ecuador en Santiago de Chile, estableciendo un récord argentino vigente en Copa América.",
+    "respuesta_ampliada": "Juan Marvezzi anotó además 116 goles oficiales en Primera División con la camiseta de Tigre.",
+    "opciones": ["Anotó 5 goles en un mismo partido de Copa América en 1941 siendo delantero de Tigre", "Atajó tres penales en esa final", "Nunca jugó en la Selección Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Tigre el 11 de mayo de 2022 en el Estadio Monumental frente a River Plate?",
+    "respuesta_resumida": "Recién ascendido de la Primera Nacional unos meses antes, Tigre visitó el Estadio Monumental por los cuartos de final de la Copa de la Liga Profesional 2022 y venció 2 a 1 al River Plate de Marcelo Gallardo (con goles de Mateo Retegui y Facundo Colidio) para eliminarlo y avanzar a semifinales.",
+    "respuesta_ampliada": "Posteriormente en febrero de 2026 volvería a vencer en el Estadio Monumental goleando 4 a 1 a River Plate.",
+    "opciones": ["Venció 2-1 a River Plate en el Estadio Monumental en cuartos de final de la Copa de la Liga 2022", "Perdió 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato tuvo la trayectoria de Martín 'El Patito' Galmarini en el Club Atlético Tigre?",
+    "respuesta_resumida": "Disputó exactamente 391 partidos oficiales en cuatro ciclos distintos con el club (2002-2008, 2010-2013, 2014-2018 y 2019-2022), quedando a un solo partido del récord histórico absoluto de Adolfo Heisinger (392 presencias) y ganando cuatro títulos oficiales.",
+    "respuesta_ampliada": "Martín Galmarini es el símbolo máximo de lealtad y permanencia moderna en Victoria.",
+    "opciones": ["Jugó 391 partidos oficiales en cuatro ciclos distintos quedando a un solo encuentro del récord histórico", "Jugó solo 2 partidos en 1995", "Nunca jugó en Victoria"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 18 de mayo de 2019 en Victoria en el partido de ida de las semifinales de la Copa de la Superliga ante Atlético Tucumán?",
+    "respuesta_resumida": "Tigre desplegó un festival de fútbol ofensivo y goleó 5 a 0 a Atlético Tucumán (con doblete de Lucas Janson y goles de Diego Morales, Juan Ignacio Cavallaro y Walter Montillo) y luego ganó 1-0 en Tucumán para sellar un global histórico de 6-0.",
+    "respuesta_ampliada": "Ese triunfo dejó al equipo de Néstor Gorosito en las puertas de la final ganada ante Boca Juniors.",
+    "opciones": ["Goleó 5-0 en Victoria y ganó 1-0 en Tucumán (global 6-0) en semifinales", "Atlético Tucumán ganó 6-0", "Empataron ambos encuentros 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 22 de noviembre de 2021 en el Estadio Florencio Sola de Banfield en la final de la Primera Nacional entre Tigre y Barracas Central?",
+    "respuesta_resumida": "Cuando parecía que el primer tiempo terminaría sin goles, a los 42 minutos el mediocampista Cristian Zabala sacó un derechazo imparable desde fuera del área que se clavó junto al palo para darle a Tigre el triunfo 1-0 y el regreso a Primera División.",
+    "respuesta_ampliada": "El gol de Cristian Zabala desató una celebración multitudinaria en Banfield y en toda la zona norte.",
+    "opciones": ["Golazo desde fuera del área de Cristian Zabala a los 42 minutos para ganar 1-0 y ascender", "Barracas Central ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol agónico anotó Gabriel Peñalba en el Estadio José Dellagiovanna el 6 de marzo de 2013 por la Copa Libertadores?",
+    "respuesta_resumida": "En el minuto 94 de un duelo durísimo ante Palmeiras de Brasil en Victoria, Gabriel Peñalba conectó un remate en tiempo adicionado para darle a Tigre una victoria histórica 1 a 0.",
+    "respuesta_ampliada": "Aquel triunfo impulsó la clasificación de Tigre a octavos de final de la Copa Libertadores 2013.",
+    "opciones": ["Gol agónico en el minuto 94 para vencer 1-0 a Palmeiras de Brasil en Victoria", "Palmeiras ganó 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué vínculo histórico tuvo el legendario goleador Bernabé Ferreyra ('La Fiera') con Tigre antes de pasar a River Plate en 1932?",
+    "respuesta_resumida": "Bernabé Ferreyra debutó en Primera División en Tigre en 1927 y anotó 38 goles en 49 partidos oficiales con la camiseta azul y roja entre 1927 y 1931, llamando la atención de todo el país por la potencia descomunal de sus remates antes de ser transferido a River Plate en cifra récord mundial en 1932.",
+    "respuesta_ampliada": "Tigre fue la plataforma de lanzamiento de una de las mayores leyendas goleadoras de la historia argentina.",
+    "opciones": ["Debutó en Primera en Tigre en 1927 y anotó 38 goles en 49 partidos antes de pasar a River Plate", "Jugó como arquero suplente en 1980", "Nunca jugó en Tigre"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 25 de junio de 2007 en Mataderos cuando Tigre enfrentó a Nueva Chicago en el partido de vuelta de la Promoción?",
+    "respuesta_resumida": "Tras ganar 1-0 en Victoria, Tigre visitó Mataderos y ganó 2 a 1 (con goles de Diego Castaño y Matías Giménez) para regresar a Primera División después de 27 años de ausencia en la máxima categoría.",
+    "respuesta_ampliada": "El regreso de la delegación hacia Tigre y Victoria fue acompañado por decenas de miles de hinchas durante toda la noche.",
+    "opciones": ["Venció 2-1 como visitante a Nueva Chicago para volver a Primera División tras 27 años", "Nueva Chicago ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Carlos 'El Chino' Luna sobre sus tres ciclos en Tigre y sus 112 goles oficiales?",
+    "respuesta_resumida": "Llegó en 2004 en Primera B Metropolitana, salió bicampeón en 2005 dando la vuelta en cancha de Platense, regresó en 2008 para pelear el Apertura 2008 y ser goleador del Clausura 2012, y volvió en 2014 para alcanzar los 112 goles oficiales y ganar la Copa de la Superliga 2019.",
+    "respuesta_ampliada": "Su historia abarca todas las etapas de crecimiento moderno del club desde la tercera categoría hasta levantar una copa en Primera División.",
+    "opciones": ["Vivió todo el recorrido desde la Primera B Metropolitana en 2004 hasta ganar la Copa de la Superliga 2019", "Jugó solo un partido amistoso", "Nunca jugó en Victoria"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado partido disputó Tigre el 16 de marzo de 2008 en Victoria frente a San Lorenzo de Almagro?",
+    "respuesta_resumida": "Con una actuación brillante de sus dos volantes ofensivos, Román Martínez y Martín Morel anotaron dos goles cada uno para golear 4 a 1 a San Lorenzo en el Estadio José Dellagiovanna.",
+    "respuesta_ampliada": "Aquella tarde en Victoria confirmó al equipo de Diego Cagna como gran protagonista del fútbol argentino.",
+    "opciones": ["Goleada 4-1 ante San Lorenzo con dobletes de Román Martínez y Martín Morel", "San Lorenzo ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 7 de febrero de 2026 en el Estadio Monumental entre River Plate y Tigre por el Torneo Apertura 2026?",
+    "respuesta_resumida": "Con un contraataque letal y gran contundencia ofensiva, Tigre goleó 4 a 1 a River Plate en el Estadio Monumental (con goles de Tiago Serrago, David Romero e Ignacio Russo x2), logrando su mayor goleada visitante en Núñez en toda su historia.",
+    "respuesta_ampliada": "Fue una noche histórica para todo el pueblo matador.",
+    "opciones": ["Goleada 4-1 frente a River Plate en el Estadio Monumental con doblete de Ignacio Russo", "River Plate ganó 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la tanda de penales de las semifinales de la Copa de la Liga Profesional 2022 entre Tigre y Argentinos Juniors?",
+    "respuesta_resumida": "Tras empatar 1 a 1 en el Estadio Tomás Adolfo Ducó, el arquero de Tigre Gonzalo Marinelli atajó dos disparos en la tanda de penales para imponerse 3-1 y meter al Matador en la final de Córdoba.",
+    "respuesta_ampliada": "Previamente Tigre había eliminado a River Plate en el Estadio Monumental.",
+    "opciones": ["Gonzalo Marinelli atajó dos penales en el 3-1 ante Argentinos Juniors", "Argentinos Juniors ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Tigre el 19 de octubre de 2024 en el Estadio José Dellagiovanna frente a Boca Juniors?",
+    "respuesta_resumida": "Bajo la conducción de Sebastián Domínguez, Tigre goleó 3 a 0 a Boca Juniors en Victoria con goles de Nehuén Paz, Agustín Cardozo y Sebastián Medina.",
+    "respuesta_ampliada": "Igualó así el recordado 3-0 logrado en noviembre de 2007 en el mismo estadio.",
+    "opciones": ["Goleada 3-0 frente a Boca Juniors en octubre de 2024", "Boca Juniors ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto emotivo realizó el club en 2022 al inaugurarse la estatua de Carlos 'El Chino' Luna en Victoria?",
+    "respuesta_resumida": "Más de 5.000 hinchas y excompañeros históricos (como Martín Galmarini, Diego Castaño y Daniel Islas) participaron del descubrimiento de la escultura en el Estadio José Dellagiovanna celebrando sus 112 goles oficiales.",
+    "respuesta_ampliada": "La estatua de Carlos Luna es punto obligado de fotografía para los hinchas que visitan el estadio.",
+    "opciones": ["Inauguraron su estatua en el Estadio José Dellagiovanna junto a miles de hinchas y excompañeros", "Borraron sus registros goleadores", "Lo transfirieron a un equipo de rugby"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 18 de marzo de 2022 en el Estadio José Dellagiovanna en el regreso del Clásico de la Zona Norte en Primera División?",
+    "respuesta_resumida": "Tras más de 40 años sin enfrentarse en la máxima categoría, Tigre recibió a Platense en Victoria y lo goleó 4 a 0 con goles de Ijiel Protti, Mateo Retegui, Pablo Magnín y Alexis Castro.",
+    "respuesta_ampliada": "Aquella noche en Victoria quedó grabada entre los triunfos más festejados en el Clásico de la Zona Norte.",
+    "opciones": ["Goleada 4-0 frente a Platense en el regreso del Clásico de la Zona Norte a Primera División", "Platense ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Mateo Retegui sobre su explosión goleadora en Tigre en 2022?",
+    "respuesta_resumida": "Llegó a Victoria en febrero de 2022 buscando continuidad y bajo la dirección de Diego Martínez anotó 19 goles en la Liga Profesional 2022 (consagrándose goleador del campeonato argentino) y 35 tantos en total, lo que le valió ser convocado directamente a la Selección Nacional de Italia.",
+    "respuesta_ampliada": "Mateo Retegui agradeció siempre a Tigre por haber impulsado su carrera internacional.",
+    "opciones": ["Fue goleador de la Liga Profesional 2022 con 19 goles y saltó directamente a la Selección de Italia", "Jugó como arquero suplente", "No anotó ningún gol en Victoria"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Tigre el 29 de noviembre de 2012 en los 2.600 metros de altura de Bogotá frente a Millonarios?",
+    "respuesta_resumida": "Con un cabezazo inolvidable del defensor Mariano Echeverría a los 65 minutos tras centro de Rubén Botta, Tigre empató 1-1 en Bogotá y clasificó por goles de visitante a la final de la Copa Sudamericana 2012.",
+    "respuesta_ampliada": "La resistencia defensiva del equipo en el tramo final en El Campín fue heroica.",
+    "opciones": ["Empate 1-1 en Bogotá con gol de cabeza de Mariano Echeverría para clasificar a la final continental", "Millonarios ganó 5-0", "El partido se suspendió por nieve"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 18 de abril de 2013 en Lima (Perú) entre Sporting Cristal y Tigre por la Copa Libertadores?",
+    "respuesta_resumida": "En la última fecha de la fase de grupos, Tigre venció 1 a 0 como visitante a Sporting Cristal en Lima con un golazo de Rubén Botta para sellar su clasificación a los octavos de final de la Copa Libertadores.",
+    "respuesta_ampliada": "En su debut absoluto en Copa Libertadores Tigre superó la fase de grupos con autoridad.",
+    "opciones": ["Ganó 1-0 en Lima ante Sporting Cristal con gol de Rubén Botta clasificando a octavos de final", "Perdió 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord único de pertenencia ostenta la dupla de mediocampistas Sebastián Prediger y Lucas Menossi en la historia moderna de Tigre?",
+    "respuesta_resumida": "Conformaron el eje titular tanto en la conquista histórica de la Copa de la Superliga 2019 en Córdoba como en el título de la Primera Nacional 2021 y la final de la Copa de la Liga 2022.",
+    "respuesta_ampliada": "Su sociedad futbolística en Victoria es una de las más recordadas de las últimas décadas.",
+    "opciones": ["Lideraron juntos el mediocampo campeón de 2019, el ascenso de 2021 y la final de 2022", "Jugaron solo un partido amistoso", "Nunca jugaron juntos"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza el espíritu indomable del Club Atlético Tigre en el fútbol argentino?",
+    "respuesta_resumida": "«El Matador de Victoria: campeón en Córdoba, finalista de América y protagonista inolvidable de la Zona Norte».",
+    "respuesta_ampliada": "Con más de 124 años de historia, Tigre honra siempre su estirpe ganadora.",
+    "opciones": ["El Matador de Victoria: campeón en Córdoba, finalista de América y orgullo de Zona Norte", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario delantero apodado 'La Fiera' inició su carrera profesional en Tigre entre 1927 y 1931 anotando 38 goles en 49 partidos antes de convertirse en ídolo de River Plate y la Selección Argentina?",
+    "respuesta_resumida": "Bernabé Ferreyra.",
+    "respuesta_ampliada": "Bernabé Ferreyra debutó en Primera División con la camiseta de Tigre en 1927 y sus remates potentes rompían redes en Victoria antes de su histórica transferencia a River Plate en 1932.",
+    "opciones": ["Bernabé Ferreyra", "Arsenio Erico", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué goleador histórico de Tigre (116 goles oficiales en Primera División entre 1937 y 1943) se consagró goleador de la Copa América 1941 con la Selección Argentina anotando 5 goles en un mismo partido?",
+    "respuesta_resumida": "Juan Andrés Marvezzi.",
+    "respuesta_ampliada": "Siendo futbolista titular de Tigre, Juan Marvezzi anotó 5 tantos frente a Ecuador en Santiago de Chile el 16 de febrero de 1941.",
+    "opciones": ["Juan Andrés Marvezzi", "Carlos Luna", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero goleador consolidado en Tigre en 2022-2023 (goleador de la Liga Profesional 2022 con 19 tantos) fue convocado directamente desde Victoria a la Selección Nacional de Italia?",
+    "respuesta_resumida": "Mateo Retegui.",
+    "respuesta_ampliada": "Con 35 goles oficiales en Tigre, Mateo Retegui debutó con gol en la Selección Mayor de Italia en marzo de 2023 y disputó la Eurocopa 2024 antes de brillar en el Atalanta de la Serie A.",
+    "opciones": ["Mateo Retegui", "Facundo Colidio", "Pablo Magnín"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué talentoso mediocampista ofensivo surgido de Tigre fue figura de la Copa Sudamericana 2012 y Copa Libertadores 2013 antes de ser transferido al Inter de Milán y convocado a la Selección Argentina?",
+    "respuesta_resumida": "Rubén Alejandro Botta.",
+    "respuesta_ampliada": "Rubén Botta brilló en Victoria entre 2009 y 2013 antes de dar el salto al fútbol europeo.",
+    "opciones": ["Rubén Botta", "Lucas Wilchez", "Diego Morales"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo surgido de las divisiones inferiores de Tigre anotó el segundo gol en la conquista de la Copa de la Superliga 2019 antes de brillar en Vélez Sarsfield y Boca Juniors?",
+    "respuesta_resumida": "Lucas Ezequiel Janson.",
+    "respuesta_ampliada": "Formado íntegramente en Tigre, Lucas Janson disputó más de 100 partidos oficiales en el club antes de ser transferido a Vélez.",
+    "opciones": ["Lucas Janson", "Federico González", "Ijiel Protti"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario arquero argentino apodado 'El Arquero Cantor' defendió el arco de Tigre en 1960 tras haber sido campeón de América y mundialista con la Selección Argentina?",
+    "respuesta_resumida": "Julio Elías Musimessi.",
+    "respuesta_ampliada": "Julio Elías Musimessi disputó el Mundial de Suecia 1958 y ganó la Copa América 1955 antes de cerrar su carrera en Victoria.",
+    "opciones": ["Julio Elías Musimessi", "Amadeo Carrizo", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Boca Juniors y oriundo de Tigre fue multicampeón con Boca y Villarreal y mundialista con la Selección Argentina antes de jugar y dirigir en Tigre?",
+    "respuesta_resumida": "Rodolfo Martín 'El Vasco' Arruabarrena.",
+    "respuesta_ampliada": "Rodolfo Arruabarrena vistió la camiseta azul y roja en 2010 y luego dirigió al Matador en la temporada 2011/12.",
+    "opciones": ["Rodolfo Arruabarrena", "Juan Pablo Sorín", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido íntegramente de las divisiones inferiores de Tigre disputó más de 220 partidos oficiales siendo campeón en 2019 y 2021?",
+    "respuesta_resumida": "Lucas Ariel Menossi.",
+    "respuesta_ampliada": "Formado en el Predio Nito San Andrés, Lucas Menossi es uno de los máximos referentes modernos surgidos de la cantera de Victoria.",
+    "opciones": ["Lucas Menossi", "Sebastián Prediger", "Diego Castaño"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo paraguayo consolidado en Tigre entre 2022 y 2024 fue convocado a la Selección Nacional de Paraguay?",
+    "respuesta_resumida": "Blas Armoa (autor de goles decisivos en Primera División y en la Copa Sudamericana 2023 con Tigre).",
+    "respuesta_ampliada": "Blas Armoa fue figura ofensiva del equipo tanto en torneos locales como internacionales.",
+    "opciones": ["Blas Armoa", "Federico Santander", "Roque Santa Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Deportivo Morón y consolidado en Tigre fue subcampeón en 2007 y 2012 y convocado a la Selección Argentina antes de jugar en Espanyol de Barcelona?",
+    "respuesta_resumida": "Román Fernando Martínez.",
+    "respuesta_ampliada": "Román Martínez desplegó su mejor nivel futbolístico vistiendo la camiseta azul y roja de Tigre.",
+    "opciones": ["Román Martínez", "Martín Morel", "Walter Montillo"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué experimentado enganche argentino campeón de la Copa de la Superliga 2019 con Tigre disputó Eliminatorias Sudamericanas con la Selección Argentina junto a Lionel Messi?",
+    "respuesta_resumida": "Walter Damián 'La Ardilla' Montillo.",
+    "respuesta_ampliada": "Walter Montillo aportó toda su jerarquía de selección nacional para conquistar el título de 2019 en Victoria.",
+    "opciones": ["Walter Montillo", "Juan Román Riquelme", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central consolidado en Tigre entre 2012 y 2013 fue convocado a la Selección Argentina tras brillar en la Copa Sudamericana 2012?",
+    "respuesta_resumida": "Alejandro César 'El Flaco' Donatti (junto a Lucas Orban, lateral izquierdo surgido de River Plate y consolidado en Tigre en 2011-2013 antes de jugar en el Bordeaux de Francia, Valencia de España y la Selección Argentina).",
+    "respuesta_ampliada": "Lucas Orban alcanzó su convocatoria a la Selección Mayor Argentina gracias a sus grandes actuaciones en Tigre.",
+    "opciones": ["Lucas Orban y Alejandro Donatti", "Nicolás Otamendi", "Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Boca Juniors y consolidado en Tigre en 2022-2023 disputó el Mundial Sub-20 y fue transferido al Inter de Milán y River Plate?",
+    "respuesta_resumida": "Facundo Colidio.",
+    "respuesta_ampliada": "Facundo Colidio formó una delantera extraordinaria junto a Mateo Retegui en Victoria.",
+    "opciones": ["Facundo Colidio", "Julián Álvarez", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en Tigre fue figura del subcampeonato de 2008 antes de jugar en Racing Club y el fútbol europeo?",
+    "respuesta_resumida": "Sebastián 'El Zurdo' Rusculleda (formado en Boca Juniors y consolidado en Tigre en 2007-2009) y Agustín Cardozo (mediocampista formado íntegramente en las divisiones inferiores de Tigre, debutante en 2016 con más de 120 partidos oficiales en el club).",
+    "respuesta_ampliada": "Agustín Cardozo es uno de los volantes surgidos del Predio Nito San Andrés con mayor trayectoria moderna en el club.",
+    "opciones": ["Agustín Cardozo y Sebastián Rusculleda", "Fernando Gago", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Boca Juniors defendió el arco de Tigre durante cinco temporadas (2012-2017) y fue convocado a la Selección Argentina?",
+    "respuesta_resumida": "Javier Hernán García (campeón mundial Sub-20 en Canadá 2007 y arquero titular de Tigre en Primera División y Copa Libertadores).",
+    "respuesta_ampliada": "Javier García fue capitán e ídolo en Victoria durante su extenso ciclo.",
+    "opciones": ["Javier García", "Sergio Romero", "Emiliano Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero paraguayo brilló en Tigre en la Copa Libertadores 2013 antes de jugar en Europa y la Selección Nacional de Paraguay?",
+    "respuesta_resumida": "Federico Javier Santander.",
+    "respuesta_ampliada": "Federico Santander anotó goles decisivos tanto en Copa Libertadores como en Primera División con el Matador.",
+    "opciones": ["Federico Santander", "Roque Santa Cruz", "Oscar Cardozo"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero formado en las divisiones inferiores de Tigre debutó en Primera División en 2022 y se destacó en las selecciones juveniles argentinas?",
+    "respuesta_resumida": "Gonzalo Flores (delantero surgido del Predio Nito San Andrés, mundialista Sub-17) y Mateo Cáceres / Santiago González.",
+    "respuesta_ampliada": "El trabajo formativo en Rincón de Milberg nutre constantemente al plantel profesional.",
+    "opciones": ["Gonzalo Flores, Mateo Cáceres y Santiago González", "Alejandro Garnacho", "Nicolás Paz"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador histórico de Tigre dirigió también a la Selección Argentina en los años 90 como ayudante de campo y dirigió en el fútbol internacional?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito (mundialista Sub-20 y bicampeón de América con la Selección Argentina como jugador, y entrenador campeón con Tigre en 2019).",
+    "respuesta_ampliada": "Néstor Gorosito llevó toda su jerarquía futbolística al banco de Victoria.",
+    "opciones": ["Néstor 'Pipo' Gorosito", "Carlos Bilardo", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué otro entrenador histórico de Tigre fue subcampeón mundial con la Selección Argentina en Italia 1990 y goleador en la Copa América?",
+    "respuesta_resumida": "Pedro Antonio Troglio (subcampeón mundial en Italia 1990, dirigió a Tigre en 2016-2017) y Fernando Paternoster (subcampeón mundial en Uruguay 1930, técnico campeón con Tigre en 1953).",
+    "respuesta_ampliada": "Dos subcampeones mundiales con la Selección Argentina dirigieron al Matador a lo largo de su historia.",
+    "opciones": ["Pedro Troglio (1990) y Fernando Paternoster (1930)", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista y defensor surgido del club disputó 391 partidos oficiales en cuatro ciclos con Tigre conquistando cuatro títulos?",
+    "respuesta_resumida": "Martín 'El Patito' Galmarini.",
+    "respuesta_ampliada": "Martín Galmarini es el futbolista emblema de la era moderna en Victoria.",
+    "opciones": ["Martín Galmarini", "Carlos Luna", "Diego Castaño"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central consolidado en Tigre entre 2018 y 2023 jugó en el Porto de Portugal y en la Selección Argentina Sub-20 antes de ser capitán campeón en Victoria?",
+    "respuesta_resumida": "Sebastián Leonardo 'El Perro' Prediger.",
+    "respuesta_ampliada": "Sebastián Prediger levantó como capitán la Copa de la Superliga 2019 y el trofeo de la Primera Nacional 2021.",
+    "opciones": ["Sebastián Prediger", "Lucas Menossi", "Fernando Redondo"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores del Club Atlético Tigre?",
+    "respuesta_resumida": "En el Predio Deportivo 'Nito San Andrés' (ubicado en Rincón de Milberg, partido de Tigre, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Allí se formaron Lucas Menossi, Lucas Janson, Rubén Botta, Agustín Cardozo y decenas de futbolistas profesionales.",
+    "opciones": ["Predio Deportivo Nito San Andrés (Rincón de Milberg, Tigre)", "Villa Olímpica (Parque Leloir)", "Estancia Chica (La Plata)"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formed en Tigre anotó 105 goles oficiales entre 1977 y 1989 siendo máximo ídolo de los años 80?",
+    "respuesta_resumida": "Edgardo Luis Paruzzo.",
+    "respuesta_ampliada": "Edgardo Paruzzo surgió de las divisiones inferiores del club y brilló durante más de una década.",
+    "opciones": ["Edgardo Paruzzo", "Juan Marvezzi", "Carlos Luna"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de Tigre fue el pase más caro de la historia del fútbol mundial en 1932 al pasar a River Plate tras anotar 38 goles en 49 partidos en Victoria?",
+    "respuesta_resumida": "Bernabé Ferreyra ('La Fiera').",
+    "respuesta_ampliada": "La transferencia de Bernabé Ferreyra desde Tigre a River Plate en 1932 marcó un récord mundial absoluto de la época.",
+    "opciones": ["Bernabé Ferreyra", "Arsenio Erico", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar del Club Atlético Tigre en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Matador de Victoria: 124 años de pasión azul y roja, cuna de Bernabé Ferreyra y Juan Marvezzi, campeón de Primera División y orgullo de la Zona Norte».",
+    "respuesta_ampliada": "Desde aquel 3 de agosto de 1902 hasta hoy, Tigre es emblema indiscutido del norte bonaerense.",
+    "opciones": ["El Matador de Victoria: cuna de Bernabé Ferreyra, campeón de Primera y orgullo de Zona Norte", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]

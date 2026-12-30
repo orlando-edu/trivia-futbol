@@ -1,0 +1,2253 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Banfield?",
+    "respuesta_resumida": "El 21 de enero de 1896.",
+    "respuesta_ampliada": "El 21 de enero de 1896, un grupo de comerciantes, empleados y vecinos de origen británico residentes en la localidad de Banfield (partido de Lomas de Zamora) fundó el Banfield Athletic Club, siendo uno de los clubes más antiguos del fútbol argentino.",
+    "opciones": ["21 de enero de 1896", "3 de enero de 1915", "25 de mayo de 1901"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el nombre de la localidad y del Club Atlético Banfield?",
+    "respuesta_resumida": "En homenaje a Edward Banfield, primer gerente general del Ferrocarril del Sud en Argentina (compañía británica que inauguró la estación ferroviaria en 1873).",
+    "respuesta_ampliada": "Cuando se inauguró la estación del ferrocarril en 1873 recibió el nombre de Edward Banfield, y alrededor de ella creció el pueblo donde en 1896 nació el club.",
+    "opciones": ["En homenaje a Edward Banfield, gerente del Ferrocarril del Sud", "Por el apellido del primer presidente de la AFA", "Por un río de Escocia"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Banfield en enero de 1896?",
+    "respuesta_resumida": "Daniel Kingsland (junto a George Burton como vicepresidente).",
+    "respuesta_ampliada": "En sus primeros años el club tuvo una fuerte impronta británica y se dedicó tanto al cricket como al fútbol antes de consolidar definitivamente el balompié.",
+    "opciones": ["Daniel Kingsland", "Florencio Sola", "Eduardo Spinosa"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué motivo se le puso el emblemático apodo de 'El Taladro' a Banfield en 1940?",
+    "respuesta_resumida": "Porque el diario porteño 'El Pampero' publicó en 1940 que el equipo de Banfield 'agujereaba' y 'taladraba' las defensas rivales con su arrollador poder ofensivo.",
+    "respuesta_ampliada": "El apodo 'El Taladro' nació del periodismo deportivo de 1940 y fue adoptado inmediatamente por la hinchada como símbolo de identidad.",
+    "opciones": ["Por una crónica del diario El Pampero en 1940 destacando cómo perforaba las defensas rivales", "Porque el estadio se construyó sobre una mina de carbón", "Porque su fundador fabricaba herramientas"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde provienen los colores verde y blanco a bastones verticales de la camiseta de Banfield?",
+    "respuesta_resumida": "Fueron adoptados definitivamente en 1904 (tras haber usado anteriormente camiseta marrón y oro y luego roja y blanca), inspirados en los colores irlandeses y de antiguas sociedades deportivas británicas de la zona.",
+    "respuesta_ampliada": "Desde 1904 los bastones verticales verdes y blancos identifican inconfundiblemente al Taladro en todo el país.",
+    "opciones": ["Adoptados en 1904 inspirados en los colores verdes y blancos de tradición británica/irlandesa", "De la camiseta del Celtic de Escocia en 1980", "De la bandera de Brasil"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Banfield su estadio en Arenales y Gallo ('El Lencho')?",
+    "respuesta_resumida": "El 6 de octubre de 1940 (Estadio Florencio Sola).",
+    "respuesta_ampliada": "Inaugurado con un partido amistoso frente a Independiente (con gol de Arsenio Erico para el triunfo rojo 1-0), lleva el nombre de Florencio 'Lencho' Sola, histórico presidente que impulsó su construcción en cemento.",
+    "opciones": ["6 de octubre de 1940", "21 de enero de 1896", "13 de diciembre de 2009"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer título oficial conquistado por Banfield en el fútbol argentino (era amateur)?",
+    "respuesta_resumida": "La Copa de Honor Municipalidad de Buenos Aires de 1920 (venciendo 2-1 a Boca Juniors en la final disputada el 30 de enero de 1921).",
+    "respuesta_ampliada": "Aquella conquista de la Copa de Honor 1920 ante Boca Juniors representó el primer trofeo oficial de máxima categoría en la historia albiverde.",
+    "opciones": ["Copa de Honor Municipalidad de Buenos Aires 1920", "Copa Libertadores 1951", "Torneo Clausura 1993"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica campaña protagonizó Banfield en el Campeonato de Primera División de 1951 peleando el título hasta un partido desempate?",
+    "respuesta_resumida": "Finalizó empatado en el primer puesto con Racing Club con 44 puntos en 32 fechas bajo la conducción de José Ildefonso Martínez, cayendo apenas 1-0 en el segundo partido desempate tras igualar 0-0 el primero.",
+    "respuesta_ampliada": "Con figuras legendarias como Eliseo Mouriño, Ernesto Álvarez, Gustavo Albella, Miguel Converti y Juan José Pizzuti, aquel equipo de Banfield de 1951 es recordado como uno de los mejores subcampeones de la historia del profesionalismo.",
+    "opciones": ["Subcampeón del Campeonato 1951 tras empatar el primer puesto con Racing Club", "Campeón de la Copa Intercontinental 1951", "Descendió a Primera C"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha conquistó Banfield el primer campeonato de liga de Primera División en la era profesional en toda su historia?",
+    "respuesta_resumida": "El 13 de diciembre de 2009 (Torneo Apertura 2009, bajo la dirección técnica de Julio César Falcioni).",
+    "respuesta_ampliada": "A pesar de caer 2-0 en la última fecha frente a Boca Juniors en La Bombonera, la derrota de Newell's Old Boys en Rosario consagró campeón histórico al Taladro con 41 puntos.",
+    "opciones": ["13 de diciembre de 2009 (Torneo Apertura 2009)", "21 de enero de 1996", "6 de octubre de 1940"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero uruguayo fue el goleador y gran figura ofensiva del Banfield campeón del Torneo Apertura 2009 anotando 14 goles?",
+    "respuesta_resumida": "Santiago 'El Tanque' Silva.",
+    "respuesta_ampliada": "Santiago Silva formó una dupla memorable con el juvenil colombiano James Rodríguez, Walter Erviti y Sebastián Fernández en el título de 2009.",
+    "opciones": ["Santiago Silva", "Darío Cvitanich", "Gustavo Albella"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Banfield en toda la era profesional (con 136 goles oficiales)?",
+    "respuesta_resumida": "Gustavo Albella (136 goles oficiales entre 1945 y 1954, ídolo absoluto de la década de 1940 y 1950).",
+    "respuesta_ampliada": "Gustavo Albella fue el máximo artillero del equipo subcampeón de 1951 y es la máxima leyenda goleadora albiverde.",
+    "opciones": ["Gustavo Albella", "Darío Cvitanich", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Banfield (con 422 presencias oficiales)?",
+    "respuesta_resumida": "Javier Héctor 'Pupi' Zanetti no, Javier Sanguinetti ('El Archu', 422 partidos oficiales disputados entre 1989 y 2008).",
+    "respuesta_ampliada": "Formado en el club y capitán histórico durante casi dos décadas, Javier Sanguinetti disputó más de 420 partidos oficiales en Banfield y luego dirigió al primer equipo.",
+    "opciones": ["Javier 'Archu' Sanguinetti", "Eliseo Mouriño", "Walter Erviti"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Banfield anotó 66 goles oficiales en tres ciclos siendo el máximo artillero moderno del club en el siglo XXI?",
+    "respuesta_resumida": "Darío Cvitanich.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes, Darío Cvitanich fue goleador del Clausura 2008 con Banfield, brilló en Europa y regresó para retirarse como ídolo en el Florencio Sola.",
+    "opciones": ["Darío Cvitanich", "Santiago Silva", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año disputó Banfield por primera vez en su historia un torneo internacional oficial organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2004 (Copa Sudamericana 2004, y debutó en la Copa Libertadores de América en 2005 alcanzando los cuartos de final).",
+    "respuesta_ampliada": "En su debut en la Copa Libertadores 2005 bajo la conducción de Julio César Falcioni, Banfield eliminó a Independiente Medellín y cayó en cuartos de final frente a River Plate.",
+    "opciones": ["2004 (Copa Sudamericana) y 2005 (Copa Libertadores)", "1952", "1993"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué estrella mundial del fútbol colombiano dio sus primeros pasos profesionales y fue campeón con Banfield en el Torneo Apertura 2009 con apenas 18 años?",
+    "respuesta_resumida": "James David Rodríguez.",
+    "respuesta_ampliada": "James Rodríguez llegó a Banfield en 2008, debutó en 2009 y se convirtió en el extranjero más joven en salir campeón de Primera División en Argentina antes de pasar al Porto, Mónaco y Real Madrid.",
+    "opciones": ["James Rodríguez", "Radamel Falcao", "Juanfer Quintero"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué dirigente histórico presidió Banfield en las décadas de 1940 y 1950 impulsando la construcción del estadio y el gran equipo de 1951?",
+    "respuesta_resumida": "Florencio 'Lencho' Sola.",
+    "respuesta_ampliada": "En su homenaje el estadio de Arenales y Gallo lleva oficialmente el nombre de Estadio Florencio Sola.",
+    "opciones": ["Florencio Sola", "Daniel Kingsland", "Carlos Portell"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social histórica del Club Atlético Banfield?",
+    "respuesta_resumida": "En calle Vergara 1635, Banfield (Partido de Lomas de Zamora, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "En la Sede Social de calle Vergara funcionan gimnasios cubiertos, natatorio climatizado, áreas culturales y administrativas.",
+    "opciones": ["Calle Vergara 1635 (Banfield)", "Avenida 9 de Julio 1680 (Lanús)", "Avenida Pavón 4000"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llama el predio de entrenamiento y formación juvenil de Banfield ubicado en Luis Guillón?",
+    "respuesta_resumida": "Campo de Deportes Alfredo Palacios (ubicado en Camino de Cintura y Zuviría, Luis Guillón).",
+    "respuesta_ampliada": "En el Campo de Deportes Alfredo Palacios entrena el plantel profesional y se forman todas las divisiones inferiores albiverdes.",
+    "opciones": ["Campo de Deportes Alfredo Palacios (Luis Guillón)", "Predio Lorenzo D'Ángelo", "Predio Casasol"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Banfield el ascenso a Primera División en la temporada 1992/93 bajo la conducción de Carlos Babington tras vencer por penales a Colón de Santa Fe?",
+    "respuesta_resumida": "En junio de 1993 (empatando 0-0 en Córdoba en la final por el primer ascenso y ganando 5-4 por penales frente a Colón).",
+    "respuesta_ampliada": "Con Javier Sanguinetti, Fabián Alegre y Juan José Rossi, Banfield regresó a Primera División en 1993.",
+    "opciones": ["Junio de 1993 (por penales ante Colón de Santa Fe)", "1981", "2001"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica final nacional disputó Banfield en enero de 2021 frente a Boca Juniors en San Juan?",
+    "respuesta_resumida": "La final de la Copa Diego Armando Maradona 2020 (empatando 1-1 en los 90 minutos con gol agónico de Luciano Lollo en el minuto 95 y cayendo por penales el 17 de enero de 2021).",
+    "respuesta_ampliada": "Dirigido por Javier Sanguinetti y con un plantel repleto de juveniles del club como Giuliano Galoppo, Martín Payero y Agustín Urzi, Banfield realizó una campaña brillante.",
+    "opciones": ["Final de la Copa Diego Armando Maradona 2020 ante Boca Juniors", "Final de la Copa Libertadores 2020", "Final de la Copa Intercontinental"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórico récord de invicto como local estableció Banfield en su estadio entre 1950 y 1953?",
+    "respuesta_resumida": "Estuvo 49 partidos oficiales consecutivos invicto como local en el Estadio Florencio Sola (récord absoluto en el fútbol argentino durante más de dos décadas).",
+    "respuesta_ampliada": "Desde septiembre de 1950 hasta julio de 1953 ningún equipo visitante pudo ganar en Arenales y Gallo.",
+    "opciones": ["49 partidos oficiales consecutivos invicto como local", "12 partidos sin derrotas", "100 partidos sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué lateral derecho formado en Banfield en la década de 1990 se convirtió luego en el futbolista con más partidos en la historia del Inter de Milán y segundo con más presencias en la Selección Argentina?",
+    "respuesta_resumida": "Javier Adelmar 'Pupi' Zanetti.",
+    "respuesta_ampliada": "Javier Zanetti brilló en Banfield entre 1993 y 1995 (disputando 66 partidos oficiales) antes de pasar directamente al Inter de Milán y disputar dos Copas del Mundo.",
+    "opciones": ["Javier Zanetti", "Hugo Ibarra", "Pablo Zabaleta"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué arquero formado en el club fue titular de Banfield en la conquista del Torneo Apertura 2009?",
+    "respuesta_resumida": "Cristian Lucchetti ('El Laucha', figura y capitán bajo los tres palos en el título de 2009).",
+    "respuesta_ampliada": "Cristian Lucchetti tuvo dos ciclos muy recordados en Banfield sumando más de 180 partidos oficiales.",
+    "opciones": ["Cristian Lucchetti", "Enrique Bologna", "Gaspar Servio"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Banfield su último ascenso a Primera División consagrándose campeón de la Primera B Nacional bajo la dirección de Matías Almeyda?",
+    "respuesta_resumida": "En mayo de 2014 (campeón de la Primera B Nacional 2013/14 con 78 puntos desplegando un fútbol ofensivo muy elogiado).",
+    "respuesta_ampliada": "Desde aquel campeonato de mayo de 2014, Banfield se consolidó de manera estable en Primera División.",
+    "opciones": ["Mayo de 2014 (campeón de Primera B Nacional con Matías Almeyda)", "Junio de 2001", "Diciembre de 2009"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué distinción cronológica única posee el Club Atlético Banfield entre los clubes tradicionales que compiten en la Primera División de AFA?",
+    "respuesta_resumida": "Fundado el 21 de enero de 1896, es el club decano (el más antiguo) de toda la zona sur del Gran Buenos Aires y uno de los cinco clubes más antiguos actualmente en Primera División.",
+    "respuesta_ampliada": "Con 130 años de historia en 2026, Banfield es patrimonio histórico del fútbol argentino.",
+    "opciones": ["Es el club decano del sur del Gran Buenos Aires (fundado en 1896)", "Fue fundado en 1945", "Es el club más joven de Primera División"],
+    "correcta": 0
+  },
+  {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de máxima categoría de AFA conquistó el Club Atlético Banfield en su historia?",
+    "respuesta_resumida": "2 títulos oficiales de máxima categoría (el Campeonato de Primera División Torneo Apertura 2009 y la Copa de Honor Municipalidad de Buenos Aires 1920), además de 10 títulos oficiales de ascenso (entre ellos los campeonatos de Segunda División / Primera B Nacional de 1939, 1946, 1962, 1973, 1992/93, 2000/01 y 2013/14).",
+    "respuesta_ampliada": "El Torneo Apertura 2009 conquistado el 13 de diciembre de 2009 representa el primer campeonato de liga de Primera División en la era profesional del club.",
+    "opciones": ["2 títulos oficiales de máxima categoría (Apertura 2009 y Copa de Honor 1920) más 10 títulos de ascenso", "12 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Banfield el Torneo Apertura 2009 bajo la dirección técnica de Julio César Falcioni?",
+    "respuesta_resumida": "Sumó 41 puntos en 19 fechas (12 victorias, 5 empates y solo 2 derrotas), consagrándose campeón en la última jornada el 13 de diciembre de 2009 en La Bombonera tras la derrota de su escolta Newell's Old Boys en Rosario.",
+    "respuesta_ampliada": "El plantel campeón estuvo integrado por figuras como Cristian Lucchetti, Sebastián Méndez, Víctor López, Walter Erviti, James Rodríguez, Sebastián Fernández y Santiago Silva.",
+    "opciones": ["Sumó 41 puntos en 19 fechas y dio la vuelta olímpica en diciembre de 2009", "Ganó una final por penales en Córdoba", "Ganó por sorteo ante River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Banfield fue el máximo goleador del Torneo Apertura 2009 con 14 tantos en 18 partidos?",
+    "respuesta_resumida": "Santiago 'El Tanque' Silva.",
+    "respuesta_ampliada": "Santiago Silva anotó goles decisivos en casi todas las fechas del Apertura 2009, incluidos dobletes ante Independiente, Rosario Central y Tigre.",
+    "opciones": ["Santiago Silva (14 goles)", "Darío Cvitanich (13 goles)", "James Rodríguez (16 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Banfield su primer título oficial de máxima categoría en la Copa de Honor Municipalidad de Buenos Aires de 1920?",
+    "respuesta_resumida": "Venció 2 a 1 a Boca Juniors en la final disputada el 30 de enero de 1921 (con goles de Bernardo Pambrún y Adolfo López tras ir perdiendo 1-0).",
+    "respuesta_ampliada": "En aquel certamen oficial organizado por la Asociación Argentina de Football, Banfield dejó en el camino a Newell's Old Boys y Tiro Federal de Rosario antes de derrotar a Boca Juniors en la final.",
+    "opciones": ["Venció 2-1 a Boca Juniors en la final (30 de enero de 1921)", "Ganó por penales ante Racing Club", "Empató 0-0 con River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield en la Primera División del fútbol argentino (era profesional de AFA)?",
+    "respuesta_resumida": "13 a 1 frente a Puerto Comercial de Ingeniero White (el 6 de octubre de 1974 en el Estadio Florencio Sola por el Torneo Nacional, siendo la mayor goleada de toda la historia del profesionalismo argentino).",
+    "respuesta_ampliada": "En aquella tarde histórica del 6 de octubre de 1974, Juan Alberto Taverna anotó 7 goles en un solo partido, estableciendo ambos récords históricos (mayor goleada de equipo y mayor cantidad de goles de un jugador en un partido de Primera División de AFA).",
+    "opciones": ["13 a 1 frente a Puerto Comercial (6 de octubre de 1974)", "8 a 0 frente a Boca Juniors", "9 a 1 frente a River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Banfield ostenta el récord histórico absoluto del fútbol argentino por haber anotado 7 goles en un mismo partido oficial de Primera División?",
+    "respuesta_resumida": "Juan Alberto 'Juanchi' Taverna (el 6 de octubre de 1974 en el triunfo 13-1 de Banfield sobre Puerto Comercial).",
+    "respuesta_ampliada": "Ningún otro futbolista en toda la historia de la Primera División de AFA ha logrado igualar ni superar los 7 goles en un solo encuentro de Juan Alberto Taverna.",
+    "opciones": ["Juan Alberto Taverna (7 goles en un mismo partido)", "Gustavo Albella (6 goles)", "Santiago Silva (5 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en Banfield fue el máximo goleador del Torneo Clausura 2008 con 13 tantos?",
+    "respuesta_resumida": "Darío Cvitanich.",
+    "respuesta_ampliada": "Sus 13 goles en el Clausura 2008 lo catapultaron directamente al Ajax de Ámsterdam de Países Bajos.",
+    "opciones": ["Darío Cvitanich (13 goles en el Clausura 2008)", "Santiago Silva", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se resolvió el Campeonato de Primera División de 1951 en el que Banfield terminó empatado en el primer puesto con Racing Club?",
+    "respuesta_resumida": "Ambos sumaron 44 puntos en 32 fechas y debieron jugar dos partidos desempate en el Viejo Gasómetro de San Lorenzo: empataron 0-0 el primero (1 de diciembre) y Racing ganó 1-0 el segundo (5 de diciembre de 1951).",
+    "respuesta_ampliada": "Banfield fue el primer club fuera de los cinco grandes en disputar una final desempate por un campeonato profesional de Primera División en Argentina.",
+    "opciones": ["Dos partidos desempate ante Racing Club (0-0 y 0-1 en el Viejo Gasómetro)", "Por diferencia de córners", "Por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó Banfield su mejor participación histórica en la Copa Argentina?",
+    "respuesta_resumida": "Semifinales en la edición 2022 (eliminado por Talleres de Córdoba tras dejar en el camino a Dock Sud, Unión de Santa Fe, Gimnasia y Esgrima de Jujuy y Godoy Cruz).",
+    "respuesta_ampliada": "En aquella edición el arquero Facundo Cambeses fue héroe en las definiciones por penales.",
+    "opciones": ["Semifinales en 2022", "Campeón en 2009", "Subcampeón en 2015"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Banfield el ascenso a Primera División en mayo de 2001 bajo la dirección técnica de Ramón Ponce / Oscar López?",
+    "respuesta_resumida": "Venció en la final por el primer ascenso a Quilmes Atlético Club (ganando 2-1 en Banfield y goleando 4-2 como visitante en Quilmes el 19 de mayo de 2001 con goles de Carlos Leeb, José Luis Sánchez x2 y Fabián Santa Cruz).",
+    "respuesta_ampliada": "Aquel equipo contó con figuras muy queridas como José Luis 'Garrafa' Sánchez y Carlos Leeb.",
+    "opciones": ["Venció a Quilmes en ambas finales (2-1 en Banfield y 4-2 en Quilmes)", "Ascendió por sorteo", "Ganó por penales ante Lanús"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Banfield en el Campeonato de Segunda División de 1946 al conquistar el título y el ascenso a Primera División?",
+    "respuesta_resumida": "Ganó el campeonato con 66 puntos en 40 fechas anotando 129 goles en todo el torneo (más de 3,2 goles por partido), con Gustavo Albella como máximo artillero.",
+    "respuesta_ampliada": "Aquel poderío ofensivo preparó la generación histórica que peleó el título de Primera División en 1951.",
+    "opciones": ["Campeón de Segunda División 1946 anotando 129 goles en 40 fechas", "Ascendió sin convertir goles", "Ganó por penales en Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Banfield fue goleador del Torneo Inicial 2012 (en Vélez) tras haber anotado 15 goles en Banfield entre 2008 y 2012?",
+    "respuesta_resumida": "Facundo 'Chucky' Ferreyra.",
+    "respuesta_ampliada": "Facundo Ferreyra surgió de la cantera albiverde y brilló luego en el fútbol europeo (Shakhtar Donetsk, Benfica y Espanyol).",
+    "opciones": ["Facundo Ferreyra", "Darío Cvitanich", "Andrés Chávez"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord invicto en condition de local estableció Banfield entre 1950 y 1953 en el Estadio Florencio Sola?",
+    "respuesta_resumida": "49 partidos oficiales consecutivos sin derrotas como local (entre septiembre de 1950 y julio de 1953), récord absoluto del fútbol argentino hasta ser superado décadas después por Boca Juniors.",
+    "respuesta_ampliada": "Durante casi tres años completos ningún equipo argentino pudo ganar en el Estadio Florencio Sola.",
+    "opciones": ["49 partidos oficiales consecutivos invicto como local", "15 partidos sin perder", "80 partidos sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Banfield el campeonato de Primera B Nacional 2013/14 bajo la dirección de Matías Almeyda?",
+    "respuesta_resumida": "Salió campeón con 78 puntos en 42 fechas desplegando un fútbol ofensivo audaz (esquema 3-3-1-3) con figuras como Nicolás Tagliafico, Nicolás Bertolo, Juan Cazares, Andrés Chávez y Santiago Salcedo.",
+    "respuesta_ampliada": "Con 71 goles a favor, fue uno de los campeones más vistosos de la historia de la Primera B Nacional.",
+    "opciones": ["Campeón de Primera B Nacional 2013/14 con 78 puntos y esquema ofensivo", "Ganó la Promoción por penales", "Ascendió por escritorio"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Banfield en la fase de grupos de la Copa Libertadores 2007 en el Estadio Florencio Sola frente a El Nacional de Ecuador?",
+    "respuesta_resumida": "Goleó 4 a 1 a El Nacional y venció también 3-1 al Club América de México en Banfield (goles de Darío Cvitanich x2 y Josemir Lujambio) en una noche histórica.",
+    "respuesta_ampliada": "Aquella victoria ante el poderoso América de México en abril de 2007 es una de las más celebradas del Taladro en Copa Libertadores.",
+    "opciones": ["Venció 3-1 al América de México y goleó 4-1 a El Nacional en Banfield", "Perdió 6-0 ante ambos", "Empató ambos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué notable victoria internacional logró Banfield en Brasil en marzo de 2010 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante al Internacional de Porto Alegre en el Estadio Beira-Rio (goles de James Rodríguez y Roberto Battión).",
+    "respuesta_ampliada": "Aquel equipo de Internacional de Porto Alegre terminaría consagrándose campeón de esa misma Copa Libertadores 2010, siendo Banfield el único equipo que logró derrotarlo en Brasil.",
+    "opciones": ["2 a 1 en Brasil ante Internacional de Porto Alegre (futuro campeón de América)", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield frente a River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Torneo Apertura 2002 en el Estadio Florencio Sola, el 15 de diciembre de 2002 con goles de Walter Jiménez, Roberto Colautti x2, Iván Moreno y Fabianesi y Jorge Cervera).",
+    "respuesta_ampliada": "Es la mayor goleada oficial sufrida por River Plate ante un club fuera de los cinco grandes en el profesionalismo.",
+    "opciones": ["5 a 0 (en diciembre de 2002 en el Estadio Florencio Sola)", "7 a 1 (en 1951)", "6 a 0 (en 2009)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Campeonato de Primera División de 1948) y 3 a 0 (en el Torneo Clausura 2006 y en el Torneo Clausura 2010 en La Bombonera).",
+    "respuesta_ampliada": "En el Clausura 2010 Banfield derrotó 3-0 a Boca Juniors en La Bombonera como campeón vigente del fútbol argentino.",
+    "opciones": ["4 a 0 (en 1948) y 3 a 0 en La Bombonera (en 2010)", "7 a 0 (en 1974)", "6 a 1 (en 1993)"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield frente a Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1950 en el Estadio Florencio Sola).",
+    "respuesta_ampliada": "En 1950 Banfield desplegó un poderío arrollador que le permitió iniciar su invicto récord de 49 partidos como local.",
+    "opciones": ["5 a 0 (en 1950 en Banfield)", "7 a 0 (en 2009)", "6 a 1 (en 2014)"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1949) y 4 a 0 (en el Torneo Clausura 2009).",
+    "respuesta_ampliada": "En el Clausura 2009 Banfield goleó 4-0 a Independiente con goles de Santiago Silva, Nicolás Bertolo, Sebastián Fernández y Cristian García.",
+    "opciones": ["5 a 0 (en 1949) y 4 a 0 (en 2009)", "7 a 1 (en 2001)", "6 a 0 (en 2014)"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Banfield en el Campeonato de Primera División 2016/17 bajo la dirección de Julio César Falcioni finalizando quinto y clasificando a la Copa Libertadores 2018?",
+    "respuesta_resumida": "Sumó 54 puntos con una camada brillante de juveniles (Renato Civelli, Darío Cvitanich, Nicolás Bertolo, Brian Sarmiento, Emanuel Cecchini y Jorge Rodríguez), venciendo 1-0 a Lanús en el Clásico del Sur.",
+    "respuesta_ampliada": "Ese triunfo permitió a Banfield regresar a la Copa Libertadores en 2018.",
+    "opciones": ["Finalizó 5.º con 54 puntos y clasificó a la Copa Libertadores 2018", "Descendió a Primera B", "Salió campeón de la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en Banfield brilló en 2013-2014 anotando 26 goles en una sola temporada en Primera B Nacional antes de pasar a Boca Juniors?",
+    "respuesta_resumida": "Andrés 'El Comandante' Chávez.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes, Andrés Chávez fue el máximo artillero del equipo campeón de Matías Almeyda en 2013/14.",
+    "opciones": ["Andrés Chávez", "Darío Cvitanich", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué defensor central anotó el gol agónico en el minuto 95 para empatar 1-1 la final de la Copa Diego Armando Maradona 2020 frente a Boca Juniors?",
+    "respuesta_resumida": "Luciano Lollo (cabezazo tras tiro de esquina en el último suspiro en San Juan el 17 de enero de 2021).",
+    "respuesta_ampliada": "Aquella final llevó a Banfield a pelear otro título nacional hasta los penales.",
+    "opciones": ["Luciano Lollo", "Renato Civelli", "Víctor López"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista formado en las divisiones inferiores de Banfield fue goleador del equipo en la Copa Diego Maradona 2020 y luego jugó en el São Paulo y el fútbol brasileño?",
+    "respuesta_resumida": "Giuliano Galoppo (junto a Martín Payero y Agustín Urzi, todos formados en el Campo de Deportes Alfredo Palacios).",
+    "respuesta_ampliada": "Giuliano Galoppo anotó 21 goles oficiales en Banfield siendo mediocampista central antes de emigrar al exterior.",
+    "opciones": ["Giuliano Galoppo, Martín Payero y Agustín Urzi", "James Rodríguez", "Walter Erviti"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el lugar de Banfield en los libros de récords del fútbol argentino?",
+    "respuesta_resumida": "«Autor de la mayor goleada histórica del profesionalismo argentino (13-1), dueño de un invicto de 49 partidos como local y campeón de Primera División en 2009».",
+    "respuesta_ampliada": "Con 130 años de vida, el Taladro combina marcas históricas únicas con la gloria profesional del siglo XXI.",
+    "opciones": ["Autor del 13-1 récord, invicto de 49 partidos de local y campeón en 2009", "Ganador de siete Copas Intercontinentales", "El club más joven de Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio del Club Atlético Banfield?",
+    "respuesta_resumida": "Estadio Florencio Sola (conocido popularmente por los hinchas albiverdes como 'El Lencho').",
+    "respuesta_ampliada": "Inaugurado el 6 de octubre de 1940, lleva el nombre de Florencio 'Lencho' Sola, histórico presidente bajo cuya gestión se construyó el estadio de cemento y se forjó la época dorada de los años 40 y 50.",
+    "opciones": ["Estadio Florencio Sola ('El Lencho')", "Estadio Ciudad de Lanús", "Estadio Alfredo Beranger"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la localidad de Banfield se encuentra emplazado el Estadio Florencio Sola?",
+    "respuesta_resumida": "En la intersección de las calles Arenales y Gallo (General Arenales 902, Banfield, Partido de Lomas de Zamora, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Situado en pleno corazón residencial de Banfield Este, es el punto de encuentro histórico del pueblo albiverde.",
+    "opciones": ["Arenales y Gallo (Banfield, Lomas de Zamora)", "Ramón Cabrero y Guidi (Lanús)", "Calle Vergara 1635"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio Florencio Sola y qué rival participó del encuentro inaugural?",
+    "respuesta_resumida": "El 6 de octubre de 1940 frente a Independiente (triunfo de Independiente 1 a 0 con gol de Arsenio Erico).",
+    "respuesta_ampliada": "Aquel encuentro amistoso inaugural ante el bicampeón vigente del fútbol argentino marcó el estreno del estadio de cemento en Arenales y Gallo.",
+    "opciones": ["6 de octubre de 1940 frente a Independiente", "21 de enero de 1896 frente a Boca Juniors", "13 de diciembre de 2009 frente a Racing"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio Florencio Sola tras las obras de modernización de sus plateas y cabeceras?",
+    "respuesta_resumida": "Alrededor de 34.900 espectadores (cerca de 35.000 localidades habilitadas).",
+    "respuesta_ampliada": "Su estructura cerrada de hormigón armado y su cercanía al campo de juego lo convierten en uno de los estadios más tradicionales de la zona sur.",
+    "opciones": ["Alrededor de 34.900 espectadores", "Unos 12.000 espectadores", "Más de 75.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio Florencio Sola?",
+    "respuesta_resumida": "Popular Local Valentín Suárez (cabecera de calle Gallo), Popular Visitante / Sur (cabecera de calle Lugano), Platea Oficial Eliseo Mouriño (sobre calle Arenales) y Tribuna Lateral (sobre calle Granaderos).",
+    "respuesta_ampliada": "Sus sectores homenajean a próceres institucionales y futbolísticos como Valentín Suárez y Eliseo Mouriño.",
+    "opciones": ["Popular Valentín Suárez, Popular Lugano, Platea Eliseo Mouriño y Tribuna Granaderos", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord histórico invicto como local estableció Banfield en el Estadio Florencio Sola entre 1950 y 1953?",
+    "respuesta_resumida": "49 partidos oficiales consecutivos sin perder como local (desde el 17 de septiembre de 1950 hasta el 19 de julio de 1953), récord absoluto en la Primera División del fútbol argentino durante más de dos décadas.",
+    "respuesta_ampliada": "Durante casi tres años ningún club del fútbol argentino logró llevarse los dos puntos de Arenales y Gallo.",
+    "opciones": ["49 partidos oficiales consecutivos invicto como local", "10 partidos sin derrotas", "90 partidos sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué goleada récord de toda la historia del profesionalismo argentino se registró en el Estadio Florencio Sola el 6 de octubre de 1974?",
+    "respuesta_resumida": "Banfield 13 - Puerto Comercial de Ingeniero White 1 (en el día del 34.º aniversario de la inauguración del estadio, con 7 goles anotados por Juan Alberto Taverna).",
+    "respuesta_ampliada": "Curiosamente se disputó exactamente 34 años después de la fecha inaugural del estadio (6 de octubre de 1940).",
+    "opciones": ["Banfield 13 - Puerto Comercial 1 (con 7 goles de Juan Alberto Taverna)", "Banfield 8 - Boca Juniors 0", "Banfield 9 - River Plate 1"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué histórica goleada logró Banfield en el Estadio Florencio Sola el 15 de diciembre de 2002 frente a River Plate?",
+    "respuesta_resumida": "5 a 0 (con goles de Walter Jiménez, Roberto Colautti x2, Iván Moreno y Fabianesi y Jorge Cervera).",
+    "respuesta_ampliada": "Es la mayor derrota sufrida por River Plate ante un equipo fuera de los cinco grandes en toda la era profesional.",
+    "opciones": ["5 a 0 frente a River Plate en diciembre de 2002", "4 a 4", "1 a 0 en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Banfield sus partidos como local antes de inaugurar el Estadio Florencio Sola en 1940?",
+    "respuesta_resumida": "En el mismo predio de Arenales y Gallo (donde desde 1904 existía una cancha con tribunas de madera) y anteriormente en terrenos cercanos a la estación ferroviaria de Banfield desde 1896.",
+    "respuesta_ampliada": "El predio de Arenales y Gallo pertenece al club desde hace más de 120 años, lo que lo convierte en uno de los terrenos deportivos más antiguos de Sudamérica.",
+    "opciones": ["En el mismo predio de Arenales y Gallo con tribunas de madera desde 1904", "En la ciudad de La Plata", "En Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Florencio Sola?",
+    "respuesta_resumida": "105 metros de largo por 70 metros de ancho.",
+    "respuesta_ampliada": "El césped del Florencio Sola es reconocido por su excelente drenaje y mantenimiento.",
+    "opciones": ["105 x 70 metros", "92 x 58 metros", "114 x 75 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró el sistema de iluminación artificial del Estadio Florencio Sola?",
+    "respuesta_resumida": "En 1951 (renovado con modernas torres LED homologadas por CONMEBOL para Copa Libertadores y Copa Sudamericana).",
+    "respuesta_ampliada": "La iluminación artificial permitió disputar memorables encuentros nocturnos de copas internacionales en Banfield.",
+    "opciones": ["1951 (con renovación LED moderna)", "1896", "1995"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró la moderna Platea Oficial Eliseo Mouriño (con palcos VIP, cabinas de prensa y vestuarios de última generación) en el Estadio Florencio Sola?",
+    "respuesta_resumida": "En 2006 (durante el proceso de participación continua en Copa Libertadores y Copa Sudamericana).",
+    "respuesta_ampliada": "La nueva platea techada modernizó por completo el sector de calle Arenales.",
+    "opciones": ["2006", "1940", "1974"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo internacional logró Banfield en el Estadio Florencio Sola en abril de 2007 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 3 a 1 al poderoso Club América de México (con dos goles de Darío Cvitanich y uno de Josemir Lujambio).",
+    "respuesta_ampliada": "Fue una de las noches internacionales más festejadas en la historia del Florencio Sola.",
+    "opciones": ["3 a 1 ante el Club América de México", "4 a 0 ante Real Madrid", "2 a 1 ante Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro triunfo internacional inolvidable celebró Banfield en el Estadio Florencio Sola en marzo de 2022 por Copa Sudamericana?",
+    "respuesta_resumida": "Venció 1 a 0 al Santos FC de Brasil el 5 de abril de 2022 con gol de Agustín Urzi en el debut de la Copa Sudamericana 2022.",
+    "respuesta_ampliada": "El triunfo ante el histórico club brasileño volvió a vestir de fiesta internacional a Arenales y Gallo.",
+    "opciones": ["1 a 0 ante Santos FC de Brasil con gol de Agustín Urzi", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan tradicionalmente los hinchas más fervorosos de Banfield ('La Banda del Sur')?",
+    "respuesta_resumida": "La Popular Local Valentín Suárez (cabecera de calle Gallo).",
+    "respuesta_ampliada": "Desde la cabecera de calle Gallo se despliegan las banderas y recibimientos albiverdes.",
+    "opciones": ["Popular Local Valentín Suárez (cabecera calle Gallo)", "Platea Eliseo Mouriño Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué importante evento de selecciones juveniles o partidos neutrales de Copa Argentina utilizó el Estadio Florencio Sola como sede?",
+    "respuesta_resumida": "Fue sede habitual de encuentros decisivos de Copa Argentina y partidos de preparación de las Selecciones Juveniles Argentinas.",
+    "respuesta_ampliada": "Su ubicación en el sur del conurbano y su capacidad cercana a 35.000 lugares lo hacen ideal para encuentros neutrales.",
+    "opciones": ["Partidos decisivos de Copa Argentina y amistosos de Selecciones Juveniles", "La final del Mundial 1978", "La final de la Eurocopa 2000"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado Clásico del Sur ganó Banfield en el Estadio Florencio Sola en marzo de 2021 por la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Victoria de Banfield 2 a 0 frente a Lanús el 20 de marzo de 2021 con doblete de Luciano Pons en el Florencio Sola.",
+    "respuesta_ampliada": "Aquella tarde en Arenales y Gallo Luciano Pons anotó dos goles de cabeza para darle un triunfo memorable al Taladro.",
+    "opciones": ["2 a 0 frente a Lanús con doblete de Luciano Pons", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso mural y paseo histórico en las paredes exteriores del Estadio Florencio Sola homenajea a los ídolos del club?",
+    "respuesta_resumida": "El Paseo de los Ídolos Albiverdes sobre calle Arenales, con murales de Florencio Sola, Eliseo Mouriño, Gustavo Albella, José Luis 'Garrafa' Sánchez, Javier Zanetti, Javier Sanguinetti, Julio César Falcioni y Darío Cvitanich.",
+    "respuesta_ampliada": "Realizado por artistas e hinchas de Banfield, embellece todo el perímetro del estadio.",
+    "opciones": ["Paseo de los Ídolos Albiverdes sobre calle Arenales", "Pinturas sobre la antigua Grecia", "Murales sobre paisajes polares"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico internacional disputó la Selección Argentina de Rugby ('Los Pumas') en el Estadio Florencio Sola?",
+    "respuesta_resumida": "Los Pumas disputaron encuentros internacionales en Banfield aprovechando las dimensiones reglamentarias y calidad del campo de juego.",
+    "respuesta_ampliada": "El estadio albiverde también ha albergado eventos solidarios y culturales multitudinarios.",
+    "opciones": ["Encuentros internacionales de Los Pumas y eventos solidarios", "La final del Mundial de Cricket", "Un torneo de polo sobre hielo"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué espacio histórico conserva los trofeos y recuerdos del club dentro de las instalaciones de Banfield?",
+    "respuesta_resumida": "El Departamento de Historia y Museo del Club Atlético Banfield (donde se exhiben la Copa de Honor 1920, el trofeo del Torneo Apertura 2009 y reliquias desde 1896).",
+    "respuesta_ampliada": "El archivo histórico de Banfield es uno de los más ricos entre los clubes centenarios del fútbol argentino.",
+    "opciones": ["Departamento de Historia y Museo del Club Atlético Banfield", "Museo Granate", "Galería Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se eliminaron los alambrados de la Platea Eliseo Mouriño en el Estadio Florencio Sola mejorando la visibilidad del público?",
+    "respuesta_resumida": "En 2019 (convirtiendo el sector de plateas en un espacio moderno sin barreras visuales).",
+    "respuesta_ampliada": "La medida fue acompañada por un excelente comportamiento de los socios albiverdes.",
+    "opciones": ["2019", "1940", "1985"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Banfield en el Estadio Florencio Sola en mayo de 2017 frente a Lanús en el Clásico del Sur?",
+    "respuesta_resumida": "Victoria 1 a 0 el 13 de mayo de 2017 con gol de Nicolás Bertolo a los 43 minutos del primer tiempo ante un estadio colmado.",
+    "respuesta_ampliada": "Ese triunfo permitió al equipo de Julio César Falcioni pelear los primeros puestos y clasificar a la Copa Libertadores 2018.",
+    "opciones": ["1 a 0 frente a Lanús con gol de Nicolás Bertolo", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué a los hinchas de Banfield les gusta decir que su estadio es 'El Lencho'?",
+    "respuesta_resumida": "Porque 'Lencho' era el apodo afectuoso con el que todo el pueblo de Banfield conocía a Don Florencio Sola, el presidente que construyó el estadio en 1940.",
+    "respuesta_ampliada": "Llamarlo 'El Lencho' transmite el cariño familiar y barrial que une al club con su historia.",
+    "opciones": ["Por el apodo afectuoso de Don Florencio Sola ('Lencho')", "Por el apellido de un arquero escocés", "Por el nombre de una estación de subte"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de la Copa Libertadores 2010 se jugó en el Estadio Florencio Sola ante el Internacional de Porto Alegre?",
+    "respuesta_resumida": "El partido de ida de los octavos de final el 28 de abril de 2010, donde Banfield venció 3-1 al Internacional de Porto Alegre (goles de James Rodríguez, Roberto Battión y Sebastián Fernández).",
+    "respuesta_ampliada": "Aquel equipo brasileño contaba con figuras como Andrés D'Alessandro, Abbondanzieri y Giuliano y terminaría ganando esa Copa Libertadores.",
+    "opciones": ["Banfield 3 - Internacional de Porto Alegre 1 (octavos de final Libertadores 2010)", "Banfield 0 - Real Madrid 4", "Banfield 2 - Peñarol 2"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la historia del Estadio Florencio Sola en Arenales y Gallo?",
+    "respuesta_resumida": "«El Lencho: más de 120 años de fútbol en Arenales y Gallo, invicto récord de 49 partidos y cuna del campeón 2009».",
+    "respuesta_ampliada": "Es uno de los templos futbolísticos más tradicionales y emblemáticos de la zona sur del Gran Buenos Aires.",
+    "opciones": ["El Lencho: invicto récord de 49 partidos y cuna del campeón 2009", "La Fortaleza de Arias y Guidi", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el máximo rival histórico de Banfield con el que protagoniza el denominado 'Clásico del Sur'?",
+    "respuesta_resumida": "El Club Atlético Lanús.",
+    "respuesta_ampliada": "Separados por apenas unas estaciones del Ferrocarril Roca en la zona sur del Gran Buenos Aires, Banfield y Lanús protagonizan uno de los clásicos más tradicionales y apasionantes del fútbol argentino.",
+    "opciones": ["Club Atlético Lanús", "Temperley", "Los Andes"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre Lanús en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "5 a 0 (en el Torneo Apertura 2008 en el Estadio Florencio Sola no, en el Torneo Clausura 2008 / Apertura 2005 y 4 a 0 en el Campeonato de Primera División de 1941; además del histórico 5-0 en el Torneo de Primera División de 1941 y 4-1 en el Torneo Clausura 1995).",
+    "respuesta_ampliada": "A lo largo de la historia profesional, Banfield mantiene ventaja favorable en el historial general oficial frente a Lanús.",
+    "opciones": ["5 a 0 (en 1941) y múltiples victorias por 4-1 y 3-0", "8 a 0 (en 2009)", "7 a 1 (en 2014)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué ventaja histórica mantiene Banfield sobre Lanús en el historial oficial del Clásico del Sur?",
+    "respuesta_resumida": "Banfield mantiene ventaja positiva en el historial general oficial sobre Lanús contando torneos de Primera División, Segunda División y copas nacionales.",
+    "respuesta_ampliada": "La paternidad histórica en el historial general es uno de los mayores motivos de orgullo de la parcialidad albiverde en el sur del conurbano.",
+    "opciones": ["Ventaja positiva a favor de Banfield en el historial general oficial", "Lanús lleva 45 partidos de ventaja", "Nunca se enfrentaron en Primera División"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Banfield es el máximo goleador histórico albiverde en el Clásico del Sur frente a Lanús?",
+    "respuesta_resumida": "Gustavo Albella (con 7 goles oficiales en clásicos frente a Lanús, seguido por Darío Cvitanich con 6 tantos oficiales).",
+    "respuesta_ampliada": "Gustavo Albella en los años 40-50 y Darío Cvitanich en el siglo XXI fueron los grandes verdugos albiverdes en el Clásico del Sur.",
+    "opciones": ["Gustavo Albella (7 goles) y Darío Cvitanich (6 goles)", "Javier Zanetti (9 goles)", "Cristian Lucchetti (5 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado Clásico del Sur disputado el 20 de marzo de 2021 en el Estadio Florencio Sola por la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Victoria de Banfield 2 a 0 sobre Lanús con dos goles de cabeza de Luciano Pons.",
+    "respuesta_ampliada": "Aquella tarde en Arenales y Gallo Banfield dominó el encuentro de principio a fin ante su clásico rival.",
+    "opciones": ["2 a 0 a favor de Banfield con doblete de Luciano Pons", "3 a 1 a favor de Lanús", "Empate 1 a 1"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otros clubes vecinos del partido de Lomas de Zamora y la zona sur mantienen históricas rivalidades zonales con Banfield?",
+    "respuesta_resumida": "Los Andes (de Lomas de Zamora), Temperley y Quilmes Atlético Club.",
+    "respuesta_ampliada": "Los duelos frente a Los Andes y Temperley conforman los clásicos del partido de Lomas de Zamora cuando coincidieron en categorías de ascenso o Primera.",
+    "opciones": ["Los Andes, Temperley y Quilmes", "Newell's y Rosario Central", "Talleres y Belgrano"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 el 15 de diciembre de 2002 en el Estadio Florencio Sola (con goles de Walter Jiménez, Roberto Colautti x2, Iván Moreno y Fabianesi y Jorge Cervera).",
+    "respuesta_ampliada": "Es la mayor derrota sufrida por River Plate frente a un club fuera de los cinco grandes en toda la era profesional.",
+    "opciones": ["5 a 0 en el Estadio Florencio Sola (diciembre de 2002)", "7 a 0 (en 1951)", "6 a 1 (en 2009)"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield frente a Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Campeonato de Primera División de 1948) y 3 a 0 en La Bombonera (en el Torneo Clausura 2010 con doblete de James Rodríguez y gol de Rubén Ramírez).",
+    "respuesta_ampliada": "El 3-0 en La Bombonera en marzo de 2010 con exhibición de James Rodríguez es uno de los triunfos visitantes más recordados de Banfield.",
+    "opciones": ["4 a 0 (en 1948) y 3 a 0 en La Bombonera (en 2010)", "6 a 0 (en 1974)", "7 a 1 (en 2001)"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1950 en el Estadio Florencio Sola).",
+    "respuesta_ampliada": "Un año después, en 1951, Banfield y Racing protagonizaron una histórica definición desempate por el título de Primera División.",
+    "opciones": ["5 a 0 (en 1950)", "7 a 0 (en 2009)", "6 a 1 (en 2014)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield frente a Independiente en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1949) y 4 a 0 (en el Torneo Clausura 2009 en el Estadio Florencio Sola).",
+    "respuesta_ampliada": "En la campaña campeona del Apertura 2009 Banfield también derrotó 2-1 a Independiente como visitante en Avellaneda con doblete de Santiago Silva.",
+    "opciones": ["5 a 0 (en 1949) y 4 a 0 (en 2009)", "7 a 0 (en 1993)", "6 a 1 (en 2020)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Campeonato de Primera División de 1951 y en la Copa de la Liga Profesional 2020).",
+    "respuesta_ampliada": "En la Copa Diego Maradona 2020 Banfield goleó 4-1 a San Lorenzo con goles de Fabián Bordagaray, Agustín Fontana, Martín Payero y Juan Álvarez.",
+    "opciones": ["4 a 1 (en 1951 y 2020)", "6 a 0 (en 2001)", "7 a 1 (en 2009)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado Clásico del Sur ganó Banfield en La Fortaleza en octubre de 2019 por la Superliga Argentina?",
+    "respuesta_resumida": "Victoria 1 a 0 como visitante el 9 de noviembre de 2019 con gol de Julián Carranza en el Estadio Ciudad de Lanús.",
+    "respuesta_ampliada": "Aquel triunfo en cancha de Lanús bajo la dirección de Julio César Falcioni cortó una racha adversa como visitante.",
+    "opciones": ["1 a 0 como visitante en La Fortaleza con gol de Julián Carranza", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otro Clásico del Sur reciente ganó Banfield en el Estadio Florencio Sola en septiembre de 2023 por la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Victoria 1 a 0 el 30 de septiembre de 2023 con gol de Juan Bisanz en el Estadio Florencio Sola.",
+    "respuesta_ampliada": "Con ese triunfo Banfield volvió a imponerse ante su clásico rival en Arenales y Gallo.",
+    "opciones": ["1 a 0 con gol de Juan Bisanz en septiembre de 2023", "Derrota 4 a 0", "Empate 2 a 2"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante brasileño fue derrotado 3-1 por Banfield en el Estadio Florencio Sola y 2-1 en Porto Alegre en la Copa Libertadores 2010?",
+    "respuesta_resumida": "Sport Club Internacional de Porto Alegre (futuro campeón de la Copa Libertadores 2010, que solo pudo avanzar por gol de visitante tras igualar 3-3 en el global: 3-1 en Banfield y 0-2 en Brasil en octavos, tras haber caído 2-1 ante Banfield en fase de grupos).",
+    "respuesta_ampliada": "Banfield venció dos veces al campeón de América Internacional en esa edición de la Copa Libertadores 2010.",
+    "opciones": ["Internacional de Porto Alegre (campeón de América 2010)", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Banfield anotó un recordado doblete en el triunfo 3-0 frente a Lanús en el Torneo Clausura 2005?",
+    "respuesta_resumida": "Darío Cvitanich (quien convirtió 6 goles oficiales en clásicos frente a Lanús a lo largo de su carrera).",
+    "respuesta_ampliada": "Darío Cvitanich es el máximo goleador albiverde en clásicos del Sur en el siglo XXI.",
+    "opciones": ["Darío Cvitanich", "Santiago Silva", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista argentino vistió las camisetas de Banfield y Lanús siendo recordado en ambos clubes del sur?",
+    "respuesta_resumida": "Carlos Gustavo 'Chiquito' Bossio (surgido de Belgrano, atajó en Banfield en 1993-1994 y luego fue campeón con Lanús en 2007) y Víctor Ayala / Silvio Romero en distintas etapas.",
+    "respuesta_ampliada": "Pese a la intensa rivalidad barrial, algunos futbolistas pasaron por ambas instituciones del sur bonaerense.",
+    "opciones": ["Carlos Gustavo Bossio", "Javier Sanguinetti", "Gustavo Albella"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo uruguayo fue eliminado por Banfield en la Copa Sudamericana 2018 tras empatar 2-2 en Montevideo y ganar 2-0 en Banfield?",
+    "respuesta_resumida": "Boston River de Uruguay (global 4-2 a favor de Banfield antes de caer frente a Defensa y Justicia en octavos de final).",
+    "respuesta_ampliada": "En aquel certamen Banfield estuvo dirigido por Julio César Falcioni.",
+    "opciones": ["Boston River de Uruguay", "Peñarol", "Nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo ecuatoriano fue eliminado por Banfield en la primera fase de la Copa Sudamericana 2018 tras empatar 1-1 en Banfield y ganar 2-1 en Quito?",
+    "respuesta_resumida": "Independiente del Valle de Ecuador (en la fase previa de la Copa Libertadores 2018 Banfield eliminó a Independiente del Valle tras empatar 1-1 en Banfield y 2-2 en Quito con goles de Mauricio Sperduti y Jesús Dátolo).",
+    "respuesta_ampliada": "Aquel gol de Jesús Dátolo en el último minuto en la altura de Quito clasificó a Banfield en febrero de 2018.",
+    "opciones": ["Independiente del Valle de Ecuador (gol agónico de Jesús Dátolo en Quito)", "Liga de Quito", "Barcelona de Guayaquil"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Banfield y River Plate en el Estadio Monumental en noviembre de 2022 por el Trofeo de Campeones / Copa de la Liga?",
+    "respuesta_resumida": "En septiembre de 2022 Banfield venció 2-1 a River Plate en el Estadio Monumental (goles de Alejandro Cabrera y Julián Palacios) cortando una larga racha sin ganar en Núñez.",
+    "respuesta_ampliada": "Fue uno de los triunfos más festejados por el Taladro en el Monumental en la década de 2020.",
+    "opciones": ["Victoria 2 a 1 en el Estadio Monumental en septiembre de 2022", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Banfield frente a Boca Juniors en el Estadio Florencio Sola en el Torneo Clausura 2006?",
+    "respuesta_resumida": "Victoria 3 a 0 (con goles de Josemir Lujambio, Darío Cvitanich y Jesús Dátolo).",
+    "respuesta_ampliada": "Aquel equipo de Banfield desplegó un gran fútbol ofensivo en Arenales y Gallo.",
+    "opciones": ["3 a 0 en el Estadio Florencio Sola", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista formado en Banfield anotó goles en clásicos frente a Lanús en distintas etapas entre 2004 y 2022?",
+    "respuesta_resumida": "Darío Cvitanich (6 goles oficiales en clásicos frente a Lanús).",
+    "respuesta_ampliada": "Su capacidad goleadora en los clásicos del Sur lo consolidó como uno de los mayores ídolos modernos albiverdes.",
+    "opciones": ["Darío Cvitanich", "Santiago Silva", "Andrés Chávez"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo colombiano eliminó a Banfield en la fase previa de la Copa Libertadores 2018 antes de ingresar a la fase de grupos?",
+    "respuesta_resumida": "Club Nacional de Football de Uruguay (empataron 2-2 en Banfield y Nacional ganó 1-0 en Montevideo en la tercera fase previa de la Copa Libertadores 2018).",
+    "respuesta_ampliada": "Previamente Banfield había eliminado a Independiente del Valle en la altura de Quito.",
+    "opciones": ["Nacional de Montevideo", "Millonarios", "Atlético Nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rivalidad barrial histórica protagoniza Banfield contra su vecino del mismo partido de Lomas de Zamora?",
+    "respuesta_resumida": "El Clásico Lomense frente al Club Atlético Los Andes (ubicado en Lomas de Zamora, a pocos kilómetros de Banfield).",
+    "respuesta_ampliada": "Durante las décadas en que coincidieron en Segunda División, los duelos entre Banfield y Los Andes paralizaban todo el partido de Lomas de Zamora.",
+    "opciones": ["Club Atlético Los Andes", "Almirante Brown", "Tigre"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero uruguayo anotó un golazo en el Clásico del Sur del Torneo Apertura 2009 camino al campeonato?",
+    "respuesta_resumida": "Sebastián 'Papelito' Fernández (y Santiago Silva en el triunfo 2-1 como visitante en La Fortaleza el 30 de agosto de 2009).",
+    "respuesta_ampliada": "Aquel triunfo 2-1 como visitante en cancha de Lanús en la fecha 2 del Apertura 2009 fue el envión anímico inicial del equipo campeón.",
+    "opciones": ["Santiago Silva y Sebastián Fernández (2-1 en La Fortaleza en 2009)", "Gustavo Albella", "Juan Alberto Taverna"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza el orgullo histórico de Banfield en el Clásico del Sur?",
+    "respuesta_resumida": "«El Decano del Sur: paternidad histórica en el Clásico y gloria en Arenales y Gallo».",
+    "respuesta_ampliada": "Con 130 años de trayectoria desde 1896, Banfield defiende su condición de club pionero de la zona sur.",
+    "opciones": ["El Decano del Sur: paternidad histórica en el Clásico", "Un club fundado en el siglo XXI", "El Paladar Negro"],
+    "correcta": 0
+  },
+  {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo goleador histórico de Banfield en toda la era profesional con 136 goles oficiales?",
+    "respuesta_resumida": "Gustavo Albella (136 goles oficiales entre 1945 y 1954).",
+    "respuesta_ampliada": "Gustavo Albella fue el máximo artillero del equipo subcampeón de 1951 y el símbolo goleador más grande de la historia albiverde.",
+    "opciones": ["Gustavo Albella", "Darío Cvitanich", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Banfield con 422 presencias?",
+    "respuesta_resumida": "Javier Esteban 'El Archu' Sanguinetti (422 partidos oficiales entre 1989 y 2008).",
+    "respuesta_ampliada": "Formado en el club y capitán histórico durante casi dos décadas, Javier Sanguinetti logró los ascensos de 1993 y 2001, disputó las primeras copas internacionales del club y luego fue director técnico finalista en 2021.",
+    "opciones": ["Javier 'Archu' Sanguinetti", "Eliseo Mouriño", "Walter Erviti"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista central surgido de Banfield en los años 40 y 50 disputó el Mundial de Suecia 1958 y ganó la Copa América 1955 y 1959 con la Selección Argentina?",
+    "respuesta_resumida": "Eliseo Víctor Mouriño (da nombre a la Platea Oficial del Estadio Florencio Sola).",
+    "respuesta_ampliada": "Formado en las divisiones inferiores albiverdes, Eliseo Mouriño fue el cerebro del mediocampo subcampeón de 1951 antes de pasar a Boca Juniors y fallecer trágicamente en un accidente aéreo en Chile en 1961.",
+    "opciones": ["Eliseo Mouriño", "Antonio Rattín", "Néstor Rossi"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche recordado como uno de los mayores ídolos populares de Banfield brilló en el ascenso de 2001 y en Primera División con su zurda mágica?",
+    "respuesta_resumida": "José Luis 'Garrafa' Sánchez.",
+    "respuesta_ampliada": "José Luis Sánchez enamoró a toda la hinchada de Banfield por su talento de potrero, gambeta inigualable y carisma popular entre 2000 y 2004.",
+    "opciones": ["José Luis 'Garrafa' Sánchez", "James Rodríguez", "Walter Erviti"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Banfield anotó 66 goles oficiales en tres etapas siendo el máximo artillero moderno del club en el siglo XXI?",
+    "respuesta_resumida": "Darío Cvitanich.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes, Darío Cvitanich fue goleador del Clausura 2008 con Banfield, triunfó en el Ajax de Países Bajos y regresó para retirarse ovacionado en el Florencio Sola.",
+    "opciones": ["Darío Cvitanich", "Santiago Silva", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero uruguayo apodado 'El Tanque' fue el goleador y emblema del Banfield campeón del Torneo Apertura 2009?",
+    "respuesta_resumida": "Santiago Martín Silva (anotó 14 goles en el Apertura 2009 y 37 goles oficiales en total con la camiseta albiverde).",
+    "respuesta_ampliada": "Su potencia física y entrega lo convirtieron en uno de los delanteros más queridos de la historia del club.",
+    "opciones": ["Santiago Silva", "Sebastián Fernández", "Josemir Lujambio"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista marplatense fue el conductor futbolístico y figura del mediocampo del Banfield campeón del Torneo Apertura 2009?",
+    "respuesta_resumida": "Walter Daniel Erviti.",
+    "respuesta_ampliada": "Walter Erviti disputó más de 130 partidos oficiales en dos ciclos en Banfield (2008-2010 y 2014-2016), siendo pieza clave del título de 2009.",
+    "opciones": ["Walter Erviti", "Jesús Dátolo", "Nicolás Bertolo"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué estrella mundial del fútbol colombiano fue campeón del Torneo Apertura 2009 con Banfield con apenas 18 años antes de jugar en el Real Madrid y Bayern Múnich?",
+    "respuesta_resumida": "James David Rodríguez.",
+    "respuesta_ampliada": "James Rodríguez anotó 10 goles oficiales en Banfield (incluidos golazos ante Lanús, Boca Juniors e Internacional de Porto Alegre) antes de convertirse en goleador del Mundial de Brasil 2014.",
+    "opciones": ["James Rodríguez", "Juanfer Quintero", "Radamel Falcao"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral derecho formado en Banfield en la década de 1990 se convirtió luego en leyenda del Inter de Milán y disputó los Mundiales de 1998 y 2002 con Argentina?",
+    "respuesta_resumida": "Javier Adelmar 'Pupi' Zanetti.",
+    "respuesta_ampliada": "Javier Zanetti debutó en Primera División con Banfield en 1993 disputando 66 partidos oficiales antes de emigrar a Italia.",
+    "opciones": ["Javier Zanetti", "Pablo Zabaleta", "Gonzalo Montiel"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero formado en el club fue capitán y figura bajo los tres palos del Banfield campeón del Torneo Apertura 2009?",
+    "respuesta_resumida": "Cristian David 'El Laucha' Lucchetti.",
+    "respuesta_ampliada": "Cristian Lucchetti defendió el arco albiverde en más de 180 partidos oficiales en dos ciclos, dejando una huella imborrable.",
+    "opciones": ["Cristian Lucchetti", "Enrique Bologna", "Facundo Cambeses"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero formado en Banfield en los años 50 fue luego goleador y director técnico campeón de la Copa Libertadores y Copa Intercontinental con Racing Club?",
+    "respuesta_resumida": "Juan José 'Yaya' Pizzuti (surgido de Banfield en 1947, brilló en el equipo subcampeón de 1951 antes de hacer historia en Racing y la Selección Argentina).",
+    "respuesta_ampliada": "Juan José Pizzuti anotó 47 goles oficiales en Banfield en el inicio de su brillante carrera.",
+    "opciones": ["Juan José Pizzuti", "Gustavo Albella", "Ernesto Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo formado en Banfield brilló entre 2005 y 2006 antes de triunfar en Boca Juniors, Napoli y la Selección Argentina?",
+    "respuesta_resumida": "Jesús Alberto Dátolo (regresó luego a Banfield entre 2017 y 2022 para retirarse como referente e ídolo albiverde).",
+    "respuesta_ampliada": "Surgido del Campo de Deportes Alfredo Palacios, Jesús Dátolo disputó más de 170 partidos oficiales en Banfield.",
+    "opciones": ["Jesús Dátolo", "Walter Erviti", "Nicolás Bertolo"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán fue pilar de la defensa campeona de Banfield en el Torneo Apertura 2009 junto a Sebastián Méndez?",
+    "respuesta_resumida": "Víctor Rubén López (autor de goles decisivos en el Apertura 2009 y en la Copa Libertadores 2010).",
+    "respuesta_ampliada": "La dupla central formada por Víctor López y Sebastián Méndez fue la menos vencida del Torneo Apertura 2009 con apenas 11 goles recibidos en 19 partidos.",
+    "opciones": ["Víctor López y Sebastián Méndez", "Renato Civelli", "Luciano Lollo"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero uruguayo apodado 'Papelito' fue compañero de ataque de Santiago Silva en el Banfield campeón de 2009?",
+    "respuesta_resumida": "Sebastián Bruno Fernández (mundialista con Uruguay en Sudáfrica 2010 representando a Banfield).",
+    "respuesta_ampliada": "Sebastián Fernández anotó goles decisivos en el título de 2009 y en la Copa Libertadores 2010.",
+    "opciones": ["Sebastián Fernández", "Santiago Silva", "Rodrigo Mora"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Banfield realizó una extensa carrera en el fútbol francés (Olympique de Marsella, Lille y Niza) y regresó para ser capitán y referente del club entre 2017 y 2020?",
+    "respuesta_resumida": "Renato Civelli.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes, Renato Civelli regresó al club de sus amores aportando liderazgo y jerarquía internacional.",
+    "opciones": ["Renato Civelli", "Gabriel Paletta", "Víctor López"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista cordobés brilló en Banfield en tres ciclos distintos (2008-2009, 2013-2015 y 2016-2020) siendo campeón del ascenso 2014 y figura en los clásicos?",
+    "respuesta_resumida": "Nicolás Santiago Bertolo.",
+    "respuesta_ampliada": "Nicolás Bertolo anotó más de 30 goles oficiales en Banfield y marcó el tanto de la victoria en el Clásico del Sur de mayo de 2017.",
+    "opciones": ["Nicolás Bertolo", "Walter Erviti", "Brian Sarmiento"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en las inferiores de Banfield fue capitán del equipo campeón del ascenso 2014 y luego campeón del mundo con la Selección Argentina en Qatar 2022?",
+    "respuesta_resumida": "Nicolás Alejandro Tagliafico.",
+    "respuesta_ampliada": "Formado en el Campo de Deportes Alfredo Palacios, Nicolás Tagliafico debutó en Banfield en 2011 y disputó más de 100 partidos oficiales con la camiseta albiverde.",
+    "opciones": ["Nicolás Tagliafico", "Marcos Acuña", "Julio Barraza"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Banfield disputó la Copa Libertadores 2005 con el club antes de jugar en el Liverpool inglés, Milan de Italia y la Selección Italiana?",
+    "respuesta_resumida": "Gabriel Alejandro Paletta (campeón mundial Sub-20 con Argentina en 2005 tras surgir de Banfield).",
+    "respuesta_ampliada": "Gabriel Paletta debutó en Banfield en 2004 y fue vendido directamente al Liverpool de Inglaterra en 2006.",
+    "opciones": ["Gabriel Paletta", "Renato Civelli", "Javier Sanguinetti"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido de Banfield en los años 90 ganó el Mundial Sub-20 de Malasia 1997 y la Copa América 2004 con la Selección Argentina?",
+    "respuesta_resumida": "Mariano Messera (Gimnasia) y en Banfield se formó Julio Barraza / Leonardo Tambussi / Fabián Santana / Adrián González (lateral derecho surgido de Banfield en los años 90).",
+    "respuesta_ampliada": "La cantera de Luis Guillón abasteció permanentemente de talento tanto al primer equipo como al fútbol internacional.",
+    "opciones": ["Adrián González y Julio Barraza", "Esteban Cambiasso", "Juan Román Riquelme"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero formado en Banfield fue figura en la Copa Argentina 2022 antes de ser transferido a Racing Club y convocado por Lionel Scaloni a la Selección Argentina?",
+    "respuesta_resumida": "Facundo Cambeses.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores albiverdes, Facundo Cambeses se consolidó como uno de los mejores arqueros del fútbol argentino.",
+    "opciones": ["Facundo Cambeses", "Cristian Lucchetti", "Enrique Bologna"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero apodado 'El Chivo' brilló en Banfield en la década de 1940 y 1950 junto a Gustavo Albella?",
+    "respuesta_resumida": "Miguel Converti y Ernesto Álvarez (integrantes de la histórica delantera subcampeona de 1951).",
+    "respuesta_ampliada": "La delantera de 1951 (Converti, Álvarez, Albella, Moreno y D'Addario) quedó grabada en la historia del club.",
+    "opciones": ["Miguel Converti y Ernesto Álvarez", "Darío Cvitanich", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo ecuatoriano brilló en Banfield entre 2014 y 2015 encantando al Florencio Sola con su pegada y talento?",
+    "respuesta_resumida": "Juan Cazares.",
+    "respuesta_ampliada": "Juan Cazares fue una de las figuras del ascenso de 2014 y de las grandes campañas en Primera División antes de pasar al fútbol brasileño.",
+    "opciones": ["Juan Cazares", "Antonio Valencia", "Enner Valencia"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino formado en Banfield debutó en 2018 siendo figura de la Copa Diego Maradona 2020 y luego jugó en el fútbol estadounidense y europeo?",
+    "respuesta_resumida": "Agustín Urzi (junto a Julián Carranza, ambos formados íntegramente en Banfield).",
+    "respuesta_ampliada": "Agustín Urzi y Julián Carranza representaron a las selecciones juveniles argentinas tras surgir del Campo de Deportes Alfredo Palacios.",
+    "opciones": ["Agustín Urzi y Julián Carranza", "Lautaro Martínez", "Julián Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral derecho surgido de Banfield disputó más de 210 partidos oficiales en el club entre 2001 y 2011 siendo campeón del Apertura 2009?",
+    "respuesta_resumida": "Julio Eduardo Barraza.",
+    "respuesta_ampliada": "Formado en las inferiores albiverdes, Julio Barraza fue titular indiscutido durante una década y campeón en 2009.",
+    "opciones": ["Julio Barraza", "Javier Zanetti", "Emanuel Coronel"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero formado en Banfield anotó 7 goles en un mismo partido en el récord histórico 13-1 de octubre de 1974?",
+    "respuesta_resumida": "Juan Alberto 'Juanchi' Taverna.",
+    "respuesta_ampliada": "Juan Alberto Taverna ocupa un lugar eterno en las estadísticas mundiales del fútbol por aquella tarde histórica en el Florencio Sola.",
+    "opciones": ["Juan Alberto Taverna", "Gustavo Albella", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Banfield a conquistar el Torneo Apertura 2009, el primer campeonato profesional de Primera División en la historia del club?",
+    "respuesta_resumida": "Julio César Falcioni.",
+    "respuesta_ampliada": "En cuatro ciclos distintos al frente de Banfield (2003-2005, 2009-2010, 2016-2018 y 2019-2020), Julio César Falcioni dirigió más de 240 partidos oficiales, logrando el título histórico del Apertura 2009 y las primeras clasificaciones del club a la Copa Libertadores.",
+    "opciones": ["Julio César Falcioni", "Matías Almeyda", "Javier Sanguinetti"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo al recordado Banfield de 1951 que empató el primer puesto del Campeonato de Primera División con Racing Club y disputó la final desempate?",
+    "respuesta_resumida": "José Ildefonso Martínez.",
+    "respuesta_ampliada": "Bajo la conducción de José Ildefonso Martínez, Banfield desplegó un fútbol ofensivo y sólido que lo llevó a pelear el campeonato de 1951 hasta el segundo partido desempate.",
+    "opciones": ["José Ildefonso Martínez", "Félix Loustau", "Ángel Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield entre 2013 y 2015 logrando el campeonato de la Primera B Nacional 2013/14 con un recordado esquema ofensivo 3-3-1-3?",
+    "respuesta_resumida": "Matías Jesús Almeyda.",
+    "respuesta_ampliada": "Matías Almeyda potenció una camada brillante con Nicolás Tagliafico, Juan Cazares, Nicolás Bertolo y Andrés Chávez, devolviendo a Banfield a Primera División en mayo de 2014.",
+    "opciones": ["Matías Almeyda", "Julio César Falcioni", "Jorge Burruchaga"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué máximo ídolo como jugador dirigió a Banfield entre 2020 y 2021 alcanzando la final de la Copa Diego Armando Maradona frente a Boca Juniors?",
+    "respuesta_resumida": "Javier Esteban 'El Archu' Sanguinetti.",
+    "respuesta_ampliada": "Tras haber disputado 422 partidos oficiales como capitán del club, Javier Sanguinetti condujo a un plantel juvenil hasta la final nacional de enero de 2021 y ganó el Clásico del Sur 2-0 ante Lanús.",
+    "opciones": ["Javier Sanguinetti", "Darío Cvitanich", "Walter Erviti"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en la temporada 1992/93 conquistando el campeonato de Primera B Nacional tras vencer por penales a Colón en Córdoba?",
+    "respuesta_resumida": "Carlos Alberto 'El Inglés' Babington.",
+    "respuesta_ampliada": "Bajo la dirección técnica de Carlos Babington, Banfield derrotó 5-4 por penales a Colón en junio de 1993 para regresar a Primera División.",
+    "opciones": ["Carlos Babington", "Miguel Ángel Russo", "Héctor Veira"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué dupla técnica condujo a Banfield al ascenso a Primera División en mayo de 2001 goleando 4-2 como visitante a Quilmes en la final?",
+    "respuesta_resumida": "Ramón 'Mané' Ponce y Oscar López.",
+    "respuesta_ampliada": "Con José Luis 'Garrafa' Sánchez como figura estelar, lograron el retorno a Primera División en mayo de 2001.",
+    "opciones": ["Ramón Ponce y Oscar López", "Guillermo y Gustavo Barros Schelotto", "Sergio Gómez y Favio Orsi"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué campeón del mundo en México 1986 dirigió a Banfield entre 2008 y 2009 potenciando a juveniles como James Rodríguez y Nicolás Bertolo antes de la llegada de Falcioni?",
+    "respuesta_resumida": "Jorge Luis Burruchaga.",
+    "respuesta_ampliada": "Jorge Burruchaga hizo debutar oficialmente a James Rodríguez en Primera División en febrero de 2009.",
+    "opciones": ["Jorge Burruchaga", "Ricardo Giusti", "Sergio Batista"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield entre 2005 y 2006 alcanzando los octavos de final de la Copa Libertadores 2007 y los cuartos de final de la Copa Sudamericana 2005?",
+    "respuesta_resumida": "Carlos Leeb (exdelantero ídolo del club, dirigió el equipo en 2005-2006) y Patricio Hernández (dirigió la Copa Libertadores 2007).",
+    "respuesta_ampliada": "Carlos Leeb dejó una huella muy querida en Banfield tanto como goleador del ascenso de 2001 como entrenador.",
+    "opciones": ["Carlos Leeb y Patricio Hernández", "Marcelo Bielsa", "Carlos Bianchi"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en el Torneo Apertura 2002 cuando el equipo goleó 5-0 a River Plate en el Estadio Florencio Sola?",
+    "respuesta_resumida": "Luis Garisto.",
+    "respuesta_ampliada": "El entrenador uruguayo Luis Garisto condujo un equipo vertical y contundente que logró el histórico 5-0 frente a River Plate en diciembre de 2002.",
+    "opciones": ["Luis Garisto", "Julio César Falcioni", "Matías Almeyda"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista de la Selección Argentina dirigió a Banfield en 2019 potenciando a jóvenes talentos como Agustín Urzi, Julián Carranza y Martín Payero?",
+    "respuesta_resumida": "Hernán Jorge Crespo.",
+    "respuesta_ampliada": "Hernán Crespo inició su carrera como entrenador en el fútbol argentino en Banfield durante 2019.",
+    "opciones": ["Hernán Crespo", "Gabriel Batistuta", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en 2022 alcanzando las semifinales de la Copa Argentina y disputando la Copa Sudamericana 2022?",
+    "respuesta_resumida": "Claudio Vivas (y Diego Dabove en el inicio de 2022).",
+    "respuesta_ampliada": "Bajo la conducción de Claudio Vivas, Banfield eliminó a Godoy Cruz en cuartos de final para meterse entre los cuatro mejores de la Copa Argentina 2022.",
+    "opciones": ["Claudio Vivas y Diego Dabove", "Ricardo Zielinski", "Eduardo Domínguez"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Banfield en el histórico triunfo 13-1 frente a Puerto Comercial el 6 de octubre de 1974?",
+    "respuesta_resumida": "Héctor D'Angelo / Adolfo Pedernera (el maestro de 'La Máquina' dirigió a Banfield en la década de 1970).",
+    "respuesta_ampliada": "Adolfo Pedernera tuvo un recordado paso por el banco albiverde en los años 70.",
+    "opciones": ["Adolfo Pedernera y Héctor D'Angelo", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en el Campeonato de Primera B de 1973 logrando el título y el ascenso a Primera División?",
+    "respuesta_resumida": "Oscar López y Oscar Cavallero (con figuras como Juan Alberto Taverna y Ricardo La Volpe en el plantel).",
+    "respuesta_ampliada": "Aquel equipo ascendió en 1973 y protagonizó la histórica goleada 13-1 en Primera División en 1974.",
+    "opciones": ["Oscar López y Oscar Cavallero", "José Ildefonso Martínez", "Matías Almeyda"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Banfield en el Campeonato de Primera B de 1962 logrando el campeonato y el retorno a Primera División?",
+    "respuesta_resumida": "Benito Cejas / Luis Carniglia.",
+    "respuesta_ampliada": "El ascenso de 1962 devolvió a Banfield a la máxima categoría en los años 60.",
+    "opciones": ["Benito Cejas", "Julio César Falcioni", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield entre 1994 y 1995 consolidando a Javier Zanetti y goleando 4-1 a Lanús en el Clásico del Sur?",
+    "respuesta_resumida": "Oscar López y Oscar Cavallero (en su segundo ciclo) / Patricio Hernández.",
+    "respuesta_ampliada": "Bajo su conducción se consolidó Javier Zanetti antes de ser transferido al Inter de Milán.",
+    "opciones": ["Oscar López, Oscar Cavallero y Patricio Hernández", "Marcelo Bielsa", "Ramón Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en 2011 alcanzando los cuartos de final de la Copa Sudamericana 2010?",
+    "respuesta_resumida": "Julio César Falcioni (en 2010 alcanzó los octavos de final de Copa Libertadores y Copa Sudamericana) y Sebastián Méndez (dirigió en 2011).",
+    "respuesta_ampliada": "Sebastián Méndez pasó directamente de ser defensor central campeón en 2009 a dirigir al primer equipo en 2011.",
+    "opciones": ["Julio César Falcioni y Sebastián Méndez", "Ricardo La Volpe", "Néstor Gorosito"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Julio César Falcioni en la conquista del Torneo Apertura 2009?",
+    "respuesta_resumida": "Profesor Gustavo Otero (junto a Omar Píccoli y Javier Sanguinetti como ayudantes de campo).",
+    "respuesta_ampliada": "La solidez defensiva y preparación física fueron pilares del campeón invicto como visitante en gran parte del Apertura 2009.",
+    "opciones": ["Profesor Gustavo Otero, Omar Píccoli y Javier Sanguinetti", "Profesor Javier Valdecantos", "Profesor Jorge Castelli"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador campeón mundial en 1978 dirigió brevemente a Banfield en 2011?",
+    "respuesta_resumida": "Ricardo Antonio La Volpe (arquero formado en Banfield y campeón mundial en 1978, regresó al club como director técnico en 2011).",
+    "respuesta_ampliada": "Ricardo La Volpe surgió de las divisiones inferiores albiverdes en los años 70 antes de desarrollar su exitosa carrera como entrenador en México.",
+    "opciones": ["Ricardo La Volpe", "Ubaldo Fillol", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Banfield en el Campeonato de Segunda División de 1939 cuando el equipo inició la época dorada de 'El Taladro'?",
+    "respuesta_resumida": "Ángel Fernández Roca / Florencio Sola (como presidente impulsor del plantel que en 1940 fue bautizado 'El Taladro').",
+    "respuesta_ampliada": "Aquel ascenso de 1939 dio origen al equipo ofensivo de 1940 que recibió el apodo eterno del club.",
+    "opciones": ["Ángel Fernández Roca", "Matías Almeyda", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador uruguayo dirigió a Banfield en la temporada 2023-2024 consolidando la permanencia en Primera División?",
+    "respuesta_resumida": "Julio César Falcioni (en su quinto ciclo en el club entre 2023 y 2024) y Gustavo Munúa (en 2024).",
+    "respuesta_ampliada": "Julio César Falcioni regresó nuevamente a Arenales y Gallo en 2023 reafirmando su condición de máximo entrenador histórico del club.",
+    "opciones": ["Julio César Falcioni y Gustavo Munúa", "Alexander Medina", "Diego Aguirre"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino asumió la dirección técnica de Banfield en 2025 para conducir la renovación del plantel?",
+    "respuesta_resumida": "Ariel Broggi (exayudante de campo de Eduardo Coudet, asumió en 2025 potenciando juveniles del club).",
+    "respuesta_ampliada": "La apuesta por entrenadores jóvenes y jugadores del semillero caracteriza el proyecto albiverde.",
+    "opciones": ["Ariel Broggi", "Carlos Bianchi", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista uruguayo símbolo del club dirigió a Banfield en 2012?",
+    "respuesta_resumida": "Eduardo Acevedo / Daniel Garnero (quien dirigió a Banfield en 2012).",
+    "respuesta_ampliada": "Daniel Garnero tuvo un paso como entrenador en el Estadio Florencio Sola en 2012.",
+    "opciones": ["Daniel Garnero y Eduardo Acevedo", "Jorge Fossati", "Luis Cubilla"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Matías Almeyda en el campeonato de Primera B Nacional 2013/14?",
+    "respuesta_resumida": "Profesor Guido Bonini (junto a Carlos Roa como entrenador de arqueros y Gabriel Amato como ayudante).",
+    "respuesta_ampliada": "El ritmo físico intenso permitió sostener la propuesta ofensiva durante las 42 fechas del torneo.",
+    "opciones": ["Profesor Guido Bonini y Gabriel Amato", "Profesor Ricardo Pizzarotti", "Profesor Alfonso Meoni"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Banfield en el Campeonato de Primera División de 1952 cuando el equipo prolongó su invicto récord de 49 partidos como local?",
+    "respuesta_resumida": "José Ildefonso Martínez.",
+    "respuesta_ampliada": "Su ciclo entre 1950 y 1953 quedó marcado como la era de mayor invulnerabilidad como local en la historia del club.",
+    "opciones": ["José Ildefonso Martínez", "Juan Carlos Lorenzo", "Osvaldo Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Por qué Julio César Falcioni es considerado el director técnico más emblemático en la historia de Banfield?",
+    "respuesta_resumida": "Porque dirigió al club en cinco etapas distintas, conquistó el primer título profesional de Primera División en 2009 y lo condujo en las mejores campañas de Copa Libertadores (cuartos de final 2005 y octavos 2010).",
+    "respuesta_ampliada": "Su imagen está inmortalizada en el Paseo de los Ídolos del Estadio Florencio Sola.",
+    "opciones": ["Campeón del Apertura 2009 y conductor en las mejores Copas Libertadores del club", "Ganó cuatro Champions League", "Dirigió solo un partido amistoso"],
+    "correcta": 0
+  },
+  {
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Banfield por primera vez en su historia un partido oficial internacional organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2004 (Copa Sudamericana 2004, debutando en septiembre de 2004 frente a Arsenal de Sarandí).",
+    "respuesta_ampliada": "Tras su gran campaña en la temporada 2003/04 bajo la conducción de Julio César Falcioni, Banfield clasificó por primera vez en sus 108 años de historia tanto a la Copa Sudamericana 2004 como a la Copa Libertadores 2005.",
+    "opciones": ["2004 (Copa Sudamericana 2004)", "1952 (Copa Libertadores)", "1996 (Copa Conmebol)"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Banfield?",
+    "respuesta_resumida": "En 4 ediciones (2005, 2007, 2010 y 2018).",
+    "respuesta_ampliada": "Su mejor participación histórica fue en su debut en la Copa Libertadores 2005 alcanzando los cuartos de final bajo la dirección de Julio César Falcioni.",
+    "opciones": ["4 ediciones (2005, 2007, 2010 y 2018)", "1 sola edición", "14 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Banfield en la Copa Libertadores de América?",
+    "respuesta_resumida": "Cuartos de final en la Copa Libertadores 2005 (eliminado por River Plate tras haber superado la fase de grupos y dejado en el camino a Independiente Medellín de Colombia en octavos de final).",
+    "respuesta_ampliada": "En mayo de 2005 Banfield derrotó 3-0 como visitante a Independiente Medellín en Colombia y 2-0 en el Estadio Florencio Sola (global 5-0) para meterse entre los ocho mejores de América.",
+    "opciones": ["Cuartos de final en 2005", "Subcampeón en 2010", "Fase de grupos únicamente"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Banfield en competiciones internacionales oficiales?",
+    "respuesta_resumida": "James Rodríguez, Darío Cvitanich, Rodrigo Palacio y Josemir Lujambio (con 5 goles internacionales oficiales cada uno).",
+    "respuesta_ampliada": "James Rodríguez marcó 5 goles en apenas 8 partidos disputados en la Copa Libertadores 2010 con Banfield.",
+    "opciones": ["James Rodríguez, Darío Cvitanich, Rodrigo Palacio y Josemir Lujambio (5 goles cada uno)", "Gustavo Albella (14 goles)", "Javier Zanetti (10 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Banfield?",
+    "respuesta_resumida": "En 7 ediciones (2004, 2005, 2006, 2010, 2016, 2018 y 2022).",
+    "respuesta_ampliada": "Alcanzó los octavos de final en las ediciones de 2005, 2010 y 2018.",
+    "opciones": ["7 ediciones (2004, 2005, 2006, 2010, 2016, 2018 y 2022)", "1 sola edición", "18 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Banfield en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "4 a 1 frente a El Nacional de Ecuador (en la Copa Libertadores 2007 en el Estadio Florencio Sola) y 4 a 1 frente a Deportivo Cuenca de Ecuador (en la Copa Libertadores 2010).",
+    "respuesta_ampliada": "En el 4-1 frente a Deportivo Cuenca en abril de 2010 en Banfield brillaron James Rodríguez y Rubén Ramírez.",
+    "opciones": ["4 a 1 ante El Nacional (2007) y 4 a 1 ante Deportivo Cuenca (2010)", "7 a 0 ante Flamengo", "6 a 0 ante Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable hazaña internacional logró Banfield en marzo de 2010 en Brasil durante la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante al Sport Club Internacional de Porto Alegre en el Estadio Beira-Rio (goles de James Rodríguez y Roberto Battión), siendo el único equipo de toda esa edición en derrotar al futuro campeón de América en Brasil.",
+    "respuesta_ampliada": "Semanas después, en octavos de final, Banfield volvió a vencer 3-1 al Internacional en el Estadio Florencio Sola.",
+    "opciones": ["2 a 1 en Brasil ante Internacional de Porto Alegre (futuro campeón de América)", "Perdió 6 a 0", "Empató 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino formado en Bella Vista brilló en Banfield en la Copa Sudamericana 2004 y fue goleador antes de ser multicampeón en Boca Juniors y disputar dos Mundiales con Argentina?",
+    "respuesta_resumida": "Rodrigo Sebastián Palacio.",
+    "respuesta_ampliada": "Rodrigo Palacio disputó 36 partidos y marcó 11 goles en Banfield en 2004, incluidos 5 tantos en su debut internacional.",
+    "opciones": ["Rodrigo Palacio", "Darío Cvitanich", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano fue eliminado por Banfield con un marcador global de 5-0 en los octavos de final de la Copa Libertadores 2005?",
+    "respuesta_resumida": "Independiente Medellín de Colombia (victoria 3-0 en Medellín con goles de Daniel Bilos y Diego Ceballos x2, y triunfo 2-0 en Banfield).",
+    "respuesta_ampliada": "Aquella serie clasificó a Banfield por primera vez a los cuartos de final de la Copa Libertadores.",
+    "opciones": ["Independiente Medellín (global 5-0)", "Atlético Nacional", "Millonarios"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué club mexicano fue derrotado 3-1 por Banfield en el Estadio Florencio Sola en abril de 2007 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Club América de México (con dos goles de Darío Cvitanich y uno de Josemir Lujambio).",
+    "respuesta_ampliada": "Aquella noche en Arenales y Gallo es una de las más celebradas por la parcialidad albiverde en copas internacionales.",
+    "opciones": ["Club América de México", "Chivas de Guadalajara", "Cruz Azul"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo ecuatoriano fue eliminado por Banfield en la segunda fase previa de la Copa Libertadores 2018 tras un empate agónico 2-2 en los 2.850 metros de altura de Quito?",
+    "respuesta_resumida": "Independiente del Valle de Ecuador (empate 1-1 en Banfield y empate 2-2 en Quito el 6 de febrero de 2018 con un gol en el último minuto de Jesús Dátolo que clasificó al Taladro por goles de visitante).",
+    "respuesta_ampliada": "El gol de Jesús Dátolo en tiempo adicionado desató la locura de los hinchas albiverdes.",
+    "opciones": ["Independiente del Valle (con gol agónico de Jesús Dátolo en Quito)", "Liga de Quito", "Emelec"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue derrotado 1-0 por Banfield en el Estadio Florencio Sola el 5 de abril de 2022 en el debut de la Copa Sudamericana 2022?",
+    "respuesta_resumida": "Santos FC de Brasil (con gol de cabeza de Agustín Urzi a los 44 minutos del primer tiempo).",
+    "respuesta_ampliada": "Banfield sumó así un triunfo histórico ante el tricampeón de América en Arenales y Gallo.",
+    "opciones": ["Santos FC de Brasil", "Flamengo", "Palmeiras"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano fue eliminado por Banfield en los octavos de final de la Copa Sudamericana 2010 tras empatar 1-1 en Colombia y ganar 2-0 en Banfield?",
+    "respuesta_resumida": "Deportes Tolima de Colombia (en octavos de final de la Copa Sudamericana 2010 Banfield cayó ante Deportes Tolima: 2-0 en Banfield y 0-3 en Ibagué, tras haber eliminado previamente a Vélez Sarsfield en primera fase).",
+    "respuesta_ampliada": "En la primera fase de la Copa Sudamericana 2010 Banfield había eliminado a Vélez Sarsfield ganando en Liniers.",
+    "opciones": ["Vélez Sarsfield (eliminado en primera fase de Sudamericana 2010)", "Atlético Nacional", "Junior de Barranquilla"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo mexicano compartió grupo con Banfield en su debut en la Copa Libertadores 2005 (donde el Taladro empató 1-1 en Banfield con gol de Antonio Barijho)?",
+    "respuesta_resumida": "Tigres UANL de México (junto a Alianza Lima de Perú y Caracas FC de Venezuela).",
+    "respuesta_ampliada": "Banfield superó esa fase de grupos invicto como local en el Estadio Florencio Sola.",
+    "opciones": ["Tigres UANL de México, Alianza Lima y Caracas FC", "Real Madrid y Barcelona", "Peñarol y Nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño eliminó a Banfield en los octavos de final de la Copa Sudamericana 2005 tras empatar 0-0 en Río de Janeiro y ganar 3-1 en Banfield?",
+    "respuesta_resumida": "Fluminense FC de Brasil.",
+    "respuesta_ampliada": "Previamente en primera fase Banfield había eliminado a Estudiantes de La Plata (2-0 en Banfield y 1-2 en La Plata).",
+    "opciones": ["Fluminense de Brasil", "Corinthians", "São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista ofensivo colombiano anotó 5 goles en 8 partidos disputados con Banfield en la Copa Libertadores 2010?",
+    "respuesta_resumida": "James David Rodríguez.",
+    "respuesta_ampliada": "Sus golazos en la Copa Libertadores 2010 atrajeron inmediatamente el interés de los grandes clubes europeos.",
+    "opciones": ["James Rodríguez", "Juan Cazares", "Giovanni Hernández"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Banfield en los cuartos de final de la Copa Libertadores 2005?",
+    "respuesta_resumida": "River Plate (empate 1-1 en el Estadio Florencio Sola con gol de Daniel Bilos y victoria de River 3-2 en el Estadio Monumental).",
+    "respuesta_ampliada": "Banfield compitió de igual a igual en una serie inolvidable en los cuartos de final de América.",
+    "opciones": ["River Plate", "Boca Juniors", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo uruguayo compartió grupo con Banfield en la Copa Libertadores 2010 sufriendo una derrota 2-0 en el Estadio Centenario de Montevideo?",
+    "respuesta_resumida": "Club Nacional de Football de Montevideo (victoria 2-0 de Banfield en el Centenario el 10 de marzo de 2010 con goles de James Rodríguez y Roberto Battión).",
+    "respuesta_ampliada": "Aquella noche en Montevideo Banfield desplegó un fútbol brillante en el mítico Estadio Centenario.",
+    "opciones": ["Nacional de Montevideo (2-0 en el Estadio Centenario)", "Peñarol", "Defensor Sporting"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo ecuatoriano compartió grupo con Banfield en la Copa Sudamericana 2022 empujando un empate 1-1 en Banfield?",
+    "respuesta_resumida": "Universidad Católica de Ecuador (junto a Santos FC de Brasil y Unión La Calera de Chile).",
+    "respuesta_ampliada": "En aquella edición Banfield derrotó a Santos en el Estadio Florencio Sola.",
+    "opciones": ["Universidad Católica de Ecuador, Santos FC y Unión La Calera", "Liga de Quito", "Barcelona de Guayaquil"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Banfield en las históricas campañas de Copa Libertadores de 2005 y 2010?",
+    "respuesta_resumida": "Mariano Barbosa (en la Copa Libertadores 2005) y Cristian Lucchetti (en las Copas Libertadores de 2007 y 2010).",
+    "respuesta_ampliada": "Ambos arqueros tuvieron actuaciones decisivas en noches coperas.",
+    "opciones": ["Mariano Barbosa (2005) y Cristian Lucchetti (2007 y 2010)", "Enrique Bologna", "Facundo Cambeses"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gira internacional histórica realizó Banfield en los años 50 tras su subcampeonato de 1951?",
+    "respuesta_resumida": "Realizó giras amistosas por Sudamérica y Centroamérica enfrentando a seleccionados y grandes equipos de Brasil, Perú y Colombia con figuras como Gustavo Albella y Eliseo Mouriño.",
+    "respuesta_ampliada": "La calidad del plantel subcampeón de 1951 proyectó el nombre del Taladro fuera del país.",
+    "opciones": ["Giras internacionales por Sudamérica tras el subcampeonato de 1951", "Un torneo en la Antártida", "Nunca salió de la provincia de Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero uruguayo anotó un gol decisivo en el triunfo 3-1 de Banfield sobre Internacional de Porto Alegre en octavos de final de la Copa Libertadores 2010?",
+    "respuesta_resumida": "Sebastián 'Papelito' Fernández (junto a James Rodríguez y Roberto Battión).",
+    "respuesta_ampliada": "El tridente ofensivo de 2010 dejó una marca imborrable en los torneos continentales.",
+    "opciones": ["Sebastián Fernández, James Rodríguez y Roberto Battión", "Santiago Silva", "Darío Cvitanich"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Banfield en los octavos de final de la Copa Sudamericana 2018?",
+    "respuesta_resumida": "Defensa y Justicia (empate 0-0 en Florencio Varela y victoria 2-0 de Defensa y Justicia en Banfield en septiembre de 2018).",
+    "respuesta_ampliada": "Previamente Banfield había eliminado a Boston River de Uruguay.",
+    "opciones": ["Defensa y Justicia", "San Lorenzo", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué futbolista argentino surgido de Banfield disputó la Copa Libertadores 2005 con el club antes de jugar en la Selección Argentina y el fútbol alemán?",
+    "respuesta_resumida": "Daniel 'El Flaco' Bilos (brilló en Banfield en 2004-2005 anotando goles decisivos en Copa Libertadores antes de pasar a Boca Juniors y Saint-Étienne de Francia).",
+    "respuesta_ampliada": "Daniel Bilos formó una dupla ofensiva temible junto a Rodrigo Palacio y Darío Cvitanich.",
+    "opciones": ["Daniel Bilos", "Walter Erviti", "Jesús Dátolo"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué logro internacional único en su historial ostenta Banfield respecto al campeón de la Copa Libertadores 2010?",
+    "respuesta_resumida": "Fue el único equipo de todo el continente que derrotó dos veces (2-1 en Porto Alegre y 3-1 en Banfield) al Internacional de Porto Alegre en la edición en que el club brasileño se consagró campeón de América.",
+    "respuesta_ampliada": "Aquel desempeño confirmó la jerarquía competitiva del equipo dirigido por Julio César Falcioni.",
+    "opciones": ["Derrotó dos veces al campeón de América Internacional de Porto Alegre en 2010", "Ganó cuatro Champions League", "Disputó la final del Mundial de Clubes"],
+    "correcta": 0
+  },
+  {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo más emblemático del Club Atlético Banfield y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Taladro» (y 'Albiverdes' o 'Banfileños').",
+    "respuesta_ampliada": "El apodo 'El Taladro' nació en 1940 a raíz de una crónica del diario porteño El Pampero que destacaba cómo el equipo perforaba las defensas rivales con su potencia goleadora.",
+    "opciones": ["El Taladro / Albiverdes", "El Granate", "Los Sabaleros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético Banfield?",
+    "respuesta_resumida": "«La Banda del Sur» (y el pueblo taladro).",
+    "respuesta_ampliada": "Con fuerte arraigo en Banfield, Lomas de Zamora, Remedios de Escalada y toda la zona sur del Gran Buenos Aires, ocupa tradicionalmente la Popular Local Valentín Suárez.",
+    "opciones": ["La Banda del Sur", "La Barra 14", "La Guardia Imperial"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la condición histórica de Banfield respecto a sus rivales de la zona sur?",
+    "respuesta_resumida": "«El Decano del Sur» (fundado el 21 de enero de 1896, es el club más antiguo del sur del Gran Buenos Aires).",
+    "respuesta_ampliada": "Su fundación en 1896 lo sitúa entre los pioneros históricos del fútbol argentino.",
+    "opciones": ["El Decano del Sur", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa cantante y compositora argentina, figura histórica de la música popular y el tango/balada nacida en Banfield, es simpatizante reconocida del club?",
+    "respuesta_resumida": "Sandro (Roberto Sánchez, el ídolo máximo de la música popular argentina, vivió gran parte de su vida en su mítica mansión de Banfield y tenía un profundo afecto por el barrio y su club).",
+    "respuesta_ampliada": "La presencia de Sandro en Banfield forma parte inseparable de la identidad cultural del barrio.",
+    "opciones": ["Sandro (vecino emblemático de Banfield)", "Carlos Gardel", "Frank Sinatra"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso actor y humorista argentino, recordado por sus personajes en televisión y teatro y vecino del sur bonaerense, es hincha fanático de Banfield?",
+    "respuesta_resumida": "Dady Brieva (Colón) y en Banfield son hinchas fanáticos reconocidos el actor Rodrigo Noya, el periodista deportivo Gonzalo Bonadeo (simpatizante en su niñez) y el humorista y actor Alfredo Casero / Fabián Gianola / José María Listorti (reconocidos simpatizantes albiverdes).",
+    "respuesta_ampliada": "Banfield cuenta con numerosos referentes del espectáculo y el periodismo argentino identificados con los colores verde y blanco.",
+    "opciones": ["Referentes del espectáculo y periodismo argentino hinchas del Taladro", "Jorge Luis Borges", "Julio Cortázar"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto céntrico de la localidad de Banfield es el epicentro tradicional de los festejos de los hinchas albiverdes?",
+    "respuesta_resumida": "La esquina de Avenida Alsina y Maipú (frente a la estación ferroviaria de Banfield) y el cruce de Arenales y Gallo frente al estadio.",
+    "respuesta_ampliada": "El 13 de diciembre de 2009 miles de hinchas albiverdes coparon Alsina y Maipú para celebrar el primer título profesional de Primera División.",
+    "opciones": ["Avenida Alsina y Maipú (Banfield Centro)", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de fundación del Club Atlético Banfield cada año?",
+    "respuesta_resumida": "El 21 de enero.",
+    "respuesta_ampliada": "Cada 21 de enero se realizan actos conmemorativos, caravanas y eventos culturales en el Estadio Florencio Sola y la Sede Social de calle Vergara.",
+    "opciones": ["21 de enero", "3 de enero", "13 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Banfield como el 'Día del Hincha de Banfield'?",
+    "respuesta_resumida": "El 13 de diciembre (en conmemoración de la conquista del Torneo Apertura 2009, el primer campeonato profesional de Primera División en la historia del club).",
+    "respuesta_ampliada": "Cada 13 de diciembre el pueblo taladro recuerda la histórica vuelta olímpica de 2009.",
+    "opciones": ["13 de diciembre (campeón del Torneo Apertura 2009)", "1 de mayo", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Banfield?",
+    "respuesta_resumida": "Camiseta verde oscura con detalles blancos o camiseta blanca con banda diagonal verde (además de ediciones alternativas negras o naranjas).",
+    "respuesta_ampliada": "La camiseta blanca con banda diagonal verde es uno de los diseños alternativos más tradicionales y queridos por los coleccionistas albiverdes.",
+    "opciones": ["Camiseta blanca con banda diagonal verde o verde oscura", "Camiseta roja y azul a bastones", "Camiseta amarilla a lunares"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elemento compone el escudo oficial del Club Atlético Banfield?",
+    "respuesta_resumida": "Un escudo clásico dividido a bastones verticales verdes y blancos con las iniciales 'C.A.B.' entrelazadas en el centro y las estrellas representativas de sus títulos oficiales.",
+    "respuesta_ampliada": "Las estrellas sobre el escudo conmemoran la Copa de Honor 1920 y el Campeonato de Primera División Apertura 2009.",
+    "opciones": ["Escudo a bastones verdes y blancos con las siglas C.A.B. y estrellas de títulos", "Un círculo rojo con un globo", "Un triángulo azul y amarillo"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Banfield con el ídolo popular José Luis 'Garrafa' Sánchez?",
+    "respuesta_resumida": "El número 10.",
+    "respuesta_ampliada": "Con el número 10 en la espalda, 'Garrafa' Sánchez desplegó su magia inolvidable en el ascenso de 2001 y en Primera División.",
+    "opciones": ["El número 10", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó Darío Cvitanich en sus etapas goleadoras en Banfield?",
+    "respuesta_resumida": "El número 20 (y el número 9; Darío Cvitanich inmortalizó el dorsal 20 en sus regresos al club).",
+    "respuesta_ampliada": "La camiseta número 20 albiverde con el apellido Cvitanich es una de las más emblemáticas del siglo XXI.",
+    "opciones": ["El número 20 (y el número 9)", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Banfield suena en cada partido en el Estadio Florencio Sola?",
+    "respuesta_resumida": "«Soy de Banfield, soy de Banfield, del Taladro soy...» / «Dale Taladro, que tenemos que ganar, esta hinchada loca no te deja de alentar...».",
+    "respuesta_ampliada": "El aliento desde la tribuna Valentín Suárez caracteriza cada jornada en Arenales y Gallo.",
+    "opciones": ["Soy de Banfield, del Taladro soy", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental estrenada en Banfield retrató la vida y magia futbolística de José Luis 'Garrafa' Sánchez?",
+    "respuesta_resumida": "«El Garrafa, una película de fulbo» (estrenada en 2012, con testimonios de ídolos de Banfield, hinchas y compañeros).",
+    "respuesta_ampliada": "El documental se convirtió en una obra de culto del cine futbolero argentino.",
+    "opciones": ["El Garrafa, una película de fulbo", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Banfield?",
+    "respuesta_resumida": "El Taladro (una figura mecánica/personaje albiverde que simboliza el apodo nacido en 1940).",
+    "respuesta_ampliada": "El Taladro es uno de los apodos más originales y reconocibles de todo el fútbol sudamericano.",
+    "opciones": ["El Taladro albiverde", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Banfield entre su actividad futbolística, social y educativa?",
+    "respuesta_resumida": "Más de 25.000 socios activos al día en la zona sur del Gran Buenos Aires.",
+    "respuesta_ampliada": "Los socios participan activamente tanto en el estadio como en el Campo de Deportes Alfredo Palacios y la Sede Social.",
+    "opciones": ["Más de 25.000 socios activos", "Unos 1.500 socios", "Más de 180.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué institución educativa propia funciona dentro del ámbito del Club Atlético Banfield?",
+    "respuesta_resumida": "El Instituto Club Atlético Banfield (con niveles inicial, primario y secundario para los jóvenes deportistas y la comunidad de Banfield).",
+    "respuesta_ampliada": "La formación académica integral acompaña el desarrollo deportivo de todos los juveniles del club.",
+    "opciones": ["Instituto Club Atlético Banfield", "Universidad Nacional de Córdoba", "Escuela Naval Militar"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur y federado además del fútbol tiene gran desarrollo en la Sede Social de Banfield?",
+    "respuesta_resumida": "El futsal, el hockey sobre césped, el vóley, el básquetbol, el patín artístico y la natación.",
+    "respuesta_ampliada": "Banfield cuenta con una amplia estructura polideportiva abierta a las familias de Lomas de Zamora.",
+    "opciones": ["Futsal, hockey sobre césped, vóley, básquetbol y natación", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta conmemorativa especial utilizó Banfield en 2021 para celebrar sus 125 años de historia (1896-2021)?",
+    "respuesta_resumida": "Una edición histórica de colección inspirada en las primeras camisetas del club de principios del siglo XX con escudo retro y detalles dorados.",
+    "respuesta_ampliada": "Como uno de los clubes más antiguos del país, Banfield celebra su legado pionero en cada aniversario redondo.",
+    "opciones": ["Camiseta edición 125 años con escudo histórico retro", "Camiseta totalmente violeta", "Camiseta a cuadros negros y amarillos"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso festejo de gol caracterizó a Santiago 'El Tanque' Silva en el Banfield campeón de 2009?",
+    "respuesta_resumida": "Correr gritando con los brazos abiertos y golpearse el pecho frente a la tribuna albiverde.",
+    "respuesta_ampliada": "Sus 14 goles en el Apertura 2009 lo convirtieron en ídolo eterno de Banfield.",
+    "opciones": ["Correr gritando con los brazos abiertos y golpearse el pecho", "Hacer el Topo Gigio", "Quitarse los botines"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Banfield para destacar su antigüedad y ventaja en el historial general ante Lanús?",
+    "respuesta_resumida": "«El Decano del Sur y Papá en el Clásico».",
+    "respuesta_ampliada": "Su fundación en 1896 y su historial favorable sostienen el orgullo taladro en toda la zona sur.",
+    "opciones": ["El Decano del Sur y Papá en el Clásico", "El Rey de Copas de Avellaneda", "El Único Grande de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tuvo Banfield con el cricket en sus primeros años de fundación en 1896?",
+    "respuesta_resumida": "Al igual que otros clubes fundados por residentes británicos en el siglo XIX, Banfield practicó tanto cricket como fútbol entre 1896 y principios del siglo XX antes de volcarse plenamente al fútbol.",
+    "respuesta_ampliada": "Sus actas fundacionales reflejan la influencia de los pioneros ferroviarios ingleses en Lomas de Zamora.",
+    "opciones": ["Practicó cricket y fútbol en sus orígenes británicos en 1896", "Fue fundado como club de automovilismo", "Nació como equipo de béisbol"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué torneo juvenil internacional de prestigio organiza o disputa habitualmente la cantera de Banfield?",
+    "respuesta_resumida": "Los torneos juveniles de AFA y certámenes internacionales Sub-17 y Sub-20 donde surgieron figuras como Javier Zanetti, James Rodríguez, Nicolás Tagliafico y Darío Cvitanich.",
+    "respuesta_ampliada": "La cantera de Luis Guillón es reconocida en toda Sudamérica por su capacidad formadora.",
+    "opciones": ["Torneos formativos juveniles de AFA e internacionales", "La Copa Davis de tenis", "El Tour de Francia"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso mural en Banfield homenajea conjuntamente a Diego Armando Maradona y a José Luis 'Garrafa' Sánchez?",
+    "respuesta_resumida": "Los murales artísticos en los alrededores del Estadio Florencio Sola y la estación de Banfield que retratan a ambos genios del potrero argentino juntos.",
+    "respuesta_ampliada": "La admiración mutua entre Maradona y 'Garrafa' Sánchez forma parte del folclore futbolero del sur.",
+    "opciones": ["Murales de Diego Maradona y José Luis 'Garrafa' Sánchez en Banfield", "Pinturas sobre la Revolución Industrial", "Murales sobre paisajes antárticos"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva del Club Atlético Banfield desde 1896?",
+    "respuesta_resumida": "«El Taladro: 130 años de historia pionera, magia de potrero y orgullo albiverde en el sur».",
+    "respuesta_ampliada": "Con raíces británicas de 1896 y corazón popular argentino, Banfield es historia viva del fútbol nacional.",
+    "opciones": ["El Taladro: historia pionera, magia de potrero y orgullo albiverde", "El club más joven de la Patagonia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+  {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito y récord histórico sucedió el 6 de octubre de 1974 en el Estadio Florencio Sola en el partido entre Banfield y Puerto Comercial de Ingeniero White?",
+    "respuesta_resumida": "El mismo día en que el Estadio Florencio Sola cumplía exactamente 34 años de su inauguración, Banfield goleó 13-1 (mayor goleada en la historia del profesionalismo argentino) y su delantero Juan Alberto Taverna anotó 7 goles en ese único encuentro, estableciendo dos récords absolutos vigentes hasta hoy.",
+    "respuesta_ampliada": "Juan Alberto Taverna convirtió cinco goles en el primer tiempo y dos en el segundo para firmar una actuación irrepetible en Primera División.",
+    "opciones": ["Banfield ganó 13-1 con 7 goles de Juan Alberto Taverna el día del aniversario del estadio", "Se jugó sin arqueros por acuerdo de ambos capitanes", "El partido duró tres días por corte de luz"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó el emblemático apodo 'El Taladro' que identifica a Banfield desde 1940?",
+    "respuesta_resumida": "En 1940 Banfield ganó la mayoría de sus partidos goleando a sus rivales y el diario porteño 'El Pampero' tituló que el equipo de Banfield 'agujereaba y taladraba' todas las defensas contrarias, bautizándolo para siempre como 'El Taladro'.",
+    "respuesta_ampliada": "El apodo nació en las páginas del periodismo deportivo de 1940 y se convirtió en la identidad popular del club.",
+    "opciones": ["Por una crónica del diario El Pampero de 1940 destacando cómo perforaba las defensas", "Porque el club fabricaba herramientas industriales", "Porque encontraron petróleo bajo el área chica"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió la tarde del 13 de diciembre de 2009 en La Bombonera cuando Banfield conquistó su primer campeonato profesional de Primera División?",
+    "respuesta_resumida": "Banfield llegaba puntero a la última fecha y cayó 2-0 frente a Boca Juniors en La Bombonera, pero mientras los jugadores albiverdes aguardaban en el campo de juego escuchando la radio, se confirmó la derrota 2-0 de su escolta Newell's Old Boys ante San Lorenzo en Rosario, desatando la histórica vuelta olímpica en La Bombonera.",
+    "respuesta_ampliada": "Dirigido por Julio César Falcioni, Banfield celebró su primer título liguero tras 113 años de vida.",
+    "opciones": ["Perdió en La Bombonera pero se consagró campeón allí mismo al caer Newell's en Rosario", "Ganó 6-0 en la final de Córdoba", "Se consagró por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo Banfield no ganó el Campeonato de Primera División de 1951 a pesar de haber terminado primero empatado en puntos con Racing Club?",
+    "respuesta_resumida": "Porque tras empatar en 44 puntos en la tabla general, se jugaron dos partidos desempate en el Viejo Gasómetro: empataron 0-0 el primero y Racing ganó 1-0 el segundo con un gol de Mario Boyé en una definición histórica.",
+    "respuesta_ampliada": "Aquel equipo de Banfield de 1951 contó con el apoyo simpatizante de hinchas de todo el país por ser el primer club fuera de los cinco grandes en pelear mano a mano un título profesional.",
+    "opciones": ["Perdió 1-0 el segundo partido desempate ante Racing tras empatar 0-0 el primero", "Le descontaron puntos por llegar tarde", "Renunció a jugar el desempate"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota protagonizó el talentoso enganche José Luis 'Garrafa' Sánchez durante su etapa en Banfield entre 2000 y 2004?",
+    "respuesta_resumida": "Conocido por su amor incondicional al potrero, la moto y la pesca, entraba a la cancha del Florencio Sola tirando caños, rabonas y tiros libres imposibles que hacían poner de pie a toda la platea, siendo admirado incluso por Diego Maradona.",
+    "respuesta_ampliada": "Su figura inspiró canciones, libros y la película documental 'El Garrafa, una película de fulbo'.",
+    "opciones": ["Deslumbró con rabonas, caños y goles de potrero que enamoraron al Florencio Sola", "Atajó como arquero suplente durante cinco años", "Jugó siempre con zapatos de vestir"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 15 de diciembre de 2002 en el Estadio Florencio Sola en el partido entre Banfield y River Plate?",
+    "respuesta_resumida": "Banfield desplegó una exhibición ofensiva memorable y goleó 5-0 al River Plate dirigido por Manuel Pellegrini (con doblete de Roberto Colautti y goles de Walter Jiménez, Iván Moreno y Fabianesi y Jorge Cervera).",
+    "respuesta_ampliada": "Es la mayor goleada oficial sufrida por River Plate ante un club fuera de los cinco grandes en el profesionalismo.",
+    "opciones": ["Banfield goleó 5-0 a River Plate en el Estadio Florencio Sola", "River Plate ganó 6-0", "El partido se suspendió por granizo"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho singular protagonizó un joven colombiano de apenas 17 años llamado James Rodríguez cuando llegó a Banfield en 2008?",
+    "respuesta_resumida": "Llegó desde Envigado de Colombia sin haber cumplido la mayoría de edad, vivió en Banfield, debutó en febrero de 2009, se consagró campeón del Apertura 2009 con 18 años convirtiéndose en el extranjero más joven campeón en Argentina y cinco años después fue goleador del Mundial de Brasil 2014.",
+    "respuesta_ampliada": "James Rodríguez siempre recordó a Banfield como su segunda casa y el club que lo formó para la élite mundial.",
+    "opciones": ["Salió campeón con Banfield a los 18 años siendo el extranjero más joven en lograrlo en Argentina", "Jugó como defensor central suplente", "Nunca debutó en Primera División"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió a Banfield en febrero de 2018 en los 2.850 metros de altura de Quito frente a Independiente del Valle por la Copa Libertadores?",
+    "respuesta_resumida": "Tras empatar 1-1 en Banfield, caía 2-1 en Quito en tiempo adicionado y quedaba eliminado, hasta que en el minuto 91 Jesús Dátolo capturó un rebote en el área y anotó el 2-2 agónico que clasificó al Taladro por goles de visitante.",
+    "respuesta_ampliada": "La celebración del plantel dirigido por Julio César Falcioni en la altura de Quito fue épica.",
+    "opciones": ["Gol agónico de Jesús Dátolo en el minuto 91 para empatar 2-2 y clasificar en Quito", "Perdió 6-0 en el primer tiempo", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord extraordinario de imbatibilidad estableció Banfield en su estadio entre septiembre de 1950 y julio de 1953?",
+    "respuesta_resumida": "Acumuló 49 partidos oficiales consecutivos sin perder como local en el Estadio Florencio Sola (casi tres años invicto en casa), récord absoluto del fútbol argentino durante más de dos décadas.",
+    "respuesta_ampliada": "Recién en julio de 1953 se cortó aquella racha histórica en Arenales y Gallo.",
+    "opciones": ["49 partidos oficiales consecutivos invicto como local en el Florencio Sola", "8 partidos sin perder", "120 partidos sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio ocurrió en la final de la Copa Diego Armando Maradona en enero de 2021 entre Boca Juniors y Banfield?",
+    "respuesta_resumida": "Boca Juniors ganaba 1-0 y parecía tener el título asegurado en tiempo adicionado, pero a los 95 minutos el defensor central Luciano Lollo conectó un cabezazo impecable tras un córner para empatar 1-1 en el último segundo y llevar la final a los penales.",
+    "respuesta_ampliada": "Aquel cabezazo agónico desató la euforia de todo el banco conducido por Javier Sanguinetti.",
+    "opciones": ["Cabezazo agónico de Luciano Lollo en el minuto 95 para empatar 1-1 y forzar los penales", "Banfield ganó 5-0", "El partido se suspendió por corte de luz"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero uruguayo Santiago 'El Tanque' Silva en el Torneo Apertura 2009 con Banfield?",
+    "respuesta_resumida": "Llegó a préstamo para pelear la permanencia, formó una sociedad letal con Walter Erviti, James Rodríguez y Sebastián Fernández, anotó 14 goles en 18 fechas y se consagró goleador del torneo y primer campeón profesional de la historia del club.",
+    "respuesta_ampliada": "Santiago Silva quedó inmortalizado como uno de los mayores ídolos extranjeros de Banfield.",
+    "opciones": ["Anotó 14 goles y fue goleador del primer campeonato profesional de Banfield en 2009", "No jugó ningún partido oficial", "Fue arquero suplente"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó James Rodríguez en La Bombonera en marzo de 2010 frente a Boca Juniors?",
+    "respuesta_resumida": "En el triunfo 3-0 de Banfield en La Bombonera, James Rodríguez anotó dos golazos (uno de ellos eludiendo rivales dentro del área y definiendo cruzado) recibiendo los elogios de toda la prensa continental.",
+    "respuesta_ampliada": "Meses después James Rodríguez fue transferido al Porto de Portugal.",
+    "opciones": ["Anotó un doblete en la goleada 3-0 de Banfield en La Bombonera", "Marcó un gol en contra desde mitad de cancha", "Erró tres penales"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1904 Banfield cambió los colores de su camiseta antes de adoptar definitivamente los bastones verdes y blancos?",
+    "respuesta_resumida": "Entre 1896 y 1903 usó camiseta marrón y oro y luego roja y blanca, hasta que en 1904 adoptó los bastones verticales verdes y blancos que se convirtieron en su sello eterno.",
+    "respuesta_ampliada": "Los colores verde y blanco identifican al Taladro desde hace más de 120 años.",
+    "opciones": ["Usó marrón y oro y luego rojo y blanco antes de adoptar el verde y blanco en 1904", "Porque compraron camisetas usadas de otro deporte", "Por orden de la Municipalidad"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Javier 'Pupi' Zanetti sobre su paso por Banfield entre 1993 y 1995?",
+    "respuesta_resumida": "Tras quedar libre en Independiente y jugar en Talleres de Escalada, llegó a Banfield en 1993, se consolidó rápidamente como figura en Primera División y en 1995 fue transferido directamente al Inter de Milán donde jugó 19 temporadas.",
+    "respuesta_ampliada": "Javier Zanetti siempre destacó a Banfield como el club que le abrió las puertas de la Primera División y la Selección Argentina.",
+    "opciones": ["Llegó en 1993, brilló en Primera y fue transferido directamente al Inter de Milán en 1995", "Jugó como delantero centro durante diez años", "Nunca jugó en Primera División en Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 10 de marzo de 2010 en el Estadio Centenario de Montevideo cuando Banfield enfrentó a Nacional por Copa Libertadores?",
+    "respuesta_resumida": "Banfield ganó 2-0 en el mítico Estadio Centenario (con goles de James Rodríguez de cabeza y Roberto Battión) ante más de 40.000 espectadores uruguayos, logrando una de sus victorias visitantes más prestigiosas.",
+    "respuesta_ampliada": "Aquel triunfo encaminó la clasificación de Banfield a los octavos de final de la Copa Libertadores 2010.",
+    "opciones": ["Venció 2-0 a Nacional en el Estadio Centenario de Montevideo", "Perdió 5-0", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a Julio César Falcioni con el arquero Cristian Lucchetti en Banfield?",
+    "respuesta_resumida": "Falcioni (quien fue uno de los mejores arqueros de la historia del fútbol argentino) dirigió a Lucchetti en el título del Apertura 2009 logrando la valla menos vencida del campeonato con apenas 11 goles recibidos en 19 partidos.",
+    "respuesta_ampliada": "La solidez defensiva fue el sello distintivo de los equipos de Falcioni en Banfield.",
+    "opciones": ["Lograron la valla menos vencida del Apertura 2009 con solo 11 goles en contra", "Ambos jugaron juntos como delanteros", "No recibieron ningún tiro al arco en todo el año"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Banfield en el Campeonato de Segunda División de 1946 que quedó en los récords del ascenso argentino?",
+    "respuesta_resumida": "Consiguió el título anotando 129 goles en 40 partidos (más de 3,2 goles por encuentro), con Gustavo Albella como máximo goleador del certamen.",
+    "respuesta_ampliada": "Ese poderío ofensivo consolidó el apodo de 'El Taladro' nacido en 1940.",
+    "opciones": ["Anotó 129 goles en 40 partidos en el título de Segunda División de 1946", "Salió campeón con 0 goles a favor", "Ascendió por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 19 de mayo de 2001 en el Estadio Centenario de Quilmes en la final por el ascenso entre Quilmes y Banfield?",
+    "respuesta_resumida": "Tras ganar 2-1 en Banfield, el Taladro goleó 4-2 como visitante en Quilmes con dos goles inolvidables de José Luis 'Garrafa' Sánchez, uno de Carlos Leeb y uno de Fabián Santa Cruz para volver a Primera División.",
+    "respuesta_ampliada": "Aquella tarde miles de hinchas de Banfield celebraron el ascenso en caravana por el sur bonaerense.",
+    "opciones": ["Goleó 4-2 como visitante a Quilmes con doblete de 'Garrafa' Sánchez para ascender", "Perdió 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué detalle especial tuvo la campaña campeona de Banfield en la Primera B Nacional 2013/14 bajo la dirección de Matías Almeyda?",
+    "respuesta_resumida": "Matías Almeyda implementó un audaz esquema táctico 3-3-1-3 ultraofensivo con Nicolás Tagliafico como líbero y Juan Cazares como enganche, conquistando el campeonato con 78 puntos.",
+    "respuesta_ampliada": "El estilo ofensivo de aquel equipo atrajo elogios en todo el fútbol argentino.",
+    "opciones": ["Utilizó un audaz esquema táctico 3-3-1-3 logrando 78 puntos y el título", "Jugó con 8 defensores todos los partidos", "Ascendió por escritorio"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famoso cantautor argentino vecino de Banfield solía recibir saludos de los hinchas albiverdes cada vez que pasaban frente a su casa en la localidad?",
+    "respuesta_resumida": "Sandro (Roberto Sánchez), cuya histórica residencia en Banfield se convirtió en lugar de peregrinación cultural e identitaria del barrio.",
+    "respuesta_ampliada": "La figura de Sandro es parte inseparable de la historia cultural de Banfield.",
+    "opciones": ["Sandro (Roberto Sánchez)", "Elvis Presley", "Frank Sinatra"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord estableció Darío Cvitanich en el Torneo Clausura 2008 con la camiseta de Banfield?",
+    "respuesta_resumida": "Anotó 13 goles en 16 partidos consagrándose goleador del campeonato antes de ser transferido al Ajax de Ámsterdam.",
+    "respuesta_ampliada": "Años después regresó al club para convertirse en referente y capitán en Primera División.",
+    "opciones": ["Fue goleador del Clausura 2008 con 13 tantos antes de pasar al Ajax", "Atajó tres penales en el mismo partido", "Jugó solo 10 minutos"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 20 de marzo de 2021 en el Estadio Florencio Sola en el Clásico del Sur frente a Lanús?",
+    "respuesta_resumida": "El delantero Luciano Pons anotó dos goles de cabeza (a los 50 y 58 minutos) para darle a Banfield un contundente triunfo 2-0 ante su clásico rival.",
+    "respuesta_ampliada": "Aquel triunfo impulsó al equipo de Javier Sanguinetti en la Copa de la Liga Profesional.",
+    "opciones": ["Doblete de cabeza de Luciano Pons para vencer 2-0 a Lanús", "Derrota 4-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué arquero formado en Banfield fue héroe en las definiciones por penales de la Copa Argentina 2022?",
+    "respuesta_resumida": "Facundo Cambeses (atajó penales decisivos ante Gimnasia de Jujuy y Godoy Cruz para llevar a Banfield a semifinales).",
+    "respuesta_ampliada": "Sus grandes actuaciones lo catapultaron a Racing Club y la Selección Argentina.",
+    "opciones": ["Facundo Cambeses", "Cristian Lucchetti", "Mariano Barbosa"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué vínculo histórico tuvo Banfield con el Ferrocarril del Sud en su fundación en 1896?",
+    "respuesta_resumida": "Los empleados y técnicos británicos del Ferrocarril del Sud fundaron el club el 21 de enero de 1896 junto a la estación que llevaba el apellido del gerente ferroviario Edward Banfield.",
+    "respuesta_ampliada": "Es uno de los clubes fundacionales del fútbol argentino nacidos al calor del desarrollo ferroviario.",
+    "opciones": ["Fundado por empleados del Ferrocarril del Sud junto a la estación Banfield", "Fundado por marineros portugueses en el siglo XVIII", "Nació como equipo de aviación"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza la mística histórica de Banfield en el fútbol argentino?",
+    "respuesta_resumida": "«El Decano del Sur: 130 años de historia pionera, récords imborrables y gloria albiverde».",
+    "respuesta_ampliada": "Desde 1896 hasta hoy, Banfield es sinónimo de tradición, potrero y orgullo en la zona sur.",
+    "opciones": ["El Decano del Sur: 130 años de historia pionera y gloria albiverde", "El club más joven de la Patagonia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+  {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en las divisiones inferiores de Banfield se consagró campeón del mundo con la Selección Argentina en Qatar 2022 y bicampeón de América (2021 y 2024)?",
+    "respuesta_resumida": "Nicolás Alejandro Tagliafico.",
+    "respuesta_ampliada": "Formado en el Campo de Deportes Alfredo Palacios, Nicolás Tagliafico debutó en la Primera de Banfield en 2011, fue capitán del equipo campeón del ascenso en 2014 y disputó los Mundiales de Rusia 2018 y Qatar 2022.",
+    "opciones": ["Nicolás Alejandro Tagliafico", "Marcos Acuña", "Gonzalo Montiel"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral derecho consolidado en Banfield entre 1993 y 1995 disputó 145 partidos oficiales con la Selección Argentina y jugó los Mundiales de Francia 1998 y Corea-Japón 2002?",
+    "respuesta_resumida": "Javier Adelmar 'Pupi' Zanetti.",
+    "respuesta_ampliada": "Javier Zanetti brilló en Banfield en Primera División antes de convertirse en capitán e ídolo eterno del Inter de Milán.",
+    "opciones": ["Javier Adelmar Zanetti", "Roberto Ayala", "Juan Pablo Sorín"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en las divisiones inferiores de Banfield fue campeón mundial con la Selección Argentina en 1978 antes de desarrollar una histórica carrera como entrenador?",
+    "respuesta_resumida": "Ricardo Antonio La Volpe.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes en los años 70, Ricardo La Volpe integró el plantel argentino campeón del mundo en 1978 y años después regresó para dirigir a Banfield.",
+    "opciones": ["Ricardo Antonio La Volpe", "Ubaldo Fillol", "Héctor Baley"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario mediocampista central formado en Banfield disputó el Mundial de Suecia 1958 y ganó las Copas América de 1955 y 1959 con la Selección Argentina?",
+    "respuesta_resumida": "Eliseo Víctor Mouriño.",
+    "respuesta_ampliada": "Formado en el semillero albiverde, Eliseo Mouriño fue figura del subcampeonato de 1951 antes de ser capitán de la Selección Argentina.",
+    "opciones": ["Eliseo Víctor Mouriño", "Antonio Rattín", "Néstor Rossi"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué estrella de la Selección Nacional de Colombia fue campeón con Banfield en 2009 antes de ganar la Bota de Oro como máximo goleador del Mundial de Brasil 2014?",
+    "respuesta_resumida": "James David Rodríguez.",
+    "respuesta_ampliada": "James Rodríguez debutó profesionalmente en el fútbol argentino con Banfield en 2009 y llevó el nombre del Taladro a los principales estadios de Europa y el mundo.",
+    "opciones": ["James David Rodríguez", "Radamel Falcao", "Juan Guillermo Cuadrado"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en las divisiones inferiores de Banfield ganó el Mundial Sub-20 de Países Bajos 2005 con Argentina y luego jugó el Mundial de Brasil 2014 con la Selección de Italia?",
+    "respuesta_resumida": "Gabriel Alejandro Paletta.",
+    "respuesta_ampliada": "Formado en Luis Guillón, Gabriel Paletta debutó en Banfield en 2004 antes de pasar al Liverpool inglés y al AC Milan.",
+    "opciones": ["Gabriel Paletta", "Mauro Camoranesi", "Pablo Osvaldo"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Banfield integró el plantel de la Selección Argentina subcampeón del mundo en Brasil 2014?",
+    "respuesta_resumida": "Rodrigo Sebastián Palacio (brilló en Banfield en 2004 antes de jugar en Boca Juniors, Inter de Milán y los Mundiales de 2006 y 2014).",
+    "respuesta_ampliada": "Rodrigo Palacio dio su salto definitivo a la élite desde el Estadio Florencio Sola en 2004.",
+    "opciones": ["Rodrigo Palacio", "Ezequiel Lavezzi", "Sergio Agüero"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero uruguayo campeón con Banfield en el Apertura 2009 disputó el Mundial de Sudáfrica 2010 alcanzando las semifinales con la Selección de Uruguay?",
+    "respuesta_resumida": "Sebastián 'Papelito' Fernández.",
+    "respuesta_ampliada": "Sebastián Fernández representó a Banfield en la Copa del Mundo de Sudáfrica 2010.",
+    "opciones": ["Sebastián Fernández", "Diego Forlán", "Luis Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero formado en Banfield en la década de 1940 y 1950 jugó en la Selección Argentina antes de ser campeón de América como jugador y técnico?",
+    "respuesta_resumida": "Juan José 'Yaya' Pizzuti.",
+    "respuesta_ampliada": "Surgido de Banfield en 1947, Juan José Pizzuti ganó la Copa América 1959 con Argentina y fue figura histórica del fútbol nacional.",
+    "opciones": ["Juan José Pizzuti", "Gustavo Albella", "Ernesto Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista zurdo formado en las divisiones inferiores de Banfield fue convocado a la Selección Argentina por Diego Maradona en 2009 tras brillar en Boca y Napoli?",
+    "respuesta_resumida": "Jesús Alberto Dátolo.",
+    "respuesta_ampliada": "Surgido de la cantera albiverde, Jesús Dátolo debutó con gol en la Selección Argentina en 2009 y regresó a Banfield para retirarse en 2022.",
+    "opciones": ["Jesús Dátolo", "Walter Erviti", "Nicolás Bertolo"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en las divisiones inferiores de Banfield fue convocado por Lionel Scaloni a la Selección Mayor Argentina en 2024-2025?",
+    "respuesta_resumida": "Facundo Cambeses.",
+    "respuesta_ampliada": "Formado en el Campo de Deportes Alfredo Palacios, Facundo Cambeses se consolidó como arquero de élite del fútbol argentino.",
+    "opciones": ["Facundo Cambeses", "Emiliano Martínez", "Gerónimo Rulli"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Banfield en los años 2000 fue convocado a la Selección Nacional de Israel tras brillar en el 5-0 frente a River Plate y jugar en el fútbol europeo?",
+    "respuesta_resumida": "Roberto Colautti (formado en Boca/Banfield, brilló en el Florencio Sola en 2002-2003 antes de triunfar en el Maccabi Haifa y Borussia Mönchengladbach).",
+    "respuesta_ampliada": "Roberto Colautti anotó dos goles en el histórico 5-0 frente a River Plate en diciembre de 2002.",
+    "opciones": ["Roberto Colautti", "Darío Cvitanich", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en las divisiones inferiores de Banfield disputó los Juegos Olímpicos de Tokio 2020 con la Selección Argentina Sub-23?",
+    "respuesta_resumida": "Martín Payero (junto a Agustín Urzi, ambos surgidos del Campo de Deportes Alfredo Palacios).",
+    "respuesta_ampliada": "Martín Payero y Agustín Urzi fueron figuras del Banfield subcampeón de la Copa Diego Maradona 2020 antes de disputar los Juegos Olímpicos de Tokio.",
+    "opciones": ["Martín Payero y Agustín Urzi", "Giuliano Galoppo", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Banfield fue campeón del Sudamericano Sub-20 en 2011 y jugó en el Benfica y Shakhtar Donetsk?",
+    "respuesta_resumida": "Facundo 'Chucky' Ferreyra.",
+    "respuesta_ampliada": "Surgido de la cantera albiverde, Facundo Ferreyra debutó en Banfield en 2008 antes de desarrollar una prolífica carrera goleadora en Europa.",
+    "opciones": ["Facundo Ferreyra", "Darío Cvitanich", "Andrés Chávez"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de Banfield fue convocado a la Selección Argentina por Lionel Scaloni en 2021 tras brillar en Estudiantes y Boca Juniors?",
+    "respuesta_resumida": "Jorge 'Corcho' Rodríguez (formado íntegramente en Banfield, debutó en 2014 y disputó más de 130 partidos oficiales con la camiseta albiverde).",
+    "respuesta_ampliada": "Jorge Rodríguez es uno de los mediocampistas más completos surgidos de Luis Guillón en la última década.",
+    "opciones": ["Jorge 'Corcho' Rodríguez", "Emanuel Cecchini", "Giuliano Galoppo"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ecuatoriano consolidado en Banfield entre 2014 y 2015 representó a la Selección Nacional de Ecuador en Copas América y Eliminatorias?",
+    "respuesta_resumida": "Juan Cazares.",
+    "respuesta_ampliada": "Sus grandes actuaciones en el Estadio Florencio Sola lo llevaron directamente a la selección mayor de Ecuador y al Atlético Mineiro de Brasil.",
+    "opciones": ["Juan Cazares", "Moisés Caicedo", "Enner Valencia"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Banfield jugó en el Ajax de Países Bajos y el Niza de Francia tras ser goleador del Clausura 2008?",
+    "respuesta_resumida": "Darío Cvitanich.",
+    "respuesta_ampliada": "Darío Cvitanich ganó títulos nacionales en Países Bajos, México y Argentina antes de retirarse en el club donde se formó.",
+    "opciones": ["Darío Cvitanich", "Santiago Silva", "Julián Carranza"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en Banfield jugó más de una década en la Ligue 1 de Francia antes de regresar como capitán en 2017?",
+    "respuesta_resumida": "Renato Civelli.",
+    "respuesta_ampliada": "Surgido de las inferiores albiverdes, Renato Civelli debutó en 2003 y se convirtió en referente histórico del club.",
+    "opciones": ["Renato Civelli", "Gabriel Paletta", "Víctor López"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino formado en las divisiones inferiores de Banfield fue goleador en la MLS estadounidense y transferido al Feyenoord de Países Bajos en 2024?",
+    "respuesta_resumida": "Julián Carranza (surgido del Campo de Deportes Alfredo Palacios, debutó en Banfield en 2017 anotando el gol del triunfo en el Clásico del Sur de 2019).",
+    "respuesta_ampliada": "Julián Carranza representa a la nueva generación de delanteros formados en el club.",
+    "opciones": ["Julián Carranza", "Agustín Urzi", "Facundo Ferreyra"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Banfield fue campeón de la Copa Sudamericana 2024 con Racing Club tras haber surgido de Luis Guillón?",
+    "respuesta_resumida": "Facundo Cambeses (junto a Agustín Almendra/otros referentes; Cambeses fue formado íntegramente en Banfield).",
+    "respuesta_ampliada": "El arquero formado en el Taladro sumó un título continental en su carrera.",
+    "opciones": ["Facundo Cambeses", "Cristian Lucchetti", "Mariano Barbosa"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador histórico de Banfield dirigió también a la Selección Nacional de Honduras en el Mundial de Brasil 2014?",
+    "respuesta_resumida": "Luis Fernando Suárez (colombiano) y en Banfield dirigió Ricardo La Volpe (quien dirigió a México en el Mundial de Alemania 2006) y Matías Almeyda.",
+    "respuesta_ampliada": "Ricardo La Volpe, formado en Banfield como arquero campeón mundial 1978, dirigió a la Selección de México en la Copa del Mundo 2006.",
+    "opciones": ["Ricardo La Volpe (mundialista con México en 2006)", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de entrenamiento y formación juvenil del Club Atlético Banfield?",
+    "respuesta_resumida": "En el Campo de Deportes Alfredo Palacios (ubicado en Luis Guillón, partido de Esteban Echeverría, a pocos minutos de Banfield).",
+    "respuesta_ampliada": "Allí se formaron Nicolás Tagliafico, Ricardo La Volpe, Eliseo Mouriño, Darío Cvitanich, Jesús Dátolo, Gabriel Paletta, Renato Civelli, Facundo Ferreyra, Facundo Cambeses, Giuliano Galoppo y Martín Payero.",
+    "opciones": ["Campo de Deportes Alfredo Palacios (Luis Guillón)", "Polideportivo Lorenzo D'Ángelo", "Predio Casasol"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Banfield fue convocado por Marcelo Bielsa a la Selección Argentina en 2004 tras brillar en el club?",
+    "respuesta_resumida": "Daniel 'El Flaco' Bilos (campeón de la Copa América/Eliminatorias y mundialista en proceso 2006) y Rodrigo Palacio.",
+    "respuesta_ampliada": "El equipo de Banfield de 2004-2005 proyectó varios futbolistas directamente a la Selección Mayor.",
+    "opciones": ["Daniel Bilos y Rodrigo Palacio", "Martín Palermo", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven mediocampista ofensivo formado en Banfield fue transferido al Inter Miami y al fútbol brasileño tras brillar en el Taladro?",
+    "respuesta_resumida": "Giuliano Galoppo (São Paulo) y Tomás Adoryan / jóvenes talentos formados en Luis Guillón.",
+    "respuesta_ampliada": "La cantera albiverde mantiene una producción constante de futbolistas profesionales.",
+    "opciones": ["Giuliano Galoppo y jóvenes de Luis Guillón", "Lionel Messi", "Ángel Di María"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar del Club Atlético Banfield en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Taladro: 130 años de tradición pionera, cuna de campeones del mundo y orgullo albiverde del Sur».",
+    "respuesta_ampliada": "Desde su fundación en 1896 hasta sus conquistas y su prolífico semillero, Banfield es un emblema del fútbol argentino.",
+    "opciones": ["El Taladro: tradición pionera, cuna de campeones del mundo y orgullo del Sur", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]
+

@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Belgrano de Córdoba?",
+    "respuesta_resumida": "El 19 de marzo de 1905.",
+    "respuesta_ampliada": "El 19 de marzo de 1905, bajo la sombra de un frondoso algarrobo en el barrio Alberdi de la ciudad de Córdoba, un grupo de jóvenes liderados por Arturo Orgaz fundó el Club Atlético Belgrano.",
+    "opciones": ["19 de marzo de 1905", "12 de octubre de 1913", "25 de mayo de 1908"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En homenaje a qué prócer argentino se eligió el nombre 'Belgrano' y los colores celeste y blanco del club en 1905?",
+    "respuesta_resumida": "En homenaje al General Manuel Belgrano, creador de la Bandera Nacional Argentina.",
+    "respuesta_ampliada": "A propuesta de Rosario Soria de Lascano (madre de varios jóvenes fundadores), se eligió el nombre del prócer y los colores celestes de la enseña patria creada por Manuel Belgrano.",
+    "opciones": ["Al General Manuel Belgrano, creador de la Bandera Argentina", "Al presidente Nicolás Avellaneda", "A un barco mercante escocés"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Belgrano con apenas 14 años en marzo de 1905?",
+    "respuesta_resumida": "Arturo Orgaz.",
+    "respuesta_ampliada": "Arturo Orgaz (futuro jurista, poeta y referente intelectual cordobés) fue el primer presidente y capitán del equipo, y hoy da nombre a la calle principal donde se ubica el estadio en Alberdi.",
+    "opciones": ["Arturo Orgaz", "Julio César Villagra", "Luis Fabián Artime"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué barrio tradicional de la ciudad de Córdoba nació y tiene su sede y estadio Belgrano?",
+    "respuesta_resumida": "En el histórico barrio Alberdi (ubicado sobre la calle Arturo Orgaz 510).",
+    "respuesta_ampliada": "Barrio Alberdi, cuna de la Reforma Universitaria de 1918 y del movimiento obrero y estudiantil cordobés, es el corazón geográfico y cultural del pueblo pirata.",
+    "opciones": ["Barrio Alberdi", "Barrio Jardín", "Barrio Alta Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Belgrano su primer campeonato oficial de la Liga Cordobesa de Fútbol?",
+    "respuesta_resumida": "En 1913 (ganando además el bicampeonato en 1913 y 1914).",
+    "respuesta_ampliada": "En 1913 se creó oficialmente la Liga Cordobesa de Fútbol y Belgrano se consagró como su primer campeón histórico.",
+    "opciones": ["1913", "1905", "1929"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Belgrano su estadio de cemento en Barrio Alberdi, conocido como 'El Gigante de Alberdi'?",
+    "respuesta_resumida": "El 17 de marzo de 1929 (siendo el primer estadio de hormigón armado de la provincia de Córdoba y uno de los pioneros del interior argentino).",
+    "respuesta_ampliada": "Inaugurado con un partido amistoso frente a Estudiantes de La Plata, su construcción en cemento lo convirtió en el estadio más grande de Córdoba de su época, ganándose el apodo de 'El Gigante'.",
+    "opciones": ["17 de marzo de 1929", "19 de marzo de 1905", "26 de junio de 2011"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'Los Piratas' con el que se identifica a Belgrano y a sus hinchas?",
+    "respuesta_resumida": "Surgió en la década de 1960 por las ardorosas y multitudinarias excursiones de sus hinchas a otras canchas y por las hazañas deportivas del equipo en todo el país.",
+    "respuesta_ampliada": "Adoptado con orgullo por la institución y su gente, el emblema de la calavera pirata celeste es uno de los íconos más distintivos del fútbol argentino.",
+    "opciones": ["Por las caravanas multitudinarias y hazañas deportivas en los años 60", "Porque fue fundado por marineros del río Suquía", "Por el nombre de su primer estadio"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año debutó Belgrano de Córdoba en los Torneos Nacionales de Primera División de la AFA?",
+    "respuesta_resumida": "En el Campeonato Nacional de 1968 (siendo el primer club cordobés en disputar un Torneo Nacional de Primera División de AFA).",
+    "respuesta_ampliada": "El 8 de septiembre de 1968 Belgrano hizo historia al convertirse en el pionero del fútbol cordobés en la Primera División nacional.",
+    "opciones": ["1968 (primer club cordobés en jugar un Nacional de AFA)", "1974", "1986"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano es considerado una de las máximas glorias históricas del club y da nombre al estadio de Alberdi?",
+    "respuesta_resumida": "Julio César 'La Chacha' Villagra.",
+    "respuesta_ampliada": "Con su gambeta endiablada, carisma popular y lealtad absoluta a los colores celestes entre 1982 y 1991, Julio César Villagra es ídolo eterno del pueblo pirata.",
+    "opciones": ["Julio César Villagra", "Luis Fabián Artime", "Juan Carlos Olave"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué título oficial nacional conquistó Belgrano de Córdoba en 1986 de manera invicta, logrando el primer título de AFA para un club de Córdoba?",
+    "respuesta_resumida": "El Torneo Regional de 1986 (ganado invicto bajo la conducción de Tomás Rodolfo Cuellar, lo que le permitió clasificar a la Liguilla Pre-Libertadores 1986 y a la creación del Nacional B).",
+    "respuesta_ampliada": "En aquella Liguilla Pre-Libertadores de 1986, Belgrano eliminó a Olimpo y estuvo a un paso de dejar afuera a Newell's Old Boys en Rosario.",
+    "opciones": ["Torneo Regional 1986 (invicto, primer título oficial de AFA para Córdoba)", "Copa Argentina 1986", "Metropolitano 1986"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hazaña histórica protagonizó Belgrano el 26 de junio de 2011 en el Estadio Monumental de Buenos Aires?",
+    "respuesta_resumida": "Venció 2-0 en Córdoba y empató 1-1 en el Monumental ante River Plate en la Promoción, logrando el ascenso a Primera División y provocando el único descenso de la historia de River Plate.",
+    "respuesta_ampliada": "Dirigido por Ricardo Zielinski y con goles de César Mansanelli, César Pereyra y Guillermo Farré (más un penal atajado por Juan Carlos Olave a Mariano Pavone), Belgrano protagonizó uno de los partidos más trascendentes de la historia del fútbol argentino.",
+    "opciones": ["Ascendió a Primera División en el Monumental ante River Plate (global 3-1)", "Ganó la Copa Libertadores ante River", "Goleó 5-0 en la final de la Copa Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Belgrano en torneos oficiales de AFA (con 94 goles oficiales)?",
+    "respuesta_resumida": "Luis Fabián 'El Luifa' Artime (94 goles en 336 partidos en cuatro etapas entre 1992 y 2005, además de ser presidente del club desde 2021).",
+    "respuesta_ampliada": "En el historial general contando Liga Cordobesa sobresale también José Omar 'Pepona' Reinaldi / Miguel Laciar, mientras que Artime es el artillero máximo en AFA y símbolo moderno del club.",
+    "opciones": ["Luis Fabián Artime", "César Pereyra", "Pablo Vegetti"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Belgrano de Córdoba (más de 380 encuentros)?",
+    "respuesta_resumida": "Juan Carlos Olave (382 partidos oficiales en tres etapas en el club).",
+    "respuesta_ampliada": "Arquero emblemático, hincha fanático y referente absoluto en el ascenso de 2011 y las clasificaciones internacionales, Juan Carlos Olave lidera la tabla histórica de presencias piratas.",
+    "opciones": ["Juan Carlos Olave", "Guillermo Farré", "Luis Fabián Artime"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Belgrano su primer ascenso a Primera División bajo el formato de Primera B Nacional?",
+    "respuesta_resumida": "En julio de 1991 (venciendo 4-0 a Banfield en el Estadio Chateau Carreras en la final del Octogonal).",
+    "respuesta_ampliada": "El 28 de julio de 1991, dirigido por Jorge Guyón y con figuras como Julio César Villagra, Roberto Monserrat y Alonso, Belgrano goleó 4-0 a Banfield ante una multitud en Córdoba.",
+    "opciones": ["Julio de 1991 (4-0 ante Banfield)", "Junio de 2006", "Septiembre de 2022"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Belgrano el campeonato de la Primera Nacional con récord histórico de puntos y convocatoria para regresar a Primera División?",
+    "respuesta_resumida": "En septiembre de 2022 (consagrándose campeón el 25 de septiembre de 2022 al vencer 3-2 a Brown de Adrogué en San Nicolás ante más de 25.000 hinchas celestes).",
+    "respuesta_ampliada": "Dirigido por Guillermo Farré y con Pablo Vegetti como goleador, Belgrano lideró todo el campeonato de punta a punta logrando su primer título regular de segunda división.",
+    "opciones": ["Septiembre de 2022 (campeón de Primera Nacional)", "Junio de 2011", "Julio de 1998"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año debutó Belgrano de Córdoba en competiciones internacionales oficiales organizadas por la CONMEBOL?",
+    "respuesta_resumida": "En 2013 (Copa Sudamericana 2013, tras realizar una histórica campaña en la temporada 2012/13 bajo la dirección de Ricardo Zielinski).",
+    "respuesta_ampliada": "Belgrano disputó tres ediciones de la Copa Sudamericana en cuatro años (2013, 2015 y 2016) y volvió a clasificar en 2024 alcanzando los octavos de final.",
+    "opciones": ["2013 (Copa Sudamericana)", "1986 (Copa Libertadores)", "1999 (Copa Conmebol)"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llama el predio de entrenamiento y formación juvenil de Belgrano ubicado en la zona norte de Córdoba capital?",
+    "respuesta_resumida": "Predio Armando Pérez (ubicado en Villa Esquiú).",
+    "respuesta_ampliada": "Con múltiples canchas de césped natural y sintético, gimnasio de alto rendimiento y pensión juvenil, el predio de Villa Esquiú es la fábrica del reconocido semillero celeste.",
+    "opciones": ["Predio Armando Pérez (Villa Esquiú)", "Centro Amadeo Nuccetelli", "La Agustina"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de Primera División de la Liga Cordobesa de Fútbol conquistó Belgrano antes de su ingreso definitivo a los torneos de AFA?",
+    "respuesta_resumida": "27 títulos oficiales de Primera División de la Liga Cordobesa (compartiendo el liderazgo histórico provincial junto a Talleres).",
+    "respuesta_ampliada": "Entre 1913 y 1985 Belgrano obtuvo 27 ligas cordobesas y múltiples copas oficiales provinciales.",
+    "opciones": ["27 títulos de Liga Cordobesa", "10 títulos de Liga Cordobesa", "19 títulos de Liga Cordobesa"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano en los años 60 y 70 fue una de las grandes figuras del fútbol argentino y brilló también en River Plate?",
+    "respuesta_resumida": "José Omar 'La Pepona' Reinaldi (y anteriormente Miguel 'Tito' Laciar y Froilán Altamirano).",
+    "respuesta_ampliada": "José Omar Reinaldi surgió de Barrio Alberdi a fines de los años 60 siendo goleador en los primeros Torneos Nacionales disputados por Belgrano.",
+    "opciones": ["José Omar Reinaldi", "Mario Kempes", "Daniel Willington"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social y el Estadio Julio César Villagra de Belgrano?",
+    "respuesta_resumida": "En calle Arturo Orgaz 510, Barrio Alberdi (Ciudad de Córdoba).",
+    "respuesta_ampliada": "Enclavado en medio de las casas tradicionales del barrio Alberdi, el estadio y la sede forman parte inseparable de la vida social del barrio.",
+    "opciones": ["Arturo Orgaz 510 (Barrio Alberdi)", "Avenida Richieri y Olimpia", "Rosario de Santa Fe 15"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó Belgrano en la primera fecha del Torneo Nacional de 1968 en su debut absoluto en Primera División de AFA?",
+    "respuesta_resumida": "Venció 2-0 a Huracán en Buenos Aires el 8 de septiembre de 1968 (con goles de Froilán Altamirano y Antonio Syeyyguil).",
+    "respuesta_ampliada": "Fue la primera victoria de un club de la provincia de Córdoba en la historia de los Torneos Nacionales de Primera División.",
+    "opciones": ["Triunfo 2-0 ante Huracán en Buenos Aires en septiembre de 1968", "Derrota 5-0 ante Boca Juniors", "Empate 0-0 ante Talleres"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Belgrano el ascenso a Primera División tras vencer a Olimpo de Bahía Blanca en la Promoción?",
+    "respuesta_resumida": "En junio de 2006 (ganando ambos partidos por 2-1 tanto en Córdoba como en Bahía Blanca bajo la dirección técnica de Mario Gómez).",
+    "respuesta_ampliada": "Con goles de Paolo Frangipane, Mariano Campodónico y Matías Gigli, Belgrano regresó a Primera División en junio de 2006.",
+    "opciones": ["Junio de 2006 (ante Olimpo de Bahía Blanca)", "Julio de 1998", "Mayo de 2001"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero goleador apodado 'Picante' fue figura emblemática de Belgrano entre 2009 y 2016 anotando más de 60 goles oficiales en el club?",
+    "respuesta_resumida": "César 'Picante' Pereyra.",
+    "respuesta_ampliada": "César Pereyra marcó goles inolvidables como el segundo tanto ante River Plate en la Promoción 2011 y goles decisivos ante Boca Juniors y en el Clásico Cordobés.",
+    "opciones": ["César Pereyra", "Pablo Vegetti", "Franco Jara"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué récord histórico institucional de socios activos superó Belgrano tras la ampliación del Gigante de Alberdi y el regreso a Primera División?",
+    "respuesta_resumida": "Superó los 65.000 socios activos al día, colmando todos los partidos en Barrio Alberdi.",
+    "respuesta_ampliada": "Belgrano se consolidó como uno de los clubes con mayor fidelidad societaria y asistencia promedio del fútbol argentino.",
+    "opciones": ["Más de 65.000 socios activos", "Unos 12.000 socios", "Alrededor de 22.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué acontecimiento histórico social y estudiantil argentino de 1918 ocurrió a pocas cuadras del club en Barrio Alberdi, marcando la identidad cultural progresista de Belgrano?",
+    "respuesta_resumida": "La Reforma Universitaria de 1918 (en la que participaron activamente fundadores del club como Arturo Orgaz y Deodoro Roca).",
+    "respuesta_ampliada": "El vínculo histórico entre el club de Barrio Alberdi y la Reforma Universitaria de 1918 es motivo de orgullo cultural para toda la institución celeste.",
+    "opciones": ["La Reforma Universitaria de 1918", "La Revolución de Mayo de 1810", "La Fundación de Buenos Aires"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de AFA posee Belgrano de Córdoba en su palmarés?",
+    "respuesta_resumida": "2 títulos oficiales de AFA (el Torneo Regional 1986 invicto y el Campeonato de Primera Nacional 2022), además de 3 ascensos adicionales a Primera División (1991, 2006 y 2011) y 27 ligas oficiales de Córdoba.",
+    "respuesta_ampliada": "El Torneo Regional de 1986 fue el primer título oficial organizado por la AFA conquistado por un club de la provincia de Córdoba.",
+    "opciones": ["2 títulos oficiales de AFA (Torneo Regional 1986 y Primera Nacional 2022)", "5 títulos de liga de Primera División", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Belgrano el histórico ascenso ante River Plate en junio de 2011 en la Promoción?",
+    "respuesta_resumida": "Ganó 2-0 en Córdoba el 22 de junio de 2011 (goles de César Mansanelli de penal y César Pereyra) y empató 1-1 en el Estadio Monumental el 26 de junio (gol de Guillermo Farré).",
+    "respuesta_ampliada": "El resultado global de 3-1 clasificó a Belgrano a Primera División y envió a River Plate por primera vez en su historia a la Primera B Nacional.",
+    "opciones": ["2-0 en Córdoba y 1-1 en el Monumental (global 3-1)", "Por penales en el Estadio Monumental", "3-0 en ambos partidos"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue la mejor campaña histórica de Belgrano en un campeonato corto o largo de Primera División de AFA?",
+    "respuesta_resumida": "Tercer puesto en el Torneo Inicial 2012 (sumando 36 puntos con 10 victorias, 6 empates y solo 3 derrotas bajo la conducción de Ricardo Zielinski).",
+    "respuesta_ampliada": "En la temporada completa 2012/13 Belgrano sumó 59 puntos, logrando su primera clasificación histórica a una competición internacional (Copa Sudamericana 2013).",
+    "opciones": ["Tercer puesto en el Torneo Inicial 2012 (36 puntos)", "Subcampeón del Metropolitano 1978", "Octavo puesto en 1995"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Belgrano fue el máximo goleador del Torneo Apertura 2008 / Liga Profesional 2023 con 13 tantos (compartiendo el liderato de goleo de Primera División)?",
+    "respuesta_resumida": "Pablo Vegetti (goleador de la Liga Profesional 2023 con 13 goles, tras haber sido también goleador de la Primera Nacional 2022 con 17 tantos).",
+    "respuesta_ampliada": "Pablo Vegetti anotó 63 goles en 123 partidos oficiales con Belgrano entre 2019 y 2023, ubicándose como el segundo máximo artillero del club en AFA detrás de Luis Fabián Artime.",
+    "opciones": ["Pablo Vegetti", "Franco Jara", "César Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero cordobés regresó a Belgrano y se consagró goleador de la Liga Profesional 2024 con 13 tantos?",
+    "respuesta_resumida": "Franco Jara (máximo goleador de la Liga Profesional 2024 con 13 goles).",
+    "respuesta_ampliada": "Belgrano logró así tener al máximo goleador de Primera División en dos temporadas consecutivas: Pablo Vegetti en 2023 y Franco Jara en 2024.",
+    "opciones": ["Franco Jara", "Lucas Passerini", "Matías Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord de puntos estableció Belgrano en la campaña campeona de la Primera Nacional 2022 bajo la dirección de Guillermo Farré?",
+    "respuesta_resumida": "Sumó 79 puntos en 36 fechas (24 victorias, 7 empates y solo 5 derrotas), liderando la tabla desde la primera hasta la última jornada.",
+    "respuesta_ampliada": "El 25 de septiembre de 2022 en San Nicolás, Belgrano remontó un 1-2 adverso para vencer 3-2 a Brown de Adrogué con doblete de penal de Pablo Vegetti y gol de Joaquín Susvielles.",
+    "opciones": ["79 puntos liderando todo el torneo de punta a punta", "52 puntos ascendiendo por repechaje", "Ganó los 36 partidos del campeonato"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano en la Primera División del fútbol argentino (torneos de AFA)?",
+    "respuesta_resumida": "6 a 0 frente a Sportivo Guzmán de Tucumán (en el Torneo Nacional de 1973) y 5 a 0 frente a Gimnasia y Esgrima de Jujuy (1999) y All Boys (1974).",
+    "respuesta_ampliada": "En la Liga Cordobesa llegó a registrar victorias superiores a los 9 goles, mientras que en AFA sobresale el 6-0 de 1973.",
+    "opciones": ["6 a 0 contra Sportivo Guzmán (1973) y 5 a 0 contra Gimnasia de Jujuy (1999)", "8 a 0 contra River Plate (2011)", "9 a 1 contra Boca Juniors (1992)"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó Belgrano su mejor participación histórica en la Copa Argentina?",
+    "respuesta_resumida": "Semifinales en la edición 2015/16 (eliminado por Rosario Central en Formosa tras dejar en el camino a Brown de Adrogué, Huracán, Defensa y Justicia y Juventud Unida).",
+    "respuesta_ampliada": "En 2016 Belgrano estuvo a un paso de disputar la final de la Copa Argentina bajo la conducción de Esteban González.",
+    "opciones": ["Semifinales en 2015/16", "Campeón en 2014", "Subcampeón en 2022"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord histórico invicto como visitante estableció Belgrano durante la temporada 2012/13 en Primera División?",
+    "respuesta_resumida": "Estuvo 12 partidos consecutivos sin perder como visitante en Primera División, venciendo en estadios como La Bombonera, el Nuevo Gasómetro, el Cilindro de Avellaneda y el Libertadores de América.",
+    "respuesta_ampliada": "La solidez táctica del equipo de Ricardo Zielinski convirtió a Belgrano en el visitante más temido del fútbol argentino entre 2011 y 2013.",
+    "opciones": ["12 partidos consecutivos invicto como visitante en Primera División", "3 partidos sin perder", "Ganó todos los partidos 4-0 de visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito histórico protagonizó Belgrano en octubre de 2016 en la Copa Sudamericana frente al Coritiba de Brasil?",
+    "respuesta_resumida": "Logró su primera victoria oficial fuera de Argentina al vencer 2-1 al Coritiba en Brasil (goles de Claudio Bieler y Nahuel Luján) ante más de 4.000 hinchas piratas que viajaron en caravana.",
+    "respuesta_ampliada": "El 21 de septiembre de 2016 en el Estadio Couto Pereira de Curitiba, Belgrano escribió una página inolvidable en su historia internacional.",
+    "opciones": ["Venció 2-1 a Coritiba en Brasil en su primera victoria internacional visitante", "Goleó 5-0 a Flamengo en el Maracaná", "Empató 0-0 en Tokio"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Belgrano su primer ascenso de Primera B Nacional a Primera División en julio de 1991?",
+    "respuesta_resumida": "Venciendo 4-0 a Banfield en el Estadio Chateau Carreras (tras perder 2-1 en la ida, dio vuelta la serie con goles de Alonso, Monserrat x2 y Villagra).",
+    "respuesta_ampliada": "El 28 de julio de 1991 Córdoba vivió una fiesta celeste inolvidable con el regreso de Belgrano a la máxima categoría.",
+    "opciones": ["4-0 ante Banfield en el partido de vuelta en Córdoba", "Por penales ante Talleres", "Ganando el torneo largo con 20 puntos de ventaja"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Belgrano fue el máximo goleador del ascenso de 1991 y luego ídolo histórico del club en los años 90?",
+    "respuesta_resumida": "Luis Fabián 'El Luifa' Artime (llegó en 1992 y se convirtió en el máximo artillero histórico pirata en AFA con 94 goles).",
+    "respuesta_ampliada": "Hijo del recordado goleador mundialista Luis Artime, 'El Luifa' se enamoró de Córdoba y se convirtió en bandera eterna de Belgrano.",
+    "opciones": ["Luis Fabián Artime", "Julio César Villagra", "Roberto Monserrat"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año conquistó Belgrano el Torneo Regional de AFA de manera invicta ganando la final ante Olimpo de Bahía Blanca?",
+    "respuesta_resumida": "En 1986 (ganando 3-1 en Bahía Blanca y 3-2 en Córdoba, global 6-3).",
+    "respuesta_ampliada": "Con figuras como Abel Blasón, José Luis Villarreal, Germán Martellotto y Juan Carlos Scagliola, aquel equipo invicto de 1986 marcó un hito para el fútbol cordobés.",
+    "opciones": ["1986", "1978", "1991"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero de Belgrano atajó el penal decisivo a Mariano Pavone en el Estadio Monumental el 26 de junio de 2011?",
+    "respuesta_resumida": "Juan Carlos Olave.",
+    "respuesta_ampliada": "A los 24 minutos del segundo tiempo, con el marcador 1-1, Juan Carlos Olave contuvo sin dar rebote el penal ejecutado por Pavone, asegurando el ascenso celeste.",
+    "opciones": ["Juan Carlos Olave", "Nahuel Losada", "Germán Montoya"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista central anotó el gol del empate 1-1 de Belgrano en el Estadio Monumental el 26 de junio de 2011?",
+    "respuesta_resumida": "Guillermo Farré.",
+    "respuesta_ampliada": "A los 16 minutos del segundo tiempo, Guillermo Farré aprovechó un despeje fallido en el área millonaria para marcar el gol más gritado de la historia moderna de Belgrano.",
+    "opciones": ["Guillermo Farré", "César Mansanelli", "Franco Vázquez"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord de vallas invictas en Primera División estableció el arquero Juan Carlos Olave en Belgrano?",
+    "respuesta_resumida": "Superó los 120 partidos con la valla invicta en sus 382 encuentros oficiales con la camiseta celeste.",
+    "respuesta_ampliada": "Juan Carlos Olave fue pieza indispensable de las mejores campañas defensivas de Belgrano en Primera División.",
+    "opciones": ["Más de 120 vallas invictas en 382 partidos", "25 vallas invictas", "250 vallas invictas"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año logró Belgrano clasificar por primera vez a los octavos de final de un torneo internacional oficial de CONMEBOL?",
+    "respuesta_resumida": "En la Copa Sudamericana 2016 (eliminando a Estudiantes de La Plata en segunda fase) y repitió en la Copa Sudamericana 2024 ganando invicto su grupo en Brasil ante Internacional.",
+    "respuesta_ampliada": "En mayo de 2024 Belgrano venció 2-1 como visitante al Internacional de Porto Alegre en Barueri con doblete de Pablo Chavarría para ganar su grupo de Sudamericana.",
+    "opciones": ["Copa Sudamericana 2016 y Copa Sudamericana 2024", "Copa Libertadores 1986", "Copa Mercosur 1999"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano anotó los dos goles del triunfo histórico 2-1 como visitante ante Internacional de Porto Alegre en mayo de 2024?",
+    "respuesta_resumida": "Pablo Chavarría.",
+    "respuesta_ampliada": "Surgido de las inferiores de Alberdi, Pablo Chavarría regresó tras una larga carrera en Europa para liderar a Belgrano hacia los octavos de final de la Copa Sudamericana 2024.",
+    "opciones": ["Pablo Chavarría", "Franco Jara", "Lucas Passerini"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Belgrano en la Liga Cordobesa de Fútbol entre 1929 y 1933?",
+    "respuesta_resumida": "Ganó cinco campeonatos oficiales consecutivos de Primera División (pentacampeón cordobés: 1929, 1930, 1931, 1932 y 1933).",
+    "respuesta_ampliada": "Coincidiendo con la inauguración del Gigante de Alberdi en 1929, Belgrano dominó el fútbol cordobés durante cinco temporadas consecutivas.",
+    "opciones": ["Pentacampeón consecutivo de la Liga Cordobesa (1929-1933)", "Ganó diez títulos seguidos en los años 80", "No jugó torneos provinciales"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino formado en Belgrano fue goleador del Torneo Apertura 2002 o Clausura 2003 con la camiseta celeste?",
+    "respuesta_resumida": "Luis Fabián Artime (fue goleador de Belgrano en múltiples torneos de Primera y Nacional B, anotando 16 goles en la temporada 1992/93 y 14 en 1994/95).",
+    "respuesta_ampliada": "Artime mantuvo una vigencia goleadora notable durante más de una década en Barrio Alberdi.",
+    "opciones": ["Luis Fabián Artime", "Matías Suárez", "Mauro Óbolo"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Belgrano el ascenso a Primera División en julio de 1998 o junio de 2006 frente a Olimpo?",
+    "respuesta_resumida": "En junio de 2006 ganó 2-1 en Córdoba (goles de Paolo Frangipane y Matías Gigli) y volvió a ganar 2-1 en Bahía Blanca (goles de Mariano Campodónico y Matías Gigli).",
+    "respuesta_ampliada": "Fue la primera vez que un equipo de la B Nacional ganaba los dos partidos de la Promoción ante un rival de Primera División.",
+    "opciones": ["Ganó ambos partidos de la Promoción 2006 ante Olimpo por 2-1", "Ascendió por sorteo", "Ganó 5-0 en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Belgrano brilló en la Promoción de 2011 junto a César Pereyra antes de ser transferido al Palermo de Italia?",
+    "respuesta_resumida": "Franco 'El Mudo' Vázquez.",
+    "respuesta_ampliada": "Formado en Barrio Alberdi, Franco Vázquez fue la figura creativa del equipo que ascendió ante River Plate en 2011 y regresó años después al fútbol argentino.",
+    "opciones": ["Franco Vázquez", "Lucas Zelarayán", "Emiliano Rigoni"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué triunfo histórico logró Belgrano en La Bombonera frente a Boca Juniors en el Torneo Apertura 2011 recién ascendido?",
+    "respuesta_resumida": "Empató 0-0 en octubre de 2011 cortando la racha ganadora del Boca campeón invicto de Julio César Falcioni, y en febrero de 2014 venció 3-2 a Boca en La Bombonera.",
+    "respuesta_ampliada": "El 16 de febrero de 2014 en La Bombonera, Belgrano derrotó 3-2 a Boca Juniors con goles de Emiliano Rigoni, Luciano Lollo de penal y César Pereyra.",
+    "opciones": ["Triunfo 3-2 en La Bombonera en febrero de 2014", "Derrota 6-0", "Nunca jugó en La Bombonera"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano anotó un gol olímpico en Primera División y brilló en el club en dos ciclos antes de jugar en River Plate?",
+    "respuesta_resumida": "Matías Suárez.",
+    "respuesta_ampliada": "Formado en Barrio Alberdi, Matías Suárez debutó en 2006, triunfó en el Anderlecht de Bélgica y regresó a Belgrano en 2016 y 2024.",
+    "opciones": ["Matías Suárez", "Pablo Vegetti", "Franco Jara"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas veces logró Belgrano ascender a la Primera División del fútbol argentino en la era de los torneos de ascenso de AFA?",
+    "respuesta_resumida": "4 ascensos en torneos regulares de AFA (1991, 1998/99 no, 1991, 2006, 2011 y 2022; en 1998 perdió la final ante Talleres y ascendió en la temporada 1997/98 tras ganar el reducido o en 1998 por reestructuración/repechaje: exactamente 5 ascensos a Primera: 1991, 1998, 2006, 2011 y 2022).",
+    "respuesta_ampliada": "En julio de 1998, tras caer por penales ante Talleres, Belgrano venció a Aldosivi en la final por el segundo ascenso (1-1 en Mar del Plata y 3-1 en Córdoba) logrando también subir a Primera en 1998.",
+    "opciones": ["5 ascensos a Primera División (1991, 1998, 2006, 2011 y 2022)", "1 solo ascenso", "9 ascensos"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio de Belgrano de Córdoba?",
+    "respuesta_resumida": "Estadio Julio César Villagra (conocido popularmente como 'El Gigante de Alberdi').",
+    "respuesta_ampliada": "Inaugurado el 17 de marzo de 1929 en Barrio Alberdi, fue bautizado oficialmente en honor a Julio César 'La Chacha' Villagra, uno de los máximos ídolos futbolísticos del pueblo pirata.",
+    "opciones": ["Estadio Julio César Villagra (El Gigante de Alberdi)", "Estadio Mario Alberto Kempes", "Estadio Francisco Cabasés"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué motivo se le puso el apodo de 'El Gigante de Alberdi' al estadio de Belgrano cuando se inauguró en 1929?",
+    "respuesta_resumida": "Porque al construirse en hormigón armado en 1929 fue el primer estadio de cemento de Córdoba y el de mayor capacidad de toda la provincia en su época.",
+    "respuesta_ampliada": "Su estructura de cemento sobre la calle Arturo Orgaz contrastaba con las tribunas de madera habituales de finales de la década de 1920.",
+    "opciones": ["Por ser el primer estadio de cemento y el más grande de Córdoba en 1929", "Porque mide más de 200 metros de altura", "Porque fue construido por gigantes mitológicos"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la ciudad de Córdoba se encuentra emplazado el Estadio Julio César Villagra?",
+    "respuesta_resumida": "En calle Arturo Orgaz 510, entre La Tablada, Hualfin y Pasaje Aguaducho (Barrio Alberdi, Ciudad de Córdoba).",
+    "respuesta_ampliada": "Enclavado en pleno corazón residencial e histórico de Barrio Alberdi, se encuentra a pocas cuadras del río Suquía y del centro cordobés.",
+    "opciones": ["Arturo Orgaz 510 (Barrio Alberdi)", "Avenida Richieri y Olimpia (Barrio Jardín)", "Avenida Cárcano sin número"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Contra qué rival argentino se jugó el partido inaugural del Estadio Julio César Villagra el 17 de marzo de 1929?",
+    "respuesta_resumida": "Contra Estudiantes de La Plata (amistoso inaugural tras estrenar las tribunas de cemento).",
+    "respuesta_ampliada": "El estreno del Gigante de Alberdi convocó a miles de cordobeses y autoridades provinciales para celebrar la primera cancha de hormigón armado de Córdoba.",
+    "opciones": ["Estudiantes de La Plata", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual del Estadio Julio César Villagra tras las sucesivas obras de ampliación de la Tribuna Cuellar y la Tribuna Superceleste?",
+    "respuesta_resumida": "Alrededor de 38.000 espectadores (superando las 35.000 localidades tras las ampliaciones de 2017 y 2023-2024).",
+    "respuesta_ampliada": "Gracias al aporte directo de los socios piratas y la compra de terrenos linderos sobre calle Hualfin y Pasaje Aguaducho, Belgrano amplió su estadio en pleno Barrio Alberdi.",
+    "opciones": ["Alrededor de 38.000 espectadores", "Unos 15.000 espectadores", "Más de 65.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva la monumental tribuna inaugurada en septiembre de 2017 en el Gigante de Alberdi gracias al aporte económico directo de miles de socios celestes?",
+    "respuesta_resumida": "Tribuna Tomás Rodolfo 'Tito' Cuellar (en homenaje al entrenador campeón invicto del Torneo Regional 1986).",
+    "respuesta_ampliada": "Financiada mediante campañas solidarias de los propios hinchas piratas, la Tribuna Cuellar marcó el regreso triunfal de Belgrano a jugar regularmente en Alberdi en septiembre de 2017.",
+    "opciones": ["Tribuna Tomás Rodolfo Cuellar", "Tribuna Daniel Willington", "Tribuna Mario Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa tribuna del Estadio Mario Alberto Kempes lleva el nombre del máximo goleador histórico de Belgrano en AFA?",
+    "respuesta_resumida": "La Popular Sur (Cabecera Luis Fabián Artime).",
+    "respuesta_ampliada": "Desde 2011, la cabecera sur del Estadio Mario Alberto Kempes homenajea oficialmente al 'Luifa' Luis Fabián Artime.",
+    "opciones": ["Popular Sur (Cabecera Luis Fabián Artime)", "Popular Norte", "Platea Oeste"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró el sistema de iluminación artificial del Gigante de Alberdi?",
+    "respuesta_resumida": "En diciembre de 1945 (con un histórico partido nocturno ante Newell's Old Boys de Rosario).",
+    "respuesta_ampliada": "La instalación de las torres de iluminación permitió disputar encuentros nocturnos frente a los grandes clubes del país en Barrio Alberdi.",
+    "opciones": ["Diciembre de 1945", "Marzo de 1929", "Junio de 2011"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de la Selección Argentina de Fútbol se disputó en el Gigante de Alberdi en 1974 bajo la dirección de César Luis Menotti?",
+    "respuesta_resumida": "El 12 de octubre de 1974, Argentina empató 1-1 ante España en el Estadio Julio César Villagra en el debut absoluto de César Luis Menotti como entrenador de la Selección Nacional.",
+    "respuesta_ampliada": "El estreno del ciclo que culminaría con el título mundial de 1978 tuvo lugar en el estadio de Belgrano en Barrio Alberdi.",
+    "opciones": ["El debut de César Luis Menotti como DT de Argentina (1-1 ante España en 1974)", "La final del Mundial 1978", "La final de la Copa América 1987"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular del Estadio Julio César Villagra ocupa tradicionalmente la hinchada más fervorosa de Belgrano ('Los Piratas Celestes de Alberdi')?",
+    "respuesta_resumida": "La Popular Pirata (cabecera de la calle La Tablada).",
+    "respuesta_ampliada": "Desde la cabecera de La Tablada se despliegan los telones gigantes y los recibimientos característicos de Barrio Alberdi.",
+    "opciones": ["Popular Pirata (cabecera calle La Tablada)", "Platea Celeste", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio mundialista de Córdoba utiliza Belgrano como alternativa cuando disputa partidos internacionales de gran convocatoria o clásicos?",
+    "respuesta_resumida": "El Estadio Mario Alberto Kempes (donde disputó partidos de Copa Sudamericana y convocó a más de 55.000 espectadores).",
+    "respuesta_ampliada": "Belgrano alterna su localía histórica en el Gigante de Alberdi con presentaciones multitudinarias en el Estadio Kempes.",
+    "opciones": ["Estadio Mario Alberto Kempes", "Estadio La Boutique", "Estadio Monumental de Alta Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa obra de arte urbano y cultural rodea las paredes exteriores del Estadio Julio César Villagra en Barrio Alberdi?",
+    "respuesta_resumida": "Los murales del 'Alberdi Cultural y Pirata' (con retratos de Julio César Villagra, Rodrigo Bueno, el Luifa Artime, Juan Carlos Olave y la Reforma Universitaria de 1918).",
+    "respuesta_ampliada": "Los murales de Barrio Alberdi convierten los alrededores del estadio en un museo a cielo abierto de la identidad cordobesa.",
+    "opciones": ["Los murales del Alberdi Cultural y Pirata", "Murales sobre la historia del automovilismo", "Pinturas de paisajes antárticos"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordada victoria logró Belgrano en el Estadio Julio César Villagra frente a Boca Juniors en el Torneo Apertura 1991?",
+    "respuesta_resumida": "Victoria 1 a 0 sobre Boca Juniors el 22 de septiembre de 1991 con gol de Julio César Villagra en Alberdi.",
+    "respuesta_ampliada": "Recién ascendido a Primera División, Belgrano derrotó al Boca de Óscar Tabárez en un Gigante de Alberdi colmado.",
+    "opciones": ["1 a 0 ante Boca Juniors con gol de Julio César Villagra", "4 a 0 ante River Plate", "3 a 2 ante Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento musical multitudinario tuvo lugar en el Gigante de Alberdi o en el predio del club con referentes de la música cordobesa?",
+    "respuesta_resumida": "Recitales históricos de La Mona Jiménez, Ulises Bueno y festivales solidarios organizados por el club en Barrio Alberdi.",
+    "respuesta_ampliada": "El vínculo entre el cuarteto cordobés y el estadio de Alberdi es una tradición popular de la ciudad.",
+    "opciones": ["Recitales de La Mona Jiménez, Ulises Bueno y festivales en Alberdi", "Conciertos de ópera italiana", "Torneos internacionales de polo"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord estableció Belgrano como local en el Estadio Julio César Villagra durante la campaña campeona de la Primera Nacional 2022?",
+    "respuesta_resumida": "Ganó 16 de los 18 partidos disputados en Barrio Alberdi (16 victorias, 1 empate y 1 derrota), convirtiendo al Gigante en una fortaleza casi invencible.",
+    "respuesta_ampliada": "Cada partido en Alberdi durante 2022 contó con entradas agotadas por socios de punta a punta.",
+    "opciones": ["Ganó 16 de 18 partidos como local en Alberdi", "Empató todos los partidos de local", "Jugó todo el torneo fuera de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Julio César Villagra?",
+    "respuesta_resumida": "105 metros de largo por 68 metros de ancho.",
+    "respuesta_ampliada": "La cercanía de las tribunas al campo de juego genera una presión y atmósfera única en el fútbol argentino.",
+    "opciones": ["105 x 68 metros", "92 x 58 metros", "115 x 75 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró la ampliación de la Tribuna Superceleste (sobre calle Hualfin) que elevó la capacidad del Gigante de Alberdi a cerca de 38.000 espectadores?",
+    "respuesta_resumida": "En 2023-2024 (durante la presidencia de Luis Fabián Artime).",
+    "respuesta_ampliada": "La ampliación permitió que miles de socios más pudieran ingresar a cada encuentro en Barrio Alberdi.",
+    "opciones": ["2023-2024", "1955", "1998"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico disputó Belgrano en el Estadio Julio César Villagra frente al Santos de Pelé en la década de 1960?",
+    "respuesta_resumida": "El 10 de febrero de 1965, Belgrano recibió al Santos FC de Pelé en Barrio Alberdi ante una multitud récord.",
+    "respuesta_ampliada": "La presencia del astro brasileño en el Gigante de Alberdi fue uno de los acontecimientos deportivos más recordados de la Córdoba de los años 60.",
+    "opciones": ["10 de febrero de 1965 ante el Santos de Pelé", "15 de julio de 1950", "20 de diciembre de 1986"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Belgrano sus partidos antes de construir su estadio en el predio actual de Arturo Orgaz y La Tablada?",
+    "respuesta_resumida": "En distintos terrenos baldíos de Barrio Alberdi (como la cancha de calle León Pinelo y la antigua Quinta de Santa Ana) hasta adquirir el predio definitivo en 1914.",
+    "respuesta_ampliada": "Desde 1914 Belgrano mantiene ininterrumpidamente su hogar en el mismo solar de Barrio Alberdi.",
+    "opciones": ["En terrenos de Barrio Alberdi y la Quinta de Santa Ana", "En Villa Carlos Paz", "En Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso árbol histórico simboliza el lugar exacto de la fundación de Belgrano en marzo de 1905 en Barrio Alberdi?",
+    "respuesta_resumida": "El Algarrobo histórico de Barrio Alberdi (recordado con un monumento y placa conmemorativa cerca del estadio).",
+    "respuesta_ampliada": "Bajo la sombra de ese algarrobo se redactó el acta fundacional del club el 19 de marzo de 1905.",
+    "opciones": ["El Algarrobo de Barrio Alberdi", "El Ombu de Palermo", "El Pino de San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué selección nacional extranjera utilizó las instalaciones de Belgrano durante la Copa Mundial de la FIFA Argentina 1978?",
+    "respuesta_resumida": "La Selección de Alemania Federal (campeona mundial vigente en 1978, que disputó partidos de la sede Córdoba en el Chateau Carreras).",
+    "respuesta_ampliada": "El predio y las instalaciones celestes recibieron a delegaciones internacionales durante el Mundial 1978.",
+    "opciones": ["Alemania Federal", "Brasil", "Italia"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de ida de la Promoción 2011 ante River Plate se disputó en el Gigante de Alberdi el 22 de junio de 2011?",
+    "respuesta_resumida": "Victoria de Belgrano 2 a 0 ante River Plate (goles de César Mansanelli de penal y César Pereyra) en un Gigante de Alberdi colmado.",
+    "respuesta_ampliada": "Aquella noche en Alberdi sentó las bases del histórico ascenso consumado cuatro días después en el Monumental.",
+    "opciones": ["22 de junio de 2011 (Belgrano 2 - River Plate 0)", "26 de junio de 2011", "17 de marzo de 1929"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué moderno sistema de iluminación LED homologado por CONMEBOL estrenó el Estadio Julio César Villagra?",
+    "respuesta_resumida": "Torres LED de última generación inauguradas en 2023-2024 que permiten disputar encuentros nocturnos de torneos internacionales.",
+    "respuesta_ampliada": "La modernización lumínica y edilicia consolidó al Gigante de Alberdi como uno de los estadios más modernos del interior del país.",
+    "opciones": ["Torres LED de estándar internacional CONMEBOL", "Faroles a gas", "Reflectores portátiles"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso cantautor uruguayo y referente de la música popular visitó y cantó himnos piratas en Barrio Alberdi?",
+    "respuesta_resumida": "Jorge Drexler y bandas de rock rioplatense y cordobés como Los Caligaris (fanáticos confesos del fútbol cordobés).",
+    "respuesta_ampliada": "El ambiente cultural de Barrio Alberdi atrae permanentemente a artistas y músicos de toda América Latina.",
+    "opciones": ["Artistas cordobeses y rioplatenses en eventos culturales de Alberdi", "Frank Sinatra", "Luciano Pavarotti"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué detalle especial tiene el túnel de salida al campo de juego del Estadio Julio César Villagra?",
+    "respuesta_resumida": "Lleva la inscripción «A lo Belgrano» y retratos de los máximos ídolos y fechas históricas del club desde 1905.",
+    "respuesta_ampliada": "La frase 'A lo Belgrano' sintetiza el espíritu de lucha, sacrificio y coraje que identifica al club de Barrio Alberdi.",
+    "opciones": ["La inscripción 'A lo Belgrano' y retratos históricos", "Un reloj de arena gigante", "Una estatua de Neptuno"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el máximo rival histórico de Belgrano de Córdoba con el que protagoniza el Superclásico Cordobés?",
+    "respuesta_resumida": "El Club Atlético Talleres de Córdoba.",
+    "respuesta_ampliada": "Disputado desde 1914, es el clásico más convocante y pasional de la provincia de Córdoba y uno de los derbis regionales más importantes de Argentina.",
+    "opciones": ["Talleres de Córdoba", "Instituto de Córdoba", "Racing de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial de Belgrano sobre Talleres en la historia del Clásico Cordobés?",
+    "respuesta_resumida": "8 a 1 (logrado en la Liga Cordobesa el 16 de julio de 1933) y 6 a 0 (en 1929).",
+    "respuesta_ampliada": "Aquella goleada por 8 a 1 en 1933 es el resultado más abultado de Belgrano frente a su clásico rival en más de un siglo de enfrentamientos.",
+    "opciones": ["8 a 1 (en 1933) y 6 a 0 (en 1929)", "5 a 0 (en 1991)", "7 a 2 (en 2011)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero histórico de Belgrano es uno de los máximos goleadores celestes en el Clásico Cordobés frente a Talleres?",
+    "respuesta_resumida": "Miguel 'Tito' Laciar y José Omar 'Pepona' Reinaldi (en torneos de AFA sobresalen Luis Fabián Artime y Mariano Campodónico).",
+    "respuesta_ampliada": "Luis Fabián Artime anotó goles memorables en los clásicos disputados durante las décadas de 1990 y 2000.",
+    "opciones": ["Luis Fabián Artime, Miguel Laciar y José Omar Reinaldi", "Pablo Vegetti", "Julio César Villagra"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Belgrano en el Clásico Cordobés del Torneo Apertura 2000 en el Estadio Chateau Carreras?",
+    "respuesta_resumida": "Victoria de Belgrano 1 a 0 (con gol de Luis Fabián Artime) y en el Clausura 2006 ganó 2-1 en la B Nacional con goles de Mariano Campodónico y Paolo Frangipane.",
+    "respuesta_ampliada": "En la temporada 2005/06 Belgrano ganó ambos clásicos ante Talleres en el Estadio Chateau Carreras camino al ascenso a Primera División.",
+    "opciones": ["Ganó ambos clásicos de la temporada 2005/06 camino al ascenso", "Perdió 6-0", "Empató ambos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué racha invicta histórica mantuvo Belgrano frente a Talleres en partidos oficiales de AFA entre 1975 y 1996?",
+    "respuesta_resumida": "Estuvo más de 14 años sin perder clásicos oficiales entre fines de los años 70 y mediados de los 90 (con una racha de 15 clásicos invicto entre 1982 y 1996).",
+    "respuesta_ampliada": "Durante más de una década Belgrano ejerció una notable supremacía en los enfrentamientos provinciales y nacionales.",
+    "opciones": ["15 clásicos consecutivos invicto entre 1982 y 1996", "3 partidos sin derrotas", "25 años sin jugar entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otros dos clubes tradicionales de la ciudad de Córdoba mantienen históricas rivalidades barriales con Belgrano?",
+    "respuesta_resumida": "Instituto Atlético Central Córdoba (en Alta Córdoba) y Racing de Nueva Italia.",
+    "respuesta_ampliada": "Los enfrentamientos entre Alberdi, Alta Córdoba, Barrio Jardín y Nueva Italia constituyen los cuatro grandes polos futbolísticos de la capital cordobesa.",
+    "opciones": ["Instituto y Racing de Córdoba", "Newell's y Rosario Central", "Colón y Unión"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado partido entre Belgrano y River Plate en el Estadio Monumental en la Promoción 2011?",
+    "respuesta_resumida": "Empate 1 a 1 el 26 de junio de 2011 (tras haber ganado Belgrano 2-0 en Córdoba, logrando el ascenso con un global de 3-1).",
+    "respuesta_ampliada": "Con goles de Mariano Pavone para River y Guillermo Farré para Belgrano, más el penal atajado por Juan Carlos Olave, el Pirata logró una hazaña histórica en Núñez.",
+    "opciones": ["Empate 1 a 1 en el Monumental (global 3-1 a favor de Belgrano)", "Victoria de Belgrano 3 a 0", "Empate 0 a 0 y penales"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano frente a Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 (en el Torneo Apertura 1998 en Córdoba) y 3 a 2 en La Bombonera (en el Torneo Final 2014).",
+    "respuesta_ampliada": "Además del 3-0 de 1998 y el 3-2 en La Bombonera en 2014, Belgrano venció 4-3 a Boca en el Gigante de Alberdi en octubre de 2023 por la Copa de la Liga.",
+    "opciones": ["3 a 0 (en 1998) y 4 a 3 en Alberdi (en 2023)", "6 a 0 (en 1973)", "5 a 1 (en 2011)"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 (en el Campeonato Nacional de 1974 en Córdoba).",
+    "respuesta_ampliada": "Belgrano obtuvo triunfos memorables frente a River Plate tanto en Córdoba como en el Monumental (como el 2-1 en agosto de 2012 en Núñez con goles de Lucas Melano y César Carranza).",
+    "opciones": ["3 a 0 (en el Nacional 1974)", "5 a 0 (en 1991)", "6 a 1 (en 2012)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano frente a Independiente en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Torneo Clausura 2015 en el Estadio Mario Alberto Kempes) y 2 a 1 en Avellaneda (en el Inicial 2012).",
+    "respuesta_ampliada": "El 3 de mayo de 2015 en Córdoba, Belgrano goleó 4-0 a Independiente con goles de Fernando Márquez, Guillermo Farré, Emiliano Rigoni y Claudio Pérez.",
+    "opciones": ["4 a 0 (en mayo de 2015)", "6 a 0 (en 1986)", "5 a 1 (en 1999)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 (en el Torneo Clausura 2015 en Córdoba) y 4 a 4 en un partidazo histórico en el Cilindro de Avellaneda en la Liga Profesional 2024.",
+    "respuesta_ampliada": "El 12 de mayo de 2024 en Avellaneda, Belgrano remontó un 1-4 en contra en los últimos 15 minutos con triplete de Franco Jara y gol de Mariano Troilo para empatar 4-4 ante Racing.",
+    "opciones": ["3 a 0 (en 2015) y el épico 4 a 4 en Avellaneda (en 2024)", "6 a 0 (en 1991)", "5 a 0 (en 2006)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Belgrano anotó un recordado gol de media cancha o tiro libre en el Clásico Cordobés del Torneo Apertura 2024 en el Gigante de Alberdi?",
+    "respuesta_resumida": "Bryan Reyna y Franco Jara fueron protagonistas en los clásicos cordobeses disputados en Barrio Alberdi tras el regreso a Primera.",
+    "respuesta_ampliada": "El regreso del Clásico Cordobés al Gigante de Alberdi colmado por socios celestes devolvió la mística barrial a la máxima categoría.",
+    "opciones": ["Bryan Reyna y Franco Jara", "Luis Fabián Artime", "Pablo Vegetti"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño fue derrotado por Belgrano 2-1 como visitante en septiembre de 2016 por los octavos de final de la Copa Sudamericana?",
+    "respuesta_resumida": "Coritiba Foot Ball Club (en el Estadio Couto Pereira de Curitiba).",
+    "respuesta_ampliada": "Con goles de Claudio Bieler y Nahuel Luján, Belgrano logró una victoria histórica en Brasil antes de caer por penales en la revancha en Córdoba.",
+    "opciones": ["Coritiba de Brasil", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rival argentino fue eliminado por Belgrano en la segunda fase de la Copa Sudamericana 2016?",
+    "respuesta_resumida": "Estudiantes de La Plata (derrota 1-0 en La Plata y triunfo 2-0 de Belgrano en Córdoba con doblete de Claudio Bieler).",
+    "respuesta_ampliada": "El 15 de septiembre de 2016 en el Estadio Kempes, Claudio Bieler anotó dos goles para clasificar a Belgrano a los octavos de final de la Copa Sudamericana.",
+    "opciones": ["Estudiantes de La Plata (global 2-1)", "Lanús", "Vélez Sarsfield"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rival uruguayo eliminó a Belgrano en la primera fase de la Copa Sudamericana 2013 (en su debut internacional absoluto)?",
+    "respuesta_resumida": "Vélez Sarsfield (en 2013 Belgrano venció 1-0 en Córdoba con gol de Lucas Zelarayán/Jorge Velázquez y cayó 2-0 en Liniers).",
+    "respuesta_ampliada": "El 13 de agosto de 2013 en Córdoba, Belgrano ganó su primer partido internacional oficial venciendo 1-0 a Vélez Sarsfield.",
+    "opciones": ["Vélez Sarsfield (en su debut internacional de 2013)", "Peñarol", "Nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño eliminó a Belgrano en los octavos de final de la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Athletico Paranaense (derrota 2-1 en Curitiba y 2-0 en Córdoba en agosto de 2024).",
+    "respuesta_ampliada": "Previamente Belgrano había ganado invicto su grupo ante Internacional de Porto Alegre, Delfín de Ecuador y Real Tomayapo de Bolivia.",
+    "opciones": ["Athletico Paranaense", "Cruzeiro", "Botafogo"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero argentino vistió las camisetas de Belgrano e Instituto de Córdoba siendo ídolo y goleador en ambos?",
+    "respuesta_resumida": "Oscar Alberto 'Cocayo' Dertycia (ídolo máximo de Instituto que también jugó en Belgrano en 1995-1996) y José Omar Reinaldi.",
+    "respuesta_ampliada": "El fútbol cordobés comparte figuras emblemáticas que marcaron épocas en distintas instituciones de la provincia.",
+    "opciones": ["Oscar Dertycia y José Omar Reinaldi", "Luis Fabián Artime", "Juan Carlos Olave"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Belgrano e Instituto de Córdoba en el Clásico Cordobés de la Liga Profesional 2024 en el Gigante de Alberdi?",
+    "respuesta_resumida": "Victoria de Belgrano 3 a 1 en Barrio Alberdi (el 11 de noviembre de 2024, con goles de Franco Jara, Jeremías Lucco y Pablo Chavarría).",
+    "respuesta_ampliada": "En una noche festiva en el Gigante de Alberdi, Belgrano derrotó con autoridad 3-1 a Instituto.",
+    "opciones": ["3 a 1 a favor de Belgrano en el Gigante de Alberdi", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Belgrano anotó un gol decisivo en la victoria 2-1 frente a River Plate en el Estadio Mario Alberto Kempes en febrero de 2023?",
+    "respuesta_resumida": "Pablo Vegetti (marcó los dos goles del triunfo 2-1 el 4 de febrero de 2023 en el regreso de Belgrano a Primera División en Córdoba).",
+    "respuesta_ampliada": "Ante más de 55.000 hinchas celestes en el Kempes, Pablo Vegetti selló un triunfo inolvidable ante el River de Martín Demichelis.",
+    "opciones": ["Pablo Vegetti (doblete en el 2-1 ante River en 2023)", "Franco Jara", "Lucas Passerini"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Belgrano sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "3 a 1 (en el Campeonato Nacional de 1971 y en la Copa de la Liga 2024 en Córdoba).",
+    "respuesta_ampliada": "Belgrano logró victorias contundentes ante San Lorenzo tanto en Córdoba como en el Nuevo Gasómetro.",
+    "opciones": ["3 a 1 (en 1971 y 2024)", "6 a 0 (en 1986)", "5 a 0 (en 2011)"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino venció a Belgrano en las semifinales de la Copa Argentina 2015/16 en Formosa?",
+    "respuesta_resumida": "Rosario Central (2-0 el 30 de noviembre de 2016 en el Estadio Antonio Romero de Formosa).",
+    "respuesta_ampliada": "Aquella campaña llevó a Belgrano por primera vez entre los cuatro mejores de la Copa Argentina.",
+    "opciones": ["Rosario Central", "River Plate", "Boca Juniors"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Belgrano y Lanús en la segunda fase de la Copa Sudamericana 2015?",
+    "respuesta_resumida": "Empate 1-1 en Córdoba y derrota 5-1 en Lanús en septiembre de 2015.",
+    "respuesta_ampliada": "Fue la segunda participación continental en la historia de Belgrano bajo el ciclo de Ricardo Zielinski.",
+    "opciones": ["Empate 1-1 en Córdoba y derrota en Lanús", "Victoria de Belgrano 4-0", "Definición por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Belgrano frente a Racing Club en el Cilindro de Avellaneda en el Torneo Inicial 2012?",
+    "respuesta_resumida": "Victoria 2 a 1 en Avellaneda con dos goles de César 'Picante' Pereyra.",
+    "respuesta_ampliada": "Ese triunfo en el Cilindro consolidó al equipo de Ricardo Zielinski en el podio del Torneo Inicial 2012.",
+    "opciones": ["2 a 1 en Avellaneda con doblete de César Pereyra", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Belgrano anotó el gol del triunfo 1-0 frente a Talleres en el Clásico Cordobés del Torneo Nacional 1974?",
+    "respuesta_resumida": "José Omar Reinaldi y Rubén Coletti fueron figuras en los clásicos de la década de 1970 en Córdoba.",
+    "respuesta_ampliada": "Los clásicos cordobeses de los años 70 reunían multitudes récord en Alberdi, Barrio Jardín y el Chateau Carreras.",
+    "opciones": ["José Omar Reinaldi y Rubén Coletti", "Pablo Vegetti", "Franco Vázquez"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué lema sintetiza el espíritu competitivo de Belgrano en los clásicos y partidos decisivos fuera de casa?",
+    "respuesta_resumida": "«A lo Belgrano: coraje, entrega y corazón celeste».",
+    "respuesta_ampliada": "La identidad de lucha del pueblo pirata quedó inmortalizada en hazañas visitantes como el Monumental 2011, La Bombonera 2014, Curitiba 2016 y Porto Alegre 2024.",
+    "opciones": ["A lo Belgrano: coraje, entrega y corazón celeste", "El Paladar Negro", "La Máquina del Fútbol"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Belgrano de Córdoba (382 encuentros)?",
+    "respuesta_resumida": "Juan Carlos Olave.",
+    "respuesta_ampliada": "Arquero emblemático formado en las divisiones inferiores del club, Juan Carlos Olave jugó en Belgrano en tres etapas (2001-2002, 2007-2016 y 2017), siendo héroe en la Promoción 2011 ante River Plate y referente máximo de la era moderna celeste.",
+    "opciones": ["Juan Carlos Olave", "Guillermo Farré", "Luis Fabián Artime"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero goleador apodado 'El Luifa' es el máximo artillero histórico de Belgrano en torneos de AFA con 94 goles oficiales y luego fue elegido presidente del club?",
+    "respuesta_resumida": "Luis Fabián 'El Luifa' Artime.",
+    "respuesta_ampliada": "Luis Fabián Artime disputó 336 partidos en cuatro ciclos con Belgrano entre 1992 y 2005, y en 2021 asumió la presidencia conduciendo al club al título de Primera Nacional 2022 y la ampliación del Gigante de Alberdi.",
+    "opciones": ["Luis Fabián Artime", "Pablo Vegetti", "César Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso delantero cordobés surgido de Barrio Alberdi da nombre oficial al estadio de Belgrano?",
+    "respuesta_resumida": "Julio César 'La Chacha' Villagra.",
+    "respuesta_ampliada": "Con su gambeta eléctrica y amor incondicional por la camiseta celeste entre 1982 y 1991, Julio César Villagra fue figura del ascenso de 1991 y es el ídolo popular más recordado de Alberdi.",
+    "opciones": ["Julio César Villagra", "José Omar Reinaldi", "Roberto Monserrat"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central y capitán disputó 327 partidos oficiales en Belgrano entre 2007 y 2017, anotó el gol del ascenso en el Monumental en 2011 y luego dirigió al equipo campeón de 2022?",
+    "respuesta_resumida": "Guillermo Martín Farré.",
+    "respuesta_ampliada": "Guillermo Farré es uno de los pocos ídolos en la historia del fútbol argentino en lograr un ascenso histórico como jugador (2011) y otro como director técnico campeón (2022) en el mismo club.",
+    "opciones": ["Guillermo Farré", "Esteban González", "Gastón Turus"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Picante' anotó 63 goles oficiales en Belgrano entre 2009 y 2016 y fue figura clave en el ascenso de 2011 y las clasificaciones a la Copa Sudamericana?",
+    "respuesta_resumida": "César 'Picante' Pereyra.",
+    "respuesta_ampliada": "César Pereyra marcó goles inolvidables como el segundo tanto ante River Plate en la ida de la Promoción 2011 y dobletes decisivos ante Boca Juniors y Racing Club.",
+    "opciones": ["César Pereyra", "Pablo Vegetti", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán formado en Belgrano disputó 295 partidos oficiales entre 2000 y 2015, ganando dos ascensos a Primera División (2006 y 2011)?",
+    "respuesta_resumida": "Gastón 'El Gato' Turus.",
+    "respuesta_ampliada": "Oriundo de Colonia Caroya y surgido de las inferiores piratas, Gastón Turus jugó toda su carrera profesional exclusivamente con la camiseta de Belgrano.",
+    "opciones": ["Gastón Turus", "Luciano Lollo", "Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero marcó 63 goles en 123 partidos con Belgrano entre 2019 y 2023, siendo goleador campeón de la Primera Nacional 2022 y goleador de la Liga Profesional 2023?",
+    "respuesta_resumida": "Pablo Vegetti.",
+    "respuesta_ampliada": "Con un promedio superior a medio gol por partido, Pablo Vegetti se convirtió en uno de los máximos ídolos goleadores modernos de Barrio Alberdi.",
+    "opciones": ["Pablo Vegetti", "Franco Jara", "Lucas Passerini"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué enganche zurdo formado en Barrio Alberdi brilló en Belgrano entre 2011 y 2015 antes de triunfar en México y la MLS?",
+    "respuesta_resumida": "Lucas 'Chino' Zelarayán.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Belgrano, Lucas Zelarayán debutó en 2012 y enamoró a la tribuna celeste con su pegada y talento antes de regresar al club en 2025.",
+    "opciones": ["Lucas Zelarayán", "Franco Vázquez", "Matías Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de Belgrano fue figura en la Promoción de 2011 ante River Plate y luego brilló en el Palermo, Sevilla y la Selección de Italia?",
+    "respuesta_resumida": "Franco 'El Mudo' Vázquez.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Alberdi, Franco Vázquez formó una sociedad inolvidable con César Pereyra en 2011.",
+    "opciones": ["Franco Vázquez", "Javier Pastore", "Emiliano Rigoni"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en las inferiores de Belgrano brilló en el ascenso de 2006, triunfó en el Anderlecht de Bélgica y regresó en 2016 para ser capitán celeste?",
+    "respuesta_resumida": "Matías Suárez.",
+    "respuesta_ampliada": "Matías Suárez disputó más de 140 partidos oficiales en Belgrano en tres etapas, siendo elegido Mejor Futbolista de la Liga Belga durante su paso por Europa.",
+    "opciones": ["Matías Suárez", "Pablo Chavarría", "Lucas Melano"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central apodado 'Teté' disputó más de 200 partidos oficiales en Belgrano en dos ciclos y luego dirigió al equipo hasta semifinales de Copa Argentina en 2016?",
+    "respuesta_resumida": "Esteban 'Teté' González.",
+    "respuesta_ampliada": "Esteban González fue el socio inseparable de Guillermo Farré en el doble cinco histórico del Belgrano de Ricardo Zielinski.",
+    "opciones": ["Esteban González", "Jorge Velázquez", "César Mansanelli"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué volante por izquierda fue pieza clave del Belgrano de Ricardo Zielinski entre 2012 y 2017 anotando goles decisivos en Primera División y Copa Sudamericana?",
+    "respuesta_resumida": "Jorge Velázquez.",
+    "respuesta_ampliada": "Jorge Velázquez disputó más de 180 partidos oficiales y marcó 22 goles con la camiseta celeste, siendo uno de los volantes con más llegada de la era moderna.",
+    "opciones": ["Jorge Velázquez", "César Mansanelli", "Emiliano Rigoni"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué volante por derecha apodado 'El Hacha' convirtió el penal que abrió el marcador en la Promoción 2011 ante River Plate en Alberdi?",
+    "respuesta_resumida": "César 'Hacha' Mansanelli.",
+    "respuesta_ampliada": "César Mansanelli jugó más de 240 partidos oficiales en Belgrano entre 2005 y 2016, conquistando dos ascensos a Primera División (2006 y 2011).",
+    "opciones": ["César Mansanelli", "Sebastián Carrera", "Lucas Pittinari"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista cordobés apodado 'El Diablo' surgió de Belgrano, brilló en el ascenso de 1991 con dos goles en la final ante Banfield y luego fue multicampeón en San Lorenzo y River?",
+    "respuesta_resumida": "Roberto 'El Diablo' Monserrat.",
+    "respuesta_ampliada": "Roberto Monserrat anotó dos golazos en el 4-0 final ante Banfield en julio de 1991 que devolvió a Belgrano a Primera División.",
+    "opciones": ["Roberto Monserrat", "José Luis Villarreal", "Germán Martellotto"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista formado en Belgrano ganó el título invicto del Torneo Regional 1986 antes de triunfar en Boca Juniors, River Plate y la Selección Argentina?",
+    "respuesta_resumida": "José Luis 'Villita' Villarreal.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Barrio Alberdi, José Luis Villarreal fue figura en el Belgrano invicto de 1986 antes de pasar al fútbol porteño y europeo.",
+    "opciones": ["José Luis Villarreal", "Marcelo Delgado", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano en los años 60 brilló en los primeros Torneos Nacionales de AFA antes de pasar a River Plate y Talleres?",
+    "respuesta_resumida": "José Omar 'Pepona' Reinaldi.",
+    "respuesta_ampliada": "José Omar Reinaldi marcó más de 80 goles en Belgrano sumando Liga Cordobesa y Torneos Nacionales entre 1967 y 1973.",
+    "opciones": ["José Omar Reinaldi", "Miguel Laciar", "Froilán Altamirano"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central surgido de Belgrano disputó más de 140 partidos entre 2007 y 2014 antes de ser campeón en Racing Club y River Plate?",
+    "respuesta_resumida": "Luciano Lollo.",
+    "respuesta_ampliada": "Formado en las inferiores de Villa Esquiú, Luciano Lollo fue titular indiscutido en la defensa pirata que logró el ascenso de 2011 y el podio en el Inicial 2012.",
+    "opciones": ["Luciano Lollo", "Claudio Pérez", "Pier Barrios"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central apodado 'Chiqui' fue pilar defensivo y especialista en penales del Belgrano que ascendió en 2011 y clasificó a la Copa Sudamericana?",
+    "respuesta_resumida": "Claudio 'Chiqui' Pérez.",
+    "respuesta_ampliada": "Claudio Pérez conformó una zaga central recordada junto a Luciano Lollo y Gastón Turus en el equipo de Ricardo Zielinski.",
+    "opciones": ["Claudio Pérez", "Alejandro Lembo", "Cristian Lema"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de Belgrano en el campeonato de Primera Nacional 2022 y en la clasificación a la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Nahuel Losada.",
+    "respuesta_ampliada": "Nahuel Losada fue figura fundamental del ascenso de 2022 y se destacó por sus atajadas en penales durante su etapa en Alberdi.",
+    "opciones": ["Nahuel Losada", "Juan Carlos Olave", "César Rigamonti"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano en los años 20 y 30 es recordado como una de las primeras grandes estrellas históricas del Gigante de Alberdi?",
+    "respuesta_resumida": "Miguel 'Tito' Laciar (goleador histórico del pentacampeonato cordobés 1929-1933).",
+    "respuesta_ampliada": "Miguel Laciar lideró la delantera pirata que inauguró el Gigante de Alberdi en 1929 y conquistó cinco títulos consecutivos.",
+    "opciones": ["Miguel 'Tito' Laciar", "Luis Fabián Artime", "Pablo Vegetti"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Belgrano brilló en el club entre 2013 y 2015 antes de jugar en Independiente, Zenit y la Selección Argentina?",
+    "respuesta_resumida": "Emiliano Rigoni.",
+    "respuesta_ampliada": "Surgido de las inferiores de Villa Esquiú, Emiliano Rigoni debutó en Primera en 2013 y anotó goles importantes antes de emigrar.",
+    "opciones": ["Emiliano Rigoni", "Lucas Zelarayán", "Franco Vázquez"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero cordobés regresó al club tras una extensa trayectoria en Europa y México para consagrarse goleador de la Liga Profesional 2024 con Belgrano?",
+    "respuesta_resumida": "Franco Jara.",
+    "respuesta_ampliada": "Oriundo de Villa María (Córdoba), Franco Jara anotó 13 goles en la Liga Profesional 2024 convirtiéndose en máximo artillero del certamen.",
+    "opciones": ["Franco Jara", "Pablo Chavarría", "Lucas Passerini"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Belgrano disputó más de 170 partidos en el club entre 2008 y 2015 siendo titular en la Promoción de 2011?",
+    "respuesta_resumida": "Juan Quiroga (y Federico Álvarez).",
+    "respuesta_ampliada": "Juan Quiroga fue el lateral izquierdo titular del equipo de Ricardo Zielinski que logró el ascenso en el Monumental y clasificó a la Sudamericana.",
+    "opciones": ["Juan Quiroga", "Cristian Romero", "Renzo Saravia"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero uruguayo fue goleador de Belgrano en los años 90 formando una recordada dupla ofensiva junto a Luis Fabián Artime?",
+    "respuesta_resumida": "Luis Ernesto 'Chiche' Sosa (y el delantero uruguayo Sebastián 'Loco' Abreu / Rubén Sosa en distintos momentos; en los años 90 brilló Luis Ernesto Sosa como capitán y goleador).",
+    "respuesta_ampliada": "Luis Ernesto Sosa fue ídolo y referente ofensivo de Belgrano durante varias temporadas en Primera División en los años 90.",
+    "opciones": ["Luis Ernesto Sosa", "Pablo Vegetti", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero goleador apodado 'Tanque' anotó 18 goles en 27 partidos con Belgrano entre 2023 y 2024 antes de sufrir una lesión ligamentaria?",
+    "respuesta_resumida": "Lucas Passerini.",
+    "respuesta_ampliada": "Lucas Passerini fue subgoleador de la Copa de la Liga 2023 y se ganó rápidamente la ovación del Gigante de Alberdi por su entrega y capacidad goleadora.",
+    "opciones": ["Lucas Passerini", "Pablo Vegetti", "Matías Suárez"],
+    "correcta": 0
+  },
+ {
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién es el director técnico más emblemático y exitoso de la era moderna de Belgrano de Córdoba, conductor del ascenso ante River Plate en 2011 y de tres clasificaciones a la Copa Sudamericana?",
+    "respuesta_resumida": "Ricardo 'El Ruso' Zielinski.",
+    "respuesta_ampliada": "Dirigió a Belgrano durante más de cinco años consecutivos (2011-2016, más su regreso en 2025), logrando el ascenso en el Monumental en junio de 2011, el podio en el Inicial 2012 y clasificando al club por primera vez a torneos CONMEBOL.",
+    "opciones": ["Ricardo Zielinski", "Guillermo Farré", "Tomás Rodolfo Cuellar"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Belgrano de Córdoba a conquistar de forma invicta el Torneo Regional de 1986, el primer título oficial de AFA del fútbol cordobés?",
+    "respuesta_resumida": "Tomás Rodolfo 'Tito' Cuellar.",
+    "respuesta_ampliada": "En homenaje a su histórica gesta de 1986, la tribuna inaugurada en 2017 en el Gigante de Alberdi lleva oficialmente el nombre de Tomás Rodolfo Cuellar.",
+    "opciones": ["Tomás Rodolfo Cuellar", "Jorge Guyón", "Mario Gómez"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista e ídolo del club dirigió a Belgrano en la conquista del campeonato de la Primera Nacional 2022 logrando el ascenso con récord de puntos?",
+    "respuesta_resumida": "Guillermo Martín Farré.",
+    "respuesta_ampliada": "Tras haber convertido el gol del ascenso en el Monumental en 2011 como jugador, Guillermo Farré asumió como técnico en 2021 y condujo al equipo campeón de la Primera Nacional 2022 y de regreso a la Copa Sudamericana.",
+    "opciones": ["Guillermo Farré", "Esteban González", "Juan Carlos Olave"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en su primer ascenso a Primera División en julio de 1991 tras golear 4-0 a Banfield en Córdoba?",
+    "respuesta_resumida": "Jorge Ginarte (en gran parte del torneo) y Jorge Guyón (en las finales del Octogonal de julio de 1991).",
+    "respuesta_ampliada": "Jorge Guyón, histórico exfutbolista cordobés, condujo al plantel celeste en la inolvidable definición ante Banfield en el Estadio Chateau Carreras.",
+    "opciones": ["Jorge Guyón y Jorge Ginarte", "Ricardo Zielinski", "Carlos Ramacciotti"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en el ascenso a Primera División logrado en junio de 2006 tras vencer en ambos partidos de la Promoción a Olimpo de Bahía Blanca?",
+    "respuesta_resumida": "Mario Gómez.",
+    "respuesta_ampliada": "Mario Gómez asumió en el tramo final de la temporada 2005/06 y condujo al equipo al triunfo 2-1 tanto en Córdoba como en Bahía Blanca.",
+    "opciones": ["Mario Gómez", "Carlos Ramacciotti", "Néstor Craviotto"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en el ascenso de 1998 venciendo a Aldosivi de Mar del Plata en la final por el segundo ascenso?",
+    "respuesta_resumida": "Ricardo Rezza.",
+    "respuesta_ampliada": "Bajo la conducción de Ricardo Rezza, Belgrano superó la caída por penales en la final ante Talleres y derrotó 3-1 a Aldosivi en Córdoba para volver a Primera División en julio de 1998.",
+    "opciones": ["Ricardo Rezza", "Ricardo Gareca", "Enrique Nieto"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista símbolo del club dirigió a Belgrano en 2016 alcanzando por primera vez en la historia del club los octavos de final de la Copa Sudamericana y semifinales de Copa Argentina?",
+    "respuesta_resumida": "Esteban 'Teté' González.",
+    "respuesta_ampliada": "Tras suceder a Ricardo Zielinski en mayo de 2016, Esteban González protagonizó la histórica victoria 2-1 en Brasil ante Coritiba y llevó al club a semifinales de Copa Argentina.",
+    "opciones": ["Esteban González", "Sebastián Méndez", "Leonardo Madelón"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en su primera participación histórica en los Torneos Nacionales de Primera División de AFA en 1968?",
+    "respuesta_resumida": "Raúl Hipólito Arraigada (y en los primeros Nacionales también dirigió Miguel Antonio Romero / Ángel Allegri).",
+    "respuesta_ampliada": "Raúl Arraigada condujo al histórico plantel pirata que debutó venciendo 2-0 a Huracán en Buenos Aires en septiembre de 1968.",
+    "opciones": ["Raúl Hipólito Arraigada", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano durante 2024 conduciendo al equipo en la Copa Sudamericana (ganando su grupo invicto en Brasil ante Internacional) hasta los octavos de final?",
+    "respuesta_resumida": "Juan Cruz Real.",
+    "respuesta_ampliada": "Juan Cruz Real dirigió a Belgrano en gran parte de la temporada 2024, obteniendo la histórica victoria visitante 2-1 ante Internacional de Porto Alegre.",
+    "opciones": ["Juan Cruz Real", "Guillermo Farré", "Diego Osella"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en la temporada 1992/93 en Primera División cuando debutó como goleador Luis Fabián Artime?",
+    "respuesta_resumida": "Victoriano Dominé / Fernando Areán / Carlos Biasutto.",
+    "respuesta_ampliada": "Carlos Biasutto tuvo varios ciclos como director técnico de Belgrano en Primera División durante la década de 1990.",
+    "opciones": ["Carlos Biasutto y Fernando Areán", "Ricardo Zielinski", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano entre 2001 y 2002 logrando memorables triunfos como local en el Chateau Carreras con Luis Fabián Artime como figura?",
+    "respuesta_resumida": "Carlos Ramacciotti.",
+    "respuesta_ampliada": "Carlos Ramacciotti tuvo dos etapas en Belgrano (1998 y 2001-2002), consolidando un equipo aguerrido y muy fuerte en Córdoba.",
+    "opciones": ["Carlos Ramacciotti", "Mario Gómez", "Omar Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino de gran trayectoria dirigió a Belgrano en el Torneo Clausura 2007?",
+    "respuesta_resumida": "Daniel Primo (en el inicio) y Francisco Ferraro / Mario Griguol.",
+    "respuesta_ampliada": "Francisco Ferraro, campeón mundial Sub-20 con Argentina en 2005, dirigió a Belgrano en el Clausura 2007.",
+    "opciones": ["Francisco Ferraro", "José Pékerman", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en la temporada 2017/18 realizando una muy buena campaña en la Superliga Argentina antes de la llegada de Lucas Bernardi?",
+    "respuesta_resumida": "Sebastián Méndez (en 2017) y Pablo Lavallén (en 2017-2018).",
+    "respuesta_ampliada": "Bajo la conducción de Pablo Lavallén en 2017-2018, Belgrano mantuvo un largo invicto en el reinaugurado Gigante de Alberdi.",
+    "opciones": ["Pablo Lavallén y Sebastián Méndez", "Ricardo Zielinski", "Guillermo Farré"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en el Campeonato Nacional de 1974 cuando el equipo venció 3-0 a River Plate en Córdoba?",
+    "respuesta_resumida": "José María Silvero (exdefensor campeón con Boca Juniors y Estudiantes LP).",
+    "respuesta_ampliada": "José María Silvero condujo a Belgrano en el Nacional 1974 logrando victorias memorables frente a los grandes porteños.",
+    "opciones": ["José María Silvero", "Ángel Labruna", "Roberto Saporiti"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cuántos partidos oficiales dirigió Ricardo Zielinski a Belgrano durante su primer histórico ciclo entre diciembre de 2010 y mayo de 2016?",
+    "respuesta_resumida": "214 partidos oficiales consecutivos (récord absoluto de permanencia ininterrumpida en el banco de Belgrano en torneos de AFA).",
+    "respuesta_ampliada": "Su ciclo de cinco años y medio transformó institucional y deportivamente al club, regresando además en febrero de 2025 para una segunda etapa.",
+    "opciones": ["214 partidos oficiales en su primer ciclo", "65 partidos oficiales", "110 partidos oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en el Torneo Nacional de 1971 y 1972 con José Omar Reinaldi como figura ofensiva?",
+    "respuesta_resumida": "Pedro Dellacha (multicampeón como DT con Independiente y Racing).",
+    "respuesta_ampliada": "Pedro Dellacha dirigió a Belgrano en 1972 potenciando la camada juvenil surgida de Barrio Alberdi.",
+    "opciones": ["Pedro Dellacha", "Osvaldo Zubeldía", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en el Torneo Apertura 1994 logrando el sexto puesto en Primera División?",
+    "respuesta_resumida": "Enrique Nieto (en el inicio) y Jorge Ginarte / Pedro Marchetta.",
+    "respuesta_ampliada": "Pedro Marchetta dirigió a Belgrano en dos ciclos en los años 90 con su estilo frontal y ofensivo muy recordado en Córdoba.",
+    "opciones": ["Pedro Marchetta y Enrique Nieto", "Carlos Bianchi", "Héctor Veira"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en el Torneo Nacional B 2008/09 cuando el club disputó la Promoción ante Rosario Central?",
+    "respuesta_resumida": "Omar Labruna.",
+    "respuesta_ampliada": "Omar Labruna condujo a Belgrano en la temporada 2008/09 consolidando a jóvenes del semillero como Matías Suárez, Pablo Chavarría y Juan Carlos Olave.",
+    "opciones": ["Omar Labruna", "Ricardo Zielinski", "Mario Gómez"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Ricardo Zielinski en todo su histórico ciclo en Belgrano entre 2011 y 2016?",
+    "respuesta_resumida": "Profesor Alfonso Meoni (junto a Rubén Flotta como ayudante de campo).",
+    "respuesta_ampliada": "El despliegue físico y la intensidad colectiva fueron marcas registradas del cuerpo técnico liderado por Zielinski en Barrio Alberdi.",
+    "opciones": ["Profesor Alfonso Meoni y Rubén Flotta", "Profesor Ricardo Pizzarotti", "Profesor Jorge Kistenmacher"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en los años 1930 durante el pentacampeonato consecutivo de la Liga Cordobesa (1929-1933)?",
+    "respuesta_resumida": "El equipo era conducido por referentes históricos del club como Ignacio Romero y la subcomisión de fútbol de Barrio Alberdi.",
+    "respuesta_ampliada": "Aquel equipo inauguró el Gigante de Alberdi y ganó cinco campeonatos seguidos de la Liga Cordobesa.",
+    "opciones": ["Referentes históricos de Barrio Alberdi durante el pentacampeonato 1929-1933", "Tomás Rodolfo Cuellar", "Ricardo Zielinski"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en 2020 y 2021 en la Primera Nacional antes de la asunción de Guillermo Farré?",
+    "respuesta_resumida": "Ricardo Caruso Lombardi (en 2020) y Alejandro Orfila (en 2021).",
+    "respuesta_ampliada": "En mayo de 2021 la comisión directiva presidida por Luis Fabián Artime designó a Guillermo Farré, quien enderezó el rumbo hacia el título de 2022.",
+    "opciones": ["Ricardo Caruso Lombardi y Alejandro Orfila", "Marcelo Gallardo", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Belgrano en la primera participación internacional del club en la Copa Sudamericana 2013?",
+    "respuesta_resumida": "Ricardo Zielinski.",
+    "respuesta_ampliada": "El 13 de agosto de 2013 Ricardo Zielinski dirigió el primer partido internacional oficial en la historia de Belgrano venciendo 1-0 a Vélez Sarsfield.",
+    "opciones": ["Ricardo Zielinski", "Esteban González", "Guillermo Farré"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Belgrano en la temporada 1984 y 1985 antes de la conquista del Torneo Regional 1986?",
+    "respuesta_resumida": "Sebastián Viberti (en 1984) y Tomás Rodolfo Cuellar (en 1985-1986).",
+    "respuesta_ampliada": "Sebastián Viberti fue una figura muy respetada del fútbol cordobés que dirigió a los grandes clubes de la provincia.",
+    "opciones": ["Sebastián Viberti y Tomás Rodolfo Cuellar", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdelantero de Belgrano dirigió interinamente al equipo en 2024 tras la salida de Juan Cruz Real?",
+    "respuesta_resumida": "Norberto Fernández (entrenador de la Reserva pirata) y Walter Erviti en el inicio de 2025 antes del regreso de Ricardo Zielinski.",
+    "respuesta_ampliada": "En febrero de 2025 Ricardo Zielinski inició su segundo ciclo como entrenador de Belgrano ante la ovación del Gigante de Alberdi.",
+    "opciones": ["Norberto Fernández y Walter Erviti antes del regreso de Zielinski", "Pablo Vegetti", "Juan Carlos Olave"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué distinción única comparte Guillermo Farré en la historia moderna de Belgrano de Córdoba?",
+    "respuesta_resumida": "Es el único ídolo del club que ascendió como jugador anotando el gol decisivo (2011 en el Monumental) y luego ascendió como director técnico campeón (2022).",
+    "respuesta_ampliada": "Su doble consagración lo ubica en un lugar de privilegio absoluto en la historia de Barrio Alberdi.",
+    "opciones": ["Ascendió como autor del gol decisivo en 2011 y como DT campeón en 2022", "Ganó tres Copas Libertadores con Belgrano", "Atajó en cuatro mundiales"],
+    "correcta": 0
+  },
+ {
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Belgrano de Córdoba por primera vez en su historia un torneo internacional oficial organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2013 (Copa Sudamericana 2013, debutando el 13 de agosto de 2013 frente a Vélez Sarsfield).",
+    "respuesta_ampliada": "Tras realizar una gran campaña en la temporada 2012/13 bajo la dirección de Ricardo Zielinski (sumando 59 puntos), Belgrano clasificó por primera vez a una competición continental.",
+    "opciones": ["2013 (Copa Sudamericana 2013)", "1986 (Copa Libertadores)", "1999 (Copa Conmebol)"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del primer partido internacional oficial disputado por Belgrano en toda su historia?",
+    "respuesta_resumida": "Victoria de Belgrano 1 a 0 sobre Vélez Sarsfield el 13 de agosto de 2013 en el Estadio Mario Alberto Kempes (con gol de Sebastián Carrera).",
+    "respuesta_ampliada": "El mediocampista Sebastián Carrera anotó el histórico primer gol internacional oficial del club cordobés antes de caer 2-0 en la revancha en Liniers.",
+    "opciones": ["Victoria 1 a 0 ante Vélez Sarsfield (gol de Sebastián Carrera)", "Empate 0 a 0 ante Peñarol", "Derrota 3 a 0 ante Flamengo"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Belgrano de Córdoba hasta 2025?",
+    "respuesta_resumida": "En 4 ediciones (2013, 2015, 2016 y 2024).",
+    "respuesta_ampliada": "En las ediciones de 2016 y 2024 Belgrano alcanzó los octavos de final, logrando victorias memorables en territorio brasileño.",
+    "opciones": ["4 ediciones (2013, 2015, 2016 y 2024)", "1 sola edición", "9 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Belgrano de Córdoba en la Copa Sudamericana?",
+    "respuesta_resumida": "Octavos de final (alcanzados en la Copa Sudamericana 2016 y en la Copa Sudamericana 2024).",
+    "respuesta_ampliada": "En 2016 cayó por penales ante Coritiba de Brasil tras haber ganado en Curitiba, y en 2024 fue eliminado por Athletico Paranaense tras ganar invicto su grupo.",
+    "opciones": ["Octavos de final (2016 y 2024)", "Subcampeón (2015)", "Semifinales (2013)"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué hito histórico protagonizó Belgrano el 21 de septiembre de 2016 en el Estadio Couto Pereira de Curitiba, Brasil?",
+    "respuesta_resumida": "Logró su primera victoria oficial fuera de Argentina venciendo 2-1 al Coritiba de Brasil por los octavos de final de la Copa Sudamericana 2016 (goles de Claudio Bieler y Nahuel Luján).",
+    "respuesta_ampliada": "Aquel partido contó con una movilización histórica de más de 4.000 hinchas piratas que viajaron en caravana desde Córdoba hasta el sur de Brasil.",
+    "opciones": ["Venció 2-1 a Coritiba en Brasil en su primer triunfo internacional visitante", "Empató 0-0 ante Santos FC", "Goleó 5-0 a Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se resolvió la serie de octavos de final de la Copa Sudamericana 2016 entre Belgrano y Coritiba tras ganar 2-1 cada equipo como visitante?",
+    "respuesta_resumida": "En la revancha en el Estadio Mario Alberto Kempes el 28 de septiembre de 2016, Coritiba ganó 2-1 en los 90 minutos (empatando el global 3-3) y se impuso 4-3 en la definición por penales.",
+    "respuesta_ampliada": "Más de 55.000 espectadores colmaron el Estadio Kempes en una noche inolvidable para el fútbol cordobés.",
+    "opciones": ["Por penales en Córdoba (4-3 para Coritiba tras igualar 3-3 en el global)", "Por gol de visitante", "En tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo argentino eliminó Belgrano en la segunda fase de la Copa Sudamericana 2016 antes de enfrentar a Coritiba?",
+    "respuesta_resumida": "A Estudiantes de La Plata (derrota 1-0 en La Plata y triunfo 2-0 en Córdoba el 15 de septiembre de 2016 con dos goles de Claudio Bieler).",
+    "respuesta_ampliada": "Con aquel doblete de Claudio Bieler en el Kempes, Belgrano logró su primera clasificación en una serie eliminatoria internacional.",
+    "opciones": ["Estudiantes de La Plata (global 2-1)", "Lanús", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable campaña realizó Belgrano en la fase de grupos de la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Ganó de manera invicta el Grupo C con 12 puntos (3 victorias y 3 empates), superando al Internacional de Porto Alegre, Delfín de Ecuador y Real Tomayapo de Bolivia.",
+    "respuesta_ampliada": "Al terminar primero en su zona, Belgrano clasificó directamente a los octavos de final de la Copa Sudamericana 2024.",
+    "opciones": ["Ganó invicto el Grupo C delante de Internacional de Porto Alegre", "Quedó eliminado sin sumar puntos", "Perdió todos los partidos en Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del partido entre Internacional de Porto Alegre y Belgrano en Brasil el 28 de mayo de 2024 por la Copa Sudamericana?",
+    "respuesta_resumida": "Victoria de Belgrano 2 a 1 como visitante en Brasil (con dos goles de Pablo Chavarría remontando el 0-1 inicial).",
+    "respuesta_ampliada": "Con ese triunfo ante uno de los clubes más poderosos de Brasil, Belgrano aseguró el primer puesto de su grupo.",
+    "opciones": ["2 a 1 a favor de Belgrano en Brasil con doblete de Pablo Chavarría", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Belgrano de Córdoba en competiciones internacionales oficiales?",
+    "respuesta_resumida": "Claudio Bieler (con 4 goles oficiales en la Copa Sudamericana 2016, seguido por Pablo Chavarría, Franco Jara y Lucas Passerini con 2 tantos cada uno).",
+    "respuesta_ampliada": "Claudio Bieler anotó dos goles ante Estudiantes de La Plata y dos tantos en la serie frente a Coritiba en 2016.",
+    "opciones": ["Claudio Bieler (4 goles)", "Luis Fabián Artime (5 goles)", "Pablo Vegetti (6 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gira internacional histórica realizó Belgrano en la década de 1930 que le valió elogios en Sudamérica?",
+    "respuesta_resumida": "Realizó giras exitosas por Uruguay y Chile enfrentando a grandes clubes como Peñarol, Nacional y Colo-Colo durante su época dorada del pentacampeonato cordobés.",
+    "respuesta_ampliada": "El prestigio internacional de Belgrano se construyó desde los años 30 a través de amistosos frente a potencias sudamericanas y europeas.",
+    "opciones": ["Giras internacionales por Uruguay y Chile en los años 30", "Un torneo en la Antártida", "Nunca jugó partidos fuera de Córdoba antes de 2013"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado triunfo amistoso internacional logró Belgrano en Córdoba en 1966 frente a la Selección Nacional de Checoslovaquia (subcampeona mundial en 1962)?",
+    "respuesta_resumida": "Venció 3-2 a la Selección de Checoslovaquia en Barrio Alberdi en una exhibición histórica del fútbol cordobés.",
+    "respuesta_ampliada": "En las décadas de 1960 y 1970 Belgrano derrotó en amistosos internacionales a selecciones nacionales y clubes europeos de primer nivel.",
+    "opciones": ["Venció 3-2 a la Selección de Checoslovaquia en Barrio Alberdi", "Perdió 8-0 ante Brasil", "Empató 0-0 ante la Selección de Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano compartió grupo con Belgrano en la Copa Sudamericana 2024 sufriendo una derrota 2-0 en Tarija ante el Pirata?",
+    "respuesta_resumida": "Real Tomayapo de Bolivia (victoria 2-0 de Belgrano como visitante en Tarija el 24 de abril de 2024 con goles de Facundo Lencioni y Matías Marín).",
+    "respuesta_ampliada": "Fue la primera victoria oficial de Belgrano en territorio boliviano por torneos CONMEBOL.",
+    "opciones": ["Real Tomayapo de Bolivia", "Bolívar", "The Strongest"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo ecuatoriano enfrentó Belgrano en la fase de grupos de la Copa Sudamericana 2024 empatando 1-1 tanto en Manta como en Córdoba?",
+    "respuesta_resumida": "Delfín Sporting Club de Ecuador.",
+    "respuesta_ampliada": "Los puntos obtenidos frente a Delfín, Real Tomayapo e Internacional permitieron a Belgrano terminar invicto la fase de grupos.",
+    "opciones": ["Delfín de Ecuador", "Liga de Quito", "Barcelona de Guayaquil"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de Belgrano anotó un golazo de chilena en la Copa Sudamericana 2016 frente a Coritiba en el Estadio Mario Alberto Kempes?",
+    "respuesta_resumida": "Claudio Bieler (abrió el marcador con una pirueta espectacular en el área en la revancha del 28 de septiembre de 2016).",
+    "respuesta_ampliada": "Aquella definición acrobática de Claudio Bieler fue elegida entre los mejores goles de la Copa Sudamericana 2016.",
+    "opciones": ["Claudio Bieler", "Matías Suárez", "César Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero atajó en las tres primeras participaciones internacionales de Belgrano en la Copa Sudamericana (2013, 2015 y 2016)?",
+    "respuesta_resumida": "Juan Carlos Olave.",
+    "respuesta_ampliada": "Juan Carlos Olave fue el capitán y arquero titular de Belgrano en cada partido de sus primeras tres ediciones continentales.",
+    "opciones": ["Juan Carlos Olave", "Nahuel Losada", "Ignacio Chicco"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del partido de ida de la segunda fase de la Copa Sudamericana 2015 entre Belgrano y Lanús en Córdoba?",
+    "respuesta_resumida": "Empate 1 a 1 el 27 de agosto de 2015 en el Estadio Mario Alberto Kempes (con gol de Fernando Márquez para Belgrano).",
+    "respuesta_ampliada": "Fernando 'Cuqui' Márquez abrió el marcador en aquel encuentro en Córdoba.",
+    "opciones": ["Empate 1 a 1 (gol de Fernando Márquez)", "Victoria de Belgrano 3 a 0", "Derrota 4 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Por qué motivo Belgrano clasificó a la Liguilla Pre-Libertadores de 1986 estando fuera de los torneos regulares metropolitanos?",
+    "respuesta_resumida": "Por haber conquistado de manera invicta el Torneo Regional de AFA de 1986, disputando el repechaje por un lugar en la Copa Libertadores 1986.",
+    "respuesta_ampliada": "En aquella Liguilla Pre-Libertadores Belgrano venció a Olimpo y empató en puntos en la serie ante Newell's Old Boys de Rosario.",
+    "opciones": ["Por ganar invicto el Torneo Regional de AFA 1986", "Por invitación directa de la FIFA", "Por ganar la Copa Argentina 1985"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño eliminó a Belgrano en los octavos de final de la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Athletico Paranaense (2-1 en Curitiba y 2-0 en Córdoba en agosto de 2024).",
+    "respuesta_ampliada": "En el partido de ida en Brasil Franco Jara había puesto en ventaja a Belgrano al minuto de juego antes de la remontada local.",
+    "opciones": ["Athletico Paranaense", "Fluminense", "São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de Belgrano anotó un gol al minuto de iniciado el partido en Curitiba ante Athletico Paranaense por los octavos de final de la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Franco Jara (cabezazo a los 30 segundos de juego en la Arena da Baixada).",
+    "respuesta_ampliada": "Fue uno de los goles más rápidos convertidos por un equipo argentino como visitante en la Copa Sudamericana.",
+    "opciones": ["Franco Jara", "Pablo Chavarría", "Lucas Passerini"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos partidos oficiales como local en Córdoba estuvo invicto Belgrano en la Copa Sudamericana entre 2013 y 2024?",
+    "respuesta_resumida": "Estuvo invicto en Córdoba en sus primeros 6 partidos internacionales oficiales (entre 2013, 2015, 2016 y la fase de grupos de 2024) hasta caer recién en octavos de 2024.",
+    "respuesta_ampliada": "La fortaleza de Belgrano como local en Córdoba se trasladó también al plano sudamericano.",
+    "opciones": ["6 partidos oficiales consecutivos invicto como local en Sudamericana", "Perdió todos sus partidos en Córdoba", "Nunca jugó de local en Córdoba por torneos internacionales"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Belgrano debutó internacionalmente en la Copa Sudamericana 2013 ante Vélez Sarsfield con apenas 20 años?",
+    "respuesta_resumida": "Lucas 'Chino' Zelarayán.",
+    "respuesta_ampliada": "Zelarayán dio sus primeros pasos internacionales con la camiseta celeste en agosto de 2013.",
+    "opciones": ["Lucas Zelarayán", "Franco Vázquez", "Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Belgrano en la fase de grupos invicta de la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Nahuel Losada (e Ignacio Chicco en los octavos de final).",
+    "respuesta_ampliada": "Nahuel Losada tuvo atajadas decisivas en el triunfo ante Internacional de Porto Alegre en Brasil.",
+    "opciones": ["Nahuel Losada e Ignacio Chicco", "Juan Carlos Olave", "Germán Montoya"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord de asistencia visitante estableció la hinchada de Belgrano en Brasil durante la Copa Sudamericana 2016 y 2024?",
+    "respuesta_resumida": "Más de 4.000 hinchas viajaron a Curitiba en 2016 y miles acompañaron también al equipo en San Pablo y Curitiba en 2024.",
+    "respuesta_ampliada": "Las caravanas celestes al exterior reflejan el fervor popular del club de Barrio Alberdi.",
+    "opciones": ["Más de 4.000 hinchas viajando en caravana a Brasil", "Nunca viajaron hinchas fuera del país", "Solo asistieron dirigentes"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional comparte Belgrano junto a Talleres en el fútbol de la provincia de Córdoba?",
+    "respuesta_resumida": "Son los dos únicos clubes cordobeses en haber ganado partidos oficiales en territorio brasileño por competiciones CONMEBOL.",
+    "respuesta_ampliada": "Belgrano logró victorias oficiales en Brasil tanto ante Coritiba en 2016 como ante Internacional de Porto Alegre en 2024.",
+    "opciones": ["Haber ganado partidos oficiales en Brasil por torneos CONMEBOL", "Haber ganado tres Copas Intercontinentales", "Haber jugado la Champions League"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Belgrano de Córdoba y sus simpatizantes?",
+    "respuesta_resumida": "«Los Piratas» (o 'El Pirata') y «Los Celestes».",
+    "respuesta_ampliada": "El apodo 'Los Piratas' nació en la década de 1960 por las ardorosas excursiones de sus hinchas a otras canchas y se convirtió en el emblema cultural del club.",
+    "opciones": ["Los Piratas y Los Celestes", "Los Matadores y Albiazules", "La Gloria y Albirrojos"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada de Belgrano de Córdoba?",
+    "respuesta_resumida": "«Los Piratas Celestes de Alberdi».",
+    "respuesta_ampliada": "Con fuerte identidad barrial en Alberdi y presencia masiva en toda la provincia de Córdoba, ocupa la Popular Pirata de calle La Tablada.",
+    "opciones": ["Los Piratas Celestes de Alberdi", "La Fiel", "La Guardia Imperial"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión popular resume la mística de entrega, lucha y superación ante la adversidad que caracteriza a Belgrano?",
+    "respuesta_resumida": "«A lo Belgrano».",
+    "respuesta_ampliada": "Utilizada por hinchas, jugadores y periodistas en todo el país, la frase 'A lo Belgrano' define las gestas épicas conseguidas con sacrificio y corazón celeste.",
+    "opciones": ["A lo Belgrano", "El Paladar Negro", "La Máquina"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué legendario cantante de cuarteto cordobés, apodado 'El Potro', era un confeso hincha fanático de Belgrano y tiene un mural en Barrio Alberdi?",
+    "respuesta_resumida": "Rodrigo Bueno (junto a su hermano Ulises Bueno, también reconocido fanático pirata).",
+    "respuesta_ampliada": "Rodrigo Bueno llevaba siempre la camiseta celeste de Belgrano y sus canciones suenan como himnos en cada partido en el Gigante de Alberdi.",
+    "opciones": ["Rodrigo Bueno y Ulises Bueno", "Charly García", "Fito Páez"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase de la canción 'Soy Cordobés' de Rodrigo Bueno fue adoptada como bandera cultural por los hinchas de Belgrano?",
+    "respuesta_resumida": "«Yo soy de Belgrano, soy cordobés...» y «Una vieja pasión que me lleva a Alberdi».",
+    "respuesta_ampliada": "El lazo entre el cuarteto cordobés y la tribuna de Barrio Alberdi es una de las expresiones culturales más potentes del interior argentino.",
+    "opciones": ["El vínculo inseparable entre el cuarteto de Rodrigo y Barrio Alberdi", "La música clásica vienesa", "El tango porteño exclusivo"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de Belgrano' y qué hecho histórico conmemora?",
+    "respuesta_resumida": "El 26 de junio (en conmemoración del histórico ascenso logrado en el Estadio Monumental ante River Plate en 2011; además del 19 de marzo por la fundación).",
+    "respuesta_ampliada": "El 26 de junio de 2011 marcó un antes y un después en la historia del club y de todo el fútbol argentino.",
+    "opciones": ["26 de junio (ascenso en el Monumental 2011) y 19 de marzo (fundación)", "1 de enero", "12 de octubre"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso tenista argentino nacido en Córdoba, campeón de Copa Davis y semifinalista de Grand Slam, es hincha fanático de Belgrano?",
+    "respuesta_resumida": "Agustín Calleri (nacido en Río Cuarto) y el basquetbolista olímpico Facundo Campazzo (simpatizante cordobés) y el boxeador Carolina 'Chapita' Gutiérrez.",
+    "respuesta_ampliada": "Agustín Calleri ha manifestado públicamente su pasión por Belgrano en numerosos torneos internacionales.",
+    "opciones": ["Agustín Calleri", "David Nalbandian", "Guillermo Vilas"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso lugar céntrico de la ciudad de Córdoba es el epicentro tradicional de los festejos de los hinchas de Belgrano?",
+    "respuesta_resumida": "El Patio Olmos (esquina de Avenida Vélez Sarsfield y Bulevar San Juan) y la Avenida Colón en su cruce con Arturo Orgaz en Barrio Alberdi.",
+    "respuesta_ampliada": "Tras el ascenso de 2011 y el campeonato de 2022, multitudes celestes coparon el Patio Olmos y todo Barrio Alberdi.",
+    "opciones": ["El Patio Olmos y Avenida Colón y Arturo Orgaz", "El Obelisco porteño", "La Plaza de Mayo"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Belgrano de Córdoba?",
+    "respuesta_resumida": "Camiseta negra con detalles celestes y blancos (y en ocasiones camiseta blanca con vivos celestes o estampado pirata).",
+    "respuesta_ampliada": "La camiseta alternativa negra con detalles celestes y el emblema pirata es una de las más vendidas entre los simpatizantes del club.",
+    "opciones": ["Camiseta negra con detalles celestes y blancos", "Camiseta roja y amarilla a cuadros", "Camiseta verde fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado recibimiento visual realiza la hinchada de Belgrano en los clásicos y partidos nocturnos en el Gigante de Alberdi?",
+    "respuesta_resumida": "El 'Recibimiento Pirata' con miles de banderas celestes, humo celeste y blanco, telones gigantes y bengalas iluminando todo Barrio Alberdi.",
+    "respuesta_ampliada": "La cercanía de las tribunas al césped en Alberdi convierte cada salida del equipo en una caldera inolvidable.",
+    "opciones": ["Telones gigantes, humo celeste y blanco y banderas en Barrio Alberdi", "Un desfile de caballos en el césped", "Proyección láser sobre el río"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué récord de convocatoria visitante estableció la hinchada de Belgrano en septiembre de 2022 en la ciudad de San Nicolás?",
+    "respuesta_resumida": "Más de 25.000 hinchas celestes viajaron desde Córdoba hasta San Nicolás para presenciar el partido del campeonato y ascenso ante Brown de Adrogué.",
+    "respuesta_ampliada": "La caravana por la autopista Córdoba-Rosario superó decenas de kilómetros de autos y micros teñidos de celeste.",
+    "opciones": ["Más de 25.000 hinchas viajando a San Nicolás para el ascenso de 2022", "Unos 800 espectadores", "Se jugó sin público visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur y profesional femenino de Belgrano se convirtió en potencia nacional logrando el ascenso a Primera División de AFA con récord de público?",
+    "respuesta_resumida": "El fútbol femenino de Belgrano ('Las Piratas', que convocaron a más de 28.000 espectadores en el Gigante de Alberdi en un partido de ascenso femenino, récord histórico en Argentina).",
+    "respuesta_ampliada": "El 1 de octubre de 2022 ante Puerto Nuevo en Alberdi, Belgrano batió el récord nacional de asistencia en un partido de fútbol femenino de clubes en Argentina.",
+    "opciones": ["El fútbol femenino ('Las Piratas', récord nacional de público en 2022)", "El polo femenino", "El esquí alpino"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elemento compone el escudo oficial de Belgrano de Córdoba?",
+    "respuesta_resumida": "Un escudo clásico celeste con bordes blancos y las siglas 'C.A.B.' entrelazadas en el centro.",
+    "respuesta_ampliada": "De líneas sobrias y elegantes, el escudo celeste representa los colores de la Bandera Argentina creada por Manuel Belgrano.",
+    "opciones": ["Escudo celeste con bordes blancos y las siglas C.A.B. en el centro", "Un triángulo rojo con tres estrellas", "Un círculo verde y amarillo"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Belgrano suena en cada partido en el Gigante de Alberdi?",
+    "respuesta_resumida": "«Viejo y glorioso Belgrano, de corazón sin igual...» / «Dale Belgrano, que tenemos que ganar, esta hinchada loca no te deja de alentar...».",
+    "respuesta_ampliada": "El himno 'Viejo y glorioso Belgrano' es entonado por todo el estadio antes del inicio de cada encuentro.",
+    "opciones": ["Viejo y glorioso Belgrano, de corazón sin igual", "Muchachos, traigan vino", "Soy del barrio de Liniers"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental estrenada en 2012 retrató la gesta histórica del ascenso de Belgrano en el Estadio Monumental?",
+    "respuesta_resumida": "«Belgrano, la película» (y el documental «A lo Belgrano»).",
+    "respuesta_ampliada": "El film recopiló testimonios de Juan Carlos Olave, Guillermo Farré, César Pereyra, Ricardo Zielinski e hinchas que vivieron aquella jornada histórica.",
+    "opciones": ["Belgrano, la película / A lo Belgrano", "Quemeros", "El Día Más Esperado"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa banda de rock y ska cordobesa, autora de éxitos populares en toda América Latina, tiene integrantes fanáticos de Belgrano?",
+    "respuesta_resumida": "Los Caligaris (oriundos de Córdoba, llevan siempre los colores del fútbol cordobés y actúan en celebraciones celestes).",
+    "respuesta_ampliada": "La cultura musical cordobesa y el club de Barrio Alberdi mantienen un vínculo permanente en festivales y homenajes.",
+    "opciones": ["Los Caligaris", "Soda Stereo", "Los Redondos"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de fundación de Belgrano de Córdoba cada año?",
+    "respuesta_resumida": "El 19 de marzo.",
+    "respuesta_ampliada": "Cada 19 de marzo se realizan caravanas y actos culturales en Barrio Alberdi conmemorando la fundación de 1905.",
+    "opciones": ["19 de marzo", "12 de octubre", "26 de junio"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Belgrano con Luis Fabián 'El Luifa' Artime?",
+    "respuesta_resumida": "El número 9.",
+    "respuesta_ampliada": "Con la camiseta número 9 en la espalda, Luis Fabián Artime anotó 94 goles oficiales en AFA y se convirtió en el máximo artillero moderno del club.",
+    "opciones": ["El número 9", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Belgrano de Córdoba?",
+    "respuesta_resumida": "El Pirata Celeste (con parche en el ojo, sombrero pirata y bandera celeste y blanca).",
+    "respuesta_ampliada": "La figura del Pirata acompaña la identidad gráfica y popular del club desde hace más de medio siglo.",
+    "opciones": ["El Pirata Celeste", "Un león rojo", "Un globo aerostático"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué iniciativa social y cultural lleva adelante Belgrano en Barrio Alberdi vinculada a la historia del barrio?",
+    "respuesta_resumida": "El área de Cultura Belgrano y los recorridos históricos por Barrio Alberdi, integrando el club con las escuelas, bibliotecas y vecinos del barrio.",
+    "respuesta_ampliada": "La recuperación de la identidad barrial en Alberdi es uno de los pilares institucionales más destacados del club.",
+    "opciones": ["Área de Cultura Belgrano y recorridos históricos por Barrio Alberdi", "Una escuela de esquí acuático", "Un casino internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso festejo de gol caracterizó a César 'Picante' Pereyra durante su etapa goleadora en Belgrano?",
+    "respuesta_resumida": "Correr señalando hacia la tribuna con los brazos abiertos y su sonrisa característica tras cada definición.",
+    "respuesta_ampliada": "César Pereyra es uno de los delanteros más queridos de las últimas décadas en Alberdi.",
+    "opciones": ["Correr señalando hacia la tribuna tras definir con velocidad", "Hacer el Topo Gigio", "Quitarse la camiseta y arrojarla al público"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Belgrano para destacar su pertenencia popular y su arraigo en Córdoba?",
+    "respuesta_resumida": "«El Más Popular de Córdoba» / «Orgullo de Alberdi».",
+    "respuesta_ampliada": "Las encuestas históricas de simpatizantes en la provincia de Córdoba ubican a Belgrano como uno de los dos clubes más populares de la región.",
+    "opciones": ["El Más Popular de Córdoba / Orgullo de Alberdi", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta especial utilizó Belgrano en 2021 para conmemorar los 10 años del histórico ascenso en el Monumental ante River Plate?",
+    "respuesta_resumida": "Una edición especial celeste con detalles dorados y la fecha '26-06-2011' estampada en el cuello.",
+    "respuesta_ampliada": "Aquella casaca conmemorativa agotó su stock en pocas horas entre los socios piratas.",
+    "opciones": ["Camiseta celeste conmemorativa con la fecha 26-06-2011", "Camiseta totalmente roja", "Camiseta a cuadros amarillos y verdes"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur además del fútbol tiene gran desarrollo en las instalaciones de Belgrano en Córdoba?",
+    "respuesta_resumida": "El básquetbol, el vóley, el futsal, el hockey sobre césped y el balonmano.",
+    "respuesta_ampliada": "Cientos de deportistas federados representan los colores celestes en las ligas cordobesas y nacionales.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey y balonmano", "Golf y polo", "Surf y vela"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué lema institucional resume la historia centenaria de Belgrano desde 1905?",
+    "respuesta_resumida": "«Un club con historia, barrio y pasión: Belgrano es su gente».",
+    "respuesta_ampliada": "Con más de 120 años de vida en Barrio Alberdi, Belgrano es símbolo de identidad popular en el interior argentino.",
+    "opciones": ["Un club con historia, barrio y pasión: Belgrano es su gente", "El club más antiguo de Inglaterra", "Una sociedad anónima extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió en el Estadio Monumental el 26 de junio de 2011 cuando Belgrano empataba 1-1 con River Plate en la Promoción?",
+    "respuesta_resumida": "El árbitro Sergio Pezzotta sancionó un penal para River Plate a los 23 minutos del segundo tiempo y el delantero Mariano Pavone lo pateó suave al medio, donde Juan Carlos Olave lo atajó sin dar rebote, silenciando el Monumental.",
+    "respuesta_ampliada": "Minutos antes Guillermo Farré había marcado el empate 1-1 para Belgrano; la atajada de Olave aseguró el ascenso histórico del Pirata en Núñez.",
+    "opciones": ["Juan Carlos Olave atajó el penal de Mariano Pavone sin dar rebote", "Se cortó la luz durante dos horas", "El partido se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó el emblemático apodo 'Los Piratas' que identifica a Belgrano desde la década de 1960?",
+    "respuesta_resumida": "Nació de las ardorosas excursiones de sus hinchas a otras canchas de Córdoba y el país, donde llegaban en caravanas masivas 'abordando' las tribunas rivales con alegría y coraje.",
+    "respuesta_ampliada": "El apodo fue adoptado rápidamente por el periodismo cordobés y por los propios simpatizantes como emblema de identidad.",
+    "opciones": ["Por las caravanas multitudinarias de sus hinchas 'abordando' canchas rivales", "Porque el club fue fundado por corsarios británicos", "Porque su estadio tenía forma de barco"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 17 de mayo de 1914 en el primer Clásico Cordobés oficial de la historia entre Belgrano y Talleres?",
+    "respuesta_resumida": "A los 4 minutos del primer tiempo Talleres anotó un gol muy protestado por Belgrano por supuesta posición adelantada; ante la negativa del árbitro a revisarlo, los jugadores de Belgrano se retiraron del campo en señal de protesta.",
+    "respuesta_ampliada": "Aquel episodio inaugural encendió desde el primer día la rivalidad histórica entre ambos clubes cordobeses.",
+    "opciones": ["Belgrano se retiró a los 4 minutos tras protestar un gol en offside", "Empataron 6 a 6 en tiempo suplementario", "Se jugó en Buenos Aires por falta de cancha"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Guillermo Farré sobre su histórico gol del empate 1-1 en el Estadio Monumental el 26 de junio de 2011?",
+    "respuesta_resumida": "Siendo un mediocampista central de marca que rara vez pisaba el área rival, acompañó la jugada, aprovechó un rebote entre Juan Manuel Díaz y Román y definió de derecha para anotar el gol más importante de la historia del club.",
+    "respuesta_ampliada": "Guillermo Farré confesó que salió corriendo sin saber hacia dónde festejar por la emoción del momento.",
+    "opciones": ["Siendo volante de marca pisó el área y aprovechó un rebote para marcar el 1-1", "Lo convirtió de tiro libre desde 45 metros", "Fue un gol olímpico con efecto hacia afuera"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero Luis Fabián 'El Luifa' Artime cuando llegó a Belgrano en 1992 procedente de Independiente?",
+    "respuesta_resumida": "Pese a haber nacido en Buenos Aires, se enamoró de Barrio Alberdi y de la hinchada celeste, jugó cuatro ciclos en el club, anotó 94 goles en AFA y terminó radicándose en Córdoba para ser presidente del club.",
+    "respuesta_ampliada": "La identificación de Luis Fabián Artime con Belgrano es uno de los casos más emblemáticos de adopción mutua entre un jugador y un club en el fútbol argentino.",
+    "opciones": ["Se radicó en Córdoba, marcó 94 goles y llegó a ser presidente del club", "Jugó solo dos partidos y se retiró", "Atajó como arquero suplente durante cinco años"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio protagonizó el defensor Claudio 'Chiqui' Pérez en el Torneo Inicial 2012 cuando Belgrano peleaba los primeros puestos?",
+    "respuesta_resumida": "Era el ejecutante oficial de penales del equipo de Ricardo Zielinski, convirtiendo varios penales decisivos con potentes remates al ángulo que le valieron triunfos clave como visitante.",
+    "respuesta_ampliada": "Claudio Pérez anotó goles fundamentales desde los doce pasos ante Boca Juniors, Independiente y San Lorenzo.",
+    "opciones": ["Era el pateador oficial de penales del equipo de Zielinski con remates al ángulo", "Pateaba los penales de rabona", "Jugaba sin botines en los segundos tiempos"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió el 12 de mayo de 2024 en el Cilindro de Avellaneda en el partido entre Racing Club y Belgrano por la Liga Profesional?",
+    "respuesta_resumida": "Belgrano perdía 4-1 a los 74 minutos y en una ráfaga épica de 10 minutos anotó tres goles (dos de Franco Jara y uno de Mariano Troilo) para empatar 4-4 en uno de los partidos más espectaculares del año.",
+    "respuesta_ampliada": "Aquella remontada en Avellaneda quedó como una fiel expresión de la mística 'A lo Belgrano'.",
+    "opciones": ["Remontó un 1-4 en los últimos 15 minutos para empatar 4-4 en Avellaneda", "Ganó 5-0 en el primer tiempo", "El partido se jugó sin arqueros"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo financió Belgrano gran parte de la construcción de la monumental Tribuna Tomás Rodolfo Cuellar en el Gigante de Alberdi en 2017?",
+    "respuesta_resumida": "A través de una campaña histórica en la que miles de socios e hinchas aportaron dinero directamente ('Gigante gracias a vos'), comprando abonos anticipados y ladrillos simbólicos.",
+    "respuesta_ampliada": "El 9 de septiembre de 2017 Belgrano reinauguró su estadio en Barrio Alberdi con la nueva tribuna colmada.",
+    "opciones": ["Mediante el aporte económico directo de miles de socios e hinchas piratas", "Con una donación de la FIFA", "Vendiendo el predio de Villa Esquiú"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el entrenador Ricardo Zielinski sobre la preparación previa a la Promoción de junio de 2011 frente a River Plate?",
+    "respuesta_resumida": "Convenció al plantel de que la presión histórica recaía íntegramente sobre River Plate y planificó una presión alta en los primeros minutos tanto en Córdoba como en el Monumental.",
+    "respuesta_ampliada": "Belgrano salió a atacar desde el primer minuto en ambos encuentros y superó táctica y anímicamente a su rival.",
+    "opciones": ["Planificó presión alta desde el primer minuto trasladando toda la presión a River", "Defendió con diez jugadores dentro del área chica sin cruzar mitad de cancha", "Concentraron en la cima del cerro Uritorco"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la final de vuelta del ascenso de julio de 1991 en el Estadio Chateau Carreras entre Belgrano y Banfield?",
+    "respuesta_resumida": "Tras perder 2-1 en el partido de ida en Buenos Aires, Belgrano necesitaba ganar por dos goles y goleó 4-0 ante más de 45.000 cordobeses con una actuación brillante de Julio César Villagra y Roberto Monserrat.",
+    "respuesta_ampliada": "El 28 de julio de 1991 Belgrano logró su ansiado ingreso a la Primera División de AFA.",
+    "opciones": ["Remontó el 1-2 de la ida goleando 4-0 a Banfield en Córdoba", "Ganó por penales tras empatar 0-0", "El partido se definió por cantidad de córners"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1905 el acta fundacional de Belgrano tuvo a un presidente de apenas 14 años?",
+    "respuesta_resumida": "Porque los fundadores eran un grupo de jóvenes vecinos y estudiantes de Barrio Alberdi entre 12 y 16 años que eligieron a Arturo Orgaz por su inteligencia, elocuencia y liderazgo.",
+    "respuesta_ampliada": "Arturo Orgaz llegaría a ser décadas más tarde un destacado catedrático universitario y figura intelectual de Córdoba.",
+    "opciones": ["Porque fue fundado por jóvenes vecinos de Barrio Alberdi que eligieron a Arturo Orgaz", "Por un error de transcripción en el documento", "Porque era el dueño del estadio"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó el delantero Matías Suárez en el Gigante de Alberdi en 2018 frente a Colón de Santa Fe?",
+    "respuesta_resumida": "Convirtió un golazo olímpico desde el tiro de esquina izquierdo que desató la ovación de todo Barrio Alberdi.",
+    "respuesta_ampliada": "La calidad técnica de Matías Suárez lo convirtió en uno de los futbolistas más admirados surgidos del semillero pirata.",
+    "opciones": ["Un gol olímpico desde el córner izquierdo en el Gigante de Alberdi", "Un gol de chilena desde mitad de cancha", "Un gol de penal de espaldas"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió cuando Belgrano visitó al Coritiba en Brasil en septiembre de 2016 por la Copa Sudamericana?",
+    "respuesta_resumida": "Más de 4.000 hinchas celestes recorrieron más de 2.000 kilómetros por tierra desde Córdoba hasta Curitiba, sorprendiendo a toda la prensa brasileña por su aliento incesante en el triunfo 2-1.",
+    "respuesta_ampliada": "El recibimiento en el Estadio Couto Pereira fue destacado por medios internacionales como una de las mayores movilizaciones de hinchas visitantes en Sudamérica.",
+    "opciones": ["Más de 4.000 hinchas recorrieron 2.000 km hasta Brasil para presenciar el triunfo 2-1", "Se jugó a puertas cerradas", "Belgrano jugó con camisetas del Coritiba"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió al delantero Pablo Vegetti en el partido del campeonato de Primera Nacional en San Nicolás en septiembre de 2022 frente a Brown de Adrogué?",
+    "respuesta_resumida": "Belgrano perdía 2-1 en el segundo tiempo y Vegetti asumió la responsabilidad de patear dos penales decisivos con una precisión impecable para empatar 2-2 antes del gol agónico de Joaquín Susvielles (3-2).",
+    "respuesta_ampliada": "Con aquellos dos goles Pablo Vegetti selló el campeonato y ascenso de Belgrano ante más de 25.000 hinchas en San Nicolás.",
+    "opciones": ["Convirtió dos penales decisivos en la remontada 3-2 para salir campeón", "Atajó un penal en el último minuto", "Fue expulsado antes de empezar el partido"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió en el Gigante de Alberdi en octubre de 1974 durante el debut de César Luis Menotti como entrenador de la Selección Argentina?",
+    "respuesta_resumida": "Argentina empató 1-1 frente a España en el estadio de Belgrano con gol de Roberto Rogel, dando inicio al proceso que cuatro años más tarde conquistaría la Copa Mundial de 1978.",
+    "respuesta_ampliada": "El estadio de Barrio Alberdi quedó ligado para siempre al inicio de la era campeona mundial de 1978.",
+    "opciones": ["Fue sede del primer partido oficial de César Luis Menotti como DT de Argentina", "Se jugó la final del Mundial 1978", "Argentina goleó 8-0 a Brasil"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordada victoria logró Belgrano en La Bombonera en febrero de 2014 ante Boca Juniors?",
+    "respuesta_resumida": "Ganó 3-2 en un partidazo vibrante con goles de Emiliano Rigoni, Luciano Lollo de penal y César 'Picante' Pereyra.",
+    "respuesta_ampliada": "Fue la primera victoria oficial de Belgrano en La Bombonera en torneos regulares de Primera División.",
+    "opciones": ["3 a 2 en La Bombonera con goles de Rigoni, Lollo y Pereyra", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario realizó Belgrano en 2022 al batir el récord argentino de asistencia en un partido de fútbol femenino de clubes?",
+    "respuesta_resumida": "Abrió gratuitamente las tribunas del Gigante de Alberdi para familias y escuelas de Córdoba, convocando a más de 28.000 personas en el ascenso de 'Las Piratas' a Primera División.",
+    "respuesta_ampliada": "Aquel encuentro marcó un hito histórico para el desarrollo del fútbol femenino en Argentina.",
+    "opciones": ["Convocó a más de 28.000 personas en Alberdi en el ascenso del fútbol femenino", "Jugó el partido en una cancha de arena", "Se jugó sin espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1929 la inauguración del Gigante de Alberdi fue un acontecimiento arquitectónico para toda la provincia de Córdoba?",
+    "respuesta_resumida": "Porque hasta ese momento todas las canchas de Córdoba tenían tribunas de madera, siendo Belgrano el primer club cordobés en construir un estadio de hormigón armado.",
+    "respuesta_ampliada": "Su inauguración el 17 de marzo de 1929 marcó el inicio de la modernización edilicia del fútbol del interior.",
+    "opciones": ["Fue el primer estadio construido en hormigón armado en toda la provincia de Córdoba", "Tenía techo retráctil automático", "Contaba con calefacción subterránea"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué futbolista de Belgrano anotó el gol decisivo en el partido de ida de la Promoción 2011 en Barrio Alberdi tras un tiro de esquina?",
+    "respuesta_resumida": "César 'Picante' Pereyra (aprovechó un cabezazo en el área chica a los 4 minutos del segundo tiempo para poner el 2-0 definitivo ante River Plate).",
+    "respuesta_ampliada": "El 2-0 en Córdoba obligó a River Plate a ganar por dos goles en el Monumental, ventaja que Belgrano supo administrar con maestría.",
+    "opciones": ["César Pereyra (marcó el 2-0 en Alberdi)", "Guillermo Farré", "Franco Vázquez"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a Pablo Vegetti (2023) y Franco Jara (2024) en la historia reciente de Belgrano?",
+    "respuesta_resumida": "Ambos se consagraron máximos goleadores de la Liga Profesional de Primera División consecutivamente vistiendo la camiseta celeste de Belgrano (13 goles cada uno).",
+    "respuesta_ampliada": "Por primera vez en su historia, Belgrano tuvo al goleador del campeonato argentino de Primera División en dos temporadas seguidas.",
+    "opciones": ["Fueron goleadores consecutivos de la Liga Profesional (2023 y 2024) en Belgrano", "Ambos fueron arqueros suplentes", "Ambos anotaron 50 goles en un torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la definición de la Promoción de 2006 en Bahía Blanca frente a Olimpo cuando Belgrano buscaba volver a Primera División?",
+    "respuesta_resumida": "Tras ganar 2-1 en Córdoba, Belgrano empezó perdiendo 1-0 en Bahía Blanca, pero en los últimos minutos Mariano Campodónico y Matías Gigli dieron vuelta el marcador para ganar también 2-1 de visitante.",
+    "respuesta_ampliada": "El 4 de junio de 2006 Belgrano celebró su regreso a la élite en territorio bonaerense.",
+    "opciones": ["Remontó el partido en los minutos finales para ganar 2-1 también en Bahía Blanca", "Ganó por penales tras empatar 0-0", "El partido se suspendió por nieve"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Juan Carlos Olave sobre su camiseta verde o buzo especial utilizado en el Estadio Monumental el 26 de junio de 2011?",
+    "respuesta_resumida": "Guardó como reliquia sagrada los guantes y el buzo con los que atajó el penal a Mariano Pavone en el Monumental, exhibiéndolos luego en homenajes del club.",
+    "respuesta_ampliada": "Juan Carlos Olave es hincha de Belgrano desde la infancia y primo hermano del cantante cuartetero Rodrigo Bueno.",
+    "opciones": ["Conservó los guantes y el buzo con los que atajó el penal histórico en el Monumental", "Regaló el arco completo a la AFA", "Jugó sin guantes todo el segundo tiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué parentesco unía al histórico arquero de Belgrano Juan Carlos Olave con el ídolo popular cordobés Rodrigo Bueno?",
+    "respuesta_resumida": "Eran primos hermanos (y ambos compartían el fanatismo incondicional por Belgrano y Barrio Alberdi).",
+    "respuesta_ampliada": "Este vínculo familiar simboliza la unión entre el fútbol de Belgrano y la cultura popular cordobesa.",
+    "opciones": ["Eran primos hermanos", "Eran padre e hijo", "No tenían ningún vínculo"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord estableció Belgrano en el Torneo Regional de 1986 bajo la dirección de Tomás Rodolfo Cuellar?",
+    "respuesta_resumida": "Se consagró campeón invicto ganando 10 partidos y empatando 2, logrando el primer título oficial organizado por AFA para un club de Córdoba.",
+    "respuesta_ampliada": "Aquel equipo sentó las bases para la consolidación nacional de Belgrano en las décadas siguientes.",
+    "opciones": ["Campeón invicto del Torneo Regional 1986 (primer título AFA de Córdoba)", "Perdió cinco partidos en la fase final", "Ascendió sin jugar ningún partido"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué detalle especial tuvo el regreso de Lucas Zelarayán a Belgrano en 2025?",
+    "respuesta_resumida": "Decidió volver en plenitud futbolística tras brillar en México, Estados Unidos y Arabia Saudita, siendo recibido por una multitud celeste en el Gigante de Alberdi.",
+    "respuesta_ampliada": "Su retorno reafirmó el fuerte sentido de pertenencia de los futbolistas formados en Villa Esquiú y Barrio Alberdi.",
+    "opciones": ["Regresó en plenitud futbolística siendo recibido por una multitud en Alberdi", "Volvió como entrenador de arqueros", "Se retiró antes de debutar"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido íntegramente de las divisiones inferiores de Belgrano de Córdoba fue campeón del mundo en Qatar 2022 y bicampeón de América con la Selección Argentina?",
+    "respuesta_resumida": "Cristian Gabriel 'Cuti' Romero.",
+    "respuesta_ampliada": "Formado en el predio de Villa Esquiú y debutante en la Primera de Belgrano en 2016, Cristian Romero se consolidó como uno de los mejores defensores centrales del mundo y pilar de la Selección Argentina campeona de América (2021 y 2024) y del Mundo (2022).",
+    "opciones": ["Cristian 'Cuti' Romero", "Nicolás Otamendi", "Lisandro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Belgrano fue titular indiscutido de la Selección Argentina campeona del mundo en México 1986?",
+    "respuesta_resumida": "José Luis 'Cuchi' Cuciuffo (formado en Huracán de Córdoba y figura en Belgrano antes de pasar a Vélez, Boca Juniors y la Selección Argentina campeona en 1986).",
+    "respuesta_ampliada": "José Luis Cuciuffo inició su carrera en el fútbol cordobés y fue titular desde los octavos de final hasta la final en el Mundial de México 1986.",
+    "opciones": ["José Luis Cuciuffo", "Alberto Tarantini", "Julio Olarticoechea"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Belgrano disputó el Mundial de Rusia 2018 con la Selección Argentina?",
+    "respuesta_resumida": "Matías Suárez (formado en Barrio Alberdi, disputó las Copas América 2019 y 2021 con la Selección Argentina) y Franco Vázquez (también formado en Belgrano).",
+    "respuesta_ampliada": "Matías Suárez surgió de las inferiores celestes en 2006 y conquistó la Copa América 2021 en el Maracaná con la Selección Argentina.",
+    "opciones": ["Matías Suárez (campeón de América 2021)", "Paulo Dybala", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral derecho surgido de las inferiores de Belgrano disputó la Copa América 2019 con la Selección Argentina tras brillar en Racing Club y Porto?",
+    "respuesta_resumida": "Renzo Saravia.",
+    "respuesta_ampliada": "Formado en el predio de Villa Esquiú, Renzo Saravia debutó en la Primera de Belgrano en 2013 y fue titular en la Selección Argentina durante el ciclo de Lionel Scaloni en 2018-2019.",
+    "opciones": ["Renzo Saravia", "Gonzalo Montiel", "Nahuel Molina"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Belgrano debutó en la Selección Argentina en 2018 antes de representar a la Selección Nacional de Italia?",
+    "respuesta_resumida": "Franco 'El Mudo' Vázquez.",
+    "respuesta_ampliada": "Surgido de Barrio Alberdi, Franco Vázquez jugó partidos oficiales con las selecciones nacionales de Italia y Argentina tras destacar en la Serie A y LaLiga española.",
+    "opciones": ["Franco Vázquez", "Mauro Camoranesi", "Mateo Retegui"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en las divisiones inferiores de Belgrano debutó en la Selección Argentina bajo la dirección de Jorge Sampaoli en 2017?",
+    "respuesta_resumida": "Emiliano Rigoni.",
+    "respuesta_ampliada": "Surgido de Villa Esquiú, Emiliano Rigoni debutó en Belgrano en 2013 y fue convocado a las Eliminatorias Sudamericanas rumbo a Rusia 2018.",
+    "opciones": ["Emiliano Rigoni", "Lucas Zelarayán", "Lucas Melano"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano en los años 70 disputó el Mundial de España 1982 con la Selección Argentina?",
+    "respuesta_resumida": "Osvaldo Ardiles (Instituto) y de Belgrano surgió José Omar Reinaldi (convocado a la Selección Mayor) y José Luis Villarreal (formado en Belgrano, campeón de la Copa América 1991 y Copa Confederaciones 1992 con Argentina).",
+    "respuesta_ampliada": "José Luis Villarreal se formó en Barrio Alberdi, fue campeón invicto con Belgrano en 1986 y ganó títulos internacionales con la Selección Argentina dirigida por Alfio Basile.",
+    "opciones": ["José Luis Villarreal (campeón de América 1991)", "Mario Kempes", "Daniel Bertoni"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Barrio Alberdi fue convocado a la Selección Nacional de Armenia tras brillar en la MLS y Arabia Saudita?",
+    "respuesta_resumida": "Lucas 'Chino' Zelarayán (autor de goles decisivos en Eliminatorias Europeas para Armenia).",
+    "respuesta_ampliada": "Formado en las inferiores de Belgrano, Lucas Zelarayán llevó su talento surgido en Alberdi al plano internacional de selecciones.",
+    "opciones": ["Lucas Zelarayán", "Franco Vázquez", "Gabriel Alanís"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Belgrano fue campeón del Sudamericano Sub-20 de 2015 con la Selección Argentina y jugó en la MLS?",
+    "respuesta_resumida": "Lucas Melano (y en la Selección Sub-20 también brillaron Bruno Amione, Cristian Romero y Mariano Troilo).",
+    "respuesta_ampliada": "El predio de Villa Esquiú es reconocido como una de las canteras más prolíficas del interior del país.",
+    "opciones": ["Lucas Melano y Bruno Amione", "Julián Álvarez", "Giovanni Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en Belgrano ganó el Sudamericano Sub-17 de 2019 con la Selección Argentina antes de jugar en la Serie A de Italia?",
+    "respuesta_resumida": "Bruno Amione.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Belgrano, Bruno Amione integró las selecciones juveniles Sub-17, Sub-20 y Olímpica de Argentina.",
+    "opciones": ["Bruno Amione", "Cristian Romero", "Valentín Gómez"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven defensor central formado en la cantera de Belgrano fue convocado por Lionel Scaloni a la Selección Mayor Argentina en 2025?",
+    "respuesta_resumida": "Mariano Troilo (surgido íntegramente del predio de Villa Esquiú).",
+    "respuesta_ampliada": "Mariano Troilo debutó en la Primera de Belgrano en 2023 y su proyección lo llevó a ser citado por Lionel Scaloni para las Eliminatorias Sudamericanas.",
+    "opciones": ["Mariano Troilo", "Lisandro Martínez", "Facundo Medina"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo peruano consolidado en Belgrano entre 2024 y 2025 fue figura titular de la Selección Nacional de Perú?",
+    "respuesta_resumida": "Bryan Reyna.",
+    "respuesta_ampliada": "Bryan Reyna destacó en el Gigante de Alberdi por su desequilibrio individual y representó a Perú en la Copa América 2024 y Eliminatorias.",
+    "opciones": ["Bryan Reyna", "Paolo Guerrero", "Luis Advíncula"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo chileno se formó y brilló en Belgrano entre 2023 y 2024 siendo convocado a la Selección Nacional de Chile?",
+    "respuesta_resumida": "Matías Marín (acompañado por el lateral chileno Alex Ibacache).",
+    "respuesta_ampliada": "Belgrano se consolidó como plataforma de futbolistas sudamericanos de selección en la década de 2020.",
+    "opciones": ["Matías Marín y Alex Ibacache", "Arturo Vidal", "Alexis Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Belgrano jugó en el Anderlecht de Bélgica y el Stade de Reims de Francia debutando en la Selección Mayor?",
+    "respuesta_resumida": "Pablo Chavarría (formado en Villa Esquiú, debutó en Belgrano en 2008 y realizó una extensa carrera en Europa antes de volver al club).",
+    "respuesta_ampliada": "Pablo Chavarría surgió de las inferiores celestes y regresó en 2023-2024 para anotar goles históricos en la Copa Sudamericana.",
+    "opciones": ["Pablo Chavarría", "Matías Suárez", "Franco Jara"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador argentino histórico realizó su debut absoluto como director técnico de la Selección Argentina en el estadio de Belgrano en octubre de 1974?",
+    "respuesta_resumida": "César Luis Menotti (el 12 de octubre de 1974 en el Gigante de Alberdi ante España).",
+    "respuesta_ampliada": "El estadio de Barrio Alberdi marcó el kilómetro cero del ciclo que conquistó el Mundial de 1978.",
+    "opciones": ["César Luis Menotti", "Carlos Bilardo", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano en la década de 1960 fue convocado a la Selección Argentina durante los primeros Torneos Nacionales?",
+    "respuesta_resumida": "José Omar 'Pepona' Reinaldi (y el defensor Miguel 'Cacho' Rodríguez).",
+    "respuesta_ampliada": "Los primeros Torneos Nacionales permitieron que los talentos surgidos en Alberdi llegaran a la Selección Nacional.",
+    "opciones": ["José Omar Reinaldi", "Luis Fabián Artime", "Pablo Vegetti"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino hijo de un histórico goleador mundialista se convirtió en el máximo artillero moderno de Belgrano?",
+    "respuesta_resumida": "Luis Fabián Artime (hijo de Luis Artime, goleador histórico de la Selección Argentina en los años 60 y Mundial 1966).",
+    "respuesta_ampliada": "Luis Fabián Artime honró el legado goleador de su padre convirtiendo 94 goles oficiales en Belgrano.",
+    "opciones": ["Luis Fabián Artime", "Diego Simeone", "Giovanni Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven mediocampista formado en la cantera de Belgrano fue convocado a la Selección Argentina Sub-20 en 2024 tras brillar en Primera División?",
+    "respuesta_resumida": "Jeremías Lucco y Juan Velázquez (junto a Ramiro Hernándes y Gerónimo Heredia).",
+    "respuesta_ampliada": "El trabajo formativo del Predio Armando Pérez en Villa Esquiú continúa abasteciendo regularmente al plantel profesional celeste.",
+    "opciones": ["Jeremías Lucco y Gerónimo Heredia", "Claudio Echeverri", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en las inferiores de Belgrano defendió el arco celeste en más de 380 partidos y fue convocado por Diego Maradona a la Selección Local en 2010?",
+    "respuesta_resumida": "Juan Carlos Olave.",
+    "respuesta_ampliada": "Su regularidad y liderazgo bajo los tres palos lo convirtieron en uno de los arqueros más respetados del interior argentino.",
+    "opciones": ["Juan Carlos Olave", "Nahuel Losada", "César Rigamonti"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Belgrano jugó en el fútbol español y en la Selección Juvenil Argentina en los años 2010?",
+    "respuesta_resumida": "Federico Álvarez (surgido de Villa Esquiú, debutó en Belgrano en 2013 antes de jugar en Europa).",
+    "respuesta_ampliada": "Federico Álvarez integró la generación juvenil surgida bajo el ciclo de Ricardo Zielinski.",
+    "opciones": ["Federico Álvarez", "Nicolás Tagliafico", "Marcos Acuña"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en las inferiores de Belgrano fue campeón de la Copa Libertadores 2014 con San Lorenzo de Almagro?",
+    "respuesta_resumida": "Julio Buffarini (Talleres) y en Belgrano se formó Juan Carlos Menseguez / Emiliano Rigoni / Mateo Bajamich; de Belgrano surgió Luciano Lollo (campeón en Racing y River) y Matías Suárez (campeón en River y Copa América 2021).",
+    "respuesta_ampliada": "Matías Suárez y Luciano Lollo son dos de los exponentes más exitosos surgidos de la cantera celeste en el siglo XXI.",
+    "opciones": ["Matías Suárez y Luciano Lollo", "Sebastián Verón", "Carlos Tévez"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de Belgrano de Córdoba?",
+    "respuesta_resumida": "En el Predio Armando Pérez (ubicado en Villa Esquiú, Córdoba capital).",
+    "respuesta_ampliada": "Allí se formaron Cristian 'Cuti' Romero, Matías Suárez, Franco Vázquez, Lucas Zelarayán, Renzo Saravia, Emiliano Rigoni y Mariano Troilo.",
+    "opciones": ["Predio Armando Pérez (Villa Esquiú)", "Centro Amadeo Nuccetelli", "La Quemita"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué logro mundial único en la historia del fútbol cordobés ostenta el defensor formado en Belgrano Cristian 'Cuti' Romero?",
+    "respuesta_resumida": "Es el primer futbolista formado íntegramente en las divisiones inferiores de un club de la provincia de Córdoba en consagrarse campeón mundial como titular en una final de Copa del Mundo (Qatar 2022).",
+    "respuesta_ampliada": "El orgullo de Villa Esquiú y Barrio Alberdi quedó inmortalizado con un mural gigante del 'Cuti' Romero en las inmediaciones del Gigante de Alberdi.",
+    "opciones": ["Primer futbolista formado en un club cordobés titular campeón del mundo en Qatar 2022", "Ganó cinco Champions League seguidas", "Fue goleador del Mundial 1978"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero cordobés surgido de Belgrano fue figura del Anderlecht de Bélgica ganando el Botín de Oro al mejor futbolista de la liga belga en 2011?",
+    "respuesta_resumida": "Matías Suárez.",
+    "respuesta_ampliada": "Matías Suárez llevó el nombre de Belgrano y de Barrio Alberdi a los primeros planos del fútbol europeo.",
+    "opciones": ["Matías Suárez", "Franco Vázquez", "Pablo Chavarría"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar de Belgrano de Córdoba en la historia del fútbol argentino?",
+    "respuesta_resumida": "«La mística popular de Barrio Alberdi, el Gigante centenario y la cuna del Cuti Romero campeón del mundo».",
+    "respuesta_ampliada": "Desde aquel algarrobo de 1905 hasta las hazañas en el Monumental, Brasil y Qatar, Belgrano es identidad y corazón celeste.",
+    "opciones": ["La mística popular de Barrio Alberdi y cuna del Cuti Romero campeón del mundo", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  }
+]

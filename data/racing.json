@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente Racing Club?",
+    "respuesta_resumida": "El 25 de marzo de 1903.",
+    "respuesta_ampliada": "El 25 de marzo de 1903, tras la fusión entre 'Football Club Barracas al Sud' y 'Colorados Unidos del Sud', nació oficialmente Racing Club en la ciudad de Avellaneda (entonces Barracas al Sud).",
+    "opciones": ["25 de marzo de 1903", "1 de enero de 1905", "25 de mayo de 1901"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde surgió la idea de ponerle el nombre 'Racing' a la institución en 1903?",
+    "respuesta_resumida": "De una revista francesa de automovilismo que pertenecía a Germán Vidaillac.",
+    "respuesta_ampliada": "Durante la asamblea fundacional, el socio Germán Vidaillac propuso el nombre 'Racing' tras verlo en la portada de una revista deportiva francesa de su propiedad, moción que fue aprobada por unanimidad.",
+    "opciones": ["De una revista francesa de Germán Vidaillac", "De un club inglés homónimo", "Por una carrera de caballos en Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué particularidad histórica tiene Racing Club respecto a los clubes grandes del fútbol argentino y su origen?",
+    "respuesta_resumida": "Fue el primer club grande fundado íntegramente por jóvenes criollos argentinos (sin participación británica).",
+    "respuesta_ampliada": "A diferencia de las entidades creadas por empleados ferroviarios o colegios ingleses a fines del siglo XIX, Racing fue fundado íntegramente por jóvenes argentinos nativos en Barracas al Sud.",
+    "opciones": ["Fue fundado íntegramente por jóvenes criollos argentinos", "Fue fundado por marineros escoceses", "Nació como sección de un colegio inglés"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente en la historia de Racing Club?",
+    "respuesta_resumida": "Arturo Artola.",
+    "respuesta_ampliada": "En la asamblea del 25 de marzo de 1903, Arturo Artola fue designado primer presidente del club, acompañado por Alejandro Carbone como capitán del equipo.",
+    "opciones": ["Arturo Artola", "Germán Vidaillac", "Pedro Werner"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué colores fueron las primeras camisetas de Racing Club entre 1903 y 1910 antes de adoptar el celeste y blanco?",
+    "respuesta_resumida": "Primero blanca lisa, luego a bastones amarillos y negros, y después azul con una franja blanca en el pecho.",
+    "respuesta_ampliada": "Racing cambió tres veces de diseño en sus primeros siete años (blanca en 1903, aurinegra en 1904 y azul con banda blanca entre 1905 y 1910) hasta adoptar los colores patrios.",
+    "opciones": ["Blanca, luego amarilla y negra, y después azul con banda blanca", "Roja y blanca a cuadros", "Verde y amarilla a bastones"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año adoptó Racing Club definitivamente su tradicional camiseta a bastones celestes y blancos?",
+    "respuesta_resumida": "En 1910 (en homenaje al Centenario de la Revolución de Mayo).",
+    "respuesta_ampliada": "Para celebrar los 100 años de la Revolución de Mayo de 1810 y tras lograr el ascenso a Primera División, Racing adoptó los colores de la bandera argentina.",
+    "opciones": ["1910", "1903", "1913"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Racing Club por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1910 (tras vencer 2-1 a Boca Juniors en la final de Segunda División).",
+    "respuesta_ampliada": "El 18 de diciembre de 1910, en cancha de Gimnasia y Esgrima de Buenos Aires, Racing derrotó 2-1 a Boca Juniors y obtuvo el ascenso a la máxima categoría, de la que solo estuvo ausente dos años en toda su historia.",
+    "opciones": ["1910 (venciendo a Boca Juniors)", "1905 (venciendo a Alumni)", "1912 (por invitación)"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué a Racing Club se lo conoce históricamente en todo el continente como 'La Academia'?",
+    "respuesta_resumida": "Por la brillantez técnica de su juego durante el heptacampeonato consecutivo entre 1913 y 1919.",
+    "respuesta_ampliada": "En 1915, tras desplegar un fútbol elegante, asociado y superior a los equipos de origen británico de la época, los hinchas y la prensa lo bautizaron 'La Academia del Fútbol Nacional'.",
+    "opciones": ["Por su juego brillante durante el heptacampeonato (1913-1919)", "Porque funcionaba dentro de una escuela secundaria", "Porque fue el primer club en tener escuela de árbitros"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué récord único e inigualable en el fútbol argentino estableció Racing Club entre 1913 y 1919?",
+    "respuesta_resumida": "Ganó 7 campeonatos de Primera División consecutivos (heptacampeón).",
+    "respuesta_ampliada": "Desde 1913 hasta 1919, Racing conquistó siete ligas al hilo (incluyendo varios torneos de manera invicta), hazaña jamás igualada por ningún otro club argentino en la historia.",
+    "opciones": ["7 campeonatos consecutivos (heptacampeón)", "5 campeonatos consecutivos", "10 campeonatos en 12 años"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Racing Club su primer campeonato de Primera División?",
+    "respuesta_resumida": "En 1913.",
+    "respuesta_ampliada": "Con figuras legendarias como Alberto Ohaco, Alberto Marcovecchio y Juan Hospital, Racing ganó su primer título de liga en 1913 venciendo 2-0 a San Isidro en la final.",
+    "opciones": ["1913", "1911", "1921"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero símbolo del heptacampeonato de Racing anotó 244 goles oficiales con la camiseta albiceleste?",
+    "respuesta_resumida": "Alberto Ohaco.",
+    "respuesta_ampliada": "Alberto Ohaco jugó toda su carrera en Racing entre 1911 y 1923, ganando 8 campeonatos locales y numerosas copas nacionales e internacionales, siendo el segundo máximo goleador histórico del club.",
+    "opciones": ["Alberto Ohaco", "Alberto Marcovecchio", "Natalio Perinetti"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó Racing Club en el fútbol argentino en 1951?",
+    "respuesta_resumida": "Se convirtió en el primer equipo tricampeón consecutivo de la era profesional (1949, 1950 y 1951).",
+    "respuesta_ampliada": "Dirigido por Guillermo Stábile y con figuras como Ezra Sued, Llamil Simes, Rubén Bravo y Norberto Méndez, Racing ganó los torneos de 1949, 1950 y 1951 tras vencer a Banfield en el desempate.",
+    "opciones": ["Primer tricampeón consecutivo del profesionalismo (1949-1951)", "Primer campeón invicto profesional", "Ganó la primera Copa Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró Racing Club su monumental estadio conocido como 'El Cilindro'?",
+    "respuesta_resumida": "El 3 de septiembre de 1950 (victoria 1-0 ante Vélez Sarsfield).",
+    "respuesta_ampliada": "Construido sobre el mismo predio de Alsina y Colón donde funcionaba su antiguo estadio desde 1904, el Estadio Presidente Perón fue inaugurado en septiembre de 1950 con capacidad para más de 100.000 personas.",
+    "opciones": ["3 de septiembre de 1950", "25 de marzo de 1948", "4 de noviembre de 1967"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se consagró Racing Club como el primer equipo argentino campeón del mundo a nivel de clubes?",
+    "respuesta_resumida": "En 1967 (venciendo al Celtic de Escocia en la Copa Intercontinental).",
+    "respuesta_ampliada": "El 4 de noviembre de 1967 en el Estadio Centenario de Montevideo, con un recordado golazo de zurda de Juan Carlos 'Chango' Cárdenas, Racing derrotó 1-0 al Celtic y conquistó la primera Copa Intercontinental para Argentina.",
+    "opciones": ["1967", "1966", "1973"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamó la famosa formación de Racing dirigida por Juan José Pizzuti que revolucionó el fútbol argentino en 1966 y 1967?",
+    "respuesta_resumida": "«El Equipo de José».",
+    "respuesta_ampliada": "Bajo la conducción de Juan José Pizzuti, 'El Equipo de José' logró un invicto histórico de 39 partidos en 1966, ganó el campeonato local y conquistó la Copa Libertadores y la Copa Intercontinental en 1967.",
+    "opciones": ["El Equipo de José", "La Máquina", "Los Carasucias"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer trofeo oficial ganado por Racing Club en su historia?",
+    "respuesta_resumida": "La Copa de Honor Municipalidad de Buenos Aires en 1912.",
+    "respuesta_ampliada": "Antes de iniciar su racha de siete ligas consecutivas en 1913, Racing obtuvo en 1912 la Copa de Honor tras vencer 3-0 a Newell's Old Boys en la final.",
+    "opciones": ["Copa de Honor (1912)", "Campeonato de Primera División (1913)", "Copa Ibarguren (1913)"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero de Racing en la década de 1930 anotó 43 goles en un solo torneo (1931) y es el máximo goleador profesional del club?",
+    "respuesta_resumida": "Evaristo Barrera (138 goles oficiales en 142 partidos entre 1933 y 1938; en 1931 fue Alberto Zozaya en Estudiantes y Alberto Fassora/Vicente Del Giúdice en Racing).",
+    "respuesta_ampliada": "Evaristo Barrera posee el mayor promedio goleador de Racing en el profesionalismo con 138 tantos en 142 encuentros, antes de continuar su carrera en Italia.",
+    "opciones": ["Evaristo Barrera", "Alberto Ohaco", "Rubén Bravo"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué acontecimiento histórico vivieron los hinchas de Racing el 7 de marzo de 1999 tras la declaración de quiebra del club?",
+    "respuesta_resumida": "Llenaron el Cilindro de Avellaneda sin que se jugara ningún partido para defender la existencia del club.",
+    "respuesta_ampliada": "Ante la amenaza de liquidación judicial tras la quiebra decretada días antes, más de 30.000 simpatizantes colmaron el estadio sin partido de por medio, dando origen al 'Día del Hincha de Racing'.",
+    "opciones": ["Llenaron el estadio sin partido para evitar el cierre del club", "Festejaron el título de la Supercopa", "Inauguraron la iluminación LED"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año rompió Racing Club la racha de 35 años sin títulos locales de liga bajo la conducción de Reinaldo 'Mostaza' Merlo?",
+    "respuesta_resumida": "En 2001 (Torneo Apertura 2001, el 27 de diciembre en cancha de Vélez).",
+    "respuesta_ampliada": "Tras empatar 1-1 ante Vélez Sarsfield en Liniers con gol de Gabriel Loeschbor mientras una multitud colmaba simultáneamente tanto el Amalfitani como el Cilindro de Avellaneda, Racing volvió a ser campeón local después de 35 años.",
+    "opciones": ["2001 (Apertura 2001)", "1999", "2004"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué título internacional conquistó Racing Club en noviembre de 2024 en Asunción del Paraguay, cortando 36 años sin copas internacionales?",
+    "respuesta_resumida": "La Copa Sudamericana 2024 (venciendo 3-1 a Cruzeiro en la final).",
+    "respuesta_ampliada": "El 23 de noviembre de 2024 en el Estadio La Nueva Olla de Asunción, dirigido por Gustavo Costas, Racing derrotó 3-1 a Cruzeiro con goles de Gastón Martirena, Adrián 'Maravilla' Martínez y Roger Martínez.",
+    "opciones": ["Copa Sudamericana 2024", "Copa Libertadores 2024", "Recopa Sudamericana 2024"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro trofeo internacional conquistó Racing Club en febrero de 2025 en Río de Janeiro tras ganar la Copa Sudamericana?",
+    "respuesta_resumida": "La Recopa Sudamericana 2025 (goleando 4-0 en el global a Botafogo).",
+    "respuesta_ampliada": "Tras ganar 2-0 en Avellaneda y volver a imponerse 2-0 en el Estadio Nilton Santos de Río de Janeiro en febrero de 2025, Racing sumó su primer título de Recopa Sudamericana.",
+    "opciones": ["Recopa Sudamericana 2025", "Copa Suruga Bank", "Copa Interamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social histórica de Racing Club en Avellaneda?",
+    "respuesta_resumida": "En Avenida Mitre 934, Avellaneda.",
+    "respuesta_ampliada": "Ubicada a pocas cuadras de la sede de su clásico rival sobre la Avenida Bartolomé Mitre, alberga las oficinas institucionales, el polideportivo y la atención al socio.",
+    "opciones": ["Avenida Mitre 934", "Calle Alsina y Colón", "Avenida Belgrano 500"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos años permaneció Racing Club en la Primera B tras su único descenso en 1983?",
+    "respuesta_resumida": "2 temporadas (regresó a Primera División en diciembre de 1985).",
+    "respuesta_ampliada": "Tras descender en 1983, Racing retornó a la máxima categoría el 27 de diciembre de 1985 luego de vencer a Atlanta en la final del octogonal reducido disputada en el Estadio Monumental.",
+    "opciones": ["2 temporadas (ascendió en 1985)", "1 temporada (ascendió en 1984)", "3 temporadas (ascendió en 1986)"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero fue el máximo goleador histórico absoluto de Racing Club sumando era amateur y profesional?",
+    "respuesta_resumida": "Alberto Marcovecchio (249 goles oficiales; seguido por Alberto Ohaco con 244).",
+    "respuesta_ampliada": "Alberto Marcovecchio jugó toda su carrera en Racing entre 1912 y 1922, convirtiendo 249 tantos oficiales y siendo pieza central del heptacampeonato.",
+    "opciones": ["Alberto Marcovecchio", "Alberto Ohaco", "Evaristo Barrera"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ganó Racing Club la primera edición de la Supercopa Sudamericana, torneo reservado exclusivamente a campeones de Copa Libertadores?",
+    "respuesta_resumida": "En 1988 (venciendo a Cruzeiro en Belo Horizonte).",
+    "respuesta_ampliada": "Dirigido por Alfio Basile, Racing conquistó la edición inaugural de la Supercopa Sudamericana en junio de 1988 tras ganar 2-1 en Avellaneda y empatar 1-1 en el Mineirão ante Cruzeiro.",
+    "opciones": ["1988", "1992", "1968"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos campeonatos oficiales de Primera División (era amateur y profesional) ha ganado Racing Club?",
+    "respuesta_resumida": "18 campeonatos de Primera División (9 amateurs y 9 profesionales).",
+    "respuesta_ampliada": "Racing ganó 9 ligas amateurs (1913, 1914, 1915, 1916, 1917, 1918, 1919, 1921 y 1925) y 9 títulos profesionales (1949, 1950, 1951, 1958, 1961, 1966, Apertura 2001, Torneo Transición 2014 y Superliga 2018/19).",
+    "opciones": ["18 títulos de liga", "16 títulos de liga", "20 títulos de liga"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales en total (sumando ligas, copas nacionales e internacionales) posee Racing Club?",
+    "respuesta_resumida": "Más de 40 títulos oficiales (incluyendo 18 ligas, 15 copas nacionales y 8 copas internacionales).",
+    "respuesta_ampliada": "Con las conquistas internacionales de la Copa Sudamericana 2024 y la Recopa Sudamericana 2025, Racing superó la barrera de los 40 trofeos oficiales reconocidos por AFA y CONMEBOL.",
+    "opciones": ["Más de 40 títulos oficiales", "28 títulos oficiales", "33 títulos oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Racing Club su única Copa Libertadores de América hasta la fecha?",
+    "respuesta_resumida": "En 1967 (ante Nacional de Montevideo en partido de desempate en Santiago de Chile).",
+    "respuesta_ampliada": "Tras empatar 0-0 tanto en Avellaneda como en Montevideo, el 29 de agosto de 1967 en el Estadio Nacional de Chile Racing venció 2-1 a Nacional con goles de João Cardoso y Norberto Raffo.",
+    "opciones": ["1967", "1966", "1968"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Racing Club en el Campeonato de Primera División de 1966 dirigido por Juan José Pizzuti?",
+    "respuesta_resumida": "Estuvo 39 partidos invicto (récord absoluto en el fútbol profesional argentino hasta 1999).",
+    "respuesta_ampliada": "Desde septiembre de 1965 hasta agosto de 1966, 'El Equipo de José' acumuló 39 encuentros oficiales sin derrotas y se consagró campeón de Primera División con apenas una caída en todo el certamen.",
+    "opciones": ["39 partidos invicto", "25 partidos invicto", "45 partidos invicto"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Racing anotó el inolvidable gol desde 30 metros ante el Celtic en Montevideo para ganar la Copa Intercontinental 1967?",
+    "respuesta_resumida": "Juan Carlos 'Chango' Cárdenas.",
+    "respuesta_ampliada": "El 4 de noviembre de 1967 en el Estadio Centenario, tras ganar 1-0 en Escocia y caer 2-1 en Avellaneda, 'Chango' Cárdenas sacó un zurdazo violento al ángulo que le dio el título mundial a Racing.",
+    "opciones": ["Juan Carlos 'Chango' Cárdenas", "Norberto Raffo", "Humberto Maschio"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué torneo de 2014 Racing Club salió campeón liderado por el regreso de Diego Milito?",
+    "respuesta_resumida": "En el Torneo Transición 2014 (dirigido por Diego Cocca).",
+    "respuesta_ampliada": "El 14 de diciembre de 2014, con un cabezazo de Ricardo Centurión para vencer 1-0 a Godoy Cruz en un Cilindro colmado, Racing ganó el campeonato tras una remontada histórica en las últimas fechas.",
+    "opciones": ["Torneo Transición 2014", "Torneo Inicial 2013", "Superliga 2016/17"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Racing Club la Superliga Argentina bajo la conducción de Eduardo 'Chacho' Coudet?",
+    "respuesta_resumida": "En la temporada 2018/19 (consagrándose en marzo de 2019 ante Tigre).",
+    "respuesta_ampliada": "Con Lisandro López como capitán y goleador del torneo (17 tantos), Racing lideró casi todo el certamen y se coronó el 31 de marzo de 2019 tras empatar 1-1 en Victoria frente a Tigre.",
+    "opciones": ["Superliga 2018/19", "Superliga 2017/18", "Liga Profesional 2021"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copas nacionales ganó Racing Club en los años 2019, 2022 y 2023 en finales disputadas ante Tigre y Boca Juniors?",
+    "respuesta_resumida": "El Trofeo de Campeones 2019, el Trofeo de Campeones 2022 y la Supercopa Internacional 2022 (jugada en enero de 2023 en Abu Dabi).",
+    "respuesta_ampliada": "Dirigido por Eduardo Coudet (2019) y Fernando Gago (2022-2023), Racing sumó tres copas nacionales venciendo 2-0 a Tigre en Mar del Plata y dos veces 2-1 a Boca Juniors en San Luis y Emiratos Árabes.",
+    "opciones": ["Trofeo de Campeones 2019, 2022 y Supercopa Internacional 2022", "Copa Argentina 2019 y 2022", "Copa de la Liga 2021 y 2022"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Dr. Carlos Ibarguren ganó Racing Club, siendo el máximo ganador histórico de ese trofeo oficial?",
+    "respuesta_resumida": "5 Copas Ibarguren (1913, 1914, 1916, 1917 y 1918).",
+    "respuesta_ampliada": "Durante su heptacampeonato, Racing dominó los duelos entre el campeón porteño y el campeón rosarino, conquistando cinco ediciones de la Copa Ibarguren.",
+    "opciones": ["5 Copas Ibarguren", "3 Copas Ibarguren", "4 Copas Ibarguren"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Racing fue el máximo goleador del Torneo Apertura 2001 con 10 tantos?",
+    "respuesta_resumida": "Maximiliano Estévez (y en la tabla general del torneo el máximo artillero fue Martín Cardetti de River, siendo 'Chanchi' Estévez el goleador de Racing con 7 tantos).",
+    "respuesta_ampliada": "Maximiliano 'Chanchi' Estévez fue el goleador del equipo campeón del Apertura 2001, formando una recordada dupla ofensiva junto a Diego Milito y Rafael Maceratesi.",
+    "opciones": ["Maximiliano Estévez", "Diego Milito", "Gustavo Barros Schelotto"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Racing Club en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "11 a 3 frente a Rosario Central (en 1960).",
+    "respuesta_ampliada": "El 2 de octubre de 1960 en el Cilindro de Avellaneda, Racing derrotó 11-3 a Rosario Central en uno de los partidos con más goles en la historia del profesionalismo argentino.",
+    "opciones": ["11 a 3 contra Rosario Central (1960)", "9 a 0 contra Platense (1949)", "10 a 1 contra Atlanta (1958)"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció Racing Club en las campañas amateurs de 1914, 1915, 1918 y 1919?",
+    "respuesta_resumida": "Salió campeón invicto en cuatro de los siete torneos del heptacampeonato.",
+    "respuesta_ampliada": "La superioridad de 'La Academia' en la década de 1910 fue tal que conquistó cuatro ligas sin perder un solo encuentro en toda la temporada.",
+    "opciones": ["Ganó 4 campeonatos de forma invicta", "No recibió ningún gol en todo 1915", "Ganó todos los partidos por más de 4 goles"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién fue el máximo goleador de la Copa Libertadores 1967 ganada por Racing Club?",
+    "respuesta_resumida": "Norberto 'Toro' Raffo (con 14 goles en el torneo).",
+    "respuesta_ampliada": "Norberto Raffo anotó 14 tantos en la campaña campeona de 1967, convirtiéndose en el máximo goleador histórico de Racing en la Copa Libertadores.",
+    "opciones": ["Norberto Raffo (14 goles)", "Juan Carlos Cárdenas (7 goles)", "Humberto Maschio (6 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué equipo derrotó Racing Club en el desempate final para ganar el tricampeonato profesional en diciembre de 1951?",
+    "respuesta_resumida": "A Banfield (0-0 en la ida y victoria 1-0 en la vuelta en el Viejo Gasómetro con gol de Mario Boyé).",
+    "respuesta_ampliada": "El 5 de diciembre de 1951 en cancha de San Lorenzo, un potente remate de Mario 'El Atómico' Boyé le dio a Racing el triunfo 1-0 ante Banfield para sellar el primer tricampeonato de la era profesional.",
+    "opciones": ["Banfield (1-0 con gol de Mario Boyé)", "River Plate (2-1)", "Independiente (2-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Racing Club la Copa de Competencia Martín Rodríguez / Copa Beccar Varela, siendo el primer campeón profesional de una copa nacional?",
+    "respuesta_resumida": "En 1932 (ganó la Copa Beccar Varela) y en 1933 (ganó la Copa de Competencia de la Liga Argentina).",
+    "respuesta_ampliada": "Racing inauguró el palmarés de copas nacionales de la era profesional conquistando de forma invicta la Copa Beccar Varela de 1932 tras vencer 3-0 a Boca Juniors en la final.",
+    "opciones": ["1932 y 1933", "1931 y 1935", "1938 y 1940"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Racing fue el goleador de la Copa Sudamericana 2024 ganada en Asunción?",
+    "respuesta_resumida": "Adrián 'Maravilla' Martínez (con 10 goles en el certamen).",
+    "respuesta_ampliada": "Adrián Martínez tuvo una temporada extraordinaria en 2024 anotando 10 tantos en la Copa Sudamericana, incluido el segundo gol en la final ante Cruzeiro.",
+    "opciones": ["Adrián 'Maravilla' Martínez", "Roger Martínez", "Juan Fernando Quintero"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista colombiano anotó dos goles en 3 minutos frente a Corinthians en las semifinales de la Copa Sudamericana 2024 para clasificar a Racing a la final?",
+    "respuesta_resumida": "Juan Fernando Quintero.",
+    "respuesta_ampliada": "El 31 de octubre de 2024 en un Cilindro repleto, tras empatar 2-2 en San Pablo, 'Juanfer' Quintero dio vuelta el marcador en el primer tiempo ante Corinthians (2-1) para llevar a Racing a la final de Asunción.",
+    "opciones": ["Juan Fernando Quintero", "Roger Martínez", "Johan Carbonero"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué años conquistó Racing Club las Copas Aldao (campeonato rioplatense oficial)?",
+    "respuesta_resumida": "En 1917 y 1918 (frente a Nacional y Peñarol de Uruguay).",
+    "respuesta_ampliada": "Racing ganó dos ediciones consecutivas de la Copa Río de la Plata / Dr. Ricardo Aldao: en 1917 ante Nacional (2-2 y 2-1) y en 1918 venciendo 2-1 a Peñarol.",
+    "opciones": ["1917 y 1918", "1913 y 1914", "1921 y 1925"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué campeonato ganó Racing Club en 1958 cortando siete años sin títulos tras el tricampeonato?",
+    "respuesta_resumida": "El Campeonato de Primera División de 1958 (dirigido por José Della Torre).",
+    "respuesta_ampliada": "Con figuras como Oreste Corbatta, Pedro Manfredini, Rubén Sosa y Juan José Pizzuti como goleador, Racing se consagró campeón en diciembre de 1958.",
+    "opciones": ["Campeonato 1958", "Campeonato 1955", "Campeonato 1961"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué jugador anotó los goles de Racing en la final de la Supercopa Sudamericana 1988 frente a Cruzeiro?",
+    "respuesta_resumida": "Walter Fernández y Miguel Colombatti (en la ida 2-1) y Omar Catalán (en la vuelta 1-1 en Belo Horizonte).",
+    "respuesta_ampliada": "El gol de Omar Catalán en el Mineirão el 18 de junio de 1988 selló el empate 1-1 que le dio a Racing la primera edición de la Supercopa Sudamericana.",
+    "opciones": ["Walter Fernández, Miguel Colombatti y Omar Catalán", "Rubén Paz y Ramón Medina Bello", "Jorge Acuña y Néstor Fabbri"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Racing fue el máximo goleador del Campeonato de 1961 ganado por La Academia?",
+    "respuesta_resumida": "Juan José Pizzuti (con 15 goles, acompañado por Rubén Sosa y Raúl Belén).",
+    "respuesta_ampliada": "En 1961 Racing ganó su decimoquinto campeonato de liga con siete puntos de ventaja sobre San Lorenzo, con Juan José Pizzuti como capitán y goleador antes de convertirse en el DT campeón del mundo.",
+    "opciones": ["Juan José Pizzuti", "Pedro Manfredini", "Oreste Corbatta"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué equipo argentino disputó más partidos en la Copa Libertadores de 1967 para ser campeón (20 partidos en total)?",
+    "respuesta_resumida": "Racing Club (es el campeón que más encuentros tuvo que jugar en una misma edición de Copa Libertadores).",
+    "respuesta_ampliada": "Entre fase de grupos (12 partidos), semifinales (5 partidos incluido un desempate ante Universitario) y finales (3 partidos ante Nacional), Racing jugó 20 encuentros para levantar la copa.",
+    "opciones": ["Racing Club (20 partidos)", "Independiente (14 partidos)", "Estudiantes (16 partidos)"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué trofeo internacional de carácter oficial ganó Racing Club en diciembre de 1988 en Estados Unidos ante el Sport Herediano de Costa Rica?",
+    "respuesta_resumida": "La Supercopa Interamericana 1988 (victoria 3-0 en Los Ángeles).",
+    "respuesta_ampliada": "Disputada entre los campeones de la Supercopa Sudamericana y la Copa Camel de CONCACAF, Racing venció 3-0 con goles de Medina Bello, Rubén Paz y Darío Decoud.",
+    "opciones": ["Supercopa Interamericana 1988", "Copa Interamericana 1968", "Copa Master 1992"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue el resultado del partido en el que Racing ganó la Supercopa Internacional en Abu Dabi en enero de 2023?",
+    "respuesta_resumida": "2 a 1 frente a Boca Juniors (goles de Johan Carbonero y Gonzalo Piovi de penal).",
+    "respuesta_ampliada": "El 20 de enero de 2023 en el estadio Hazza bin Zayed de Al Ain (Emiratos Árabes), Racing dio vuelta el marcador ante Boca y ganó con un penal de Gonzalo Piovi en el tiempo de descuento.",
+    "opciones": ["2 a 1 frente a Boca Juniors", "1 a 0 frente a River Plate", "3 a 2 frente a Patronato"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Racing fue el máximo goleador del fútbol argentino en 1949 y 1950 durante el tricampeonato?",
+    "respuesta_resumida": "Llamil Simes (goleador en 1949 con 26 tantos junto a Juan José Pizzuti).",
+    "respuesta_ampliada": "Llamil Simes anotó 106 goles en 179 partidos con Racing Club, siendo el artillero principal de la delantera del tricampeonato de 1949-1951.",
+    "opciones": ["Llamil Simes", "Rubén Bravo", "Norberto Méndez"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio de Racing Club?",
+    "respuesta_resumida": "Estadio Presidente Perón (conocido popularmente como 'El Cilindro').",
+    "respuesta_ampliada": "Inaugurado el 3 de septiembre de 1950 en Avellaneda, recibió oficialmente el nombre de Presidente Juan Domingo Perón en homenaje al mandatario argentino que impulsó el crédito para su construcción.",
+    "opciones": ["Estadio Presidente Perón (El Cilindro)", "Estadio La Doble Visera", "Estadio Diego Milito"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué al estadio de Racing Club se lo apoda 'El Cilindro'?",
+    "respuesta_resumida": "Por su característica estructura circular cerrada en 360 grados, única en Sudamérica al momento de su inauguración.",
+    "respuesta_ampliada": "Diseñado por ingenieros alemanes de la firma Geopé, su anillo continuo de tribunas alrededor de todo el campo de juego le dio una silueta cilíndrica inconfundible y una acústica excepcional.",
+    "opciones": ["Por su estructura circular cerrada en 360 grados", "Por la forma de sus torres de iluminación", "Porque estaba rodeado de silos portuarios"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué calles de la ciudad de Avellaneda se encuentra ubicado el Estadio Presidente Perón?",
+    "respuesta_resumida": "En Mozart y Corbatta (ex Alsina y Colón).",
+    "respuesta_ampliada": "El estadio ocupa el mismo predio histórico donde Racing juega ininterrumpidamente desde 1904, con sus calles perimetrales renombradas en homenaje a ídolos como Oreste Omar Corbatta y Diego Milito.",
+    "opciones": ["Mozart y Corbatta (ex Alsina y Colón)", "Avenida Mitre 934", "Avenida Belgrano e Italia"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el otro apodo histórico con el que se conoce al estadio de Racing por sus noches coperas?",
+    "respuesta_resumida": "«El Coliseo».",
+    "respuesta_ampliada": "Tanto por su arquitectura circular inspirada en los anfiteatros romanos como por su imponente capacidad original superior a 100.000 espectadores, el Cilindro es llamado también 'El Coliseo de Avellaneda'.",
+    "opciones": ["El Coliseo", "El Fortín", "La Caldera"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Quién anotó el primer gol oficial en el inaugurado Estadio Presidente Perón el 3 de septiembre de 1950?",
+    "respuesta_resumida": "Llamil Simes (en la victoria 1-0 frente a Vélez Sarsfield).",
+    "respuesta_ampliada": "A los pocos minutos del segundo tiempo del encuentro inaugural ante Vélez, el goleador Llamil Simes marcó el histórico primer tanto en el Cilindro.",
+    "opciones": ["Llamil Simes", "Norberto Méndez", "Ezra Sued"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord de asistencia histórica en el fútbol argentino se registró en el Cilindro de Avellaneda el 1 de noviembre de 1967?",
+    "respuesta_resumida": "Más de 120.000 espectadores en la final de vuelta de la Copa Intercontinental ante el Celtic de Escocia.",
+    "respuesta_ampliada": "Aquel día el Cilindro registró la mayor concurrencia en la historia del fútbol argentino en un partido de clubes, superando las 120.000 personas en sus tribunas.",
+    "opciones": ["Más de 120.000 espectadores (ante Celtic en 1967)", "85.000 espectadores (ante Cruzeiro en 1988)", "95.000 espectadores (ante Vélez en 1950)"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró el techo translúcido que cubre todo el anillo superior del Cilindro de Avellaneda?",
+    "respuesta_resumida": "En 1997.",
+    "respuesta_ampliada": "En 1997 se completó la instalación de la cubierta translúcida soportada por cables de acero sobre todas las bandejas altas, modernizando la fisonomía del estadio y mejorando su acústica.",
+    "opciones": ["1997", "1950", "2003"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llama el predio de divisiones inferiores y entrenamiento de Racing Club ubicado en Villa Domínico?",
+    "respuesta_resumida": "Predio Tita Mattiussi.",
+    "respuesta_ampliada": "Inaugurado y recuperado gracias al trabajo voluntario de socios e hinchas en el año 2000, lleva el nombre de Elena Margarita 'Tita' Mattiussi, histórica encargada de la pensión y lavandería del club.",
+    "opciones": ["Predio Tita Mattiussi", "Predio Juan José Pizzuti", "Complejo Deportivo Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual habilitada del Estadio Presidente Perón?",
+    "respuesta_resumida": "Alrededor de 51.000 espectadores (es el segundo estadio más grande de Argentina).",
+    "respuesta_ampliada": "Tras la colocación de butacas en plateas y adecuaciones de seguridad, el Cilindro cuenta con una capacidad aproximada de 51.000 lugares.",
+    "opciones": ["Alrededor de 51.000 espectadores", "Unos 38.000 espectadores", "Más de 75.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento deportivo internacional de apertura se celebró en el Cilindro de Avellaneda en febrero de 1951?",
+    "respuesta_resumida": "La ceremonia inaugural de los primeros Juegos Panamericanos de la historia (Buenos Aires 1951).",
+    "respuesta_ampliada": "El 25 de febrero de 1951 el Estadio Presidente Perón fue elegido como escenario principal para la apertura de los I Juegos Panamericanos.",
+    "opciones": ["Inauguración de los I Juegos Panamericanos (1951)", "Final de la Copa América 1959", "Mundial Juvenil 1979"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva el pasaje peatonal de acceso al Cilindro inaugurado en homenaje al máximo ídolo moderno del club?",
+    "respuesta_resumida": "Calle Diego Alberto Milito.",
+    "respuesta_ampliada": "En 2016, tras el retiro profesional de Diego Milito, el municipio de Avellaneda bautizó con su nombre el tramo de acceso lindero al estadio.",
+    "opciones": ["Calle Diego Alberto Milito", "Pasaje Lisandro López", "Avenida Juan José Pizzuti"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido decisivo de la Copa Libertadores 1967 se jugó en el Cilindro con más de 100.000 hinchas frente a Universitario de Perú?",
+    "respuesta_resumida": "El partido de desempate de semifinales (victoria 2-1 con dos goles de Norberto Raffo).",
+    "respuesta_ampliada": "Aunque el desempate se disputó en Santiago de Chile, en Avellaneda Racing goleó previamente a rivales como River Plate (3-1) y Colo-Colo (3-1) camino al título.",
+    "opciones": ["Triunfos ante River Plate y Colo-Colo en la fase semifinal", "La final única de 1967", "La final Intercontinental ante el Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué particularidad tenía el antiguo estadio de madera de Racing antes de 1950?",
+    "respuesta_resumida": "Tenía una capacidad de casi 50.000 espectadores y fue sede del Campeonato Sudamericano de 1916.",
+    "respuesta_ampliada": "Desde 1904 hasta 1947, el viejo estadio de Alsina y Colón fue uno de los más importantes del país, albergando la final del primer Campeonato Sudamericano en 1916 entre Argentina y Uruguay.",
+    "opciones": ["Albergó la definición del primer Sudamericano en 1916", "Tenía techo retráctil de lona", "Estaba ubicado en el barrio de Boedo"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio utilizó Racing como local durante la construcción del Cilindro entre 1948 y 1950?",
+    "respuesta_resumida": "Principalmente el estadio de Boca Juniors (La Bombonera) y el Viejo Gasómetro de San Lorenzo.",
+    "respuesta_ampliada": "Durante los dos años que demandó la construcción de hormigón del Estadio Presidente Perón, Racing disputó sus partidos como local en escenarios vecinos de la Capital Federal.",
+    "opciones": ["La Bombonera y el Viejo Gasómetro", "El estadio de Quilmes", "La cancha de Ferro Carril Oeste"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso recital internacional de rock se realizó en el Cilindro de Avellaneda en diciembre de 1997?",
+    "respuesta_resumida": "Los conciertos históricos de Patricio Rey y sus Redonditos de Ricota (y también Soda Stereo, Rammstein y Judas Priest en distintas épocas).",
+    "respuesta_ampliada": "El Cilindro fue escenario de recordados recitales masivos, destacando las noches de Los Redondos en 1997 y 1998.",
+    "opciones": ["Patricio Rey y sus Redonditos de Ricota", "Queen", "Pink Floyd"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué detalle especial se instaló en la puerta de ingreso de la platea oficial del Cilindro en honor al DT campeón del mundo en 1967?",
+    "respuesta_resumida": "Una estatua de bronce de Juan José Pizzuti.",
+    "respuesta_ampliada": "En reconocimiento al conductor de 'El Equipo de José', Racing inauguró una escultura en tamaño real de Juan José Pizzuti junto a las estatuas de Mostaza Merlo y Diego Milito.",
+    "opciones": ["Una estatua de Juan José Pizzuti", "Una estatua de Carlos Gardel", "Una estatua de Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué motivo se produjo el famoso episodio de la estatua de Reinaldo 'Mostaza' Merlo dentro de las instalaciones del club?",
+    "respuesta_resumida": "Fue inaugurada en 2006 en homenaje a haber cortado la sequía de 35 años sin títulos locales en 2001.",
+    "respuesta_ampliada": "Con su tradicional gesto de 'paso a paso' con los dedos, la estatua de Mostaza Merlo es uno de los puntos más fotografiados por los socios en la sede y el estadio.",
+    "opciones": ["Por cortar la racha de 35 años sin títulos locales en 2001", "Por ganar la Copa Libertadores 1967", "Por ser el goleador histórico del club"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento masivo ocurrió en el Cilindro de Avellaneda en noviembre de 2024 durante la final de la Copa Sudamericana disputada en Paraguay?",
+    "respuesta_resumida": "Más de 50.000 hinchas llenaron el estadio para ver la final por pantallas gigantes mientras otros 40.000 viajaban a Asunción.",
+    "respuesta_ampliada": "En una movilización histórica, Racing colmó simultáneamente La Nueva Olla en Asunción y su propio estadio en Avellaneda para celebrar el título internacional.",
+    "opciones": ["Llenó el estadio con pantallas gigantes en simultáneo con la final en Asunción", "Se jugó el partido de vuelta allí", "Se inauguró una tercera bandeja"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué foso perimetral caracterizó históricamente al campo de juego del Cilindro desde 1950?",
+    "respuesta_resumida": "Un foso de agua que rodeaba todo el perímetro del césped para separar las tribunas sin alambrados altos.",
+    "respuesta_ampliada": "El diseño original de 1950 incluyó un foso con agua alrededor de la cancha, que décadas más tarde fue cubierto y modernizado para ampliar el espacio perimetral.",
+    "opciones": ["Un foso de agua perimetral", "Una pista de atletismo de ceniza", "Un muro de ladrillo visto"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se estrenó el moderno sistema de iluminación LED de última generación en el Estadio Presidente Perón?",
+    "respuesta_resumida": "En 2020 (cumpliendo los estándares internacionales de CONMEBOL).",
+    "respuesta_ampliada": "Con reflectores LED de encendido instantáneo y juegos de luces celestes y blancas en los festejos de goles, el Cilindro renovó por completo su sistema lumínico.",
+    "opciones": ["2020", "1997", "2008"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué club argentino utilizó el Cilindro de Avellaneda como local en la final de la Copa Libertadores 1968?",
+    "respuesta_resumida": "Estudiantes de La Plata (en el partido de ida ante Palmeiras, victoria 2-1).",
+    "respuesta_ampliada": "Debido a la capacidad reglamentaria exigida por CONMEBOL para las finales, Estudiantes jugó como local en el estadio de Racing en su primera conquista continental.",
+    "opciones": ["Estudiantes de La Plata", "Vélez Sarsfield", "Argentinos Juniors"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva el polideportivo cubierto ubicado junto al estadio en Avellaneda?",
+    "respuesta_resumida": "Polideportivo Jorge Camba.",
+    "respuesta_ampliada": "Allí compiten los equipos federados de básquetbol, vóley, futsal y handball de Racing Club.",
+    "opciones": ["Polideportivo Jorge Camba", "Microestadio Tito Lectoure", "Gimnasio Bottaro"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector del estadio ocupa tradicionalmente la hinchada local más fervorosa ('La Guardia Imperial')?",
+    "respuesta_resumida": "La cabecera Sur (bandeja baja y alta detrás del arco que da hacia la calle Colón).",
+    "respuesta_ampliada": "Desde la cabecera Sur parten los recibimientos históricos con humo celeste y blanco, rollos de papel y telones gigantes.",
+    "opciones": ["La cabecera Sur", "La platea Oeste", "La esquina Norte"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord mantuvo Racing en el Cilindro de Avellaneda durante todo el Torneo Transición 2014 en las últimas fechas?",
+    "respuesta_resumida": "Ganó sus últimos cuatro partidos como local sin recibir goles en contra.",
+    "respuesta_ampliada": "La fortaleza defensiva de Sebastián Saja, Luciano Lollo y Yonathan Cabral convirtió al Cilindro en un bastión rumbo al título de diciembre de 2014.",
+    "opciones": ["Ganó los últimos partidos de local sin recibir goles", "Empató todos los partidos en Avellaneda", "Jugó a puertas cerradas todo el torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué ciudad de la provincia de Buenos Aires alberga tanto al estadio de Racing como al de su clásico rival a menos de tres cuadras?",
+    "respuesta_resumida": "Avellaneda.",
+    "respuesta_ampliada": "Conocida como la 'Capital Nacional del Fútbol', Avellaneda es la única ciudad del mundo con dos clubes campeones de la Copa Intercontinental separados por apenas 300 metros.",
+    "opciones": ["Avellaneda", "Lanús", "Quilmes"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina el clásico histórico que protagonizan Racing Club e Independiente?",
+    "respuesta_resumida": "El Clásico de Avellaneda.",
+    "respuesta_ampliada": "Es el segundo clásico más antiguo e importante del fútbol argentino, disputado entre los dos grandes de la ciudad de Avellaneda cuyos estadios están separados por menos de 300 metros.",
+    "opciones": ["El Clásico de Avellaneda", "El Clásico del Sur", "El Superclásico"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Racing Club sobre Independiente en toda la historia?",
+    "respuesta_resumida": "7 a 4 (el 27 de septiembre de 1931, en la primera rueda del profesionalismo).",
+    "respuesta_ampliada": "El 27 de septiembre de 1931, en un partidazo histórico de once goles, Racing derrotó 7-4 a Independiente con tripletes de Alberto Fassora y Vicente Del Giúdice más un tanto de Roberto Mellone.",
+    "opciones": ["7 a 4 (en 1931)", "5 a 0 (en 1966)", "6 a 2 (en 1949)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del primer Clásico de Avellaneda jugado en Primera División en 1915?",
+    "respuesta_resumida": "Victoria oficial de Racing Club (tras ganar 2-1 Independiente en cancha, el tribunal dio los puntos a Racing por mala inclusión de un jugador).",
+    "respuesta_ampliada": "El 12 de diciembre de 1915 se enfrentaron por primera vez en la máxima categoría amateur, inaugurando una rivalidad centenaria en Avellaneda.",
+    "opciones": ["Triunfo oficial de Racing en 1915", "Empate 0-0", "Victoria de Racing 4-0"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Racing le anotó 4 goles a Independiente en un mismo partido en el triunfo 4-1 del Campeonato de 1945?",
+    "respuesta_resumida": "Roberto D'Alessandro.",
+    "respuesta_ampliada": "El 18 de noviembre de 1945 en Avellaneda, Roberto D'Alessandro marcó los cuatro goles de la victoria 4-1 de Racing frente a su eterno rival.",
+    "opciones": ["Roberto D'Alessandro", "Llamil Simes", "Evaristo Barrera"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado gol de chilena de Lisandro López le dio a Racing el triunfo 3-0 frente a Independiente en el Torneo de Primera División 2016?",
+    "respuesta_resumida": "La chilena de Lisandro López en el último minuto el 27 de noviembre de 2016 en el Cilindro.",
+    "respuesta_ampliada": "En una noche inolvidable en Avellaneda, Lisandro López abrió el marcador y cerró el 3-0 con una espectacular chilena dentro del área.",
+    "opciones": ["Lisandro López (chilena en el 3-0 de 2016)", "Diego Milito (en el 2-0 de 2014)", "Lautaro Martínez (en 2017)"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se resolvió el único cruce oficial internacional entre Racing e Independiente en la Supercopa Sudamericana 1992?",
+    "respuesta_resumida": "Clasificó Racing Club (victoria 2-1 en la ida en el Cilindro y empate 0-0 en la vuelta).",
+    "respuesta_ampliada": "En octubre de 1992, con goles de Gustavo Costas y Claudio García en el partido de ida y una gran actuación defensiva en la revancha, Racing eliminó a Independiente.",
+    "opciones": ["Clasificó Racing (global 2-1)", "Clasificó Independiente por penales", "Empataron ambos partidos"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué hecho épico ocurrió en el Clásico de Avellaneda del 9 de febrero de 2020 en el Cilindro de Avellaneda?",
+    "respuesta_resumida": "Racing ganó 1-0 jugando todo el segundo tiempo con 9 jugadores (tras dos expulsiones) con gol de Marcelo Díaz.",
+    "respuesta_ampliada": "Con las expulsiones del arquero Gabriel Arias y de Leonardo Sigali, el equipo dirigido por Sebastián Beccacece resistió con nueve hombres y ganó 1-0 gracias al gol del chileno Marcelo Díaz a los 86 minutos.",
+    "opciones": ["Ganó 1-0 jugando con 9 jugadores (gol de Marcelo Díaz)", "Remontó un 3-0 en los últimos diez minutos", "Ganó 4-0 con cuatro goles de penal"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Racing convirtió el gol agónico en el minuto 95 en el clásico de febrero de 2024 en el Estadio Libertadores de América?",
+    "respuesta_resumida": "Adrián 'Maravilla' Martínez (victoria 1-0 como visitante).",
+    "respuesta_ampliada": "El 24 de febrero de 2024, Adrián Martínez eludió al arquero Rodrigo Rey tras una asistencia de Bruno Zuculini para darle a Racing el triunfo 1-0 en cancha de Independiente.",
+    "opciones": ["Adrián 'Maravilla' Martínez", "Maximiliano Salas", "Roger Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó la recordada final de la Copa Intercontinental 1967 entre Racing Club y el Celtic de Escocia?",
+    "respuesta_resumida": "Racing cayó 1-0 en Glasgow, ganó 2-1 en Avellaneda y venció 1-0 en el desempate de Montevideo.",
+    "respuesta_ampliada": "Tras una serie durísima ante el campeón europeo, el zurdazo de Juan Carlos Cárdenas en el Estadio Centenario coronó a Racing como primer campeón mundial argentino.",
+    "opciones": ["Victoria de Racing en el tercer partido (1-0 en Montevideo)", "Triunfo de Racing por penales en Escocia", "Empate global y definición por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Racing Club frente a Boca Juniors en Primera División?",
+    "respuesta_resumida": "6 a 0 (logrado dos veces: en 1945 y en el Torneo Clausura 1995).",
+    "respuesta_ampliada": "El 14 de mayo de 1995 en el Cilindro de Avellaneda, Racing igualó su récord histórico ante Boca Juniors golearándolo 6-0 con triplete de Claudio 'Piojo' López.",
+    "opciones": ["6 a 0 (en 1945 y 1995)", "5 a 0 (en 1966)", "7 a 1 (en 1951)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Racing Club sobre River Plate en el profesionalismo?",
+    "respuesta_resumida": "6 a 1 (en el Campeonato de 1942).",
+    "respuesta_ampliada": "El 20 de septiembre de 1942 en Avellaneda, Racing derrotó 6-1 a la famosa 'Máquina' de River Plate en una actuación memorable.",
+    "opciones": ["6 a 1 (en 1942)", "5 a 0 (en 1958)", "4 a 0 (en 2001)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Racing le marcó 4 goles a Boca Juniors en el triunfo 6-4 en La Bombonera en el Torneo Apertura 1995?",
+    "respuesta_resumida": "Rubén 'Mago' Capria (anotó un triplete en el 6-4 de diciembre de 1995).",
+    "respuesta_ampliada": "El 3 de diciembre de 1995 en La Bombonera, en un duelo inolvidable que terminó 6-4 para La Academia, Rubén Capria brilló con tres goles de gran factura.",
+    "opciones": ["Rubén Capria (triplete en el 6-4 de 1995)", "Claudio López", "Marcelo Delgado"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿A qué rival clásico venció Racing en las dos finales nacionales disputadas entre noviembre de 2022 y enero de 2023 (Trofeo de Campeones y Supercopa Internacional)?",
+    "respuesta_resumida": "A Boca Juniors (ambas finales con triunfo 2-1 para Racing).",
+    "respuesta_ampliada": "Bajo la conducción de Fernando Gago, Racing venció 2-1 a Boca en San Luis en noviembre de 2022 (con gol de Carlos Alcaraz en tiempo extra) y volvió a superarlo 2-1 en Abu Dabi en enero de 2023.",
+    "opciones": ["Boca Juniors", "River Plate", "San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño fue derrotado por Racing en dos finales continentales con 36 años de diferencia (Supercopa 1988 y Copa Sudamericana 2024)?",
+    "respuesta_resumida": "Cruzeiro de Belo Horizonte.",
+    "respuesta_ampliada": "Cruzeiro quedó marcado como el rival de las dos grandes conquistas sudamericanas de Racing en la era moderna: la Supercopa 1988 y la Copa Sudamericana 2024.",
+    "opciones": ["Cruzeiro", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del Clásico de Avellaneda del Torneo Apertura 2001, rumbo al título de Mostaza Merlo?",
+    "respuesta_resumida": "Empate 1 a 1 en el Cilindro (con gol agónico de cabeza de José Chatruc).",
+    "respuesta_ampliada": "El 26 de agosto de 2001, cuando Independiente ganaba 1-0, José Chatruc conectó un cabezazo en el tiempo de descuento para empatar 1-1 y mantener el envión anímico del equipo campeón.",
+    "opciones": ["Empate 1 a 1 (gol agónico de José Chatruc)", "Victoria de Racing 2 a 0", "Victoria de Racing 3 a 1"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista de Racing anotó el penal decisivo para vencer 1-0 a Independiente en la Liguilla Pre-Libertadores de 2015?",
+    "respuesta_resumida": "Diego Milito (en el partido de ida 2-0 en cancha de Independiente, serie que Racing ganó 3-2 en el global).",
+    "respuesta_ampliada": "En diciembre de 2015, Racing superó a Independiente en la final de la Liguilla (2-0 de visitante con goles de Bou y Romero, y 1-2 de local) para clasificar a la Copa Libertadores 2016.",
+    "opciones": ["Superó a Independiente en la final de la Liguilla 2015 (3-2 global)", "Ganó por penales en Avellaneda", "Empató 0-0 y avanzó por ventaja deportiva"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Racing en los cuartos de final de la Copa Libertadores 1997 tras una dramática definición por penales en el Cilindro?",
+    "respuesta_resumida": "Peñarol de Montevideo (y en octavos de final había eliminado a River Plate por penales en el Monumental).",
+    "respuesta_ampliada": "En la Copa Libertadores 1997, Racing eliminó primero a River Plate por penales en el Monumental con Ignacio González como figura y luego dejó en el camino a Peñarol para alcanzar las semifinales.",
+    "opciones": ["River Plate en octavos y Peñarol en cuartos", "Boca Juniors en cuartos", "Independiente en semifinales"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Racing le anotó un gol memorable a Independiente en el Clausura 2012 (victoria 2-0) y otro en el Transición 2014 (victoria 1-0)?",
+    "respuesta_resumida": "Diego Milito (anotó en el 1-0 del Transición 2014; en 2012 fueron Teófilo Gutiérrez y Giovanni Moreno).",
+    "respuesta_ampliada": "El 31 de agosto de 2014, con un golazo de Diego Milito en el Cilindro, Racing venció 1-0 a Independiente en el camino hacia el título del Torneo Transición 2014.",
+    "opciones": ["Diego Milito", "Gustavo Bou", "Luciano Vietto"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Racing y Boca Juniors en los cuartos de final de la Copa Libertadores 2023?",
+    "respuesta_resumida": "Empate 0-0 en ambos partidos y eliminación de Racing por penales en Avellaneda.",
+    "respuesta_ampliada": "En agosto de 2023 protagonizaron un cruce muy parejo en cuartos de final tras igualar sin goles tanto en La Bombonera como en el Cilindro.",
+    "opciones": ["Empate 0-0 global y definición por penales", "Victoria de Racing 2-1", "Victoria de Racing 1-0 en el alargue"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué goleada histórica le propinó Racing a San Lorenzo en el Campeonato de 1944?",
+    "respuesta_resumida": "6 a 0 en Avellaneda (y también 5-0 en el Torneo de 1966).",
+    "respuesta_ampliada": "En el histórico torneo invicto de 1966 dirigido por Juan José Pizzuti, Racing goleó 5-0 a San Lorenzo en una de sus actuaciones más recordadas.",
+    "opciones": ["6 a 0 (1944) y 5 a 0 (1966)", "4 a 0 (1972)", "7 a 2 (1950)"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño enfrentó a Racing en la final de la Recopa Sudamericana 2025 con victoria global 4-0 para La Academia?",
+    "respuesta_resumida": "Botafogo (campeón de la Copa Libertadores 2024).",
+    "respuesta_ampliada": "En febrero de 2025, Racing venció 2-0 tanto en el Cilindro como en Río de Janeiro al campeón de América vigente, conquistando la Recopa Sudamericana.",
+    "opciones": ["Botafogo", "Fluminense", "Palmeiras"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Racing marcó dos goles en el Clásico de Avellaneda del Torneo Apertura 2012 (victoria 2-0)?",
+    "respuesta_resumida": "José Sand.",
+    "respuesta_ampliada": "El 19 de agosto de 2012 en el Cilindro de Avellaneda, José Sand convirtió los dos tantos del triunfo 2-0 ante Independiente.",
+    "opciones": ["José Sand", "Teófilo Gutiérrez", "Valentín Viola"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué jugador argentino vistió ambas camisetas de Avellaneda y ganó títulos como futbolista en ambos clubes en los años 60 y 70?",
+    "respuesta_resumida": "Miguel Ángel Mori (campeón con Independiente en 1963-1965 y campeón de América y del Mundo con Racing en 1967).",
+    "respuesta_ampliada": "El mediocampista Miguel Ángel Mori tuvo la particularidad de conquistar la Copa Libertadores con Independiente (1964-1965) y luego repetir la gesta con Racing Club (1967).",
+    "opciones": ["Miguel Ángel Mori", "Roberto Perfumo", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del Clásico de Avellaneda disputado en el Torneo Apertura 2005 en el Cilindro con triunfo de Racing?",
+    "respuesta_resumida": "Victoria de Racing 3 a 1 (en el Clausura 2005, con goles de Lisandro López, Diego Simeone y Javier Pinola).",
+    "respuesta_ampliada": "En febrero de 2005, dirigido por Guillermo Rivarola, Racing derrotó 3-1 a Independiente en Avellaneda con una gran actuación colectiva.",
+    "opciones": ["3 a 1 a favor de Racing", "2 a 0 a favor de Racing", "4 a 1 a favor de Racing"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué racha invicta frente a Independiente logró Racing entre 2019 y 2023 en partidos oficiales?",
+    "respuesta_resumida": "7 clásicos consecutivos sin derrotas (con 5 victorias y 2 empates).",
+    "respuesta_ampliada": "Entre febrero de 2019 y abril de 2023, La Academia dominó el Clásico de Avellaneda manteniéndose invicta durante siete enfrentamientos seguidos.",
+    "opciones": ["7 clásicos consecutivos sin derrotas", "4 clásicos consecutivos sin derrotas", "10 clásicos consecutivos sin derrotas"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos disputados en toda la historia de Racing Club?",
+    "respuesta_resumida": "Natalio Perinetti (405 partidos oficiales entre 1917 y 1933).",
+    "respuesta_ampliada": "El puntero derecho Natalio Perinetti jugó 17 temporadas consecutivas en Racing Club, conquistando 5 campeonatos de Primera División y numerosas copas nacionales e internacionales antes de pasar a River Plate.",
+    "opciones": ["Natalio Perinetti", "Gustavo Costas", "Agustín Mario Cejas"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno de Racing Club, campeón en 2001 y 2014 como jugador y luego presidente de la institución?",
+    "respuesta_resumida": "Diego Alberto Milito.",
+    "respuesta_ampliada": "Formado en el Predio Tita Mattiussi, Diego Milito ganó el Torneo Apertura 2001, brilló en Europa (campeón de Champions con el Inter) y regresó en 2014 para liderar el título del Torneo Transición antes de iniciar su etapa dirigencial.",
+    "opciones": ["Diego Alberto Milito", "Lisandro López", "Gustavo Costas"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central fue considerado uno de los mejores zagueros de la historia del fútbol argentino y pilar de 'El Equipo de José' campeón del mundo en 1967?",
+    "respuesta_resumida": "Roberto 'El Mariscal' Perfumo.",
+    "respuesta_ampliada": "Roberto Perfumo disputó 229 partidos con la camiseta de Racing entre 1964 y 1971, destacando por su elegancia, personalidad y salida limpia en el equipo campeón de América y del Mundo.",
+    "opciones": ["Roberto Perfumo", "Alfio Basile", "Rubén Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero formado en Racing Club tiene el récord de presencias en el arco académico con 334 partidos y fue campeón de América y del Mundo en 1967?",
+    "respuesta_resumida": "Agustín Mario Cejas.",
+    "respuesta_ampliada": "Atajó en Racing entre 1962 y 1970 y regresó en 1977-1980, siendo la muralla bajo los tres palos en el invicto de 39 partidos de 1966 y en la final Intercontinental ante el Celtic.",
+    "opciones": ["Agustín Mario Cejas", "Ubaldo Fillol", "Sebastián Saja"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho apodado 'El Loco' es considerado uno de los máximos ídolos populares de Racing por su gambeta y carisma en los años 50 y 60?",
+    "respuesta_resumida": "Oreste Omar Corbatta.",
+    "respuesta_ampliada": "Oreste Corbatta jugó 195 partidos y anotó 79 goles en Racing entre 1955 y 1962, ganando los campeonatos de 1958 y 1961 y convirtiéndose en leyenda por su habilidad sobre la raya derecha.",
+    "opciones": ["Oreste Omar Corbatta", "Ezra Sued", "Raúl Belén"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido del club fue capitán, goleador de la Superliga 2018/19 y máximo artillero de Racing en el siglo XXI?",
+    "respuesta_resumida": "Lisandro 'Licha' López.",
+    "respuesta_ampliada": "Con 79 goles en 232 partidos oficiales en dos ciclos (2003-2005 y 2016-2021), Lisandro López se consagró ídolo indiscutido al levantar la Superliga 2018/19 y el Trofeo de Campeones 2019.",
+    "opciones": ["Lisandro López", "Diego Milito", "Gustavo Bou"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor formado en Racing disputó 337 partidos oficiales (récord en el profesionalismo), ganó la Supercopa 1988 como jugador y la Copa Sudamericana 2024 como entrenador?",
+    "respuesta_resumida": "Gustavo Costas.",
+    "respuesta_ampliada": "Símbolo absoluto del sentido de pertenencia académico desde mascota en 1967 hasta DT campeón de la Sudamericana 2024 y la Recopa 2025, Gustavo Costas es una leyenda viviente del club.",
+    "opciones": ["Gustavo Costas", "Néstor Fabbri", "Carlos Squeo"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Chango' convirtió el gol más importante en la historia de Racing Club el 4 de noviembre de 1967 en Montevideo?",
+    "respuesta_resumida": "Juan Carlos 'Chango' Cárdenas.",
+    "respuesta_ampliada": "Juan Carlos Cárdenas disputó 321 partidos y marcó 93 goles en Racing, quedando inmortalizado por su zurdazo al ángulo frente al Celtic en la Copa Intercontinental 1967.",
+    "opciones": ["Juan Carlos Cárdenas", "Norberto Raffo", "Jaime Martinoli"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista uruguayo fue el gran ídolo futbolístico de Racing a fines de los años 80, campeón de la Supercopa 1988?",
+    "respuesta_resumida": "Rubén 'El Uruguayo' Paz.",
+    "respuesta_ampliada": "Con su pegada prodigiosa de zurda y talento natural, Rubén Paz disputó 152 partidos y anotó 33 goles en Racing entre 1987 y 1992, siendo ovacionado en cada presentación en el Cilindro.",
+    "opciones": ["Rubén Paz", "Walter Fernández", "Hugo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Tucho' brilló en Racing en el tricampeonato de 1949-1951 y es el máximo goleador histórico de la Copa América con la Selección Argentina?",
+    "respuesta_resumida": "Norberto 'Tucho' Méndez.",
+    "respuesta_ampliada": "Norberto Méndez jugó en Racing entre 1948 y 1954 formando un ataque inolvidable junto a Llamil Simes, Rubén Bravo y Ezra Sued, conquistando el tricampeonato profesional.",
+    "opciones": ["Norberto Méndez", "Llamil Simes", "Mario Boyé"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué puntero izquierdo jugó toda su carrera en Racing entre 1943 y 1954, disputando 308 partidos y ganando el tricampeonato de 1949-1951?",
+    "respuesta_resumida": "Ezra Sued.",
+    "respuesta_ampliada": "Conocido como 'El Turco', Ezra Sued fue un wing izquierdo de gran velocidad y precisión en los centros, ídolo indiscutido de la generación tricampeona.",
+    "opciones": ["Ezra Sued", "Raúl Belén", "Juan Carlos Salvini"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo apodado 'El Bocha' de Avellaneda en Racing, campeón mundial en 1967, regresó al club tras brillar en Italia?",
+    "respuesta_resumida": "Humberto Dionisio 'Bocha' Maschio.",
+    "respuesta_ampliada": "Ídolo en los años 50 antes de partir a Italia, Humberto Maschio regresó en 1966 para ser el cerebro futbolístico de 'El Equipo de José' campeón de América y del Mundo.",
+    "opciones": ["Humberto Maschio", "Juan José Rodríguez", "Miguel Ángel Mori"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué zaguero central compañero de Roberto Perfumo en 1966-1967 se convirtió luego en técnico campeón de la Supercopa 1988 con Racing y bicampeón de América con la Selección?",
+    "respuesta_resumida": "Alfio 'Coco' Basile.",
+    "respuesta_ampliada": "Alfio Basile disputó 185 partidos como defensor central en Racing entre 1964 y 1970, formando una pareja histórica con Roberto Perfumo.",
+    "opciones": ["Alfio Basile", "Nelson Chabay", "Oscar Martín"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el capitán lateral derecho de 'El Equipo de José' en 1966 y 1967, apodado 'El Gran Capitán'?",
+    "respuesta_resumida": "Oscar Raimundo Martín.",
+    "respuesta_ampliada": "Oscar Martín jugó 257 partidos en Racing entre 1963 y 1968 y tuvo el honor de levantar la primera Copa Libertadores y la Copa Intercontinental en 1967.",
+    "opciones": ["Oscar Martín", "Rubén Díaz", "Carlos Squeo"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero y capitán de Racing fue pieza fundamental en el título del Torneo Transición 2014, anotando además varios goles de penal para el club?",
+    "respuesta_resumida": "Sebastián 'El Chino' Saja.",
+    "respuesta_ampliada": "Sebastián Saja disputó 203 partidos en Racing entre 2011 y 2016 y convirtió 7 goles oficiales, liderando desde el arco la conquista del campeonato de 2014.",
+    "opciones": ["Sebastián Saja", "Gustavo Campagnuolo", "Gabriel Arias"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero chileno-argentino se convirtió en el guardameta con más títulos ganados en la era moderna de Racing (incluyendo Superliga 2018/19, Copa Sudamericana 2024 y Recopa 2025)?",
+    "respuesta_resumida": "Gabriel Arias.",
+    "respuesta_ampliada": "Desde su llegada en 2018, Gabriel Arias superó los 220 partidos oficiales en el arco académico y conquistó seis títulos oficiales con el club.",
+    "opciones": ["Gabriel Arias", "Sebastián Saja", "Gustavo Campagnuolo"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Racing fue figura en la década de 1990 y campeón olímpico en Atenas 2004, apodado 'El Piojo'?",
+    "respuesta_resumida": "Claudio Javier 'Piojo' López.",
+    "respuesta_ampliada": "Claudio López brilló en Racing entre 1992 y 1996 antes de triunfar en el Valencia y Lazio, regresando brevemente en 2007 para cerrar su ciclo en Avellaneda.",
+    "opciones": ["Claudio López", "Marcelo Delgado", "Rubén Capria"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'La Pantera' fue el goleador imparable del Racing campeón de 2014 bajo la dirección de Diego Cocca?",
+    "respuesta_resumida": "Gustavo Bou.",
+    "respuesta_ampliada": "Gustavo Bou anotó 10 goles en 15 partidos durante el Torneo Transición 2014 y fue también goleador de la Copa Libertadores 2015, formando una dupla memorable junto a Diego Milito.",
+    "opciones": ["Gustavo Bou", "Ricardo Centurión", "Luciano Vietto"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de Racing en la década de 1930 recibió el apodo de 'El Maestro' y es el tercer máximo goleador profesional del club con 107 tantos?",
+    "respuesta_resumida": "Rubén Bravo.",
+    "respuesta_ampliada": "Rubén Bravo jugó en Racing entre 1946 y 1952, siendo el centrodelantero elegante y cerebral del tricampeonato profesional.",
+    "opciones": ["Rubén Bravo", "Evaristo Barrera", "Vicente Zito"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del Predio Tita Mattiussi fue campeón en 2001 y figura clave en la mitad de cancha académica?",
+    "respuesta_resumida": "Adrián Bastía (apodado 'El Polaco').",
+    "respuesta_ampliada": "Adrián Bastía disputó 214 partidos en dos ciclos con Racing (1997-2003 y 2006-2008), recordado por su entrega inagotable en el campeonato del Apertura 2001.",
+    "opciones": ["Adrián Bastía", "Francisco Maciel", "Claudio Úbeda"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el capitán defensor central del Racing campeón del Torneo Apertura 2001?",
+    "respuesta_resumida": "Claudio Úbeda.",
+    "respuesta_ampliada": "Claudio Úbeda jugó 329 partidos oficiales con la camiseta de Racing entre 1995 y 2004, siendo el encargado de levantar el trofeo del Apertura 2001 en cancha de Vélez.",
+    "opciones": ["Claudio Úbeda", "Gabriel Loeschbor", "Carlos Arano"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué volante central surgido de Racing ganó la Superliga 2018/19 y fue pieza fundamental en el esquema de Eduardo Coudet?",
+    "respuesta_resumida": "Marcelo Díaz (el volante chileno apodado 'Carepato', acompañado por Nery Domínguez, Matías Zaracho y Pol Fernández).",
+    "respuesta_ampliada": "Marcelo Díaz marcó el pulso futbolístico del equipo campeón de 2018/19 y quedó en la historia por su gol en el clásico de los nueve jugadores en 2020.",
+    "opciones": ["Marcelo Díaz", "Ezequiel Videla", "Luciano Aued"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho de origen uruguayo brilló en los campeonatos de 1958 y 1961 de Racing junto a Oreste Corbatta?",
+    "respuesta_resumida": "Raúl 'La Bruja' Belén (puntero izquierdo) y Rubén 'Marqués' Sosa (delantero).",
+    "respuesta_ampliada": "Raúl Belén y Rubén Sosa formaron junto a Oreste Corbatta y Juan José Pizzuti una de las delanteras más recordadas de Racing en los títulos de 1958 y 1961.",
+    "opciones": ["Raúl Belén y Rubén Sosa", "Pedro Manfredini y Mario Boyé", "Llamil Simes y Ezra Sued"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Racing Club brilló en el plantel campeón del mundo en Qatar 2022 y se consolidó como goleador en el Inter de Milán?",
+    "respuesta_resumida": "Lautaro 'El Toro' Martínez.",
+    "respuesta_ampliada": "Formado en el Predio Tita Mattiussi, Lautaro Martínez debutó en 2015 reemplazando a Diego Milito y anotó 27 goles en 62 partidos en Racing antes de triunfar en Europa y la Selección Argentina.",
+    "opciones": ["Lautaro Martínez", "Rodrigo De Paul", "Luciano Vietto"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán ganó 5 títulos con Racing entre 2018 y 2024, incluida la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Leonardo Sigali.",
+    "respuesta_ampliada": "Conocido como 'El Oso', Leonardo Sigali disputó más de 210 partidos oficiales con Racing entre 2018 y 2024, siendo referente y capitán de la defensa académica.",
+    "opciones": ["Leonardo Sigali", "Alejandro Donatti", "Eugenio Mena"],
+    "correcta": 0
+  },
+ {
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién es el director técnico más emblemático de la historia de Racing Club, conductor de 'El Equipo de José' campeón de América y del Mundo en 1967?",
+    "respuesta_resumida": "Juan José Pizzuti.",
+    "respuesta_ampliada": "Asumió en septiembre de 1965 tras una crisis deportiva, logró un invicto histórico de 39 partidos, ganó el Campeonato de 1966, la Copa Libertadores 1967 y la primera Copa Intercontinental del fútbol argentino frente al Celtic.",
+    "opciones": ["Juan José Pizzuti", "Guillermo Stábile", "Reinaldo Merlo"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico que condujo a Racing Club al primer tricampeonato profesional del fútbol argentino (1949, 1950 y 1951)?",
+    "respuesta_resumida": "Guillermo Stábile.",
+    "respuesta_ampliada": "Simultáneamente entrenador de la Selección Argentina, Guillermo Stábile dirigió a Racing durante nueve años seguidos (1945-1953) y obtuvo los campeonatos de 1949, 1950 y 1951.",
+    "opciones": ["Guillermo Stábile", "Juan José Pizzuti", "José Della Torre"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador rompió la sequía de 35 años sin títulos locales de liga con su célebre filosofía 'paso a paso' en el Torneo Apertura 2001?",
+    "respuesta_resumida": "Reinaldo 'Mostaza' Merlo.",
+    "respuesta_ampliada": "Reinaldo Merlo asumió en 2001 y construyó un equipo solidario y mentalmente inquebrantable que se consagró campeón el 27 de diciembre de 2001 en cancha de Vélez, ganándose una estatua en el club.",
+    "opciones": ["Reinaldo Merlo", "Diego Cocca", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico formado en el club conquistó la Copa Sudamericana 2024 en Asunción y la Recopa Sudamericana 2025 en Río de Janeiro?",
+    "respuesta_resumida": "Gustavo Costas.",
+    "respuesta_ampliada": "En su tercer ciclo como entrenador de Racing, Gustavo Costas cumplió el sueño de toda su vida como hincha y exjugador al devolver al club a la gloria internacional tras 36 años.",
+    "opciones": ["Gustavo Costas", "Fernando Gago", "Eduardo Coudet"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó la Supercopa Sudamericana 1988 y la Supercopa Interamericana 1988 con Racing Club?",
+    "respuesta_resumida": "Alfio 'Coco' Basile.",
+    "respuesta_ampliada": "Exzaguero campeón del mundo con Racing en 1967, Alfio Basile dirigió cuatro etapas al primer equipo y conquistó dos trofeos internacionales en 1988.",
+    "opciones": ["Alfio Basile", "Juan José Pizzuti", "Carlos Babington"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Racing al título del Torneo Transición 2014 con Diego Milito y Gustavo Bou en la delantera?",
+    "respuesta_resumida": "Diego Cocca.",
+    "respuesta_ampliada": "Diego Cocca asumió a mediados de 2014, renovó profundamente el plantel y logró una racha final extraordinaria para consagrarse campeón en diciembre de 2014.",
+    "opciones": ["Diego Cocca", "Reinaldo Merlo", "Luis Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a Racing en la obtención de la Superliga 2018/19 y el Trofeo de Campeones 2019?",
+    "respuesta_resumida": "Eduardo 'Chacho' Coudet.",
+    "respuesta_ampliada": "Con un estilo intenso y ofensivo liderado por Lisandro López, Marcelo Díaz y Matías Zaracho, Eduardo Coudet conquistó dos títulos oficiales entre 2018 y 2019.",
+    "opciones": ["Eduardo Coudet", "Sebastián Beccacece", "Juan Antonio Pizzi"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó el Trofeo de Campeones 2022 y la Supercopa Internacional 2022 (en Abu Dabi) derrotando en ambas finales a Boca Juniors?",
+    "respuesta_resumida": "Fernando Gago.",
+    "respuesta_ampliada": "Fernando Gago dirigió a Racing entre octubre de 2021 y septiembre de 2023, dotando al equipo de un juego de posesión protagonista y obteniendo dos copas nacionales ante Boca.",
+    "opciones": ["Fernando Gago", "Gustavo Costas", "Sebastián Beccacece"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Racing en el campeonato de Primera División de 1958?",
+    "respuesta_resumida": "José Della Torre.",
+    "respuesta_ampliada": "Exdefensor subcampeón mundial en 1930 con Argentina y campeón con Racing en 1925, José Della Torre condujo al equipo campeón de 1958.",
+    "opciones": ["José Della Torre", "Guillermo Stábile", "Saúl Ongaro"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Racing en la conquista del Campeonato de 1961?",
+    "respuesta_resumida": "Saúl Ongaro.",
+    "respuesta_ampliada": "Exdefensor lateral izquierdo del tricampeonato de 1949-1951, Saúl Ongaro condujo como técnico el título de 1961 con una diferencia de siete puntos sobre el subcampeón.",
+    "opciones": ["Saúl Ongaro", "Juan José Pizzuti", "José Della Torre"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el entrenador que devolvió a Racing Club a Primera División en diciembre de 1985 tras vencer a Atlanta en la final del octogonal?",
+    "respuesta_resumida": "Alfio 'Coco' Basile.",
+    "respuesta_ampliada": "Tras dos temporadas en la Primera B, Alfio Basile asumió en 1985 y logró el ansiado ascenso el 27 de diciembre de ese año en el Estadio Monumental.",
+    "opciones": ["Alfio Basile", "Agustín Mario Cejas", "Cayetano Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Racing en la Copa Libertadores de 1997 cuando La Academia alcanzó las semifinales eliminando a River Plate y Peñarol?",
+    "respuesta_resumida": "Alfio 'Coco' Basile.",
+    "respuesta_ampliada": "En su tercera etapa en el club, Alfio Basile llevó a Racing hasta las semifinales de América en 1997 con figuras como Ignacio González, Claudio Úbeda, Rubén Capria y Marcelo Delgado.",
+    "opciones": ["Alfio Basile", "Miguel Ángel Brindisi", "Ángel Cappa"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Racing en el inolvidable Clásico de Avellaneda de febrero de 2020 ganado 1-0 con 9 jugadores y gol de Marcelo Díaz?",
+    "respuesta_resumida": "Sebastián Beccacece.",
+    "respuesta_ampliada": "Sebastián Beccacece condujo a Racing durante 2020 y principios de 2021, logrando aquel triunfo épico en el clásico y eliminando al Flamengo campeón vigente en los octavos de final de la Copa Libertadores 2020 en el Maracaná.",
+    "opciones": ["Sebastián Beccacece", "Eduardo Coudet", "Juan Antonio Pizzi"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Racing durante el heptacampeonato amateur entre 1913 y 1919?",
+    "respuesta_resumida": "No existía la figura de director técnico formal (el equipo era conducido por su capitán Alberto Ohaco y la subcomisión de fútbol).",
+    "respuesta_ampliada": "Como era habitual en la era amateur argentina, las tácticas y alineaciones eran definidas dentro del campo por el capitán Alberto Ohaco junto a referentes como Pedro Ochoa y Juan Hospital.",
+    "opciones": ["No existía el cargo formal (conducía el capitán Alberto Ohaco)", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exentrenador de la Selección Argentina dirigió a Racing en el Torneo Apertura 1998 formando un equipo recordado por su juego ofensivo con Rubén Capria y Diego Latorre?",
+    "respuesta_resumida": "Ángel Cappa.",
+    "respuesta_ampliada": "Ángel Cappa dirigió a Racing en 1998 desplegando un estilo asociado y ofensivo que peleó los primeros puestos del Apertura.",
+    "opciones": ["Ángel Cappa", "Carlos Babington", "Miguel Ángel Russo"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Racing en la temporada 2010-2011 apostando por juveniles como Giovanni Moreno, Teófilo Gutiérrez, Patricio Toranzo y Claudio Yacob?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo tuvo dos etapas como entrenador de Racing (2010-2011 y posteriormente), clasificando al equipo a copas internacionales tras años de campañas difíciles.",
+    "opciones": ["Miguel Ángel Russo", "Diego Simeone", "Luis Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista símbolo de la Selección Argentina inició su carrera como director técnico en Racing Club en febrero de 2006?",
+    "respuesta_resumida": "Diego 'Cholo' Simeone.",
+    "respuesta_ampliada": "Confeso hincha de Racing, Diego Simeone colgo los botines en el club en febrero de 2006 e inmediatamente asumió como entrenador en dos ciclos (2006 y 2011, donde fue subcampeón invicto del Apertura 2011).",
+    "opciones": ["Diego Simeone", "Fernando Redondo", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Racing en la Copa Beccar Varela de 1932, primer título profesional del club?",
+    "respuesta_resumida": "Eugenio Medgyessy.",
+    "respuesta_ampliada": "El técnico húngaro Eugenio Medgyessy condujo a La Academia a ganar invicta la Copa Beccar Varela de 1932 goleando 3-0 a Boca Juniors en la final.",
+    "opciones": ["Eugenio Medgyessy", "Guillermo Stábile", "Emérico Hirschl"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador promovió a Primera División a jóvenes figuras como Lautaro Martínez, Rodrigo De Paul y Luciano Vietto entre 2012 y 2013?",
+    "respuesta_resumida": "Luis Zubeldía (hizo debutar a De Paul y Vietto; Diego Cocca hizo debutar a Lautaro Martínez en 2015).",
+    "respuesta_ampliada": "Luis Zubeldía impulsó una renovación generacional clave en Racing en 2012-2013 dando lugar a talentos formados en el Predio Tita Mattiussi como Rodrigo De Paul, Luciano Vietto, Ricardo Centurión y Bruno Zuculini.",
+    "opciones": ["Luis Zubeldía", "Reinaldo Merlo", "Claudio Úbeda"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Racing en el Campeonato de 1965 antes de la llegada de Juan José Pizzuti?",
+    "respuesta_resumida": "José García Pérez (tras su salida en septiembre de 1965 asumió Pizzuti).",
+    "respuesta_ampliada": "La llegada de Juan José Pizzuti en la fecha 18 del campeonato de 1965 transformó por completo al equipo, que no volvió a perder durante 39 partidos consecutivos.",
+    "opciones": ["José García Pérez", "Néstor Rossi", "Osvaldo Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cuántos partidos duró el invicto inicial de Juan José Pizzuti desde su debut como técnico de Racing en septiembre de 1965?",
+    "respuesta_resumida": "39 partidos oficiales sin derrotas.",
+    "respuesta_ampliada": "Ese invicto récord abarcó el cierre del campeonato de 1965 y gran parte de la campaña campeona de 1966.",
+    "opciones": ["39 partidos oficiales", "28 partidos oficiales", "44 partidos oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Racing en la semifinal de la Copa Libertadores 1989 y en el Torneo Clausura 1995?",
+    "respuesta_resumida": "Pedro Marchetta (en 1989) y Miguel Ángel Brindisi / Diego Maradona (en 1995).",
+    "respuesta_ampliada": "En el primer semestre de 1995, Diego Armando Maradona tuvo un recordado paso como director técnico de Racing haciendo dupla con Carlos Fren.",
+    "opciones": ["Diego Maradona y Carlos Fren (en 1995)", "César Luis Menotti", "Carlos Salvador Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico condujo a Racing a vencer 2-0 a River Plate en el desempate en Mar del Plata por el Torneo de Verano 2002 y pelear la Libertadores 2003 invicto en fase de grupos?",
+    "respuesta_resumida": "Osvaldo Ardiles.",
+    "respuesta_ampliada": "Campeón mundial en 1978, Osvaldo Ardiles dirigió a Racing entre 2002 y 2003 realizando una gran fase de grupos en la Copa Libertadores 2003.",
+    "opciones": ["Osvaldo Ardiles", "Reinaldo Merlo", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exarquero campeón del mundo en 1978 e ídolo del club dirigió a Racing en 2004 haciendo debutar a jóvenes como Lisandro López en su consolidación?",
+    "respuesta_resumida": "Ubaldo Matildo 'El Pato' Fillol.",
+    "respuesta_ampliada": "Ubaldo Fillol jugó en Racing en dos etapas (1972-1973 y 1987-1989, ganando la Supercopa 1988) y luego fue director técnico del club en 2004.",
+    "opciones": ["Ubaldo Matildo Fillol", "Agustín Mario Cejas", "Carlos Roa"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador llevó a Racing a eliminar al Flamengo en el Maracaná por octavos de final de la Copa Libertadores 2020?",
+    "respuesta_resumida": "Sebastián Beccacece.",
+    "respuesta_ampliada": "El 1 de diciembre de 2020 en Río de Janeiro, tras empatar 1-1 en Avellaneda y 1-1 en el Maracaná (gol de Leonardo Sigali), Racing venció 5-3 en los penales al campeón defensor Flamengo.",
+    "opciones": ["Sebastián Beccacece", "Eduardo Coudet", "Fernando Gago"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos títulos internacionales oficiales reconocidos por CONMEBOL/FIFA posee Racing Club en su historia?",
+    "respuesta_resumida": "8 títulos internacionales oficiales (5 de era CONMEBOL/FIFA y 3 de la era amateur rioplatense).",
+    "respuesta_ampliada": "Su vitrina internacional incluye 1 Copa Libertadores (1967), 1 Copa Intercontinental (1967), 1 Supercopa Sudamericana (1988), 1 Copa Sudamericana (2024), 1 Recopa Sudamericana (2025), además de 2 Copas Aldao (1917 y 1918) y 1 Copa de Honor Cousenier (1913).",
+    "opciones": ["8 títulos internacionales oficiales", "5 títulos internacionales oficiales", "10 títulos internacionales oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año participó Racing Club por primera vez en la Copa Libertadores de América?",
+    "respuesta_resumida": "En 1962 (tras ganar el Campeonato de 1961).",
+    "respuesta_ampliada": "Fue el tercer equipo argentino en disputar la Copa Libertadores, compartiendo grupo en 1962 con Nacional de Montevideo y Sporting Cristal de Perú.",
+    "opciones": ["1962", "1967", "1960"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se resolvió la semifinal de la Copa Libertadores 1967 entre Racing Club y Universitario de Perú?",
+    "respuesta_resumida": "En un partido de desempate en Santiago de Chile (victoria 2-1 de Racing con dos goles de Norberto Raffo).",
+    "respuesta_ampliada": "Luego de igualar en puntos en el grupo semifinal integrado también por River Plate y Colo-Colo, el 18 de julio de 1967 en Chile Racing derrotó 2-1 a Universitario para acceder a su primera final continental.",
+    "opciones": ["En desempate en Santiago de Chile (victoria 2-1)", "Por diferencia de gol tras empatar en puntos", "Por penales en el Cilindro de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo europeo jugó Racing Club la Copa Intercontinental de 1967, convirtiéndose en el primer campeón mundial argentino?",
+    "respuesta_resumida": "Contra el Celtic de Glasgow (Escocia), primer club británico campeón de Europa.",
+    "respuesta_ampliada": "Tras caer 1-0 en Hampden Park (Glasgow) y ganar 2-1 en Avellaneda (goles de Raffo y Cárdenas), Racing venció 1-0 en el histórico tercer partido en el Estadio Centenario de Montevideo.",
+    "opciones": ["Celtic FC (Escocia)", "Manchester United (Inglaterra)", "Inter de Milán (Italia)"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué trofeo internacional oficial ganó Racing Club en noviembre de 1913 en Montevideo venciendo a Nacional?",
+    "respuesta_resumida": "La Copa de Honor Cousenier (empate 1-1 y victoria 3-2 en el desempate).",
+    "respuesta_ampliada": "Fue la primera conquista internacional oficial de la historia de Racing Club, derrotando en Montevideo al campeón uruguayo Nacional.",
+    "opciones": ["Copa de Honor Cousenier (1913)", "Copa Aldao (1913)", "Copa Tie Competition (1913)"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué instancia de la Copa Libertadores 1968 fue eliminado Racing Club tras defender el título ganado el año anterior?",
+    "respuesta_resumida": "En semifinales (ante Estudiantes de La Plata, futuro campeón, en un desempate disputado en el Monumental).",
+    "respuesta_ampliada": "Como campeón vigente, Racing ingresó directamente en semifinales de la Libertadores 1968 y protagonizó una serie durísima frente a Estudiantes de La Plata (2-0, 0-3 y empate 1-1 en el desempate que favoreció al Pincha por diferencia de gol).",
+    "opciones": ["En semifinales ante Estudiantes de La Plata", "En la final ante Palmeiras", "En cuartos de final ante Peñarol"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo eliminó Racing Club en las semifinales de la Supercopa Sudamericana 1988 antes de vencer a Cruzeiro en la final?",
+    "respuesta_resumida": "A River Plate (2-1 en Avellaneda y empate 1-1 en el Monumental con gol agónico de Néstor Fabbri).",
+    "respuesta_ampliada": "En mayo de 1988, un cabezazo de Néstor Fabbri a los 89 minutos en el Monumental clasificó a Racing a la final inaugural de la Supercopa.",
+    "opciones": ["River Plate", "Boca Juniors", "Nacional de Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo brasileño perdió Racing Club la final de la Supercopa Sudamericana 1992?",
+    "respuesta_resumida": "Contra Cruzeiro de Belo Horizonte (derrota 4-0 en Brasil y victoria 1-0 en Avellaneda).",
+    "respuesta_ampliada": "En noviembre de 1992, tras eliminar a Independiente, Nacional de Montevideo y Olimpia, Racing disputó su segunda final de Supercopa cayendo ante el Cruzeiro.",
+    "opciones": ["Cruzeiro", "São Paulo", "Flamengo"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo peruano eliminó a Racing Club en las semifinales de la Copa Libertadores 1997?",
+    "respuesta_resumida": "Sporting Cristal (victoria 3-2 en Avellaneda y derrota 4-1 en Lima).",
+    "respuesta_ampliada": "Tras protagonizar dos épicas clasificaciones por penales ante River Plate y Peñarol, Racing cayó en semifinales frente al Sporting Cristal de Perú en julio de 1997.",
+    "opciones": ["Sporting Cristal", "Alianza Lima", "Universitario"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores Racing Club realizó una fase de grupos invicta con 16 puntos (5 victorias y 1 empate) eliminando luego a Nacional en octavos?",
+    "respuesta_resumida": "En la Copa Libertadores 2003 (dirigido por Osvaldo Ardiles).",
+    "respuesta_ampliada": "En su regreso a la Libertadores en 2003, Racing lideró invicto su grupo ante Nacional, Universitario y Oriente Petrolero, cayendo recién por penales en octavos de final frente a América de Cali.",
+    "opciones": ["Copa Libertadores 2003", "Copa Libertadores 2015", "Copa Libertadores 2021"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo uruguayo goleó Racing Club 4-1 en Avellaneda y venció 2-1 en Montevideo en la fase de grupos de la Copa Libertadores 2015?",
+    "respuesta_resumida": "A Deportivo Táchira (5-0 en Venezuela y 3-2 en Avellaneda) y Sporting Cristal / Guaraní (en esa edición Racing alcanzó los cuartos de final ante Guaraní).",
+    "respuesta_ampliada": "En la Libertadores 2015, liderado por Diego Milito y Gustavo Bou (goleador del certamen con 8 tantos), Racing ganó su grupo y avanzó hasta los cuartos de final.",
+    "opciones": ["Alcanzó los cuartos de final con Gustavo Bou como goleador del torneo", "Quedó eliminado en primera ronda", "Llegó a la final ante Tigres"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo brasileño eliminó Racing Club en los cuartos de final de la Copa Sudamericana 2024 rumbo al título en Asunción?",
+    "respuesta_resumida": "A Athletico Paranaense (derrota 1-0 en Curitiba y goleada 4-1 en Avellaneda).",
+    "respuesta_ampliada": "En septiembre de 2024 en el Cilindro, Racing dio vuelta la serie goleando 4-1 a Athletico Paranaense con tantos de Agustín Almendra, Adrián Martínez, Roger Martínez y Gastón Martirena.",
+    "opciones": ["Athletico Paranaense (4-1 en Avellaneda)", "Red Bull Bragantino", "Fortaleza"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién anotó el primer gol de Racing Club en la final de la Copa Sudamericana 2024 frente a Cruzeiro en Asunción?",
+    "respuesta_resumida": "Gastón Martirena (con un centro-remate bombeado por encima del arquero Cássio a los 15 minutos).",
+    "respuesta_ampliada": "Cinco minutos después Adrián 'Maravilla' Martínez amplió el 2-0 y en el cierre Roger Martínez sentenció el 3-1 definitivo en La Nueva Olla.",
+    "opciones": ["Gastón Martirena", "Adrián Martínez", "Juan Fernando Quintero"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se resolvió la final de la Recopa Sudamericana 2025 entre Racing Club y Botafogo?",
+    "respuesta_resumida": "Con dos triunfos de Racing por 2-0 (2-0 en Avellaneda y 2-0 en Río de Janeiro, global 4-0).",
+    "respuesta_ampliada": "En Avellaneda marcaron Luciano Vietto y Adrián Martínez, mientras que en el Estadio Nilton Santos de Río de Janeiro anotaron Matías Zaracho y Bruno Zuculini para coronar una serie impecable.",
+    "opciones": ["Global 4-0 (2-0 en Avellaneda y 2-0 en Río de Janeiro)", "Por penales en Brasil", "Empate 2-2 global y gol de visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana participó Racing Club antes de ganarla en 2024?",
+    "respuesta_resumida": "En 6 ediciones previas (2002, 2012, 2013, 2017, 2019 y 2022), conquistándola en su séptima participación en 2024.",
+    "respuesta_ampliada": "Tras alcanzar los cuartos de final en 2002 y 2017, Racing tuvo una campaña arrolladora en 2024 ganando 10 de los 13 partidos disputados.",
+    "opciones": ["En 6 ediciones previas (campeón en la 7.ª en 2024)", "En 2 ediciones previas", "Debutó en 2024"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano sufrió una goleada 6-0 ante Racing Club en Avellaneda en la Copa Libertadores 1967?",
+    "respuesta_resumida": "31 de Octubre de Bolivia (y Bolívar cayó 6-0 en la fase de grupos de 1967).",
+    "respuesta_ampliada": "En la extensa fase de grupos de la Libertadores 1967, Racing goleó 6-0 tanto a Bolívar como a 31 de Octubre en el Cilindro.",
+    "opciones": ["Bolívar y 31 de Octubre (ambos 6-0 en 1967)", "The Strongest", "Jorge Wilstermann"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores Racing Club eliminó a Boca Juniors en octavos de final tras igualar 0-0 en ambos partidos y ganar por penales en La Bombonera?",
+    "respuesta_resumida": "En la Copa Libertadores 1989 (por penales en La Bombonera en el desempate de grupo/octavos) y en 2020 se cruzaron en cuartos.",
+    "respuesta_ampliada": "En abril de 1989 en La Bombonera, con Ubaldo Fillol como figura en los penales, Racing superó a Boca Juniors en el desempate por el primer puesto del grupo.",
+    "opciones": ["En 1989 (por penales en La Bombonera)", "En 1997", "En 2015"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord goleador estableció Racing Club en la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Anotó 33 goles en 13 partidos (el campeón más goleador en una edición de Copa Sudamericana).",
+    "respuesta_ampliada": "El poderío ofensivo del equipo de Gustavo Costas dejó goleadas contundentes como el 6-1 a Huachipato en octavos de final y el 4-1 a Athletico Paranaense en cuartos.",
+    "opciones": ["33 goles en 13 partidos (récord de un campeón)", "18 goles en 13 partidos", "22 goles en 13 partidos"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo brasileño derrotó Racing Club en el Estadio Morumbí en la Supercopa Sudamericana 1992?",
+    "respuesta_resumida": "A Flamengo en semifinales de 1992 (3-3 en Río de Janeiro y victoria 1-0 en Avellaneda con gol de Alfredo Graciani).",
+    "respuesta_ampliada": "En octubre de 1992, tras empatar 3-3 en un partidazo en Brasil, Racing venció 1-0 en el Cilindro con gol de Alfredo 'Murciélago' Graciani para llegar a la final.",
+    "opciones": ["Flamengo (en semifinales de 1992)", "Santos FC", "Grêmio"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero de Racing fue héroe en los penales ante Flamengo en el Maracaná en los octavos de final de la Copa Libertadores 2020?",
+    "respuesta_resumida": "Gabriel Arias (atajó el penal decisivo a Willian Arão).",
+    "respuesta_ampliada": "El 1 de diciembre de 2020 en Río de Janeiro, Gabriel Arias sostuvo el empate 1-1 durante los 90 minutos y tapó el penal clave para eliminar al campeón vigente de América.",
+    "opciones": ["Gabriel Arias", "Sebastián Saja", "Javier García"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué jugador de Racing anotó un gol olímpico en un partido internacional oficial de Copa Libertadores?",
+    "respuesta_resumida": "Juan Fernando Quintero (o Rubén Paz / Oreste Corbatta en giras internacionales).",
+    "respuesta_ampliada": "A lo largo de sus giras por Europa y América desde 1925, figuras como Oreste Corbatta y Rubén Paz deslumbraron con goles olímpicos y tiros libres memorables.",
+    "opciones": ["Oreste Corbatta y Rubén Paz", "Agustín Cejas", "Roberto Perfumo"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gira internacional histórica realizó Racing Club en 1967 antes de jugar la Copa Intercontinental en Escocia?",
+    "respuesta_resumida": "Viajó directamente desde Sudamérica hacia Glasgow tras ganar la Libertadores en Santiago de Chile, siendo recibido por miles de hinchas en Ezeiza al regresar con la copa del mundo.",
+    "respuesta_ampliada": "La conquista mundial de noviembre de 1967 paralizó a toda la Argentina, generando una caravana multitudinaria desde el Aeropuerto de Ezeiza hasta Avellaneda.",
+    "opciones": ["Caravana multitudinaria desde Ezeiza a Avellaneda en noviembre de 1967", "Una gira de 20 partidos por Asia", "Un cuadrangular en Estados Unidos"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el único partido que Racing Club perdió como visitante en la Copa Sudamericana 2024?",
+    "respuesta_resumida": "Solo cayó ante Bragantino en Brasil (2-1) y Athletico Paranaense (1-0), ganando en Paraguay, Chile, Uruguay y la final en Asunción.",
+    "respuesta_ampliada": "Racing mostró una personalidad arrolladora fuera de casa durante toda la campaña 2024, coronándose en cancha neutral en Asunción ante más de 40.000 hinchas académicos.",
+    "opciones": ["Ganó en Paraguay, Chile, Uruguay y la final en Asunción", "Perdió todos sus partidos de visitante", "Empató todos los partidos fuera de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Racing Club la Copa Mercosur, alcanzando los cuartos de final en 1998?",
+    "respuesta_resumida": "Entre 1998 y 2001 (disputó las 4 ediciones del certamen).",
+    "respuesta_ampliada": "Racing participó en todas las ediciones de la extinta Copa Mercosur (1998-2001) antes de la creación de la Copa Sudamericana en 2002.",
+    "opciones": ["1998 a 2001", "1990 a 1994", "2002 a 2005"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distintivo especial lució Racing Club en el pecho de su camiseta durante 2025 tras conquistar la Copa Sudamericana 2024 y la Recopa 2025?",
+    "respuesta_resumida": "El parche oficial de Campeón de la CONMEBOL Sudamericana y Recopa.",
+    "respuesta_ampliada": "Al encadenar ambos títulos internacionales en menos de cuatro meses (noviembre de 2024 y febrero de 2025), Racing volvió a ubicarse en la élite sudamericana.",
+    "opciones": ["El parche oficial de Campeón CONMEBOL", "Un escudo dorado con diez estrellas", "Una banda horizontal celeste"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo más emblemático de Racing Club y sus simpatizantes en todo el mundo?",
+    "respuesta_resumida": "La Academia (y 'La Guardia Imperial' para su hinchada).",
+    "respuesta_ampliada": "Nacido en 1915 durante el heptacampeonato consecutivo por la excelencia estética y técnica de su juego, el apodo 'La Academia' identifica la identidad histórica del club de Avellaneda.",
+    "opciones": ["La Academia", "Los Diablos Rojos", "El Ciclón"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Por qué a Racing Club se lo conoce también como 'El Primer Grande' del fútbol argentino?",
+    "respuesta_resumida": "Por haber sido el primer club en lograr un tricampeonato profesional (1949-1951), el primer heptacampeón (1913-1919) y el primer campeón mundial argentino (1967).",
+    "respuesta_ampliada": "Su condición de pionero en hazañas locales e internacionales originó el lema 'El Primer Grande', muy presente en banderas y camisetas de la institución.",
+    "opciones": ["Por ser el primer tricampeón profesional, heptacampeón y campeón mundial argentino", "Por ser el club más antiguo del país", "Por tener el primer estadio de cemento"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de Racing' y qué hecho histórico conmemora?",
+    "respuesta_resumida": "El 7 de marzo (en recuerdo de la movilización de 1999 cuando más de 30.000 hinchas llenaron el Cilindro sin partido tras la quiebra).",
+    "respuesta_ampliada": "El 7 de marzo de 1999, pese a que Racing tenía suspendido su partido ante Talleres tras el decreto de quiebra, los hinchas colmaron espontáneamente el estadio para demostrar que el club no desaparecería.",
+    "opciones": ["7 de marzo (movilización sin partido en 1999)", "25 de marzo (fundación del club)", "4 de noviembre (Intercontinental 1967)"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase de la síndico Liliana Ripoll en marzo de 1999 quedó grabada en la memoria de los hinchas de Racing como símbolo de resistencia?",
+    "respuesta_resumida": "«Racing Club Asociación Civil ha dejado de existir» (frase que desató la movilización histórica del 7 de marzo de 1999).",
+    "respuesta_ampliada": "Lejos de resignarse ante aquellas palabras judiciales, la hinchada protagonizó una gesta popular que salvó al club y culminó con el campeonato de 2001.",
+    "opciones": ["Racing Club Asociación Civil ha dejado de existir", "Racing volverá en diez años", "El Cilindro cerrará sus puertas"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocido actor argentino, protagonista de películas ganadoras del Óscar, es uno de los hinchas más famosos de Racing Club?",
+    "respuesta_resumida": "Guillermo Francella (quien popularizó la frase 'Hermosa mañana, ¿verdad?' tras ganar clásicos).",
+    "respuesta_ampliada": "Guillermo Francella es un confeso fanático académico cuya pasión por Racing incluso fue retratada en la célebre escena de la cancha en la película 'El secreto de sus ojos'.",
+    "opciones": ["Guillermo Francella", "Ricardo Darín", "Luis Brandoni"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué leyenda del tango argentino era un reconocido simpatizante y socio de Racing Club?",
+    "respuesta_resumida": "Carlos Gardel (junto a figuras como Astor Piazzolla y Atahualpa Yupanqui).",
+    "respuesta_ampliada": "Carlos Gardel mantuvo una estrecha amistad con los ídolos de Racing de las décadas de 1910 y 1920 como Pedro Ochoa y Alberto Ohaco, luciendo con orgullo su simpatía por La Academia.",
+    "opciones": ["Carlos Gardel", "Aníbal Troilo", "Osvaldo Pugliese"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué clásica canción de cancha de la hinchada de Racing se canta con la melodía de 'Muchachos, esta noche me emborracho' desde mucho antes de Qatar 2022?",
+    "respuesta_resumida": "«Muchachos, traigan vino juega la Acadé».",
+    "respuesta_ampliada": "La hinchada de Racing fue pionera en adaptar el tema de La Mosca en las tribunas del Cilindro varios años antes de que se transformara en el himno de la Selección Argentina en 2022.",
+    "opciones": ["Muchachos, traigan vino juega la Acadé", "Volveremos a ser campeones", "Dale alegría a mi corazón"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué hecho inédito protagonizó la hinchada de Racing el 27 de diciembre de 2001 al consagrarse campeón del Torneo Apertura?",
+    "respuesta_resumida": "Llenó dos estadios al mismo tiempo: la tribuna visitante de Vélez Sarsfield y el Cilindro de Avellaneda con pantallas gigantes.",
+    "respuesta_ampliada": "Más de 40.000 hinchas acudieron al Estadio Presidente Perón para seguir por televisión el partido en Liniers mientras otros 25.000 alentaban en la cancha de Vélez, logrando un récord mundial de convocatoria simultánea.",
+    "opciones": ["Llenó dos estadios simultáneamente (Vélez y el Cilindro)", "Hizo una caravana de 100 kilómetros", "Viajó en barco desde Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cómic e historieta mundial tiene a su protagonista como hincha declarado de Racing Club?",
+    "respuesta_resumida": "Astérix (el personaje francés creado por René Goscinny y Albert Uderzo, cuya traducción argentina lo hizo hincha de Racing, y también Obélix).",
+    "respuesta_ampliada": "Además de figuras del humor gráfico argentino como Quino o Rep, en la cultura popular argentina el club tiene una fuerte presencia literaria y artística.",
+    "opciones": ["Astérix y Obélix (en la adaptación rioplatense)", "Mafalda", "El Eternauta"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se llama el movimiento solidario y social fundado por los hinchas de Racing en los años 90 para defender el patrimonio del club?",
+    "respuesta_resumida": "Racing Solidario y las agrupaciones de socios que recuperaron el Predio Tita Mattiussi.",
+    "respuesta_ampliada": "El sentido de pertenencia de los hinchas académicos quedó plasmado cuando cientos de voluntarios construyeron con sus propias manos las canchas y vestuarios del Predio Tita Mattiussi en Villa Domínico.",
+    "opciones": ["Los voluntarios que construyeron el Predio Tita Mattiussi", "La Fundación Cilindro Nuevo", "La Peña del Centenario"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño especial de camiseta alternativa utilizó Racing en los años 90 y 2010 que es muy recordado por los hinchas?",
+    "respuesta_resumida": "La camiseta azul marino oscuro (y la negra con bastones celestes).",
+    "respuesta_ampliada": "Además de la clásica casaca a bastones verticales celestes y blancos, las camisetas azul marino y negra con detalles celestes son las más elegidas por los simpatizantes.",
+    "opciones": ["Azul marino oscuro y negra con detalles celestes", "Roja y blanca", "Amarilla fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cantautor español e ícono de la música en español es un ferviente hincha de Racing Club?",
+    "respuesta_resumida": "Joaquín Sabina (y también Abel Pintos, Gustavo Cerati en menciones y Mirtha Legrand).",
+    "respuesta_ampliada": "Joaquín Sabina expresó numerosas veces su cariño por Racing Club, luciendo su camiseta en recitales en Buenos Aires y visitando el Cilindro de Avellaneda.",
+    "opciones": ["Joaquín Sabina", "Joan Manuel Serrat", "Alejandro Sanz"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué lema institucional figura en las banderas y el escudo conmemorativo de Racing Club?",
+    "respuesta_resumida": "«El Primer Grande» / «La Academia del Fútbol Nacional».",
+    "respuesta_ampliada": "El escudo oficial de Racing tiene forma francesa antigua con siete bastones verticales (cuatro celestes y tres blancos) y el nombre 'RACING' en la parte superior.",
+    "opciones": ["El Primer Grande / La Academia", "Orgullo Nacional", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado recibimiento protagonizó la hinchada de Racing en la final de vuelta de la Copa Intercontinental 1967 en el Cilindro?",
+    "respuesta_resumida": "Una lluvia interminable de rollos de papel, serpentinas y bengalas celestes y blancas ante más de 120.000 personas.",
+    "respuesta_ampliada": "La salida de 'El Equipo de José' el 1 de noviembre de 1967 quedó registrada en la historia visual del fútbol sudamericano por la magnitud de su recibimiento.",
+    "opciones": ["Lluvia histórica de rollos de papel y bengalas ante 120.000 hinchas", "Un mosaico LED en las cuatro tribunas", "Suelta de mil palomas blancas"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase célebre de Reinaldo 'Mostaza' Merlo se convirtió en filosofía de vida para todos los hinchas de Racing en 2001?",
+    "respuesta_resumida": "«Paso a paso».",
+    "respuesta_ampliada": "Para evitar la ansiedad tras 35 años sin campeonatos locales, Mostaza Merlo respondía siempre 'paso a paso' ante cada pregunta sobre el título, frase que quedó inmortalizada en el folclore futbolero argentino.",
+    "opciones": ["Paso a paso", "Hasta el final", "Ganar o morir"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos alcanzó Racing Club tras los títulos de 2019 y 2024?",
+    "respuesta_resumida": "Más de 95.000 socios activos al día.",
+    "respuesta_ampliada": "El crecimiento institucional y deportivo de la última década consolidó una masa societaria cercana a los 100.000 asociados en Avellaneda y sus filiales.",
+    "opciones": ["Más de 95.000 socios", "Unos 35.000 socios", "Alrededor de 50.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocido periodista deportivo argentino, conductor histórico de programas de fútbol, fue un emblemático hincha de Racing Club?",
+    "respuesta_resumida": "Bernardo Neustadt / Enrique Macaya Márquez (en su simpatía juvenil) / Marcelo Bonelli.",
+    "respuesta_ampliada": "En el ámbito periodístico y cultural argentino, Racing cuenta con referentes históricos como Marcelo Bonelli, Guillermo Andino y Alejandro Fantino (en distintos ámbitos mediáticos).",
+    "opciones": ["Marcelo Bonelli y Guillermo Andino", "Víctor Hugo Morales", "Alejandro Apo"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué símbolo histórico aparece en el centro del campo antes de los partidos importantes en el Cilindro desde 2024?",
+    "respuesta_resumida": "Un recibimiento monumental con fuegos artificiales, humo celeste y blanco y las copas internacionales conquistadas.",
+    "respuesta_ampliada": "Las noches de Copa Sudamericana 2024 y Recopa 2025 quedaron grabadas por los impresionantes recibimientos pirotécnicos y sonoros en el Estadio Presidente Perón.",
+    "opciones": ["Recibimiento monumental con humo celeste y blanco y pirotecnia", "Un desfile de autos antiguos", "Una banda sinfónica en el círculo central"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de la fundación de Racing Club cada año?",
+    "respuesta_resumida": "El 25 de marzo.",
+    "respuesta_ampliada": "Cada 25 de marzo los socios e hinchas celebran el nacimiento de la institución ocurrido en 1903 en Avellaneda.",
+    "opciones": ["25 de marzo", "7 de marzo", "4 de noviembre"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Racing para definir su fidelidad incondicional incluso en los momentos más difíciles de su historia?",
+    "respuesta_resumida": "«A Racing lo hace grande su gente».",
+    "respuesta_ampliada": "Este lema nació durante los años de crisis económica y deportiva entre 1983 y 2001, cuando el club mantenía las mayores recaudaciones del país pese a no ganar títulos.",
+    "opciones": ["A Racing lo hace grande su gente", "El único Rey de Copas", "La mitad más uno"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur además del fútbol tiene una destacada historia en Racing Club?",
+    "respuesta_resumida": "El básquetbol, el futsal, el boxeo (donde entrenaron campeones mundiales) y el patín.",
+    "respuesta_ampliada": "El gimnasio de boxeo de la sede de Avellaneda y los equipos de futsal y básquet forman parte central de la vida social de Racing.",
+    "opciones": ["Básquetbol, futsal, boxeo y patín", "Polo y golf", "Rugby y críquet"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso festejo de gol caracterizó a Lisandro López durante toda su trayectoria en Racing Club?",
+    "respuesta_resumida": "Llevarse el dedo índice a la sien mirando hacia la tribuna.",
+    "respuesta_ampliada": "El gesto con el dedo en la sien se convirtió en el sello personal de 'Licha' López en cada gol anotado en el Cilindro.",
+    "opciones": ["Llevarse el dedo índice a la sien", "Hacer el Topo Gigio", "Dar una vuelta carnero"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuántos bastones verticales tiene el escudo oficial actual de Racing Club?",
+    "respuesta_resumida": "7 bastones verticales (4 celestes y 3 blancos).",
+    "respuesta_ampliada": "El diseño clásico del escudo académico combina cuatro franjas celestes y tres blancas bajo la palabra 'RACING' en mayúsculas.",
+    "opciones": ["7 bastones (4 celestes y 3 blancos)", "5 bastones (3 celestes y 2 blancos)", "9 bastones"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de los hinchas de Racing celebra la obtención de la Copa Intercontinental de 1967?",
+    "respuesta_resumida": "«En el año 67, Racing salió campeón mundial, con el zapatazo del Chango Cárdenas».",
+    "respuesta_ampliada": "El gol del 'Chango' Cárdenas en Montevideo sigue presente en los cantos generacionales de las tribunas del Cilindro.",
+    "opciones": ["El canto sobre el título mundial del 67 y el gol del Chango Cárdenas", "La marcha de San Lorenzo", "El himno de la Champions"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué ciudad paraguaya vivió en noviembre de 2024 una invasión histórica de más de 40.000 hinchas de Racing por la final de la Copa Sudamericana?",
+    "respuesta_resumida": "Asunción del Paraguay.",
+    "respuesta_ampliada": "Decenas de miles de simpatizantes viajaron en aviones, colectivos y autos particulares hasta Asunción para presenciar la consagración ante Cruzeiro en La Nueva Olla.",
+    "opciones": ["Asunción del Paraguay", "Montevideo", "Santiago de Chile"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué a la final de desempate de la Copa Intercontinental 1967 en Montevideo entre Racing y Celtic se la llamó 'La Batalla de Montevideo'?",
+    "respuesta_resumida": "Por la extraordinaria fricción física del partido, que terminó con 5 expulsados (3 del Celtic y 2 de Racing) y varios amonestados.",
+    "respuesta_ampliada": "El 4 de noviembre de 1967 en el Estadio Centenario, el duelo fue sumamente intenso y disputado hasta que el zurdazo de Juan Carlos Cárdenas a los 56 minutos definió el histórico 1-0 para Racing.",
+    "opciones": ["Por la dureza del partido que terminó con 5 expulsados", "Porque se jugó bajo una tormenta de granizo", "Porque se interrumpió tres veces por invasión de público"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famosa frase le gritó Humberto Maschio al 'Chango' Cárdenas segundos antes de que pateara desde 30 metros en la final ante el Celtic?",
+    "respuesta_resumida": "«¡Pateá, Chango, pateá!».",
+    "respuesta_ampliada": "Al ver que Cárdenas avanzaba con espacio frente al área escocesa en el Estadio Centenario, Humberto Maschio le gritó que rematara al arco; Cárdenas sacó un zurdazo inatajable para el arquero Fallon.",
+    "opciones": ["¡Pateá, Chango, pateá!", "¡Pasámela que entro solo!", "¡Tirá el centro al segundo palo!"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué Racing Club tuvo que disputar el partido por el ascenso en diciembre de 1985 en el Estadio Monumental en lugar de hacerlo en su propia cancha?",
+    "respuesta_resumida": "Porque por reglamento los partidos definitorios del octogonal reducido se jugaban en cancha neutral de gran capacidad.",
+    "respuesta_ampliada": "Ante más de 70.000 hinchas académicos que colmaron el Monumental, Racing empató 1-1 con Atlanta en la revancha (había ganado 4-0 la ida) y regresó a Primera División.",
+    "opciones": ["Por disputarse en cancha neutral de gran capacidad", "Porque el Cilindro estaba en remodelación", "Por una sanción de la AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al plantel de Racing en la previa del partido decisivo del Apertura 2001 ante Vélez Sarsfield en Liniers?",
+    "respuesta_resumida": "El micro del equipo quedó atrapado entre miles de hinchas en las calles de Liniers y los jugadores tuvieron que caminar los últimos metros escoltados hacia el estadio.",
+    "respuesta_ampliada": "La marea celeste y blanca que rodeó el estadio José Amalfitani el 27 de diciembre de 2001 obligó a retrasar unos minutos el inicio del encuentro antes de la consagración.",
+    "opciones": ["El micro quedó rodeado por miles de hinchas y entraron caminando", "Se olvidaron las camisetas titulares en Avellaneda", "El partido se suspendió 24 horas por lluvia"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio ocurrió con el arquero Gustavo Campagnuolo en el segundo tiempo del partido campeón del Apertura 2001 ante Vélez?",
+    "respuesta_resumida": "Tras el empate 1-1 de Vélez (gol de Chirumbolo), Campagnuolo tuvo una atajada providencial en los minutos finales que evitó el 2-1 y aseguró el título.",
+    "respuesta_ampliada": "Aquella tapada sobre el final sostuvo el empate 1-1 que le permitió a Racing dar la vuelta olímpica después de 35 años.",
+    "opciones": ["Una atajada clave en el cierre que sostuvo el 1-1 campeón", "Atajó dos penales en el segundo tiempo", "Anotó un gol de arco a arco"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1919 el club debió jugar la recta final del campeonato con varios suplentes y juveniles y aun así salió campeón invicto?",
+    "respuesta_resumida": "Por una división interna en el fútbol argentino que derivó en la creación de la Asociación Amateurs, donde Racing ganó todos sus partidos.",
+    "respuesta_ampliada": "Incluso en medio de la reestructuración institucional de 1919, Racing mantuvo su hegemonía absoluta completando el séptimo título consecutivo sin derrotas.",
+    "opciones": ["Ganó todos sus partidos en la nueva Asociación Amateurs", "Jugó con nueve futbolistas por reglamento", "Compartió el título con River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió en un partido entre Racing y Boca Juniors en La Bombonera en agosto de 2006?",
+    "respuesta_resumida": "El partido se suspendió a los 15 minutos del segundo tiempo por una lluvia torrencial e inundación del campo y se completó semanas después.",
+    "respuesta_ampliada": "Los encuentros entre Racing y Boca dejaron memorables episodios climáticos y definiciones agónicas a lo largo de la historia.",
+    "opciones": ["Se suspendió por lluvia torrencial e inundación", "Se jugó sin árbitros asistentes", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord curioso ostenta el arquero Sebastián Saja en Racing Club durante la temporada 2013-2014?",
+    "respuesta_resumida": "Convirtió 7 goles oficiales de penal con la camiseta de Racing, convirtiéndose en el arquero más goleador de la historia del club.",
+    "respuesta_ampliada": "Con enorme seguridad desde los doce pasos, Sebastián Saja fue el pateador designado del equipo durante varias temporadas en Avellaneda.",
+    "opciones": ["7 goles oficiales de penal (arquero más goleador del club)", "3 goles de tiro libre", "1 gol de cabeza en tiempo adicionado"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con la pelota de la final de la Copa Sudamericana 2024 en Asunción tras el pitazo final ante Cruzeiro?",
+    "respuesta_resumida": "El delantero Roger Martínez, autor del tercer gol en tiempo de descuento, se la llevó como recuerdo de la consagración.",
+    "respuesta_ampliada": "Tras correr desde mitad de cancha y definir cruzado para el 3-1 definitivo en La Nueva Olla, Roger Martínez celebró con el balón bajo el brazo.",
+    "opciones": ["Roger Martínez se la llevó tras marcar el 3-1 final", "Quedó exhibida en la sede de la CONMEBOL", "Se pinchó en la última jugada"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué al delantero Alberto Marcovecchio lo apodaban 'El Hombre de Goma' en las décadas de 1910 y 1920?",
+    "respuesta_resumida": "Por su increíble elasticidad y capacidad para girar y rematar al arco desde posiciones acrobáticas dentro del área.",
+    "respuesta_ampliada": "Marcovecchio anotó 249 goles en Racing siendo el terror de los arqueros de la época durante el heptacampeonato.",
+    "opciones": ["Por su elasticidad para rematar desde posiciones acrobáticas", "Porque jugaba con rodilleras de caucho", "Porque rebotaba sin caerse tras los choques"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Diego Milito sobre su regreso a Racing en junio de 2014 tras ganar todo en Europa?",
+    "respuesta_resumida": "Rechazó ofertas millonarias del exterior y prometió en su presentación que volvía para salir campeón en seis meses, cumpliéndolo en diciembre de 2014.",
+    "respuesta_ampliada": "A apenas seis meses de aterrizar desde el Inter de Milán, Diego Milito levantó el trofeo del Torneo Transición 2014 en un Cilindro emocionado.",
+    "opciones": ["Prometió salir campeón al regresar y lo cumplió en seis meses", "Volvió para jugar como defensor central", "Dirigió y jugó al mismo tiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió durante el Clásico de Avellaneda de febrero de 2020 cuando Marcelo Díaz anotó el gol del triunfo jugando con 9 hombres?",
+    "respuesta_resumida": "Minutos antes del gol, las cámaras captaron a Marcelo Díaz comiendo una banana al costado de la cancha para evitar calambres por el desgaste físico.",
+    "respuesta_ampliada": "La imagen del volante chileno comiendo una banana antes de marcar el gol de la victoria 1-0 con nueve jugadores se convirtió en ícono instantáneo para los hinchas.",
+    "opciones": ["Comió una banana al costado del campo minutos antes de hacer el gol", "Jugó todo el segundo tiempo con un botín roto", "Anotó el gol desde atrás de mitad de cancha"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al extremo Oreste Omar Corbatta en un partido de 1958 cuando apostó con sus compañeros que iba a tirar un centro de rabona?",
+    "respuesta_resumida": "No solo tiró el centro de rabona tras eludir a su marcador, sino que la jugada terminó en gol de Racing en el Cilindro.",
+    "respuesta_ampliada": "La inventiva y desfachatez de Corbatta en la raya derecha quedaron grabadas en decenas de anécdotas de potrero en plena Primera División.",
+    "opciones": ["Eludió a su marcador y tiró un centro de rabona que terminó en gol", "Se sentó sobre la pelota en mitad de cancha", "Pateó un penal de taco"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1988 Racing tuvo que jugar como local en el estadio de Vélez Sarsfield un partido decisivo de la Supercopa Sudamericana?",
+    "respuesta_resumida": "No en la final (que se jugó en el Cilindro), sino por tareas de mantenimiento en el césped en compromisos previos de la temporada.",
+    "respuesta_ampliada": "En la final de ida de la Supercopa 1988 ante Cruzeiro, el Cilindro lució colmado y Racing ganó 2-1 antes de consagrarse en Belo Horizonte.",
+    "opciones": ["La final de ida de 1988 se jugó en un Cilindro colmado (2-1)", "Toda la copa se jugó en cancha neutral", "Se jugó a puertas cerradas"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une los dos títulos internacionales de Gustavo Costas en Racing (1988 como jugador y 2024 como entrenador)?",
+    "respuesta_resumida": "En ambos títulos derrotó exactamente al mismo rival brasileño en la final: Cruzeiro de Belo Horizonte.",
+    "respuesta_ampliada": "Con 36 años de diferencia, Gustavo Costas venció a Cruzeiro primero como zaguero central en 1988 y luego como director técnico en Asunción en 2024.",
+    "opciones": ["En ambos venció a Cruzeiro de Belo Horizonte en la final", "Ambos se jugaron el mismo día del año", "En ambos usó exactamente la misma corbata"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el arquero Ignacio 'Nacho' González sobre la tanda de penales ante River Plate en el Monumental en la Copa Libertadores 1997?",
+    "respuesta_resumida": "No solo atajó dos penales para eliminar a River en octavos de final, sino que también pateó y convirtió su propio penal en la serie.",
+    "respuesta_ampliada": "En mayo de 1997 en Núñez, Ignacio González fue héroe absoluto atajando y convirtiendo para darle la clasificación a La Academia.",
+    "opciones": ["Atajó dos penales y convirtió el suyo en la tanda en el Monumental", "Atajó sin guantes los últimos tres disparos", "Jugó lesionado de un hombro toda la serie"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1933 Racing Club jugó con una camiseta blanca con una franja celeste horizontal en algunos encuentros?",
+    "respuesta_resumida": "Como variante estética utilizada brevemente antes de reafirmar definitivamente los bastones celestes y blancos.",
+    "respuesta_ampliada": "Salvo breves experimentos puntuales en los años 30, los bastones verticales celestes y blancos instaurados en 1910 se mantuvieron inalterables durante más de un siglo.",
+    "opciones": ["Como breve variante estética antes de reafirmar los bastones", "Por un error de fábrica del proveedor", "Por homenaje a la selección de Uruguay"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol de chilena marcó el defensor colombiano Andrés Orozco o el delantero Lisandro López en el Cilindro?",
+    "respuesta_resumida": "La espectacular chilena de Lisandro López en el 3-0 ante Independiente en 2016 (y también la chilena de Gustavo Bou en la Libertadores 2015).",
+    "respuesta_ampliada": "El Cilindro fue escenario de acrobacias memorables, destacando la chilena de Lisandro López en el Clásico de Avellaneda de noviembre de 2016.",
+    "opciones": ["La chilena de Lisandro López en el Clásico de Avellaneda 2016", "Un gol de chilena desde mitad de cancha", "Un gol de chilena de arquero a arquero"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al entrenador Juan José Pizzuti cuando lo contrataron en septiembre de 1965?",
+    "respuesta_resumida": "Muchos dudaban porque recién se había retirado como jugador, pero transformó al equipo y no perdió un solo partido durante casi un año (39 juegos invicto).",
+    "respuesta_ampliada": "Pizzuti reubicó jugadores clave (como pasar a Alfio Basile de volante a zaguero junto a Perfumo) y creó una máquina futbolística histórica.",
+    "opciones": ["Reubicó jugadores clave y logró 39 partidos invicto desde su debut", "Perdió los primeros cinco partidos antes de ganar el título", "Dirigió desde la platea todo el campeonato"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué historia particular tiene la canción 'Muchachos' en la historia de Racing Club?",
+    "respuesta_resumida": "La hinchada de Racing fue la primera en cantarla en las tribunas argentinas («Muchachos, traigan vino juega la Acadé») años antes de que inspirara el himno mundialista de Qatar 2022.",
+    "respuesta_ampliada": "Incluso el creador de la letra mundialista, Fernando Romero, reconoció haberse inspirado directamente en el ritmo que cantaba la hinchada de Racing en el Cilindro.",
+    "opciones": ["La hinchada de Racing la popularizó en las tribunas antes de Qatar 2022", "Fue compuesta por un presidente del club en 1950", "Se cantó por primera vez en Glasgow en 1967"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hizo el técnico Gustavo Costas cuando sonó el pitazo final en la Copa Sudamericana 2024 en Asunción?",
+    "respuesta_resumida": "Se arrodilló llorando emocionado en el césped y agradeció mirando al cielo junto a sus hijos (integrantes de su cuerpo técnico).",
+    "respuesta_ampliada": "Tras haber sido mascota del equipo campeón de 1967 cuando tenía 4 años, Gustavo Costas cerró el círculo de su vida dando la vuelta olímpica como entrenador.",
+    "opciones": ["Se arrodilló llorando junto a sus hijos en el césped de Asunción", "Salió corriendo hacia el vestuario sin festejar", "Se subió al travesaño del arco"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué futbolista de Racing anotó un gol olímpico en el Torneo Apertura 2011 o Clausura 2012 que quedó en el recuerdo de los hinchas?",
+    "respuesta_resumida": "Giovanni Moreno (famoso por sus lujos y rabonas en el Cilindro entre 2010 y 2012).",
+    "respuesta_ampliada": "El enganche colombiano Giovanni Moreno dejó jugadas de enorme calidad técnica en Avellaneda, incluyendo asistencias de rabona y goles en clásicos.",
+    "opciones": ["Giovanni Moreno", "Teófilo Gutiérrez", "Patricio Toranzo"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1967 Racing Club viajó a Escocia con varios días de anticipación antes de la primera final Intercontinental ante el Celtic?",
+    "respuesta_resumida": "Para adaptarse al frío clima escocés y al césped pesado de Glasgow, estrategia de Juan José Pizzuti que permitió hacer un gran partido pese al 1-0 en contra.",
+    "respuesta_ampliada": "La preparación física y mental planificada por Pizzuti y el preparador físico Adolfo Mogilevsky fue clave para que Racing superara físicamente al campeón europeo en la revancha y el desempate.",
+    "opciones": ["Para adaptarse al clima frío y al césped pesado de Escocia", "Porque no había vuelos directos en esa semana", "Para jugar tres amistosos en Londres"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso detalle ocurrió con los trofeos ganados por Racing en la década de 1910 durante el heptacampeonato?",
+    "respuesta_resumida": "Al ganar tres campeonatos seguidos (1913-1915) y luego otros cuatro (1916-1919), Racing se quedó en propiedad con las copas originales de la Asociación.",
+    "respuesta_ampliada": "La vitrina del Museo de Racing exhibe piezas únicas de plata labrada de principios del siglo XX obtenidas gracias a sus rachas consecutivas.",
+    "opciones": ["Se quedó en propiedad definitiva con los trofeos originales de liga", "Los donó a la municipalidad de Avellaneda", "Se fundieron para hacer medallas"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué jugador de Racing convirtió un gol de rabona en el Torneo Transición 2014 o Superliga 2018/19?",
+    "respuesta_resumida": "Jonathan Calleri (en Boca) y en Racing Jonathan Cristaldo / Ricardo Centurión (famoso por sus gambetas y el gol del título en 2014).",
+    "respuesta_ampliada": "Ricardo Centurión anotó el cabezazo decisivo ante Godoy Cruz el 14 de diciembre de 2014 que le dio a Racing el campeonato tras 13 años.",
+    "opciones": ["Ricardo Centurión (autor del gol del título en 2014)", "Marcos Acuña", "Ezequiel Videla"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en el Predio Tita Mattiussi de Racing Club fue campeón del mundo en Qatar 2022 y bicampeón de América con la Selección Argentina?",
+    "respuesta_resumida": "Lautaro 'El Toro' Martínez.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Racing, Lautaro Martínez debutó en 2015 y emigró al Inter de Milán en 2018, convirtiéndose en el segundo máximo goleador del ciclo de Lionel Scaloni y autor del gol del título en la Copa América 2024.",
+    "opciones": ["Lautaro Martínez", "Julián Álvarez", "Paulo Dybala"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista surgido de las inferiores de Racing Club fue titular indiscutido y motor del mediocampo argentino campeón en Qatar 2022?",
+    "respuesta_resumida": "Rodrigo De Paul.",
+    "respuesta_ampliada": "Formado desde niño en el Predio Tita Mattiussi, Rodrigo De Paul debutó en la Primera de Racing en 2013 y se consagró bicampeón de América (2021 y 2024), campeón de la Finalissima y campeón del mundo en 2022.",
+    "opciones": ["Rodrigo De Paul", "Leandro Paredes", "Enzo Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Racing Club fue titular de la Selección Argentina en los Mundiales de 1974, 1978 y 1982, ganando la Copa del Mundo en 1978?",
+    "respuesta_resumida": "Ubaldo Matildo 'El Pato' Fillol.",
+    "respuesta_ampliada": "Ubaldo Fillol completó su formación juvenil en Racing Club (tras llegar desde Quilmes) y brilló en el arco académico en dos etapas (1972-1973 y 1987-1989).",
+    "opciones": ["Ubaldo Matildo Fillol", "Nery Pumpido", "Sergio Goycochea"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de las inferiores de Racing Club fue pieza clave en la Selección Argentina durante los Mundiales de 2010 y 2014?",
+    "respuesta_resumida": "Diego Milito (disputó Sudáfrica 2010 y la Copa América 2011; y Sergio Romero, formado en Racing, fue el arquero titular en Sudáfrica 2010 y Brasil 2014).",
+    "respuesta_ampliada": "El arquero Sergio 'Chiquito' Romero se formó íntegramente en el Predio Tita Mattiussi de Racing, debutó en 2007 y ostentó durante años el récord de presencias en el arco de la Selección Mayor.",
+    "opciones": ["Sergio Romero y Diego Milito", "Javier Mascherano y Pablo Zabaleta", "Gonzalo Higuaín y Ezequiel Lavezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral surgido de Racing Club ganó la Copa América 1991 con la Selección Argentina?",
+    "respuesta_resumida": "Néstor Fabbri (zaguero formado en All Boys y figura en Racing) y Carlos Roa / Enrique Hrabina / Claudio García (goleador en Racing y campeón de América en 1991 y 1993).",
+    "respuesta_ampliada": "Claudio 'Turco' García brilló en Racing entre 1991 y 1995 y fue titular en la Selección Argentina campeona de la Copa América de Chile 1991.",
+    "opciones": ["Claudio 'Turco' García", "Oscar Ruggeri", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo consolidado en Racing Club entre 2014 y 2017 fue campeón del mundo en Qatar 2022 y bicampeón de América?",
+    "respuesta_resumida": "Marcos 'Huevo' Acuña.",
+    "respuesta_ampliada": "Marcos Acuña dio el salto definitivo a la Selección Argentina gracias a su gran nivel en Racing Club entre 2014 y 2017.",
+    "opciones": ["Marcos Acuña", "Nicolás Tagliafico", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central de Racing Club integró el plantel de la Selección Argentina campeona del mundo en 1978?",
+    "respuesta_resumida": "Daniel Killer (surgido en Rosario Central y jugador de Racing en 1978) y Julio Olarticoechea (formado en Racing y campeón del mundo en 1986).",
+    "respuesta_ampliada": "Julio Jorge 'Vasco' Olarticoechea surgió de las divisiones inferiores de Racing Club, debutó en 1976 y fue figura titular en la conquista del Mundial de México 1986.",
+    "opciones": ["Julio Olarticoechea (formado en Racing, campeón en 1986)", "Daniel Passarella", "Luis Galván"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Racing Club ganó la medalla de oro en los Juegos Olímpicos de Atenas 2004 y fue subcampeón en Atlanta 1996?",
+    "respuesta_resumida": "Claudio 'Piojo' López (plata en 1996) y Mariano González / Clemente Rodríguez (formados en Racing y Boca; Mariano González surgió en Racing y ganó el oro en Atenas 2004).",
+    "respuesta_ampliada": "Mariano González se formó en el Predio Tita Mattiussi, brilló en Racing y ganó la medalla de oro olímpica con la Selección Argentina en Atenas 2004.",
+    "opciones": ["Mariano González (Oro en Atenas 2004)", "Javier Saviola", "Andrés D'Alessandro"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista surgido de Racing Club ganó el Mundial Sub-20 de Países Bajos 2005 junto a Lionel Messi?",
+    "respuesta_resumida": "Juan Manuel Torres (el 'Chaco' Torres).",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Racing Club, Juan Manuel Torres fue titular en el mediocampo de la Selección Sub-20 campeona mundial en 2005.",
+    "opciones": ["Juan Manuel Torres", "Fernando Gago", "Lucas Biglia"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de Racing Club fue figura de la Selección Sub-20 en el Sudamericano 2013 y brilló en el fútbol español?",
+    "respuesta_resumida": "Luciano Vietto.",
+    "respuesta_ampliada": "Luciano Vietto surgió del Predio Tita Mattiussi debutando en 2011 con gran capacidad goleadora antes de pasar al Villarreal, Atlético de Madrid y regresar a Racing en 2024.",
+    "opciones": ["Luciano Vietto", "Mauro Icardi", "Joaquín Correa"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Racing Club fue titular en el Mundial de Italia 1990 tras la lesión de Nery Pumpido?",
+    "respuesta_resumida": "Sergio Goycochea (surgido en River y jugador de Racing en 1991) y Carlos Roa (formado íntegramente en Racing y titular en Francia 1998).",
+    "respuesta_ampliada": "Carlos Ángel 'Lechuga' Roa se formó en las inferiores de Racing Club y fue el arquero titular de la Selección Argentina en el Mundial de Francia 1998, atajando dos penales ante Inglaterra.",
+    "opciones": ["Carlos Roa (titular en Francia 1998)", "Roberto Abbondanzieri", "Germán Burgos"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Racing Club en la década de 1950 ganó los Campeonatos Sudamericanos de 1957 y 1959 y jugó el Mundial de Suecia 1958?",
+    "respuesta_resumida": "Oreste Omar Corbatta (y Humberto Maschio, campeón en 1957).",
+    "respuesta_ampliada": "Tanto Oreste Corbatta como Humberto Maschio llevaron el sello de La Academia a la Selección Argentina en la década de 1950.",
+    "opciones": ["Oreste Corbatta y Humberto Maschio", "Ernesto Grillo y Rodolfo Micheli", "José Manuel Moreno y Ángel Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en las divisiones inferiores de Racing Club fue vendido al Southampton de Inglaterra en 2023 tras marcar el gol del título en el Trofeo de Campeones 2022?",
+    "respuesta_resumida": "Carlos 'Charly' Alcaraz.",
+    "respuesta_ampliada": "Surgido del Predio Tita Mattiussi, Carlos Alcaraz anotó el cabezazo decisivo ante Boca en noviembre de 2022 y fue convocado posteriormente a la Selección Mayor.",
+    "opciones": ["Carlos Alcaraz", "Matías Zaracho", "Aníbal Moreno"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué volante ofensivo formado en Racing Club ganó la Superliga 2018/19 y debutó en la Selección Argentina antes de pasar al Atlético Mineiro?",
+    "respuesta_resumida": "Matías Zaracho.",
+    "respuesta_ampliada": "Formado desde niño en el Predio Tita Mattiussi, Matías Zaracho fue figura en el campeonato de 2018/19 y regresó al club en 2025 para ganar la Recopa Sudamericana.",
+    "opciones": ["Matías Zaracho", "Maximiliano Moralez", "Braian Mansilla"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista surgido de Racing Club en los años 90 ganó la Copa América 1993 en Ecuador con la Selección Argentina?",
+    "respuesta_resumida": "Jorge Borelli y Claudio García (integrantes del plantel de Racing campeones en Guayaquil 1993).",
+    "respuesta_ampliada": "Racing aportó futbolistas clave al ciclo bicampeón de América conducido por Alfio Basile entre 1991 y 1993.",
+    "opciones": ["Jorge Borelli y Claudio García", "Gabriel Batistuta y Fernando Redondo", "Diego Simeone y Leonardo Astrada"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo formado en Racing Club jugó el Mundial de Alemania 1974 con la Selección Argentina?",
+    "respuesta_resumida": "Enrique Wolff (surgido en Racing y titular en Alemania 1974).",
+    "respuesta_ampliada": "Enrique 'Quique' Wolff se formó y debutó en Racing Club en 1967 antes de jugar en River Plate, Real Madrid y representar a Argentina en el Mundial 1974.",
+    "opciones": ["Enrique Wolff", "Alberto Tarantini", "Jorge Olguín"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Racing Club jugó para la Selección de Italia y ganó el Mundial de 1934 junto a Raimundo Orsi?",
+    "respuesta_resumida": "Enrique Guaita (surgido en Estudiantes y figura en Racing en 1938) y previamente Atilio Demaría / Pedro Ochoa.",
+    "respuesta_ampliada": "Enrique 'El Indio' Guaita fue campeón del mundo con Italia en 1934 y luego brilló en Racing Club en 1938.",
+    "opciones": ["Enrique Guaita", "Luis Monti", "Raimundo Orsi"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Racing Club ganó el Mundial Sub-20 de Canadá 2007?",
+    "respuesta_resumida": "Maximiliano Moralez (y Claudio Yacob, ambos surgidos del Predio Tita Mattiussi y campeones mundiales Sub-20 en 2007).",
+    "respuesta_ampliada": "Maximiliano 'Frasquito' Moralez (Balón de Plata y Bota de Bronce del torneo) y Claudio Yacob fueron figuras de la Selección Sub-20 campeona mundial en Toronto en 2007.",
+    "opciones": ["Maximiliano Moralez y Claudio Yacob", "Sergio Agüero y Éver Banega", "Ángel Di María y Mauro Zárate"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de Racing Club fue goleador del Mundial Sub-20 de Qatar 1995?",
+    "respuesta_resumida": "Leonardo Biagini (surgido en Newell's; de Racing surgió Juan Pablo Sorín en sus inicios juveniles o Andrés Gaitán / Mariano Campodónico).",
+    "respuesta_ampliada": "La cantera de Racing ha tenido presencia constante en los seleccionados juveniles de la AFA desde la recuperación del Predio Tita Mattiussi.",
+    "opciones": ["Claudio Yacob y Maximiliano Moralez (campeones en 2007)", "Javier Saviola", "Fernando Cavenaghi"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral derecho surgido de Racing Club disputó los Juegos Olímpicos de París 2024 y las Eliminatorias Sudamericanas?",
+    "respuesta_resumida": "Marco Di Cesare (defensor central titular en París 2024 y figura en la Copa Sudamericana 2024) y Juan Ignacio Nardoni (mediocampista olímpico en París 2024).",
+    "respuesta_ampliada": "Tanto Marco Di Cesare como Juan Ignacio Nardoni representaron a Racing Club en la Selección Sub-23 en los Juegos Olímpicos de París 2024.",
+    "opciones": ["Marco Di Cesare y Juan Ignacio Nardoni", "Nahuel Molina y Gonzalo Montiel", "Juan Foyth y Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor formado en Racing Club fue capitán de la Selección Argentina en la década de 1960 y disputó el Mundial de Inglaterra 1966?",
+    "respuesta_resumida": "Roberto Perfumo (disputó los Mundiales de Inglaterra 1966 y Alemania 1974).",
+    "respuesta_ampliada": "Roberto Perfumo fue uno de los grandes referentes defensivos de la Selección Argentina entre 1964 y 1974.",
+    "opciones": ["Roberto Perfumo", "Silvio Marzolini", "Antonio Rattín"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Racing Club marcó un gol en el debut del Mundial de Francia 1998 frente a Japón?",
+    "respuesta_resumida": "Gabriel Batistuta (y Claudio 'Piojo' López, surgido de Racing, fue titular en todos los partidos de Francia 1998).",
+    "respuesta_ampliada": "Claudio López fue pieza fundamental del ataque argentino en los Mundiales de Francia 1998 y Corea-Japón 2002.",
+    "opciones": ["Claudio 'Piojo' López", "Ariel Ortega", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Cuántos jugadores surgidos de la cantera de Racing Club integraron el plantel argentino campeón del mundo en Qatar 2022?",
+    "respuesta_resumida": "2 jugadores formados en el Predio Tita Mattiussi (Rodrigo De Paul y Lautaro Martínez), más Marcos Acuña consolidado en el club.",
+    "respuesta_ampliada": "Rodrigo De Paul y Lautaro Martínez llevaron el orgullo del Predio Tita Mattiussi hasta lo más alto del fútbol mundial en Lusail.",
+    "opciones": ["2 formados en el club (De Paul y Lautaro Martínez) más Marcos Acuña", "Ninguno", "5 jugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Racing Club fue suplente en el Mundial de México 1986 y campeón del mundo en 1978?",
+    "respuesta_resumida": "Ubaldo Fillol (campeón en 1978) y Héctor Zelada / Luis Islas / Nery Pumpido (en 1986 jugó Julio Olarticoechea, formado en Racing).",
+    "respuesta_ampliada": "El 'Vasco' Julio Olarticoechea, surgido de la cantera académica, jugó todos los partidos de la fase final de México 1986 siendo clave en la final ante Alemania.",
+    "opciones": ["Julio Olarticoechea (en 1986) y Ubaldo Fillol (en 1978)", "Sergio Goycochea", "Carlos Roa"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué significa el Predio Tita Mattiussi para la identidad formativa de Racing Club?",
+    "respuesta_resumida": "Es el símbolo de la recuperación institucional hecha por sus propios hinchas y la cuna de figuras mundiales como Lautaro Martínez, Rodrigo De Paul y Diego Milito.",
+    "respuesta_ampliada": "Construido sobre terrenos recuperados por los socios en el año 2000, el Predio Tita Mattiussi consolidó a Racing como una de las canteras más productivas de Sudamérica.",
+    "opciones": ["La cuna formativa recuperada por los hinchas que formó a figuras mundiales", "El estadio antiguo donde jugaba Racing en 1903", "La sede administrativa en la Capital Federal"],
+    "correcta": 0
+  }
+]

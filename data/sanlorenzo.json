@@ -1,0 +1,2253 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético San Lorenzo de Almagro?",
+    "respuesta_resumida": "El 1 de abril de 1908.",
+    "respuesta_ampliada": "El 1 de abril de 1908, en el Oratorio San Antonio del barrio de Almagro, un grupo de jóvenes liderados por Federico Monti y asesorados por el sacerdote salesiano Lorenzo Massa fundó oficialmente la institución.",
+    "opciones": ["1 de abril de 1908", "25 de mayo de 1905", "1 de noviembre de 1908"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el sacerdote salesiano fundamental en la fundación de San Lorenzo, en cuyo honor se eligió el nombre del club?",
+    "respuesta_resumida": "El padre Lorenzo Massa.",
+    "respuesta_ampliada": "Tras ver que un tranvía casi atropella a uno de los chicos que jugaban al fútbol en la calle México, el padre Lorenzo Massa les ofreció el patio del Oratorio San Antonio a cambio de asistir a misa los domingos, dando origen al club.",
+    "opciones": ["Padre Lorenzo Massa", "Padre Carlos Mugica", "Monseñor Gustavo Franceschi"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamaba el grupo de jóvenes fundadores que jugaban en las calles de Almagro antes de 1908?",
+    "respuesta_resumida": "Los Forzosos de Almagro.",
+    "respuesta_ampliada": "El equipo barrial encabezado por Federico Monti y Antonio Scaramusso se hacía llamar 'Los Forzosos de Almagro' antes de constituirse formalmente como Club Atlético San Lorenzo de Almagro.",
+    "opciones": ["Los Forzosos de Almagro", "Los Diablos de Boedo", "Los Matadores del Sur"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Antonio Scaramusso.",
+    "respuesta_ampliada": "En la asamblea fundacional del 1 de abril de 1908, Antonio Scaramusso fue designado primer presidente y Federico Monti fue nombrado capitán del equipo.",
+    "opciones": ["Antonio Scaramusso", "Federico Monti", "Pedro Bidegain"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué doble motivo se eligió el nombre 'San Lorenzo de Almagro'?",
+    "respuesta_resumida": "En homenaje al santo mártir San Lorenzo, al padre Lorenzo Massa, a la Batalla de San Lorenzo y al barrio de Almagro.",
+    "respuesta_ampliada": "Aunque el padre Lorenzo Massa inicialmente se oponía a que llevara su nombre, los jóvenes propusieron 'San Lorenzo' en honor al santo, al combate histórico de San Martín y al sacerdote, agregando 'de Almagro' por su barrio de origen.",
+    "opciones": ["Por el santo, el padre Lorenzo Massa, la Batalla de San Lorenzo y el barrio", "Por un club homónimo de Madrid", "Por el nombre del primer presidente"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde provienen los colores azul y rojo (azulgrana) de la camiseta de San Lorenzo?",
+    "respuesta_resumida": "Del manto de la Virgen María Auxiliadora (patrona de los salesianos), simbolizando el azul el ideal y el rojo la lucha.",
+    "respuesta_ampliada": "El padre Lorenzo Massa sugirió los colores del manto de María Auxiliadora, venerada en el Oratorio San Antonio, adoptándose los bastones verticales azules y rojos.",
+    "opciones": ["Del manto de la Virgen María Auxiliadora", "De la camiseta del FC Barcelona", "De la bandera de Francia"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió San Lorenzo por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1915 (tras vencer 3-0 a Honor y Patria en la final de ascenso de enero de 1915).",
+    "respuesta_ampliada": "El 1 de enero de 1915, en cancha de Ferro Carril Oeste, San Lorenzo derrotó 3-0 a Honor y Patria y logró el ascenso a la máxima categoría, debutando oficialmente en Primera el 4 de abril de ese mismo año.",
+    "opciones": ["1915", "1908", "1919"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró San Lorenzo su mítico estadio de Avenida La Plata, conocido como 'El Viejo Gasómetro'?",
+    "respuesta_resumida": "El 7 de mayo de 1916 (victoria 2-1 ante Estudiantes de La Plata).",
+    "respuesta_ampliada": "Ubicado en Avenida La Plata 1700, en el barrio de Boedo, fue inaugurado en mayo de 1916 y se convirtió en uno de los estadios más emblemáticos y con mayor capacidad de Sudamérica.",
+    "opciones": ["7 de mayo de 1916", "1 de abril de 1912", "16 de diciembre de 1993"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó San Lorenzo su primer campeonato de Primera División?",
+    "respuesta_resumida": "En 1923 (en la Asociación Amateurs de Football).",
+    "respuesta_ampliada": "Con figuras históricas como Luis Monti, Alfredo Carricaberry y Juan Maglio, San Lorenzo obtuvo su primer título de liga en 1923 y repitió al año siguiente logrando el bicampeonato 1923-1924.",
+    "opciones": ["1923", "1927", "1933"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ganó San Lorenzo su primer campeonato de Primera División en la era profesional?",
+    "respuesta_resumida": "En 1933 (en una definición apasionante en la última fecha ante Boca Juniors).",
+    "respuesta_ampliada": "El 19 de noviembre de 1933, tras vencer 1-0 a Chacarita como visitante y aprovechar la derrota de Boca ante River, San Lorenzo conquistó su primer título profesional con figuras como Petronilho de Brito y Diego García.",
+    "opciones": ["1933", "1931", "1936"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó San Lorenzo en 1946 tras ganar el campeonato local con el famoso 'Terceto de Oro' (Farro, Pontoni y Martino)?",
+    "respuesta_resumida": "Realizó una gira histórica por España y Portugal (1946-1947) donde goleó a las selecciones de ambos países y asombró a Europa.",
+    "respuesta_ampliada": "Entre diciembre de 1946 y febrero de 1947, San Lorenzo venció 7-5 y 6-1 a la Selección de España, 10-4 a la Selección de Portugal y 4-1 al Real Madrid, dejando una huella imborrable en el fútbol europeo.",
+    "opciones": ["Gira histórica por España y Portugal goleando a sus selecciones nacionales", "Ganó la primera Copa Intercontinental", "Se consagró campeón invicto de América"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué apodo histórico recibió el equipo de San Lorenzo campeón invicto del Torneo Metropolitano de 1968?",
+    "respuesta_resumida": "«Los Matadores».",
+    "respuesta_ampliada": "Dirigido por el brasileño Elba de Pádua Lima 'Tim' y con figuras como Roberto Telch, Rodolfo Fischer, Pedro González y Rafael Albrecht, San Lorenzo fue el primer campeón invicto de la era profesional argentina en 1968.",
+    "opciones": ["Los Matadores", "Los Carasucias", "Los Camboyanos"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hazaña única en el fútbol argentino logró San Lorenzo en la temporada 1972 bajo la dirección de Juan Carlos Lorenzo?",
+    "respuesta_resumida": "Fue el primer club en ganar el bicampeonato en un mismo año calendario (Metropolitano 1972 y Nacional 1972, este último invicto).",
+    "respuesta_ampliada": "En 1972 San Lorenzo conquistó ambos torneos oficiales de Primera División en un mismo año, coronándose campeón invicto del Torneo Nacional frente a River Plate en cancha de Vélez.",
+    "opciones": ["Ganó el Metropolitano y el Nacional en el mismo año (1972)", "Ganó cuatro torneos seguidos", "Salió campeón sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se jugó el último partido oficial en el Viejo Gasómetro de Avenida La Plata antes de su cierre durante la dictadura militar?",
+    "respuesta_resumida": "El 2 de diciembre de 1979 (empate 0-0 ante Boca Juniors).",
+    "respuesta_ampliada": "Tras 63 años de historia en Boedo, San Lorenzo disputó su último encuentro en Avenida La Plata en diciembre de 1979, iniciando una larga lucha institucional por la vuelta al barrio.",
+    "opciones": ["2 de diciembre de 1979", "16 de diciembre de 1993", "7 de mayo de 1981"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró San Lorenzo su actual estadio, el Pedro Bidegain ('El Nuevo Gasómetro'), en el Bajo Flores?",
+    "respuesta_resumida": "El 16 de diciembre de 1993 (victoria 2-1 frente a Universidad Católica de Chile).",
+    "respuesta_ampliada": "Tras 14 años sin cancha propia, San Lorenzo inauguró su nuevo estadio en diciembre de 1993 con goles de Carlos Netto y Javier Arbarello.",
+    "opciones": ["16 de diciembre de 1993", "2 de diciembre de 1989", "1 de abril de 1995"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó San Lorenzo por primera vez la Copa Libertadores de América?",
+    "respuesta_resumida": "En 2014 (venciendo 1-0 a Nacional de Paraguay en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "El 13 de agosto de 2014, tras empatar 1-1 en Asunción y ganar 1-0 en Buenos Aires con gol de penal de Néstor Ortigoza bajo la dirección de Edgardo Bauza, San Lorenzo levantó su primera Copa Libertadores.",
+    "opciones": ["2014", "2001", "2002"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué personalidad mundial fue socio activo (carnet N.º 88.235) e hincha declarado de San Lorenzo de Almagro?",
+    "respuesta_resumida": "El Papa Francisco (Jorge Mario Bergoglio).",
+    "respuesta_ampliada": "Jorge Bergoglio fue hincha fanático desde niño, recordando especialmente el equipo campeón de 1946 (Farro, Pontoni y Martino), y recibió al plantel campeón de la Libertadores 2014 en el Vaticano.",
+    "opciones": ["El Papa Francisco", "El Rey Juan Carlos I", "Pelé"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamó la recordada generación juvenil de San Lorenzo que brilló en 1963 y 1964 por su juego pícaro y ofensivo?",
+    "respuesta_resumida": "«Los Carasucias» (Narciso Doval, Fernando Areán, Héctor Veira, Victorio Casa y Roberto Telch).",
+    "respuesta_ampliada": "Con un fútbol alegre y desfachatado, aquellos jóvenes surgidos de la cantera azulgrana se ganaron el cariño de todo el público argentino a mediados de los años 60.",
+    "opciones": ["Los Carasucias", "Los Matadores", "La Máquina"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer trofeo internacional oficial ganado por San Lorenzo de Almagro?",
+    "respuesta_resumida": "La Copa Aldao de 1927 (venciendo 1-0 a Rampla Juniors de Uruguay en Montevideo).",
+    "respuesta_ampliada": "Como campeón argentino de 1927, San Lorenzo conquistó la Copa Río de la Plata / Dr. Ricardo Aldao en diciembre de ese año con gol de Juan Maglio.",
+    "opciones": ["Copa Aldao (1927)", "Copa Mercosur (2001)", "Copa Sudamericana (2002)"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué dirigente histórico de San Lorenzo presidió la institución en los años 20 y 30 y da nombre al actual estadio del Bajo Flores?",
+    "respuesta_resumida": "Pedro Bidegain.",
+    "respuesta_ampliada": "Pedro Bidegain fue un dirigente fundamental en la consolidación patrimonial del club y la ampliación del Viejo Gasómetro.",
+    "opciones": ["Pedro Bidegain", "Antonio Scaramusso", "Fernando Miele"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico absoluto de San Lorenzo de Almagro?",
+    "respuesta_resumida": "José Francisco Sanfilippo (207 goles oficiales en 265 partidos).",
+    "respuesta_ampliada": "Apodado 'El Nene', José Sanfilippo fue cuatro veces consecutivas goleador del fútbol argentino entre 1958 y 1961, estableciendo una marca goleadora histórica en el club.",
+    "opciones": ["José Francisco Sanfilippo", "Rinaldo Martino", "Rodolfo Fischer"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año descendió San Lorenzo por única vez en su historia y cuánto tardó en regresar a Primera División?",
+    "respuesta_resumida": "Descendió en 1981 y regresó inmediatamente en 1982 saliendo campeón de la Primera B con récord histórico de público.",
+    "respuesta_ampliada": "En 1982, bajo la conducción de José Yudica, San Lorenzo ganó el torneo de Primera B movilizando multitudes inéditas en todas las canchas del país.",
+    "opciones": ["Descendió en 1981 y ascendió campeón en 1982", "Descendió en 1985 y volvió en 1988", "Nunca disputó el ascenso"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hito legal conquistaron los hinchas y socios de San Lorenzo en noviembre de 2012 en la Legislatura Porteña?",
+    "respuesta_resumida": "La aprobación de la Ley de Restitución Histórica para recuperar los terrenos de Avenida La Plata en Boedo.",
+    "respuesta_ampliada": "Tras una movilización histórica de más de 110.000 hinchas en Plaza de Mayo en marzo de 2012, la Legislatura de la Ciudad de Buenos Aires aprobó por unanimidad la ley que permitió el regreso institucional a Boedo.",
+    "opciones": ["La Ley de Restitución Histórica de Avenida La Plata", "La exención impositiva de estadios", "La declaración de monumento nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero brasileño fue figura y goleador en el primer título profesional de San Lorenzo en 1933?",
+    "respuesta_resumida": "Petronilho de Brito (junto a Diego García y Gabriel Magán).",
+    "respuesta_ampliada": "Petronilho de Brito fue una de las primeras grandes estrellas extranjeras del profesionalismo argentino y figura determinante en la conquista de 1933.",
+    "opciones": ["Petronilho de Brito", "Silas", "Narciso Doval"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué apodo recibió el plantel de San Lorenzo de fines de los años 80 que peleaba campeonatos pese a no tener cancha propia ni vestuarios fijos?",
+    "respuesta_resumida": "«Los Camboyanos».",
+    "respuesta_ampliada": "Conducidos por Héctor Veira y luego por Oscar López y Oscar Cavallero, futbolistas como Blas Giunta, José Luis Chilavert, Walter Perazzo y Darío Siviski se autodenominaron 'Los Camboyanos' por su espíritu combativo ante la adversidad.",
+    "opciones": ["Los Camboyanos", "Los Matadores", "Los Forzosos"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos campeonatos oficiales de Primera División (era amateur y profesional) ha ganado San Lorenzo de Almagro?",
+    "respuesta_resumida": "15 campeonatos de Primera División (3 amateurs y 12 profesionales).",
+    "respuesta_ampliada": "San Lorenzo ganó 3 ligas amateurs (1923, 1924 y 1927) y 12 títulos profesionales (1933, Copa de Honor 1936, 1946, 1959, Metropolitano 1968, Metropolitano 1972, Nacional 1972, Nacional 1974, Clausura 1995, Clausura 2001, Clausura 2007 e Inicial 2013).",
+    "opciones": ["15 títulos de liga", "13 títulos de liga", "17 títulos de liga"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales en total (ligas, copas nacionales e internacionales) posee San Lorenzo de Almagro?",
+    "respuesta_resumida": "22 títulos oficiales (15 ligas, 2 copas nacionales y 5 títulos internacionales).",
+    "respuesta_ampliada": "A sus 15 campeonatos de Primera División se suman la Copa de la República 1943, la Supercopa Argentina 2015, la Copa Aldao 1927, la Copa Campeonato del Río de la Plata 1923, la Copa Mercosur 2001, la Copa Sudamericana 2002 y la Copa Libertadores 2014.",
+    "opciones": ["22 títulos oficiales", "18 títulos oficiales", "25 títulos oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito histórico logró San Lorenzo en el Torneo Clausura 1995 en Rosario frente a Rosario Central?",
+    "respuesta_resumida": "Salió campeón cortando una sequía de 21 años sin títulos en Primera División.",
+    "respuesta_ampliada": "El 25 de junio de 1995 en el Estadio Gigante de Arroyito, con un recordado gol de cabeza de Esteban 'Gallego' González para vencer 1-0 a Rosario Central mientras Gimnasia caía ante Independiente, San Lorenzo volvió a gritar campeón ante más de 30.000 hinchas azulgranas.",
+    "opciones": ["Cortó una sequía de 21 años venciendo 1-0 a Rosario Central en Arroyito", "Ganó 4-0 en el Nuevo Gasómetro ante Boca", "Salió campeón invicto por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord histórico del fútbol argentino estableció el San Lorenzo campeón del Torneo Clausura 2001 dirigido por Manuel Pellegrini?",
+    "respuesta_resumida": "Obtuvo 47 puntos (récord en torneos cortos de 19 fechas) y encadenó 11 victorias consecutivas (marca luego ampliada a 13).",
+    "respuesta_ampliada": "El equipo integrado por Sebastián Saja, Leandro Romagnoli, Bernardo Romeo y Sebastián Abreu logró una racha inolvidable de triunfos consecutivos para consagrarse campeón en junio de 2001.",
+    "opciones": ["47 puntos y 11 victorias seguidas en un mismo torneo corto", "Salió campeón sin recibir goles de visitante", "Ganó todos los clásicos por goleada"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año conquistó San Lorenzo la primera edición de la Copa Sudamericana de la historia?",
+    "respuesta_resumida": "En 2002 (goleando 4-0 a Atlético Nacional de Medellín en la ida en Colombia y empatando 0-0 en Buenos Aires).",
+    "respuesta_ampliada": "Dirigido por Rubén Darío Insúa, San Lorenzo se consagró primer campeón de la Copa Sudamericana en diciembre de 2002 en el Nuevo Gasómetro.",
+    "opciones": ["2002", "2001", "2003"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué título internacional ganó San Lorenzo en enero de 2002 (correspondiente a la edición 2001) convirtiéndose en el único club argentino en conquistarlo?",
+    "respuesta_resumida": "La Copa Mercosur 2001 (venciendo por penales a Flamengo en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "El 24 de enero de 2002, tras empatar 0-0 en Río de Janeiro y 1-1 en Buenos Aires (gol de Raúl Estévez), San Lorenzo derrotó 4-3 a Flamengo en los penales y ganó la última edición de la Copa Mercosur.",
+    "opciones": ["Copa Mercosur 2001", "Supercopa Sudamericana", "Copa Conmebol"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué jugador anotó el gol del título en la final de la Copa Libertadores 2014 ante Nacional de Paraguay?",
+    "respuesta_resumida": "Néstor Ortigoza (de penal a los 36 minutos del primer tiempo).",
+    "respuesta_ampliada": "El 13 de agosto de 2014 en el Estadio Pedro Bidegain, Néstor Ortigoza ejecutó con precisión un penal tras mano en el área paraguaya para darle a San Lorenzo el 1-0 y su primera Libertadores.",
+    "opciones": ["Néstor Ortigoza", "Ignacio Piatti", "Mauro Matos"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo San Lorenzo el Campeonato Metropolitano de 1968 de manera invicta ('Los Matadores')?",
+    "respuesta_resumida": "Venciendo 2-1 en tiempo suplementario a Estudiantes de La Plata en la final disputada en el Estadio Monumental.",
+    "respuesta_ampliada": "El 4 de agosto de 1968, con goles de Veglio y Rodolfo Fischer en el alargue tras empatar 1-1 en los 90 minutos, San Lorenzo completó los 24 partidos del certamen sin derrotas.",
+    "opciones": ["2-1 en alargue ante Estudiantes de La Plata", "3-0 ante River Plate", "Empate 0-0 y definición por penales ante Vélez"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se consagró San Lorenzo campeón del Torneo Inicial 2013 en la última fecha?",
+    "respuesta_resumida": "Empató 0-0 ante Vélez Sarsfield en Liniers mientras Newell's y Lanús igualaban 2-2 en Rosario.",
+    "respuesta_ampliada": "El 15 de diciembre de 2013, con una atajada monumental de Sebastián Torrico sobre el final ante Agustín Allione, el equipo de Juan Antonio Pizzi aseguró el empate que lo coronó campeón.",
+    "opciones": ["Empató 0-0 ante Vélez en Liniers con una atajada clave de Torrico", "Goleó 4-0 a Lanús en el Nuevo Gasómetro", "Venció 2-1 a Boca en la última jugada"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Con qué resultado goleó San Lorenzo a Boca Juniors en febrero de 2016 para ganar la Supercopa Argentina 2015?",
+    "respuesta_resumida": "4 a 0 en el Estadio Mario Alberto Kempes de Córdoba.",
+    "respuesta_ampliada": "El 10 de febrero de 2016, dirigido por Pablo Guede, San Lorenzo derrotó 4-0 a Boca Juniors con goles de Fernando Belluschi, Pablo Barrientos (2) y Nicolás Blandi.",
+    "opciones": ["4 a 0", "2 a 0", "3 a 1"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero fue el goleador del Torneo Clausura 2001 ganado por San Lorenzo con 15 tantos en 18 partidos?",
+    "respuesta_resumida": "Bernardo Romeo.",
+    "respuesta_ampliada": "Bernardo Romeo anotó 15 goles en el Clausura 2001 (y sumó otros 10 en la Copa Mercosur de ese año), siendo el artillero letal del ciclo de Manuel Pellegrini.",
+    "opciones": ["Bernardo Romeo", "Sebastián Abreu", "Alberto Acosta"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de San Lorenzo fue cuatro veces consecutivas máximo goleador del fútbol argentino entre 1958 y 1961?",
+    "respuesta_resumida": "José Francisco Sanfilippo.",
+    "respuesta_ampliada": "José Sanfilippo fue goleador en 1958 (28 goles), 1959 (31 goles, año en que San Lorenzo salió campeón), 1960 (34 goles) y 1961 (26 goles), marca única en el profesionalismo.",
+    "opciones": ["José Francisco Sanfilippo", "Rinaldo Martino", "Rodolfo Fischer"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó San Lorenzo el Torneo Clausura bajo la dirección técnica de Ramón Díaz?",
+    "respuesta_resumida": "En el Clausura 2007 (consagrándose en la penúltima fecha al vencer 4-2 a Arsenal en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "Con figuras como Ezequiel Lavezzi, Gastón Fernández, Cristian Ledesma, Andrés Silvera y Agustín Orion, San Lorenzo ganó el Clausura 2007 con gran autoridad.",
+    "opciones": ["Clausura 2007", "Apertura 2008", "Clausura 2004"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Lorenzo en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "8 a 1 frente a Gimnasia y Esgrima La Plata (en 1957) y 7 a 0 en varias ocasiones (como ante Tigre en 1931 y Estudiantes en 1960).",
+    "respuesta_ampliada": "El 1 de septiembre de 1957 en el Viejo Gasómetro, San Lorenzo derrotó 8-1 a Gimnasia y Esgrima La Plata, registrando su mayor diferencia de gol en Primera División.",
+    "opciones": ["8 a 1 contra Gimnasia LP (1957)", "9 a 0 contra Platense (1946)", "10 a 2 contra Atlanta (1968)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero paraguayo fue el máximo goleador del Campeonato de 1946 ganado por San Lorenzo con 25 tantos?",
+    "respuesta_resumida": "Mario Boyé (en Boca) y en San Lorenzo Rinaldo Martino (18 goles), René Pontoni (20 goles) y Armando Farro (18 goles), formando el 'Terceto de Oro'.",
+    "respuesta_ampliada": "Entre los tres integrantes del 'Terceto de Oro' (Farro, Pontoni y Martino) anotaron 56 de los 90 goles de San Lorenzo en el campeonato de 1946.",
+    "opciones": ["Farro, Pontoni y Martino (56 goles entre los tres)", "José Sanfilippo (35 goles)", "Rodolfo Fischer (28 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué título oficial nacional ganó San Lorenzo en diciembre de 1943 venciendo 8-3 a General Paz Juniors en la final?",
+    "respuesta_resumida": "La Copa de la República (Pedro Ramírez) de 1943.",
+    "respuesta_ampliada": "En diciembre de 1943 en el Viejo Gasómetro, San Lorenzo conquistó esta copa nacional oficial que reunía a equipos de todo el país.",
+    "opciones": ["Copa de la República 1943", "Copa Adrián Escobar 1943", "Copa Británica 1944"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué rival venció San Lorenzo en la final del Campeonato Nacional de 1972 en cancha de Vélez Sarsfield para coronarse campeón invicto?",
+    "respuesta_resumida": "A River Plate (1-0 en tiempo suplementario con gol de Luciano Figueroa).",
+    "respuesta_ampliada": "El 17 de diciembre de 1972 en Liniers, con gol de Luciano Figueroa a los 102 minutos, San Lorenzo venció 1-0 a River Plate y obtuvo su segundo título invicto en cuatro años.",
+    "opciones": ["River Plate (1-0 en suplementario)", "Boca Juniors (2-0)", "Independiente (2-1)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo ganó San Lorenzo el Campeonato Nacional de 1974 bajo la conducción de Osvaldo Zubeldía?",
+    "respuesta_resumida": "Ganó el octogonal final superando en la última fecha a Newell's Old Boys en Rosario (2-0).",
+    "respuesta_ampliada": "Con figuras como Héctor Scotta, Roberto Telch y Jorge Olguín, San Lorenzo conquistó el Nacional de 1974 cerrando el torneo con triunfos ante Rosario Central y Newell's.",
+    "opciones": ["Ganó el octogonal final venciendo 2-0 a Newell's en Rosario", "Por penales frente a River Plate", "Goleando 5-0 a Huracán en la final"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de San Lorenzo estableció en 1975 el récord histórico de más goles anotados en un mismo año calendario en el fútbol argentino (60 goles)?",
+    "respuesta_resumida": "Héctor Horacio 'El Gringo' Scotta.",
+    "respuesta_ampliada": "En la temporada 1975 (sumando Metropolitano y Nacional), Héctor Scotta convirtió 60 goles oficiales (32 en el Metropolitano y 28 en el Nacional), marca récord absoluta en un año calendario.",
+    "opciones": ["Héctor 'Gringo' Scotta (60 goles en 1975)", "José Sanfilippo (48 goles en 1960)", "Bernardo Romeo (42 goles en 2001)"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copa oficial de Primera División ganó San Lorenzo en julio de 1936 venciendo 4-2 a Huracán en la final?",
+    "respuesta_resumida": "La Copa de Honor 1936 (reconocida como título oficial de liga de esa temporada).",
+    "respuesta_ampliada": "El 2 de julio de 1936 en el estadio de Independiente, San Lorenzo derrotó 4-2 a su clásico rival Huracán para quedarse con la Copa de Honor.",
+    "opciones": ["Copa de Honor 1936", "Copa Campeonato 1936", "Copa de Oro 1936"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué puesto finalizó San Lorenzo en el Mundial de Clubes de la FIFA 2014 disputado en Marruecos?",
+    "respuesta_resumida": "Subcampeón del mundo (cayó 2-0 en la final ante el Real Madrid).",
+    "respuesta_ampliada": "En diciembre de 2014 en Marrakech, tras vencer 2-1 al Auckland City en tiempo suplementario en semifinales, San Lorenzo disputó la final ante el Real Madrid de Cristiano Ronaldo.",
+    "opciones": ["Subcampeón (2.º puesto tras caer ante Real Madrid)", "Tercer puesto", "Cuarto puesto"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué jugador de San Lorenzo anotó un gol olímpico en el Campeonato de 1959 donde el Ciclón salió campeón con 7 puntos de ventaja?",
+    "respuesta_resumida": "José Sanfilippo y Norberto Boggio fueron las grandes figuras ofensivas del campeón de 1959.",
+    "respuesta_ampliada": "Dirigido por José Barreiro, San Lorenzo conquistó el campeonato de 1959 anotando 75 goles en 30 partidos.",
+    "opciones": ["José Sanfilippo y Norberto Boggio", "Héctor Veira y Narciso Doval", "Alberto Acosta y Néstor Gorosito"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué futbolista marcó el gol de la victoria 2-1 en el alargue ante Auckland City en las semifinales del Mundial de Clubes 2014?",
+    "respuesta_resumida": "Mauro Matos (tras el gol inicial de Pablo Barrientos).",
+    "respuesta_ampliada": "El 17 de diciembre de 2014 en Marrakech, Mauro Matos anotó el tanto decisivo en el tiempo suplementario para llevar a San Lorenzo a la final frente al Real Madrid.",
+    "opciones": ["Mauro Matos", "Nicolás Blandi", "Julio Buffarini"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó San Lorenzo la Liguilla Pre-Libertadores venciendo a Independiente y clasificando a la Copa Libertadores 1988?",
+    "respuesta_resumida": "En 1988 (con el recordado equipo de 'Los Camboyanos').",
+    "respuesta_ampliada": "Tras finalizar segundo en el campeonato 1987/88, San Lorenzo ganó la Liguilla Pre-Libertadores 1988 y alcanzó luego las semifinales de América.",
+    "opciones": ["1988", "1991", "1985"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord estableció San Lorenzo en el Torneo de Primera B de 1982 al regresar a Primera División?",
+    "respuesta_resumida": "Vendió más de 1.000.000 de entradas en la temporada, superando la recaudación de todos los clubes de Primera División juntos en varias fechas.",
+    "respuesta_ampliada": "La campaña del ascenso de 1982 quedó en la historia del fútbol mundial como una de las mayores demostraciones de fidelidad popular en una segunda categoría.",
+    "opciones": ["Superó el millón de entradas vendidas en el ascenso", "Ganó los 42 partidos del torneo", "No recibió ningún gol en todo el año"],
+    "correcta": 0
+  },
+ {
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio actual de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Estadio Pedro Bidegain (conocido popularmente como 'El Nuevo Gasómetro').",
+    "respuesta_ampliada": "Inaugurado el 16 de diciembre de 1993, lleva el nombre de Pedro Bidegain en homenaje al dirigente histórico que presidió el club en 1929 y 1930.",
+    "opciones": ["Estadio Pedro Bidegain (Nuevo Gasómetro)", "Estadio Lorenzo Massa", "Estadio José Sanfilippo"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué se le puso el apodo de 'El Gasómetro' al mítico estadio de Avenida La Plata inaugurado en 1916?",
+    "respuesta_resumida": "Porque la estructura exterior de hierro y chapa de sus tribunas se asemejaba a los grandes depósitos cilíndricos de gas licuado de la época.",
+    "respuesta_ampliada": "Su fachada metálica de grandes dimensiones en el barrio de Boedo recordó de inmediato a los gasómetros industriales de principios del siglo XX, apodo que luego heredó el estadio actual.",
+    "opciones": ["Por su similitud con los depósitos cilíndricos de gas de la época", "Porque estaba construido sobre una antigua fábrica de gas", "Porque sus torres de luz funcionaban a gas"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué calles de la Ciudad de Buenos Aires estaba ubicado el histórico Viejo Gasómetro?",
+    "respuesta_resumida": "En Avenida La Plata 1700, entre Inclán y Las Casas (barrio de Boedo).",
+    "respuesta_ampliada": "El predio de Avenida La Plata al 1700 fue el hogar sagrado de San Lorenzo entre 1916 y 1979, y el eje de la histórica lucha por la vuelta a Boedo.",
+    "opciones": ["Avenida La Plata 1700 (Boedo)", "Avenida Perito Moreno y Varela", "Avenida Caseros y Luna"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué barrio y calles se encuentra emplazado el actual Estadio Pedro Bidegain ('El Nuevo Gasómetro')?",
+    "respuesta_resumida": "En el barrio de Flores (Avenida Perito Moreno y Avenida Varela).",
+    "respuesta_ampliada": "Ubicado dentro de la Ciudad Deportiva de San Lorenzo en el Bajo Flores, cuenta con capacidad para alrededor de 47.900 espectadores y uno de los campos de juego más amplios del país (110 x 70 metros).",
+    "opciones": ["Avenida Perito Moreno y Varela (Flores)", "Avenida La Plata y México (Almagro)", "Avenida General Paz y Roca"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Quién anotó el primer gol en el inaugurado Estadio Pedro Bidegain el 16 de diciembre de 1993?",
+    "respuesta_resumida": "Carlos Netto (de tiro libre en la victoria 2-1 ante Universidad Católica de Chile).",
+    "respuesta_ampliada": "En la fiesta inaugural del 16 de diciembre de 1993, Carlos Netto abrió el marcador de tiro libre y Javier Arbarello anotó el segundo tanto para vencer 2-1 al conjunto chileno.",
+    "opciones": ["Carlos Netto", "Javier Arbarello", "Néstor Gorosito"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué hecho histórico protagonizó el Viejo Gasómetro en 1939 respecto a los partidos nocturnos en Sudamérica?",
+    "respuesta_resumida": "Fue el primer estadio de Sudamérica en instalar iluminación artificial para disputar partidos oficiales de noche.",
+    "respuesta_ampliada": "El 16 de enero de 1939, con cuatro torres lumínicas de última tecnología para la época, San Lorenzo inauguró la luz artificial en Avenida La Plata frente a Newell's Old Boys.",
+    "opciones": ["Fue el primer estadio sudamericano con iluminación artificial oficial", "Instaló el primer techo corredizo", "Tuvo el primer césped sintético de América"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál era la capacidad máxima del Viejo Gasómetro tras su ampliación de 1929?",
+    "respuesta_resumida": "Alrededor de 75.000 espectadores (fue el estadio más grande de Argentina hasta la inauguración del Monumental en 1938).",
+    "respuesta_ampliada": "Por su enorme capacidad y ubicación céntrica en Boedo, el Viejo Gasómetro fue sede habitual de finales de Campeonatos Sudamericanos, partidos de la Selección Argentina y desempates decisivos.",
+    "opciones": ["Alrededor de 75.000 espectadores", "Unos 35.000 espectadores", "Más de 110.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llama el polideportivo moderno inaugurado por San Lorenzo en diciembre de 2016 en el predio recuperado de Avenida La Plata en Boedo?",
+    "respuesta_resumida": "Polideportivo Roberto Pando.",
+    "respuesta_ampliada": "Ubicado en José Mármol y Salcedo (a metros de Avenida La Plata), el Polideportivo Roberto Pando marcó el regreso deportivo de San Lorenzo a Boedo siendo sede del multicampeón equipo de básquetbol y futsal.",
+    "opciones": ["Polideportivo Roberto Pando", "Microestadio Lorenzo Massa", "Gimnasio San Antonio"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año retomó San Lorenzo la posesión física definitiva de los terrenos de Avenida La Plata 1700 en Boedo?",
+    "respuesta_resumida": "El 1 de julio de 2019.",
+    "respuesta_ampliada": "El 1 de julio de 2019, tras años de movilizaciones, aportes de socios y acuerdos institucionales, San Lorenzo volvió a tomar posesión efectiva del predio histórico de Boedo ante una multitud emocionante.",
+    "opciones": ["1 de julio de 2019", "16 de diciembre de 1993", "13 de agosto de 2014"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuántos años estuvo San Lorenzo sin estadio propio entre el cierre del Viejo Gasómetro (1979) y la inauguración del Nuevo Gasómetro (1993)?",
+    "respuesta_resumida": "14 años (jugando como local en estadios como Vélez, Ferro, Huracán, Boca y Atlanta).",
+    "respuesta_ampliada": "Durante esos 14 años sin cancha propia, la hinchada azulgrana acompañó masivamente al equipo por todos los estadios de Buenos Aires, forjando una mística de resistencia única.",
+    "opciones": ["14 años", "8 años", "20 años"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de la Selección Argentina se disputó en el Viejo Gasómetro en 1940 frente a Brasil?",
+    "respuesta_resumida": "La goleada 6-1 de Argentina sobre Brasil por la Copa Roca el 5 de marzo de 1940.",
+    "respuesta_ampliada": "El Viejo Gasómetro albergó decenas de partidos de la Selección Argentina, incluyendo las consagraciones en los Campeonatos Sudamericanos de 1929 y 1937.",
+    "opciones": ["Victoria 6-1 de Argentina sobre Brasil (1940)", "Final del Mundial 1930", "Final de la Copa América 1987"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord mantuvo San Lorenzo como local en el Nuevo Gasómetro durante la Copa Libertadores 2014?",
+    "respuesta_resumida": "Ganó los 7 partidos que disputó como local en el Estadio Pedro Bidegain.",
+    "respuesta_ampliada": "En la campaña campeona de 2014, el Nuevo Gasómetro fue una fortaleza inexpugnable: venció a Independiente del Valle, Unión Española, Botafogo, Grêmio, Cruzeiro, Bolívar y Nacional de Paraguay.",
+    "opciones": ["Ganó los 7 partidos jugados como local", "Empató todos los partidos de local", "No recibió ningún gol en todo el año"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa tribuna cabecera del Nuevo Gasómetro alberga históricamente a 'La Gloriosa Butteler'?",
+    "respuesta_resumida": "La Popular Local (Cabecera Este, que da hacia la calle Varela).",
+    "respuesta_ampliada": "La cabecera local del Pedro Bidegain lleva el nombre de la histórica plaza boedense Enrique Santos Discépolo (conocida como Plaza Butteler), cuna de la hinchada azulgrana.",
+    "opciones": ["La Popular Local (Cabecera Este / Varela)", "La Platea Norte", "La Cabecera Visitante Oeste"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde tenía su primera cancha San Lorenzo antes de inaugurar el Viejo Gasómetro en 1916?",
+    "respuesta_resumida": "En la localidad bonaerense de Martínez (entre 1912 y 1915, en un terreno cedido por la familia Onagoity).",
+    "respuesta_ampliada": "Antes de conseguir el predio en Boedo en 1916, San Lorenzo debió jugar sus primeros partidos oficiales en Martínez, zona norte del Gran Buenos Aires.",
+    "opciones": ["En Martínez (zona norte)", "En Palermo", "En Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensión reglamentaria tiene el campo de juego del Estadio Pedro Bidegain?",
+    "respuesta_resumida": "110 metros de largo por 70 metros de ancho (uno de los terrenos más grandes del fútbol argentino).",
+    "respuesta_ampliada": "Sus amplias dimensiones favorecen el juego dinámico y por las bandas, siendo reconocido por su excelente drenaje y calidad de césped.",
+    "opciones": ["110 x 70 metros", "100 x 64 metros", "105 x 68 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro club argentino jugó de local en el Viejo Gasómetro la histórica final del Metropolitano 1967?",
+    "respuesta_resumida": "Estudiantes de La Plata vs. Racing Club (el 6 de agosto de 1967, cuando Estudiantes rompió la hegemonía de los cinco grandes).",
+    "respuesta_ampliada": "Por su ubicación y capacidad, el Viejo Gasómetro fue el escenario elegido para las grandes definiciones neutrales del fútbol argentino durante más de seis décadas.",
+    "opciones": ["Estudiantes vs. Racing (final Metropolitano 1967)", "Boca vs. River (final Nacional 1976)", "Independiente vs. Talleres (1978)"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento cultural multitudinario se celebró en el Viejo Gasómetro en los años 40 y 50 además del fútbol?",
+    "respuesta_resumida": "Los famosos bailes de Carnaval de Boedo, que convocaban a decenas de miles de personas con las mejores orquestas de tango.",
+    "respuesta_ampliada": "Los carnavales del Gasómetro de Avenida La Plata fueron un ícono social y cultural de la Ciudad de Buenos Aires durante décadas.",
+    "opciones": ["Los bailes de Carnaval de Boedo con orquestas de tango", "Carreras de automóviles", "Torneos internacionales de tenis"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva la platea oficial techada del Estadio Pedro Bidegain?",
+    "respuesta_resumida": "Platea Norte.",
+    "respuesta_ampliada": "La Platea Norte alberga los palcos oficiales, cabinas de transmisión, el sector de prensa y el museo institucional.",
+    "opciones": ["Platea Norte", "Platea Erico", "Platea Mirador"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el primer partido oficial por torneos de AFA disputado en el Nuevo Gasómetro?",
+    "respuesta_resumida": "Ante Gimnasia y Esgrima La Plata (victoria 1-0 de San Lorenzo en febrero de 1994 por la primera fecha del Clausura 1994).",
+    "respuesta_ampliada": "Tras la inauguración amistosa en diciembre de 1993, el estreno oficial por puntos ocurrió en febrero de 1994 con triunfo azulgrana.",
+    "opciones": ["Ante Gimnasia y Esgrima La Plata (1-0 en febrero de 1994)", "Ante Huracán (3-0)", "Ante Boca Juniors (2-1)"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre recibió el proyecto arquitectónico aprobado para construir el tercer estadio de San Lorenzo en Avenida La Plata?",
+    "respuesta_resumida": "Estadio Papa Francisco (en homenaje al socio N.º 88.235 de la institución).",
+    "respuesta_ampliada": "Con el respaldo de los socios y tras la restitución de los terrenos de Boedo, el proyecto del futuro estadio en Avenida La Plata fue bautizado en honor al Papa Francisco.",
+    "opciones": ["Estadio Papa Francisco", "Estadio Lorenzo Massa", "Estadio Los Matadores"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso recital internacional se realizó en el Nuevo Gasómetro en 1996 y 1998?",
+    "respuesta_resumida": "Conciertos de artistas como Shakira, Luis Miguel, Iron Maiden y festivales internacionales.",
+    "respuesta_ampliada": "El Pedro Bidegain también fue sede de grandes espectáculos musicales internacionales desde fines de los años 90.",
+    "opciones": ["Luis Miguel, Shakira e Iron Maiden", "The Beatles", "Elvis Presley"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llama la sede social de San Lorenzo ubicada sobre Avenida La Plata en Boedo?",
+    "respuesta_resumida": "Sede Social de Avenida La Plata 1782 (y la sede de Avenida de Mayo 1373 en el centro porteño).",
+    "respuesta_ampliada": "San Lorenzo cuenta con su histórica sede social en Avenida La Plata, el Oratorio San Antonio en Almagro y la sede administrativa en Avenida de Mayo.",
+    "opciones": ["Avenida La Plata 1782 (y Avenida de Mayo 1373)", "Avenida Mitre 470", "Avenida Caseros 3159"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué club argentino jugó como local en el Nuevo Gasómetro durante la fase de grupos de la Copa Libertadores 2002 o partidos internacionales?",
+    "respuesta_resumida": "Huracán (en instancias puntuales) y la Selección Argentina Sub-20 en el Sudamericano 2013 / Mundial Sub-20 2001.",
+    "respuesta_ampliada": "El Pedro Bidegain fue sede de importantes encuentros juveniles internacionales de FIFA y CONMEBOL.",
+    "opciones": ["Selecciones juveniles en el Mundial Sub-20 2001", "River Plate todo el año 2011", "Boca Juniors en la final de 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró la moderna pantalla LED gigante en la cabecera del Nuevo Gasómetro?",
+    "respuesta_resumida": "En 2014 (en el marco de la participación en la Copa Libertadores).",
+    "respuesta_ampliada": "Durante 2014 se realizaron importantes mejoras en vestuarios, iluminación y pantalla LED siguiendo los estándares de la CONMEBOL.",
+    "opciones": ["2014", "1993", "2001"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué madera histórica de las gradas del Viejo Gasómetro conservan miles de hinchas como reliquia familiar?",
+    "respuesta_resumida": "Los tablones originales de madera del Viejo Gasómetro de Avenida La Plata.",
+    "respuesta_ampliada": "Al desmantelarse las tribunas en 1980-1981, muchos socios rescataron los tablones de madera de Avenida La Plata, que hoy se exhiben en el museo y en peñas de todo el país.",
+    "opciones": ["Los tablones de madera del Viejo Gasómetro", "Los arcos de bronce", "Los bancos de piedra de 1908"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina el clásico histórico barrial que protagonizan San Lorenzo de Almagro y el Club Atlético Huracán?",
+    "respuesta_resumida": "El Clásico Porteño (o Clásico de Barrio: Boedo vs. Parque Patricios).",
+    "respuesta_ampliada": "Considerado el clásico barrial más grande del mundo, enfrenta a dos instituciones vecinas del sur de la Ciudad de Buenos Aires con una rivalidad centenaria iniciada en 1915.",
+    "opciones": ["El Clásico Porteño (Boedo vs. Parque Patricios)", "El Clásico del Oeste", "El Superclásico"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la diferencia histórica que mantiene San Lorenzo sobre Huracán en el historial oficial de Primera División?",
+    "respuesta_resumida": "Una ventaja superior a los 35 partidos a favor (la mayor diferencia entre clásicos rivales de Primera División en Argentina).",
+    "respuesta_ampliada": "San Lorenzo domina ampliamente el historial oficial ante Huracán tanto en la era amateur como en el profesionalismo, con más de 80 victorias en enfrentamientos oficiales.",
+    "opciones": ["Más de 35 partidos de ventaja a favor", "Están empatados en el historial", "Huracán lleva 10 partidos de ventaja"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué fecha se disputó el primer clásico oficial entre San Lorenzo y Huracán?",
+    "respuesta_resumida": "El 24 de octubre de 1915 (victoria de San Lorenzo 3 a 1 en cancha de Ferro).",
+    "respuesta_ampliada": "En la primera temporada de San Lorenzo en Primera División, el Ciclón derrotó 3-1 a Huracán dando inicio al gran clásico porteño.",
+    "opciones": ["24 de octubre de 1915", "1 de abril de 1908", "10 de mayo de 1931"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial de San Lorenzo sobre Huracán?",
+    "respuesta_resumida": "5 a 0 (logrado en tres oportunidades: 1941, 1958 y en el Torneo Apertura 1995).",
+    "respuesta_ampliada": "El 19 de noviembre de 1995, con goles de Silas, Esteban González, Claudio Biaggio (2) y Roberto Monserrat, San Lorenzo igualó su récord histórico goleando 5-0 a Huracán.",
+    "opciones": ["5 a 0 (en 1941, 1958 y 1995)", "7 a 1 (en 1946)", "6 a 0 (en 1968)"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de San Lorenzo es el máximo goleador histórico en el clásico frente a Huracán?",
+    "respuesta_resumida": "José Francisco Sanfilippo (con 14 goles oficiales ante el Globo).",
+    "respuesta_ampliada": "José Sanfilippo fue una verdadera pesadilla para Huracán entre 1953 y 1962, anotando 14 tantos oficiales en el clásico barrial.",
+    "opciones": ["José Francisco Sanfilippo (14 goles)", "Rinaldo Martino (10 goles)", "Bernardo Romeo (8 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué particularidad histórica tiene el historial de San Lorenzo frente a Boca Juniors en el profesionalismo?",
+    "respuesta_resumida": "San Lorenzo es el único de los cinco grandes que mantiene ventaja positiva en el historial profesional sobre Boca Juniors.",
+    "respuesta_ampliada": "Con triunfos memorables como el 4-0 en la Supercopa Argentina 2015 y victorias históricas en La Bombonera, San Lorenzo sostiene una paternidad estadística única frente al Xeneize en la era profesional.",
+    "opciones": ["Es el único club grande con ventaja en el historial profesional sobre Boca", "Nunca empató contra Boca Juniors", "Le ganó tres finales de Copa Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial de San Lorenzo sobre Boca Juniors?",
+    "respuesta_resumida": "5 a 0 (en 1941) y 4 a 0 (en la Supercopa Argentina 2015 y en el Metropolitano 1972).",
+    "respuesta_ampliada": "El 3 de agosto de 1941 en el Viejo Gasómetro, San Lorenzo derrotó 5-0 a Boca Juniors, marca a la que luego sumó goleadas inolvidables por 4-0 en 1972 y 2016.",
+    "opciones": ["5 a 0 (en 1941)", "6 a 1 (en 1959)", "7 a 2 (en 1933)"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué hazaña épica protagonizó San Lorenzo frente a River Plate en los octavos de final de la Copa Libertadores 2008 en el Estadio Monumental?",
+    "respuesta_resumida": "Empató 2-2 jugando con 9 hombres tras ir perdiendo 2-0 y eliminó a River en su propio estadio.",
+    "respuesta_ampliada": "El 8 de mayo de 2008, tras ganar 2-1 en el Nuevo Gasómetro y sufrir dos expulsiones en Núñez quedando 0-2 abajo, Gonzalo Bergessio anotó dos goles inolvidables para sellar el 2-2 y clasificar a cuartos de final.",
+    "opciones": ["Remontó un 0-2 con 9 jugadores en el Monumental (2-2 con doblete de Bergessio)", "Ganó 4-0 en tiempo suplementario", "Atajó tres penales en la definición"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial de San Lorenzo sobre River Plate en Primera División?",
+    "respuesta_resumida": "5 a 1 (logrado en 1957 y en 1966).",
+    "respuesta_ampliada": "San Lorenzo venció 5-1 a River Plate en dos ocasiones históricas en el Viejo Gasómetro: en el Campeonato de 1957 y en el de 1966.",
+    "opciones": ["5 a 1 (en 1957 y 1966)", "6 a 0 (en 1946)", "4 a 0 (en 1995)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el primer clásico entre San Lorenzo y Huracán jugado en el Nuevo Gasómetro el 11 de junio de 1994?",
+    "respuesta_resumida": "Victoria de San Lorenzo 1 a 0 (con gol de Claudio Biaggio).",
+    "respuesta_ampliada": "En el estreno del clásico barrial en el Estadio Pedro Bidegain, Claudio 'Pampa' Biaggio convirtió el tanto del triunfo azulgrana.",
+    "opciones": ["1 a 0 a favor de San Lorenzo (gol de Claudio Biaggio)", "3 a 0 a favor de San Lorenzo", "2 a 2"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Lorenzo ante Huracán en el Torneo Clausura 2007 en cancha de Vélez camino al título de Ramón Díaz?",
+    "respuesta_resumida": "Victoria 3-0 en el Apertura 2007 / en 2007 Huracán estaba en la B Nacional y regresó en el Apertura 2007 donde empataron 1-1.",
+    "respuesta_ampliada": "A lo largo de las décadas de 1990 y 2000, San Lorenzo mantuvo una prolongada racha invicta frente a Huracán, ganando clásicos recordados como el 3-0 del Clausura 2011 en el Nuevo Gasómetro.",
+    "opciones": ["Victoria 3-0 en el Clausura 2011 en el Nuevo Gasómetro", "Derrota 4-0 en 2007", "Final de Copa Argentina en 2007"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿A qué equipo brasileño eliminó San Lorenzo en tres fases eliminatorias seguidas para ganar la Copa Libertadores 2014?",
+    "respuesta_resumida": "Eliminó a Botafogo (en grupos), Grêmio (octavos por penales) y Cruzeiro (cuartos de final).",
+    "respuesta_ampliada": "En la Copa Libertadores 2014, el equipo de Edgardo Bauza superó sucesivamente a tres campeones brasileños: dejó afuera a Botafogo en la última fecha de grupos, venció por penales a Grêmio en Porto Alegre y eliminó a Cruzeiro en Belo Horizonte.",
+    "opciones": ["Botafogo, Grêmio y Cruzeiro", "Flamengo, Palmeiras y Santos", "Corinthians, São Paulo y Fluminense"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo boliviano sufrió una goleada 5-0 ante San Lorenzo en el Nuevo Gasómetro en las semifinales de la Copa Libertadores 2014?",
+    "respuesta_resumida": "Club Bolívar (el 23 de julio de 2014).",
+    "respuesta_ampliada": "Con goles de Mauro Matos, Emmanuel Mas (2), Juan Mercier y Julio Buffarini, San Lorenzo goleó 5-0 a Bolívar en la ida de las semifinales de 2014.",
+    "opciones": ["Club Bolívar", "The Strongest", "Oriente Petrolero"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado partido entre San Lorenzo y Boca Juniors en el Torneo Clausura 1996 en La Bombonera bajo la dirección de Héctor Veira?",
+    "respuesta_resumida": "Victoria de San Lorenzo 2 a 1 (con gol de Claudio Biaggio y expulsión de Maradona tras un penal atajado por Passet).",
+    "respuesta_ampliada": "El 16 de junio de 1996 en La Bombonera, Óscar Passet le atajó un penal a Diego Maradona y San Lorenzo se impuso 2-1.",
+    "opciones": ["2 a 1 a favor de San Lorenzo (con penal atajado a Maradona)", "4 a 0 a favor de San Lorenzo", "1 a 0 a favor de San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de San Lorenzo marcó dos goles en la victoria 3-1 frente a Huracán en el Torneo Inicial 2013 rumbo al campeonato?",
+    "respuesta_resumida": "En el Inicial 2013 Huracán estaba en la B Nacional; en el Campeonato 2015 San Lorenzo venció 3-1 a Huracán con goles de Leandro Romagnoli, Matías Caruzzo y Mauro Matos.",
+    "respuesta_ampliada": "El 15 de marzo de 2015 en el Nuevo Gasómetro, San Lorenzo dio vuelta el clásico venciendo 3-1 a Huracán con un golazo de tiro libre de Romagnoli.",
+    "opciones": ["Victoria 3-1 en marzo de 2015 (Romagnoli, Caruzzo y Matos)", "Victoria 5-0 en 2013", "Empate 2-2 en Parque Patricios"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Lorenzo frente a Independiente en Primera División?",
+    "respuesta_resumida": "6 a 2 (en el Campeonato de 1945) y 5 a 1 (en el Metropolitano de 1972).",
+    "respuesta_ampliada": "En el recordado bicampeonato de 1972 dirigido por Juan Carlos Lorenzo, San Lorenzo goleó 5-1 a Independiente en el Viejo Gasómetro.",
+    "opciones": ["6 a 2 (1945) y 5 a 1 (1972)", "7 a 0 (1959)", "4 a 0 (2001)"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Lorenzo sobre Racing Club en Primera División?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de 1940) y 4 a 0 (en 1974).",
+    "respuesta_ampliada": "San Lorenzo y Racing protagonizaron grandes duelos entre clubes grandes, destacando el 5-1 azulgrana de 1940.",
+    "opciones": ["5 a 1 (1940) y 4 a 0 (1974)", "6 a 0 (1968)", "7 a 1 (1933)"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rival uruguayo fue derrotado por San Lorenzo 1-0 en la final de la Copa Aldao de 1927?",
+    "respuesta_resumida": "Rampla Juniors de Montevideo.",
+    "respuesta_ampliada": "El 30 de diciembre de 1927 en Montevideo, San Lorenzo venció 1-0 al campeón uruguayo para conquistar su primer título internacional oficial.",
+    "opciones": ["Rampla Juniors", "Peñarol", "Nacional"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre San Lorenzo y Boca Juniors en el Torneo Apertura 2008 en el triangular final por el título?",
+    "respuesta_resumida": "Derrota 3-1 ante Boca (tras vencer 2-1 a Tigre en el primer partido del triangular).",
+    "respuesta_ampliada": "En diciembre de 2008, San Lorenzo, Boca Juniors y Tigre igualaron en el primer puesto con 39 puntos y disputaron un triangular de desempate en cancha de Racing.",
+    "opciones": ["Venció 2-1 a Tigre y cayó 3-1 ante Boca en el triangular final", "Ganó el triangular por penales", "Empató ambos partidos del triangular"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué arquero de San Lorenzo atajó dos penales frente a Huracán en el clásico del Torneo Apertura 2016 en el Nuevo Gasómetro?",
+    "respuesta_resumida": "Sebastián Torrico (atajó un penal clave a Martín Nervo en la victoria 2-0 del Ciclón).",
+    "respuesta_ampliada": "El 6 de noviembre de 2016, con goles de Martín Cauteruccio y Sebastián Blanco y un penal atajado por Torrico, San Lorenzo venció 2-0 a Huracán.",
+    "opciones": ["Sebastián Torrico", "Augusto Batalla", "Agustín Orion"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de San Lorenzo le anotó dos goles a Boca Juniors en el triunfo 3-0 en La Bombonera en el Torneo Apertura 2006?",
+    "respuesta_resumida": "Ezequiel Lavezzi (anotó un golazo en el triunfo 3-0 de marzo de 2007 en La Bombonera).",
+    "respuesta_ampliada": "El 4 de marzo de 2007, camino al título del Clausura 2007, el equipo de Ramón Díaz goleó 3-0 a Boca Juniors como visitante con tantos de Ezequiel Lavezzi, Gastón Fernández y Andrés Silvera.",
+    "opciones": ["Ezequiel Lavezzi, Gastón Fernández y Andrés Silvera (3-0 en 2007)", "Bernardo Romeo (hat-trick)", "Nicolás Blandi (doblete)"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué jugador argentino vistió ambas camisetas (San Lorenzo y Huracán) y salió campeón con ambos clubes en las décadas de 1960 y 1970?",
+    "respuesta_resumida": "Carlos Babington (ídolo de Huracán, jugó brevemente en otro club; en San Lorenzo y Huracán jugaron figuras como Narciso Doval, Oscar Ortiz o Héctor Veira, quien dirigió a ambos).",
+    "respuesta_ampliada": "Héctor 'Bambino' Veira fue ídolo como jugador y técnico en San Lorenzo y también tuvo un ciclo como entrenador en Huracán.",
+    "opciones": ["Héctor 'Bambino' Veira (ídolo en San Lorenzo y DT en ambos)", "José Sanfilippo", "Leandro Romagnoli"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por San Lorenzo en las semifinales de la Copa Sudamericana 2002 camino al título?",
+    "respuesta_resumida": "Bolívar de Bolivia (en semifinales) y Racing Club (en cuartos de final por penales).",
+    "respuesta_ampliada": "En la Copa Sudamericana 2002, San Lorenzo eliminó a Monagas, Racing Club por penales, Bolívar (4-2 y 1-2) y goleó 4-0 en la final de ida a Atlético Nacional.",
+    "opciones": ["Racing Club en cuartos y Bolívar en semifinales", "Boca Juniors en semifinales", "River Plate en cuartos"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del clásico entre San Lorenzo y Huracán en la Copa de la Liga 2021 en Parque Patricios?",
+    "respuesta_resumida": "Empate 1 a 1 (con gol de Franco Di Santo para San Lorenzo).",
+    "respuesta_ampliada": "A lo largo de las últimas décadas, San Lorenzo mantuvo una clara supremacía tanto en el Nuevo Gasómetro como en el Estadio Tomás Adolfo Ducó.",
+    "opciones": ["Empate 1 a 1", "Victoria de San Lorenzo 4 a 0", "Victoria de Huracán 3 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de San Lorenzo marcó el gol del triunfo 1-0 frente a Boca Juniors en el Torneo Inicial 2013 rumbo al campeonato?",
+    "respuesta_resumida": "Ángel Correa (el 3 de noviembre de 2013 en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "Con un gol de Ángel Correa y un penal atajado por Sebastián Torrico a Claudio Pérez en el minuto 90, San Lorenzo derrotó 1-0 a Boca Juniors en un partido decisivo para el título de 2013.",
+    "opciones": ["Ángel Correa", "Ignacio Piatti", "Héctor Villalba"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos disputados en toda la historia de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Sergio Bismarck Villar (446 partidos oficiales entre 1968 y 1981).",
+    "respuesta_ampliada": "El lateral derecho uruguayo Sergio Villar jugó 14 temporadas ininterrumpidas en San Lorenzo, ganando 4 títulos locales (incluido el invicto de 1968 y el bicampeonato de 1972) y convirtiéndose en un símbolo eterno de entrega.",
+    "opciones": ["Sergio Bismarck Villar", "Roberto Telch", "Leandro Romagnoli"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista más ganador de títulos oficiales en toda la historia de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Leandro Atilio 'Pipi' Romagnoli (6 títulos oficiales).",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores del club, Leandro Romagnoli disputó 397 partidos y conquistó el Clausura 2001, Copa Mercosur 2001, Copa Sudamericana 2002, Torneo Inicial 2013, Copa Libertadores 2014 y Supercopa Argentina 2015.",
+    "opciones": ["Leandro 'Pipi' Romagnoli", "Roberto Telch", "José Sanfilippo"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club disputó 415 partidos oficiales en San Lorenzo entre 1962 y 1975, siendo el alma de 'Los Matadores' y del bicampeonato de 1972?",
+    "respuesta_resumida": "Roberto 'Oveja' Telch.",
+    "respuesta_ampliada": "Roberto Telch es el segundo jugador con más presencias en la historia de San Lorenzo, recordado por su despliegue físico inagotable, recuperación y elegancia en la mitad de la cancha.",
+    "opciones": ["Roberto Telch", "Sergio Villar", "Néstor Ortigoza"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'El Nene' es el máximo goleador histórico de San Lorenzo con 207 goles oficiales?",
+    "respuesta_resumida": "José Francisco Sanfilippo.",
+    "respuesta_ampliada": "José Sanfilippo brilló en dos ciclos (1953-1962 y 1972), siendo cuatro veces consecutivas goleador del fútbol argentino y campeón en 1959 y en el bicampeonato de 1972.",
+    "opciones": ["José Francisco Sanfilippo", "Rinaldo Martino", "Rodolfo Fischer"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Cómo se llamó la legendaria delantera de San Lorenzo campeona de 1946 que maravilló en la gira por España y Portugal?",
+    "respuesta_resumida": "El Terceto de Oro (Armando Farro, René Pontoni y Rinaldo Martino).",
+    "respuesta_ampliada": "Acompañados por Imbelloni y Silva en los extremos, Farro, Pontoni y Martino conformaron uno de los ataques más exquisitos de la historia del fútbol mundial.",
+    "opciones": ["El Terceto de Oro (Farro, Pontoni y Martino)", "La Máquina", "Los Carasucias"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero misionero apodado 'El Lobo' marcó 141 goles en 272 partidos con San Lorenzo y anotó el gol del título invicto en 1968?",
+    "respuesta_resumida": "Rodolfo José 'Lobo' Fischer.",
+    "respuesta_ampliada": "Con una potencia física extraordinaria y un remate letal, Rodolfo Fischer ocupa el cuarto lugar en la tabla histórica de goleadores azulgranas.",
+    "opciones": ["Rodolfo Fischer", "Héctor Scotta", "Héctor Veira"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'El Gringo' marcó 140 goles en 226 partidos en San Lorenzo y anotó 60 tantos en un solo año en 1975?",
+    "respuesta_resumida": "Héctor Horacio 'Gringo' Scotta.",
+    "respuesta_ampliada": "Famoso por la potencia descomunal de sus remates de derecha y tiros libres, Héctor Scotta fue campeón en 1972 y 1974 e ídolo indiscutido de los años 70.",
+    "opciones": ["Héctor Scotta", "Rodolfo Fischer", "Narciso Doval"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero se convirtió en ídolo eterno de San Lorenzo por sus atajadas decisivas en el Inicial 2013 y en la Copa Libertadores 2014, apodado 'El Cóndor'?",
+    "respuesta_resumida": "Sebastián Torrico.",
+    "respuesta_ampliada": "Llegado inicialmente como suplente en 2013, Sebastián Torrico disputó más de 240 partidos oficiales y protagonizó atajadas milagrosas como ante Vélez en 2013 y los penales frente a Grêmio en Porto Alegre.",
+    "opciones": ["Sebastián Torrico", "Sebastián Saja", "Agustín Irusta"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central fue el cerebro y líder futbolístico del San Lorenzo campeón de América en 2014, ejecutando el penal del título?",
+    "respuesta_resumida": "Néstor Ortigoza.",
+    "respuesta_ampliada": "Con su temple inquebrantable, precisión en los pases y efectividad infalible en los penales, Néstor Ortigoza quedó grabado en la historia grande de Boedo.",
+    "opciones": ["Néstor Ortigoza", "Juan Mercier", "Leandro Romagnoli"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero apodado 'El Beto' tuvo tres ciclos en San Lorenzo, anotó 123 goles en 276 partidos y fue figura en el Clausura 1995 y la Mercosur 2001?",
+    "respuesta_resumida": "Alberto Federico 'Beto' Acosta.",
+    "respuesta_ampliada": "Ídolo popular por su entrega, cabezazo y potencia goleadora, Alberto Acosta es el sexto máximo artillero histórico de San Lorenzo.",
+    "opciones": ["Alberto Acosta", "Bernardo Romeo", "Claudio Biaggio"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche apodado 'Pipo' formó una dupla inolvidable con Alberto Acosta en San Lorenzo en las décadas de 1980 y 1990?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito.",
+    "respuesta_ampliada": "Surgido de River Plate pero identificado profundamente con San Lorenzo, Néstor Gorosito jugó 203 partidos y anotó 51 goles en tres ciclos con el Ciclón.",
+    "opciones": ["Néstor Gorosito", "Paulo Silas", "Leandro Romagnoli"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista brasileño fue la gran figura extranjera del San Lorenzo campeón del Torneo Clausura 1995?",
+    "respuesta_resumida": "Paulo Silas.",
+    "respuesta_ampliada": "Con elegancia, gambeta y jerarquía internacional, el brasileño Silas condujo al equipo de Héctor Veira que cortó la sequía de 21 años sin títulos locales.",
+    "opciones": ["Paulo Silas", "Petronilho de Brito", "Washington Sebastián Abreu"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central fue el símbolo de garra de 'Los Camboyanos' a fines de los años 80, recordado por el cantito 'Huevo, huevo, huevo...'?",
+    "respuesta_resumida": "Blas Armando Giunta.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de San Lorenzo, Blas Giunta jugó 183 partidos en el club y representó el espíritu guerrero de la etapa sin estadio propio.",
+    "opciones": ["Blas Armando Giunta", "Leonardo Rodríguez", "Darío Siviski"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de San Lorenzo en 266 partidos entre 1963 y 1976, ganando cuatro campeonatos incluidos 'Los Matadores' de 1968?",
+    "respuesta_resumida": "Agustín 'Mono' Irusta.",
+    "respuesta_ampliada": "Agustín Irusta es el arquero con más partidos disputados en la historia profesional de San Lorenzo de Almagro.",
+    "opciones": ["Agustín Irusta", "Sebastián Torrico", "José Luis Chilavert"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido de 'Los Carasucias' fue ídolo como goleador en los años 60 y luego director técnico campeón del Clausura 1995?",
+    "respuesta_resumida": "Héctor Rodolfo 'Bambino' Veira.",
+    "respuesta_ampliada": "Héctor Veira anotó 70 goles en 131 partidos como futbolista de San Lorenzo y protagonizó varias etapas memorables como entrenador.",
+    "opciones": ["Héctor Veira", "Narciso Doval", "Fernando Areán"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central goleador fue pilar de 'Los Matadores' de 1968 y mundialista con Argentina en 1962 y 1966?",
+    "respuesta_resumida": "José Rafael Albrecht.",
+    "respuesta_ampliada": "El tucumano Rafael Albrecht disputó 229 partidos y marcó 56 goles en San Lorenzo, siendo uno de los defensores más goleadores en la historia del fútbol argentino.",
+    "opciones": ["Rafael Albrecht", "Oscar Calics", "Sergio Villar"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero nacido en San Juan y formado en San Lorenzo anotó 99 goles en 169 partidos y ganó el Clausura 2001 y la Mercosur 2001?",
+    "respuesta_resumida": "Bernardo Daniel Romeo.",
+    "respuesta_ampliada": "Bernardo Romeo es uno de los máximos goleadores modernos del club, fundamental en las conquistas internacionales de 2001 y 2002 (donde también aportó antes de partir a Alemania).",
+    "opciones": ["Bernardo Romeo", "Nicolás Blandi", "Mauro Matos"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo fue la figura y goleador de San Lorenzo en la obtención del Torneo Inicial 2013 y pieza clave en la Libertadores 2014?",
+    "respuesta_resumida": "Ignacio 'Nacho' Piatti.",
+    "respuesta_ampliada": "Ignacio Piatti marcó 8 goles en el Inicial 2013 y anotó tantos decisivos ante Cruzeiro y Bolívar en la Copa Libertadores 2014.",
+    "opciones": ["Ignacio Piatti", "Ángel Correa", "Julio Buffarini"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central compañero inseparable de Néstor Ortigoza fue el equilibrio defensivo del campeón de América en 2014?",
+    "respuesta_resumida": "Juan Ignacio 'Pichi' Mercier.",
+    "respuesta_ampliada": "La dupla central conformada por Juan Mercier y Néstor Ortigoza es recordada como uno de los mejores mediocampos de la historia moderna de San Lorenzo.",
+    "opciones": ["Juan Mercier", "Cristian Ledesma", "Pablo Michelini"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido de la era amateur fue figura de los títulos de 1923, 1924 y 1927 antes de jugar las finales mundiales de 1930 (con Argentina) y 1934 (con Italia)?",
+    "respuesta_resumida": "Luis Felipe 'Doble Ancho' Monti.",
+    "respuesta_ampliada": "Luis Monti disputó 225 partidos y marcó 40 goles en San Lorenzo entre 1922 y 1930, siendo una leyenda histórica del club y del fútbol mundial.",
+    "opciones": ["Luis Monti", "Alfredo Carricaberry", "Diego García"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de la década de 1930 anotó 169 goles en 264 partidos con San Lorenzo, ubicándose segundo en la tabla histórica de goleadores del club?",
+    "respuesta_resumida": "Diego García.",
+    "respuesta_ampliada": "Diego García jugó toda su trayectoria profesional en San Lorenzo entre 1925 y 1940, conquistando los títulos de 1927, 1933 y 1936.",
+    "opciones": ["Diego García", "Rinaldo Martino", "Arturo Naón"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Pocho' brilló en el San Lorenzo campeón del Clausura 2007 antes de triunfar en el Napoli, PSG y la Selección Argentina?",
+    "respuesta_resumida": "Ezequiel 'Pocho' Lavezzi.",
+    "respuesta_ampliada": "Con su velocidad explosiva y desborde, Ezequiel Lavezzi anotó 26 goles en 97 partidos en San Lorenzo y fue la gran figura del título de 2007.",
+    "opciones": ["Ezequiel Lavezzi", "Gastón Fernández", "Andrés Silvera"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero paraguayo defendió el arco de San Lorenzo entre 1985 y 1988 formando parte de 'Los Camboyanos'?",
+    "respuesta_resumida": "José Luis Chilavert.",
+    "respuesta_ampliada": "Antes de triunfar en Europa y Vélez, José Luis Chilavert disputó 122 partidos oficiales en el arco azulgrana dejando un fuerte recuerdo por su personalidad.",
+    "opciones": ["José Luis Chilavert", "Óscar Passet", "Sebastián Saja"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral derecho cordobés se ganó el cariño de toda la hinchada por su entrega incansable en el título de 2013 y la Copa Libertadores 2014?",
+    "respuesta_resumida": "Julio Buffarini.",
+    "respuesta_ampliada": "Julio Buffarini disputó 176 partidos con la camiseta azulgrana entre 2012 y 2016, siendo uno de los emblemas de la conquista continental.",
+    "opciones": ["Julio Buffarini", "Emmanuel Mas", "Walter Kannemann"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido del club fue campeón de la Copa Libertadores 2014 con apenas 19 años y luego campeón del mundo en Qatar 2022?",
+    "respuesta_resumida": "Ángel Correa.",
+    "respuesta_ampliada": "Formado en las inferiores de San Lorenzo, Ángel Correa brilló desde la fase de grupos hasta los cuartos de final de la Libertadores 2014 antes de pasar al Atlético de Madrid.",
+    "opciones": ["Ángel Correa", "Héctor Villalba", "Adolfo Gaich"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico que condujo a San Lorenzo a conquistar su primera Copa Libertadores de América en 2014?",
+    "respuesta_resumida": "Edgardo 'Patón' Bauza.",
+    "respuesta_ampliada": "Con gran solidez táctica y liderazgo, Edgardo Bauza dirigió al plantel que venció 1-0 a Nacional de Paraguay en el Nuevo Gasómetro el 13 de agosto de 2014 y alcanzó la final del Mundial de Clubes ante el Real Madrid.",
+    "opciones": ["Edgardo Bauza", "Juan Antonio Pizzi", "Rubén Darío Insúa"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el entrenador brasileño que dirigió a 'Los Matadores', el primer campeón invicto de la era profesional argentina en 1968?",
+    "respuesta_resumida": "Elba de Pádua Lima, conocido como 'Tim'.",
+    "respuesta_ampliada": "Campeón mundial como jugador con Brasil, 'Tim' aplicó conceptos tácticos modernos que llevaron a San Lorenzo a ganar invicto el Campeonato Metropolitano de 1968.",
+    "opciones": ["Elba de Pádua Lima 'Tim'", "Osvaldo Brandão", "Didí"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico ganó el histórico bicampeonato de 1972 (Metropolitano y Nacional invicto) con San Lorenzo?",
+    "respuesta_resumida": "Juan Carlos 'Toto' Lorenzo.",
+    "respuesta_ampliada": "En 1972 Juan Carlos Lorenzo condujo a San Lorenzo a ser el primer club argentino en ganar los dos campeonatos oficiales de Primera División en un mismo año calendario.",
+    "opciones": ["Juan Carlos Lorenzo", "Osvaldo Zubeldía", "José Varacka"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué ídolo del club condujo como director técnico el título del Torneo Clausura 1995, cortando 21 años sin ligas locales?",
+    "respuesta_resumida": "Héctor Rodolfo 'Bambino' Veira.",
+    "respuesta_ampliada": "En su segundo ciclo como entrenador azulgrana, Héctor Veira lideró una remontada inolvidable en las últimas fechas para consagrarse campeón en Rosario ante Rosario Central en junio de 1995.",
+    "opciones": ["Héctor Veira", "Alfio Basile", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador chileno dirigió al San Lorenzo campeón récord del Torneo Clausura 2001 y de la Copa Mercosur 2001?",
+    "respuesta_resumida": "Manuel Pellegrini.",
+    "respuesta_ampliada": "Manuel Pellegrini construyó un equipo histórico que sumó 47 puntos en el Clausura 2001, encadenó 13 triunfos seguidos en Primera División y conquistó la Copa Mercosur antes de partir a Europa.",
+    "opciones": ["Manuel Pellegrini", "Jorge Sampaoli", "Claudio Borghi"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exjugador e ídolo del club ganó como técnico la primera edición de la Copa Sudamericana en 2002?",
+    "respuesta_resumida": "Rubén Darío Insúa.",
+    "respuesta_ampliada": "Conocido como 'El Gallego', Rubén Darío Insúa fue campeón como jugador en el ascenso de 1982, conquistó como DT la Copa Sudamericana 2002 y regresó en 2022-2024 para devolver al club a la Copa Libertadores.",
+    "opciones": ["Rubén Darío Insúa", "Néstor Gorosito", "Alberto Acosta"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador conquistó con San Lorenzo el Campeonato Nacional de 1974?",
+    "respuesta_resumida": "Osvaldo Zubeldía.",
+    "respuesta_ampliada": "Multicampeón con Estudiantes de La Plata, Osvaldo Zubeldía dirigió a San Lorenzo en 1974 y ganó el Torneo Nacional imponiéndose en el octogonal final en Rosario.",
+    "opciones": ["Osvaldo Zubeldía", "Juan Carlos Lorenzo", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en la obtención del Torneo Clausura 2007?",
+    "respuesta_resumida": "Ramón Ángel Díaz.",
+    "respuesta_ampliada": "En su primer ciclo en el club (2007-2008), Ramón Díaz condujo un equipo brillante encabezado por Ezequiel Lavezzi, Gastón Fernández, Cristian Ledesma y Andrés Silvera.",
+    "opciones": ["Ramón Díaz", "Miguel Ángel Russo", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó el Torneo Inicial 2013 con San Lorenzo en la última fecha ante Vélez Sarsfield?",
+    "respuesta_resumida": "Juan Antonio Pizzi.",
+    "respuesta_ampliada": "Juan Antonio Pizzi asumió a fines de 2012, consolidó la base juvenil con figuras como Ángel Correa, Ignacio Piatti y Leandro Romagnoli y obtuvo el título en diciembre de 2013.",
+    "opciones": ["Juan Antonio Pizzi", "Edgardo Bauza", "Ricardo Caruso Lombardi"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en la goleada 4-0 sobre Boca Juniors por la Supercopa Argentina 2015?",
+    "respuesta_resumida": "Pablo Guede.",
+    "respuesta_ampliada": "El 10 de febrero de 2016 en Córdoba, Pablo Guede debutó oficialmente en finales con San Lorenzo goleando 4-0 a Boca Juniors y alcanzando también la final del Torneo Transición 2016.",
+    "opciones": ["Pablo Guede", "Diego Aguirre", "Claudio Biaggio"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió al equipo campeón del Campeonato de 1946 integrado por el 'Terceto de Oro' (Farro, Pontoni y Martino)?",
+    "respuesta_resumida": "Diego García y Pedro Omar (en la conducción técnica de la campaña de 1946).",
+    "respuesta_ampliada": "Pedro Omar y el exgoleador histórico Diego García estuvieron al frente del plantel campeón de 1946 que luego deslumbró en España y Portugal.",
+    "opciones": ["Pedro Omar y Diego García", "Guillermo Stábile", "José Barreiro"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en el Campeonato de Primera División de 1959 con José Sanfilippo como goleador?",
+    "respuesta_resumida": "José Barreiro.",
+    "respuesta_ampliada": "José Barreiro condujo un equipo altamente ofensivo que se consagró campeón de 1959 con siete puntos de diferencia sobre Racing Club.",
+    "opciones": ["José Barreiro", "Elba de Pádua Lima 'Tim'", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Lorenzo en la campaña del ascenso de Primera B de 1982 que batió récords de asistencia?",
+    "respuesta_resumida": "José Yudica.",
+    "respuesta_ampliada": "Tras dirigir el inicio de la campaña Juan Carlos Lorenzo, José 'Piojo' Yudica condujo el tramo decisivo que devolvió al Ciclón a Primera División en noviembre de 1982.",
+    "opciones": ["José Yudica", "Héctor Veira", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en el primer título profesional de 1933?",
+    "respuesta_resumida": "Atilio Giuliano (junto a Antonio Malvassi).",
+    "respuesta_ampliada": "Atilio Giuliano estuvo a cargo de la preparación y dirección táctica del primer campeón profesional en la historia de Boedo en 1933.",
+    "opciones": ["Atilio Giuliano", "Emérico Hirschl", "Pedro Omar"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Lorenzo en el Campeonato de 1961 y también fue campeón con Argentina en el Sudamericano de 1959?",
+    "respuesta_resumida": "José Barreiro (tuvo tres ciclos en San Lorenzo, siendo subcampeón en 1961).",
+    "respuesta_ampliada": "José Barreiro es uno de los entrenadores con más partidos dirigidos en la historia del club en las décadas de 1950 y 1960.",
+    "opciones": ["José Barreiro", "José Della Torre", "Adolfo Pedernera"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico uruguayo dirigió a San Lorenzo en los cuartos de final de la Copa Libertadores 2017 y semifinales de la Sudamericana 2016?",
+    "respuesta_resumida": "Diego Aguirre.",
+    "respuesta_ampliada": "Diego Aguirre condujo a San Lorenzo entre 2016 y 2017, alcanzando instancias decisivas en ambos torneos continentales.",
+    "opciones": ["Diego Aguirre", "Jorge Fossati", "Gregorio Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Lorenzo en la Copa Libertadores 1988 donde 'Los Camboyanos' llegaron hasta semifinales?",
+    "respuesta_resumida": "Héctor Veira (en el inicio) y luego la dupla integrada por Oscar López y Oscar Cavallero.",
+    "respuesta_ampliada": "Tras la partida de Héctor Veira a River Plate, Oscar López y Oscar Cavallero condujeron al equipo en la Copa Libertadores 1988 eliminando a Guaraní y Peñarol antes de caer en semifinales ante Newell's.",
+    "opciones": ["Oscar López y Oscar Cavallero", "Alfio Basile", "Roberto Perfumo"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exmediocampista campeón mundial en 1986 dirigió a San Lorenzo entre 1998 y 2000 promoviendo a jóvenes como Leandro Romagnoli y Bernardo Romeo?",
+    "respuesta_resumida": "Oscar Ruggeri.",
+    "respuesta_ampliada": "Oscar Ruggeri consolidó la base juvenil que luego sería campeona en 2001, dándole titularidad a Leandro Romagnoli, Sebastián Saja, Bernardo Romeo y Guillermo Franco.",
+    "opciones": ["Oscar Ruggeri", "Jorge Solari", "Carlos Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador salvó a San Lorenzo del descenso en la Promoción de junio de 2012 frente a Instituto de Córdoba?",
+    "respuesta_resumida": "Ricardo Caruso Lombardi.",
+    "respuesta_ampliada": "En un momento institucional y deportivo crítico en 2012, Ricardo Caruso Lombardi sumó los puntos necesarios para disputar la Promoción y vencer a Instituto (2-0 en Córdoba y 1-1 en el Nuevo Gasómetro).",
+    "opciones": ["Ricardo Caruso Lombardi", "Leonardo Madelón", "Omar Asad"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón mundial en 1978 dirigió a San Lorenzo en 1992 y 1993?",
+    "respuesta_resumida": "Jorge Olguín (campeón con San Lorenzo en 1972 y 1974 como jugador y DT en 1993).",
+    "respuesta_ampliada": "Jorge Olguín jugó 254 partidos en San Lorenzo entre 1971 y 1979 y regresó como entrenador en 1993.",
+    "opciones": ["Jorge Olguín", "Daniel Passarella", "Américo Gallego"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en el Torneo Apertura 2008 cuando el equipo disputó el triangular final ante Boca Juniors y Tigre?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo condujo al plantel integrado por Gonzalo Bergessio, Andrés Silvera, Pablo Barrientos y Santiago Solari que lideró el Apertura 2008 hasta el triangular de desempate.",
+    "opciones": ["Miguel Ángel Russo", "Ramón Díaz", "Diego Simeone"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista e ídolo histórico de San Lorenzo se desempeñó como entrenador del primer equipo en 2024-2025 tras su retiro como jugador?",
+    "respuesta_resumida": "Leandro 'Pipi' Romagnoli (y posteriormente Miguel Ángel Russo en su regreso al club).",
+    "respuesta_ampliada": "Tras dirigir la Reserva, Leandro Romagnoli asumió la conducción del primer equipo en 2024 antes del regreso de Miguel Ángel Russo.",
+    "opciones": ["Leandro Romagnoli y Miguel Ángel Russo", "Néstor Ortigoza", "Sebastián Torrico"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo a San Lorenzo en la Copa Libertadores de 1960, la primera edición disputada en la historia del certamen?",
+    "respuesta_resumida": "José Barreiro (en el inicio) y Carlos Peucelle / Juan Carlos Lorenzo en el cierre.",
+    "respuesta_ampliada": "Como campeón argentino de 1959, San Lorenzo fue el primer representante de Argentina en la historia de la Copa Libertadores en 1960, alcanzando las semifinales.",
+    "opciones": ["José Barreiro", "Guillermo Stábile", "Renato Cesarini"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Lorenzo en la temporada 1983 cuando el equipo recién ascendido fue subcampeón de Primera División?",
+    "respuesta_resumida": "Héctor Rodolfo 'Bambino' Veira.",
+    "respuesta_ampliada": "En su primer ciclo como entrenador en 1983, Héctor Veira realizó una campaña extraordinaria peleando el título hasta la última fecha ante Independiente.",
+    "opciones": ["Héctor Veira", "José Yudica", "Roberto Rogel"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Lorenzo en la Copa de Honor de 1936?",
+    "respuesta_resumida": "José Hipólito Fossa.",
+    "respuesta_ampliada": "Histórico defensor del club durante la década de 1920 y campeón en 1923, 1924 y 1927, José Fossa condujo como técnico la obtención de la Copa de Honor en 1936.",
+    "opciones": ["José Hipólito Fossa", "Atilio Giuliano", "Pedro Omar"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué hecho histórico protagonizó San Lorenzo de Almagro en la edición inaugural de la Copa Libertadores de América en 1960?",
+    "respuesta_resumida": "Fue el primer club argentino en disputar la Copa Libertadores y el primero en anotar un gol en el torneo.",
+    "respuesta_ampliada": "El 20 de abril de 1960 en el Estadio Tomás Adolfo Ducó, San Lorenzo venció 3-0 a Bahía de Brasil con goles de Oscar Rossi, Miguel Ruiz y José Sanfilippo, inaugurando la historia argentina en la competición.",
+    "opciones": ["Primer club argentino en jugar y anotar un gol en la Copa Libertadores", "Primer campeón de la Copa Libertadores", "Organizó la final única de 1960"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién anotó el primer gol de un equipo argentino en toda la historia de la Copa Libertadores en abril de 1960?",
+    "respuesta_resumida": "Oscar 'Coco' Rossi.",
+    "respuesta_ampliada": "En el encuentro debut frente a Bahía de Brasil disputado el 20 de abril de 1960, Oscar Rossi abrió el marcador para San Lorenzo.",
+    "opciones": ["Oscar Rossi", "José Sanfilippo", "Norberto Boggio"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué instancia de la Copa Libertadores 1960 fue eliminado San Lorenzo tras protagonizar una serie inolvidable?",
+    "respuesta_resumida": "En semifinales frente a Peñarol de Montevideo (en tres partidos, cayendo 2-1 en el desempate en Montevideo).",
+    "respuesta_ampliada": "Tras empatar 1-1 en Montevideo y 0-0 en Buenos Aires, el desempate debía jugarse en cancha neutral pero San Lorenzo aceptó disputarlo nuevamente en el Centenario a cambio de una compensación económica, cayendo 2-1 sobre el final.",
+    "opciones": ["En semifinales ante Peñarol (desempate en Montevideo)", "En la final ante Olimpia", "En cuartos de final ante Millonarios"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos títulos internacionales oficiales reconocidos por CONMEBOL/FIFA posee San Lorenzo de Almagro en su historia?",
+    "respuesta_resumida": "5 títulos internacionales oficiales (3 de era CONMEBOL y 2 rioplatenses de era AFA/AUF).",
+    "respuesta_ampliada": "Su vitrina internacional incluye la Copa Libertadores 2014, la Copa Sudamericana 2002, la Copa Mercosur 2001, la Copa Aldao 1927 y la Copa Campeonato del Río de la Plata 1923.",
+    "opciones": ["5 títulos internacionales oficiales", "3 títulos internacionales oficiales", "7 títulos internacionales oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se resolvió la tanda de penales en la final de la Copa Mercosur 2001 (jugada en enero de 2002) frente a Flamengo?",
+    "respuesta_resumida": "San Lorenzo ganó 4-3 en los penales tras empatar 1-1 en los 90 minutos (con gol de Raúl Estévez y penal decisivo convertido por Diego Capria).",
+    "respuesta_ampliada": "El 24 de enero de 2002 en el Nuevo Gasómetro, Sebastián Saja atajó dos disparos y Diego Capria convirtió el último penal para darle a San Lorenzo su primer trofeo de la era CONMEBOL.",
+    "opciones": ["4-3 en penales tras empatar 1-1 en los 90 minutos", "Victoria 2-0 en tiempo suplementario", "Por regla de gol de visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del partido de ida de la final de la Copa Sudamericana 2002 donde San Lorenzo goleó en Medellín a Atlético Nacional?",
+    "respuesta_resumida": "4 a 0 a favor de San Lorenzo en el Estadio Atanasio Girardot.",
+    "respuesta_ampliada": "El 27 de noviembre de 2002 en Colombia, con goles de Sebastián Saja (de penal), Pablo Michelini, Leandro Romagnoli y Rodrigo Astudillo, San Lorenzo logró la mayor goleada visitante en una final continental.",
+    "opciones": ["4 a 0 a favor de San Lorenzo", "2 a 1 a favor de San Lorenzo", "3 a 0 a favor de San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo brasileño eliminó San Lorenzo por penales en Porto Alegre en los octavos de final de la Copa Libertadores 2014?",
+    "respuesta_resumida": "A Grêmio de Porto Alegre (1-0 en Buenos Aires, 0-1 en Brasil y triunfo 4-2 en los penales con dos atajadas de Sebastián Torrico).",
+    "respuesta_ampliada": "El 30 de abril de 2014 en el Arena do Grêmio, Sebastián Torrico se vistió de héroe atajando dos disparos en la tanda para clasificar al Ciclón a cuartos de final.",
+    "opciones": ["Grêmio de Porto Alegre", "Internacional", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué rival brasileño eliminó San Lorenzo en los cuartos de final de la Copa Libertadores 2014 tras vencer 1-0 en Buenos Aires y empatar 1-1 en Belo Horizonte?",
+    "respuesta_resumida": "A Cruzeiro (bicampeón vigente del Brasileirão).",
+    "respuesta_ampliada": "Con gol de Santiago Gentiletti en la ida y un tanto decisivo de Ignacio Piatti en el Estadio Mineirão en mayo de 2014, San Lorenzo eliminó al gran favorito del certamen.",
+    "opciones": ["Cruzeiro", "Atlético Mineiro", "São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo perdió San Lorenzo la final de la Recopa Sudamericana disputada en febrero de 2015?",
+    "respuesta_resumida": "Contra River Plate (1-0 en el Monumental y 1-0 en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "Como campeón de la Libertadores 2014, San Lorenzo disputó la Recopa Sudamericana 2015 frente al campeón de la Sudamericana 2014, River Plate.",
+    "opciones": ["River Plate", "Atlético Nacional", "Independiente Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado San Lorenzo hasta la actualidad?",
+    "respuesta_resumida": "En 18 participaciones (incluyendo la edición de 2024).",
+    "respuesta_ampliada": "Desde su debut histórico en 1960, San Lorenzo alcanzó las semifinales en 1960, 1973 y 1988 y se consagró campeón en 2014.",
+    "opciones": ["18 participaciones", "12 participaciones", "22 participaciones"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo eliminó a San Lorenzo en los octavos de final de la Copa Libertadores 2024 tras empatar 1-1 en Buenos Aires y caer 1-0 en Belo Horizonte?",
+    "respuesta_resumida": "Atlético Mineiro (finalista de esa edición).",
+    "respuesta_ampliada": "En agosto de 2024, tras superar una exigente fase de grupos ante Palmeiras, Independiente del Valle y Liverpool de Uruguay, San Lorenzo cayó ajustadamente ante Atlético Mineiro.",
+    "opciones": ["Atlético Mineiro", "Palmeiras", "Flamengo"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué trofeo internacional rioplatense ganó San Lorenzo en junio de 1924 (correspondiente a la temporada 1923) venciendo 1-0 a Montevideo Wanderers?",
+    "respuesta_resumida": "La Copa Campeonato del Río de la Plata 1923.",
+    "respuesta_ampliada": "Disputada en Montevideo el 22 de junio de 1924 con gol de Juan Maglio, fue la primera conquista internacional de la institución.",
+    "opciones": ["Copa Campeonato del Río de la Plata 1923", "Copa Aldao 1924", "Copa Cousenier"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores San Lorenzo eliminó a Boca Juniors en octavos de final ganando ambos partidos (1-0 en la ida y 2-1 en La Bombonera)?",
+    "respuesta_resumida": "En la Copa Libertadores 1992 (dirigido por Fernando Areán).",
+    "respuesta_ampliada": "En mayo de 1992, con goles de Alberto Acosta y Néstor Gorosito en La Bombonera, San Lorenzo superó a Boca Juniors tanto en Buenos Aires como en la revancha para avanzar a cuartos de final.",
+    "opciones": ["Copa Libertadores 1992", "Copa Libertadores 2008", "Copa Libertadores 2014"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano eliminó a San Lorenzo por penales en los cuartos de final de la Copa Libertadores 1992 tras ganar 4-0 en Cali y perder 2-0 en Buenos Aires?",
+    "respuesta_resumida": "América de Cali (en cuartos de final de 1992 tras ganar 4-0 en Colombia y perder 2-0 en cancha de Vélez).",
+    "respuesta_ampliada": "En aquella edición de 1992, San Lorenzo realizó una gran campaña quedando entre los ocho mejores de América.",
+    "opciones": ["América de Cali", "Atlético Nacional", "Deportivo Cali"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo mexicano venció a San Lorenzo en los cuartos de final de la Copa Libertadores 2008 por penales en el Nuevo Gasómetro?",
+    "respuesta_resumida": "Liga Deportiva Universitaria de Quito (de Ecuador, futuro campeón del torneo, tras empatar 1-1 en ambos encuentros).",
+    "respuesta_ampliada": "En mayo de 2008, tras eliminar heroicamente a River Plate en octavos, San Lorenzo cayó por penales ante Liga de Quito en cuartos de final.",
+    "opciones": ["Liga de Quito (Ecuador)", "América de México", "Chivas de Guadalajara"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién fue el máximo goleador de San Lorenzo en la campaña campeona de la Copa Libertadores 2014?",
+    "respuesta_resumida": "Mauro Matos e Ignacio Piatti (con 3 goles cada uno en una campaña muy repartida en el goleo).",
+    "respuesta_ampliada": "El equipo de Edgardo Bauza se caracterizó por su equilibrio defensivo y goles repartidos entre Mauro Matos, Ignacio Piatti, Julio Buffarini, Emmanuel Mas, Ángel Correa y Néstor Ortigoza.",
+    "opciones": ["Mauro Matos e Ignacio Piatti (3 goles cada uno)", "Nicolás Blandi (8 goles)", "Leandro Romagnoli (6 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó San Lorenzo las semifinales de la Copa Conmebol, siendo eliminado por Peñarol de Uruguay?",
+    "respuesta_resumida": "En 1993 (y en 1994 llegó a cuartos de final ante Universidad de Chile).",
+    "respuesta_ampliada": "San Lorenzo participó en las ediciones de 1993 y 1994 de la Copa Conmebol, alcanzando las semifinales en su debut.",
+    "opciones": ["1993", "1998", "1990"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué instancia de la Copa Sudamericana 2016 fue eliminado San Lorenzo sin perder ninguno de los dos partidos de la serie?",
+    "respuesta_resumida": "En semifinales frente a Chapecoense de Brasil (1-1 en Buenos Aires y 0-0 en Chapecó, eliminado por gol de visitante).",
+    "respuesta_ampliada": "En noviembre de 2016, San Lorenzo quedó a un paso de la final tras igualar ambos encuentros ante el conjunto brasileño.",
+    "opciones": ["En semifinales ante Chapecoense (por gol de visitante)", "En cuartos de final ante Palestino", "En la final por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de San Lorenzo es el máximo goleador histórico del club en competiciones internacionales oficiales?",
+    "respuesta_resumida": "Alberto 'Beto' Acosta (con 19 goles internacionales oficiales con la camiseta azulgrana).",
+    "respuesta_ampliada": "Alberto Acosta anotó 19 goles entre Copa Libertadores, Copa Mercosur y Copa Sudamericana, seguido por Bernardo Romeo (17 tantos).",
+    "opciones": ["Alberto Acosta (19 goles)", "Bernardo Romeo (17 goles)", "José Sanfilippo (12 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el resultado del partido de vuelta en el Nuevo Gasómetro donde San Lorenzo selló su título de la Copa Sudamericana 2002 frente a Atlético Nacional?",
+    "respuesta_resumida": "Empate 0 a 0 (tras haber goleado 4-0 en Medellín).",
+    "respuesta_ampliada": "El 11 de diciembre de 2002 ante un Nuevo Gasómetro colmado, San Lorenzo celebró su primera copa organizada por CONMEBOL.",
+    "opciones": ["Empate 0 a 0 (global 4-0)", "Victoria 2 a 0", "Victoria 1 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores San Lorenzo remontó una fase de grupos tras perder sus dos primeros partidos y avanzó eliminando a Flamengo y Universidad Católica?",
+    "respuesta_resumida": "En la Copa Libertadores 2017 (llegando hasta cuartos de final ante Lanús).",
+    "respuesta_ampliada": "En mayo de 2017, con un gol agónico de Fernando Belluschi en el minuto 92 ante Flamengo en el Nuevo Gasómetro (2-1), San Lorenzo logró una clasificación épica a octavos de final.",
+    "opciones": ["Copa Libertadores 2017", "Copa Libertadores 2015", "Copa Libertadores 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo derrotó a San Lorenzo en los cuartos de final de la Copa Libertadores 2017 por penales?",
+    "respuesta_resumida": "Club Atlético Lanús (2-0 en el Nuevo Gasómetro, 0-2 en Lanús y 4-3 en penales).",
+    "respuesta_ampliada": "En septiembre de 2017 protagonizaron un duelo muy parejo entre equipos argentinos definido desde los doce pasos.",
+    "opciones": ["Lanús", "River Plate", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores San Lorenzo eliminó a Newell's Old Boys en semifinales (en 1988 ocurrió a la inversa: Newell's eliminó a San Lorenzo en semifinales)?",
+    "respuesta_resumida": "Newell's Old Boys eliminó a San Lorenzo en las semifinales de la Copa Libertadores 1988 (1-0 en Rosario y 2-1 en Buenos Aires).",
+    "respuesta_ampliada": "Aquel equipo de 'Los Camboyanos' alcanzó las semifinales de América en 1988 pese a todas las dificultades institucionales del club.",
+    "opciones": ["Newell's eliminó a San Lorenzo en semifinales de 1988", "San Lorenzo eliminó a Newell's en la final", "Se enfrentaron en octavos de 2014"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué jugador de San Lorenzo anotó un gol olímpico en el Mundial de Clubes o Copa Libertadores de 2014?",
+    "respuesta_resumida": "Ignacio Piatti y Leandro Romagnoli fueron los conductores creativos de la campaña 2014.",
+    "respuesta_ampliada": "Tras levantar la Copa Libertadores en agosto de 2014, el plantel viajó en agosto al Vaticano para ofrecerle el trofeo al Papa Francisco.",
+    "opciones": ["Ignacio Piatti y Leandro Romagnoli", "Néstor Ortigoza y Juan Mercier", "Sebastián Torrico y Mario Yepes"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional logró San Lorenzo al ganar la Copa Libertadores 2014 respecto a los 'cinco grandes' del fútbol argentino?",
+    "respuesta_resumida": "Completó el póker de los cinco grandes campeones de la Copa Libertadores de América.",
+    "respuesta_ampliada": "Con la consagración de San Lorenzo en 2014 (tras Independiente, Racing, Boca y River), los cinco clubes grandes de Argentina pasaron a tener la Copa Libertadores en sus vitrinas.",
+    "opciones": ["Completó que los cinco grandes de Argentina fueran campeones de América", "Fue el primer club en ganarla invicto", "Fue el primer club en jugarla en Europa"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo más emblemático de San Lorenzo de Almagro y por qué surgió?",
+    "respuesta_resumida": "«El Ciclón» (bautizado así por el periodista Hugo Marini en 1932 por la fuerza arrolladora de su delantera).",
+    "respuesta_ampliada": "El periodista del diario Crítica Hugo Marini comparó la potencia goleadora de San Lorenzo con un ciclón que arrasaba a sus rivales en la cancha, apodo que quedó grabado para siempre junto al de 'Los Santos'.",
+    "opciones": ["El Ciclón", "Los Diablos Rojos", "La Academia"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada de San Lorenzo de Almagro?",
+    "respuesta_resumida": "«La Gloriosa Butteler» (en referencia a la histórica plaza Enrique Santos Discépolo del barrio de Boedo).",
+    "respuesta_ampliada": "Conocida en todo el continente por su ingenio creativo para adaptar canciones populares, la hinchada de San Lorenzo toma su nombre de la Plaza Butteler, punto de reunión histórico en Boedo.",
+    "opciones": ["La Gloriosa Butteler", "La Guardia Imperial", "La Doce"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa distinción tiene la hinchada de San Lorenzo respecto al cancionero de las tribunas del fútbol argentino y mundial?",
+    "respuesta_resumida": "Es reconocida como 'La Escuela de Tablones' por haber creado docenas de canciones de cancha adaptando temas de rock, cumbia y pop que luego replicaron otras hinchadas.",
+    "respuesta_ampliada": "Canciones como 'Despacito', 'Vení, vení, cantá conmigo' o adaptaciones de Los Auténticos Decadentes y Rodrigo nacieron en las tribunas azulgranas antes de volverse virales en el mundo.",
+    "opciones": ["La Escuela de Tablones (creadora de canciones de cancha)", "La Banda del Río", "Los Inventores del Papelito"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué actor estadounidense protagonista de 'El Señor de los Anillos' es un reconocido fanático e hincha de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Viggo Mortensen.",
+    "respuesta_ampliada": "Criado durante su infancia en Argentina, Viggo Mortensen lleva siempre el escudo de San Lorenzo a las alfombras rojas de Hollywood (incluidos los premios Óscar) y colaboró activamente con la vuelta a Boedo.",
+    "opciones": ["Viggo Mortensen", "Al Pacino", "Robert De Niro"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de San Lorenzo' y qué gesta popular conmemora?",
+    "respuesta_resumida": "El 30 de noviembre (en recuerdo de la movilización de 2000 en la Legislatura Porteña para frenar el gerenciamiento del club).",
+    "respuesta_ampliada": "El 30 de noviembre de 2000, miles de hinchas resistieron en la calle contra la privatización de la institución, fecha instituida luego como el Día del Hincha Azulgrana.",
+    "opciones": ["30 de noviembre", "1 de abril", "13 de agosto"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué histórica movilización protagonizaron más de 110.000 hinchas de San Lorenzo el 8 de marzo de 2012?",
+    "respuesta_resumida": "Colmaron la Plaza de Mayo reclamando la aprobación de la Ley de Restitución Histórica para volver a Avenida La Plata en Boedo.",
+    "respuesta_ampliada": "Sin precedentes en el fútbol mundial para un reclamo patrimonial, más de 110.000 simpatizantes marcharon pacíficamente a Plaza de Mayo impulsando la sanción unánime de la ley meses después.",
+    "opciones": ["Llenaron la Plaza de Mayo reclamando la vuelta a Boedo", "Caminaron desde Luján hasta el Obelisco", "Rodean el Congreso con una bandera de 10 kilómetros"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cantautor argentino, líder de Los Fabulosos Cadillacs, es un emblemático hincha y compositor de temas para San Lorenzo?",
+    "respuesta_resumida": "Vicentico (junto a otros músicos fanáticos como León Gieco, Bahiano y Pipo Cipolatti).",
+    "respuesta_ampliada": "Vicentico grabó versiones especiales del himno y canciones dedicadas a San Lorenzo y a la vuelta a Boedo.",
+    "opciones": ["Vicentico", "Andrés Calamaro", "Charly García"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué curioso dato une a San Lorenzo de Almagro con los orígenes del tango en el barrio de Boedo?",
+    "respuesta_resumida": "La esquina de San Juan y Boedo (inmortalizada en el tango 'Sur' de Homero Manzi) es el corazón cultural histórico de la hinchada azulgrana.",
+    "respuesta_ampliada": "Poetas y compositores como Homero Manzi, Enrique Santos Discépolo y Osvaldo Pugliese estuvieron íntimamente ligados al barrio de Boedo y al club.",
+    "opciones": ["La esquina de San Juan y Boedo y poetas como Homero Manzi", "El barrio de La Boca y Caminito", "El barrio de Palermo y el hipódromo"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué imagen religiosa y emblemática lleva San Lorenzo en su cultura institucional desde su fundación en 1908?",
+    "respuesta_resumida": "La Virgen María Auxiliadora y el santo mártir San Lorenzo.",
+    "respuesta_ampliada": "Cada aniversario del club incluye una misa tradicional en el Oratorio San Antonio de Almagro, lugar donde el padre Lorenzo Massa reunió a los jóvenes fundadores.",
+    "opciones": ["La Virgen María Auxiliadora y San Lorenzo", "San Cayetano", "La Virgen de Itatí"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa al club en eventos infantiles y productos oficiales?",
+    "respuesta_resumida": "Un cuervo (apodo nacido de la sotana negra del sacerdote fundador Lorenzo Massa).",
+    "respuesta_ampliada": "Aunque originalmente los rivales los llamaban 'cuervos' en alusión a la vestimenta negra de los curas salesianos, los hinchas de San Lorenzo adoptaron el apodo con enorme orgullo como emblema propio.",
+    "opciones": ["Un cuervo (por la sotana del padre Lorenzo Massa)", "Un león azul", "Un águila roja"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo contribuyeron miles de socios e hinchas de San Lorenzo para financiar la recompra de los terrenos de Avenida La Plata en Boedo?",
+    "respuesta_resumida": "Mediante la compra simbólica de 'metros cuadrados' en un fideicomiso creado por los propios hinchas (Subcomisión del Hincha).",
+    "respuesta_ampliada": "Decenas de miles de simpatizantes de todo el mundo compraron sus metros cuadrados, logrando reunir los fondos necesarios para concretar el regreso a Avenida La Plata.",
+    "opciones": ["Comprando metros cuadrados simbólicos en un fideicomiso popular", "Mediante una lotería nacional", "Vendiendo todas las copas del museo"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta conmemorativa lanzó San Lorenzo en 2013 y 2014 con la imagen del Papa Francisco?",
+    "respuesta_resumida": "Una camiseta especial con un escudo dorado homenajeando al Papa Francisco tras su elección en marzo de 2013.",
+    "respuesta_ampliada": "Días después de que Jorge Bergoglio fuera elegido Sumo Pontífice, San Lorenzo salió a la cancha ante Colón de Santa Fe luciendo su imagen en el pecho de la casaca.",
+    "opciones": ["Camiseta con la imagen y escudo homenaje al Papa Francisco", "Camiseta totalmente blanca con cruz amarilla", "Camiseta verde oliva"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte profesional de San Lorenzo logró un pentacampeonato histórico en la Liga Nacional entre 2016 y 2021 además de ganar dos Ligas de las Américas?",
+    "respuesta_resumida": "El básquetbol profesional (jugando en el Polideportivo Roberto Pando de Boedo).",
+    "respuesta_ampliada": "San Lorenzo dominó el básquetbol argentino y continental ganando cinco Ligas Nacionales seguidas y enfrentando incluso a equipos de la NBA en giras internacionales.",
+    "opciones": ["El básquetbol profesional", "El rugby", "El hockey sobre césped"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cantautor argentino era hincha fanático de San Lorenzo y solía escribir crónicas sobre el club?",
+    "respuesta_resumida": "Osvaldo Soriano (escritor) y León Gieco (músico).",
+    "respuesta_ampliada": "El célebre escritor Osvaldo Soriano inmortalizó su amor por San Lorenzo en cuentos memorables como 'El penal más largo del mundo' y 'Orlando el sucio'.",
+    "opciones": ["Osvaldo Soriano", "Jorge Luis Borges", "Ernesto Sabato"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión de orgullo utilizan los hinchas de San Lorenzo para destacar su pertenencia barrial doble?",
+    "respuesta_resumida": "«Nacidos en Almagro, criados en Boedo».",
+    "respuesta_ampliada": "Este lema resume la identidad geográfica y afectiva del club: fundado en el Oratorio San Antonio de Almagro en 1908 y arraigado desde 1916 en el corazón de Boedo.",
+    "opciones": ["Nacidos en Almagro, criados en Boedo", "De Avellaneda al mundo", "El orgullo del Oeste"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente San Lorenzo en sus partidos como visitante?",
+    "respuesta_resumida": "Camiseta blanca con detalles o bastones/franjas azules y rojas (y en ocasiones azul marino oscuro).",
+    "respuesta_ampliada": "La casaca blanca con vivos azulgranas es la alternativa tradicional desde los inicios del profesionalismo.",
+    "opciones": ["Blanca con detalles azules y rojos", "Amarilla con banda verde", "Naranja fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos superó San Lorenzo tras las campañas de vuelta a Boedo y los títulos recientes?",
+    "respuesta_resumida": "Más de 85.000 socios activos (incluidos miles de socios refundadores).",
+    "respuesta_ampliada": "El compromiso de los 'Socios Refundadores' fue clave para sostener económicamente el proyecto de retorno a Avenida La Plata.",
+    "opciones": ["Más de 85.000 socios", "Unos 25.000 socios", "Alrededor de 40.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental argentina estrenada en 2015 retrató la campaña campeona de la Copa Libertadores 2014 y la visita al Papa Francisco?",
+    "respuesta_resumida": "«El Día Más Esperado» (y «Volver a Boedo» sobre la restitución histórica).",
+    "respuesta_ampliada": "El documental mostró la intimidad del plantel campeón de Edgardo Bauza y la emoción de los hinchas al conquistar el trofeo más anhelado.",
+    "opciones": ["El Día Más Esperado", "La Gloria de Boedo", "Cuervos en Marruecos"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de San Lorenzo suena en cada recibimiento en el Nuevo Gasómetro?",
+    "respuesta_resumida": "«Soy de San Lorenzo, vago y atorrante...» / «Vení, vení, cantá conmigo, que un amigo vas a encontrar...».",
+    "respuesta_ampliada": "El 'Vení, vení, cantá conmigo' creado en las tribunas del Ciclón trascendió las fronteras y se canta en estadios de todo el mundo.",
+    "opciones": ["Vení, vení, cantá conmigo", "Muchachos, traigan vino", "Dale dale Bo"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué objeto simbólico llevó el plantel campeón de San Lorenzo al Vaticano en agosto de 2014 para regalarle al Papa Francisco?",
+    "respuesta_resumida": "Una réplica de la Copa Libertadores 2014 y una camiseta oficial con el nombre 'Francisco' y el número 10.",
+    "respuesta_ampliada": "Apenas una semana después de vencer a Nacional de Paraguay, una delegación encabezada por Bauza, Romagnoli y Mercier fue recibida en audiencia privada por el Papa Francisco.",
+    "opciones": ["Una réplica de la Copa Libertadores y una camiseta con su nombre", "Un pedazo de césped del Nuevo Gasómetro", "Los guantes de Sebastián Torrico"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué figura geométrica y elementos componen el escudo oficial de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Un círculo azul con bastones verticales rojos, rodeado por un borde blanco con las siglas 'C.A.S.L.A.' en dorado o blanco.",
+    "respuesta_ampliada": "El escudo circular con las siglas CASLA (Club Atlético San Lorenzo de Almagro) es uno de los emblemas más reconocibles del fútbol sudamericano.",
+    "opciones": ["Círculo con bastones azulgranas y las siglas C.A.S.L.A.", "Triángulo invertido con tres estrellas", "Escudo rectangular con una cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué equipo argentino de futsal masculino representó a San Lorenzo ganando la Copa Libertadores de Futsal en 2021?",
+    "respuesta_resumida": "El equipo de futsal de San Lorenzo de Almagro (primer club argentino en ganar la Copa Libertadores de Futsal).",
+    "respuesta_ampliada": "En mayo de 2021 en Montevideo, San Lorenzo venció 4-3 en tiempo suplementario a Carlos Barbosa de Brasil y conquistó la primera Libertadores de Futsal para Argentina.",
+    "opciones": ["San Lorenzo de Almagro (primer campeón argentino de Libertadores Futsal)", "Boca Juniors", "Pinocho"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase célebre de Edgardo Bauza tras ganar la Copa Libertadores 2014 quedó en el recuerdo de los hinchas?",
+    "respuesta_resumida": "«Este grupo dejó la piel para darle a la gente la copa que tanto esperó durante toda su vida».",
+    "respuesta_ampliada": "La conquista de 2014 cerró una espera de 54 años desde la primera participación del club en 1960.",
+    "opciones": ["Este grupo dejó la piel para darle a la gente la copa que tanto esperó", "Ganamos sin transpirar", "El año que viene nos retiramos todos"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso actor y humorista argentino, creador de personajes icónicos de la televisión, fue un reconocido hincha de San Lorenzo?",
+    "respuesta_resumida": "Alberto Olmedo (hincha de Central y simpatizante porteño) y en San Lorenzo figuras como Pepe Soriano, Rodolfo Ranni y Dady Brieva (Colón) / Beto Casella y Mariano Peluffo.",
+    "respuesta_ampliada": "Figuras de la cultura y los medios como Pepe Soriano, Rodolfo Ranni, Beto Casella y Viggo Mortensen siempre difundieron su pasión por los colores azulgranas.",
+    "opciones": ["Pepe Soriano y Rodolfo Ranni", "Guillermo Francella", "Carlos Calvo"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de San Lorenzo de Almagro?",
+    "respuesta_resumida": "El 1 de abril.",
+    "respuesta_ampliada": "Cada 1 de abril los hinchas azulgranas celebran un nuevo aniversario de aquel encuentro fundacional de 1908 junto al padre Lorenzo Massa.",
+    "opciones": ["1 de abril", "30 de noviembre", "16 de diciembre"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo se produjo el recordado 'Gol de los tres palos' o atajada milagrosa de Sebastián Torrico en la última fecha del Torneo Inicial 2013 ante Vélez?",
+    "respuesta_resumida": "En el minuto 90 en Liniers, Torrico sacó con su mano derecha un remate a quemarropa de Agustín Allione que iba al ángulo, asegurando el empate 0-0 y el campeonato.",
+    "respuesta_ampliada": "Aquella tapada el 15 de diciembre de 2013 fue bautizada por los hinchas como 'La Mano de Dios de Torrico' y quedó inmortalizada en banderas y murales de Boedo.",
+    "opciones": ["La atajada milagrosa de Torrico ante Allione en el minuto 90 en Liniers", "Un tiro libre de Romagnoli que pegó en los tres palos y entró", "Un penal atajado con la cabeza"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió en la final de la Copa Mercosur 2001 (jugada en enero de 2002) respecto a la fecha en que se disputó el partido decisivo?",
+    "respuesta_resumida": "El partido de vuelta tuvo que postergarse de diciembre de 2001 a enero de 2002 debido a la crisis institucional y social que vivía Argentina en diciembre de 2001.",
+    "respuesta_ampliada": "Tras empatar 0-0 en Río de Janeiro el 12 de diciembre de 2001, la revancha en el Nuevo Gasómetro recién pudo jugarse el 24 de enero de 2002, consagrando campeón a San Lorenzo por penales.",
+    "opciones": ["Se postergó a enero de 2002 por la crisis de diciembre de 2001 en Argentina", "Se jugó a puertas cerradas por nieve", "Se disputó en Miami"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con los guantes que utilizó Sebastián Torrico en la semifinal y final de la Copa Libertadores 2014?",
+    "respuesta_resumida": "Fueron obsequiados por el propio arquero al Papa Francisco durante la visita del plantel campeón al Vaticano en agosto de 2014.",
+    "respuesta_ampliada": "El Papa Francisco recibió emocionado la réplica de la copa y los guantes originales con los que Torrico se consagró campeón de América.",
+    "opciones": ["Se los regaló al Papa Francisco en el Vaticano", "Se perdieron en los festejos del Obelisco", "Fueron subastados en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero René Pontoni durante la gira europea de San Lorenzo en 1946-1947 cuando el FC Barcelona quiso comprarlo?",
+    "respuesta_resumida": "Rechazó el traspaso al FC Barcelona para no dejar su país ni a San Lorenzo, motivo por el cual el club catalán fichó años después a Alfredo Di Stéfano y Ladislao Kubala.",
+    "respuesta_ampliada": "La exhibición de Pontoni en España fue tal que la prensa española lo bautizó 'El Mejor Centrodelantero del Mundo', pero su arraigo familiar en Santa Fe y Boedo le impidió aceptar la oferta.",
+    "opciones": ["Rechazó el fichaje por el FC Barcelona por su arraigo en Argentina", "Jugó un partido amistoso con la camiseta del Barcelona", "Se quedó a vivir en Madrid durante cinco años"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1988 al plantel de San Lorenzo le faltaba hasta el agua caliente en los vestuarios y los propios jugadores bautizaron al grupo como 'Los Camboyanos'?",
+    "respuesta_resumida": "Porque atravesaban una grave crisis económica sin estadio propio y entrenaban en condiciones precarias, pero salían a la cancha dejando la vida como guerreros.",
+    "respuesta_ampliada": "El defensor Luis Malvárez fue quien lanzó la frase en el vestuario ('Somos como los camboyanos, estamos solos y peleamos contra todos'), dando nombre a una de las etapas más queridas por el hincha.",
+    "opciones": ["Por entrenar sin cancha ni agua caliente y pelear igual los torneos", "Porque hicieron una pretemporada en Asia", "Porque usaban camisetas camufladas"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el arquero paraguayo José Luis Chilavert sobre sus inicios en San Lorenzo en 1985?",
+    "respuesta_resumida": "Llegó desde Guaraní de Paraguay sin haber pateado nunca tiros libres en Primera y comenzó a practicarlos después de hora en San Lorenzo antes de convertirse en el arquero más goleador de la historia.",
+    "respuesta_ampliada": "En sus años en San Lorenzo (1985-1988), Chilavert forjó su fuerte personalidad y perfeccionó su pegada de zurda.",
+    "opciones": ["Comenzó a entrenar tiros libres después de hora durante su etapa en el club", "Anotó cuatro goles en un mismo partido en el Viejo Gasómetro", "Jugó un partido como delantero centro"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho curioso ocurrió en el partido decisivo del Torneo Clausura 1995 en Rosario entre Rosario Central y San Lorenzo?",
+    "respuesta_resumida": "A los 77 minutos, tras el gol de Esteban González, un hincha azulgrana saltó al campo y le dio un abrazo histórico al autor del gol mientras miles de hinchas colmaban la tribuna visitante.",
+    "respuesta_ampliada": "Más de 30.000 simpatizantes de San Lorenzo viajaron a Rosario el 25 de junio de 1995 para presenciar el fin de 21 años sin vueltas olímpicas.",
+    "opciones": ["Más de 30.000 hinchas viajaron a Rosario y celebraron el gol agónico de Esteban González", "El partido se definió por lanzamiento de moneda", "San Lorenzo jugó con camiseta totalmente blanca"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero Bernardo Romeo en el último partido del Torneo Clausura 2001 frente a Unión de Santa Fe en el Nuevo Gasómetro?",
+    "respuesta_resumida": "Anotó dos goles en el triunfo 2-1 que aseguró el récord de 47 puntos y se consagró goleador del campeonato con 15 tantos.",
+    "respuesta_ampliada": "El 10 de junio de 2001, con un Nuevo Gasómetro desbordado, Bernardo Romeo selló con su doblete una campaña inolvidable.",
+    "opciones": ["Marcó un doblete ante Unión para asegurar el récord de 47 puntos", "Erró tres penales en el mismo partido", "Se lesionó en el calentamiento y no pudo jugar"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué al mediocampista Leandro 'Pipi' Romagnoli le dicen 'Pipi' desde niño?",
+    "respuesta_resumida": "Por un apodo familiar de su infancia en el barrio, mucho antes de debutar en las inferiores de San Lorenzo.",
+    "respuesta_ampliada": "Debutó en Primera División en diciembre de 1998 con apenas 17 años y se convirtió en el jugador más ganador en la historia del club.",
+    "opciones": ["Por un apodo familiar de su infancia", "Por el personaje de televisión Pipi Calzaslargas", "Porque jugaba con el número 11 en la espalda"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió durante la campaña de San Lorenzo en la Primera B en 1982 cuando jugó en el Estadio Monumental?",
+    "respuesta_resumida": "San Lorenzo llevó más de 70.000 espectadores como local en cancha de River Plate frente a Tigre en un partido de Segunda División, récord histórico en el ascenso mundial.",
+    "respuesta_ampliada": "En 1982 San Lorenzo agotó entradas en todos los estadios de Buenos Aires, demostrando una convocatoria superior a cualquier equipo de Primera.",
+    "opciones": ["Llevó más de 70.000 personas en un partido de Segunda División en el Monumental", "Jugó todos sus partidos a las 8 de la mañana", "Ascendió sin empatar ni perder un solo partido"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué cábala mantuvo el técnico Edgardo Bauza durante toda la Copa Libertadores 2014?",
+    "respuesta_resumida": "Usar exactamente la misma camisa celeste y traje oscuro en todos los partidos decisivos desde los octavos de final hasta la final en el Nuevo Gasómetro.",
+    "respuesta_ampliada": "El 'Patón' Bauza respetó su indumentaria de la suerte durante toda la fase eliminatoria hasta levantar la ansiada copa.",
+    "opciones": ["Usar siempre la misma camisa celeste y traje en los partidos decisivos", "Entrar siempre último al campo de juego", "Comer un caramelo de menta antes de cada penal"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el mediocampista Néstor Ortigoza al momento de patear el penal decisivo en la final de la Copa Libertadores 2014?",
+    "respuesta_resumida": "A pesar de que el arquero Ignacio Don intentó distraerlo, Ortigoza definió suavemente junto al palo izquierdo convirtiendo uno de los penales más icónicos de la historia del club.",
+    "respuesta_ampliada": "A lo largo de su carrera en San Lorenzo, Néstor Ortigoza mantuvo una efectividad cercana al 95% en ejecuciones desde los doce pasos.",
+    "opciones": ["Definió con total frialdad junto al palo izquierdo pese a las distracciones", "Lo pateó a lo Panenka por el centro del arco", "Rebotó en el travesaño y entró tras dar en el arquero"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero José Sanfilippo en el Campeonato de 1960 cuando San Lorenzo visitó a Boca Juniors en La Bombonera?",
+    "respuesta_resumida": "Convirtió los cuatro goles de San Lorenzo en un recordado partido que terminó 4-3 o 4-2, consolidándose como el terror de los arqueros rivales.",
+    "respuesta_ampliada": "José Sanfilippo anotó 120 goles en apenas cuatro temporadas (1958-1961), un promedio cercano a un gol por partido.",
+    "opciones": ["Anotó cuatro goles en un mismo partido clásico", "Atajó un penal en los últimos minutos", "Marcó tres goles olímpicos en el mismo torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué el puntero derecho de 'Los Carasucias' de 1964 era apodado 'El Manco' Casa?",
+    "respuesta_resumida": "Porque Victorio Casa sufrió la amputación de su brazo derecho tras un accidente automovilístico en 1965, pero volvió a jugar profesionalmente al fútbol con enorme coraje.",
+    "respuesta_ampliada": "Victorio Casa fue un ejemplo de superación en el fútbol argentino, regresando a las canchas tras aquel accidente y recibiendo el respeto de todas las hinchadas.",
+    "opciones": ["Volvió a jugar en Primera División tras sufrir la amputación de un brazo", "Jugaba siempre con un brazo vendado por cábala", "Solo remataba al arco con la pierna izquierda"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso incidente ocurrió en la semifinal de vuelta de la Copa Libertadores 2014 en La Paz (Bolivia) frente a Bolívar?",
+    "respuesta_resumida": "San Lorenzo perdió 1-0 en los 3.600 metros de altura pero clasificó cómodamente a la final gracias al 5-0 conseguido en Buenos Aires.",
+    "respuesta_ampliada": "Tras casi medio siglo de espera desde 1960, San Lorenzo alcanzó finalmente su primera final de Copa Libertadores en julio de 2014.",
+    "opciones": ["Clasificó a su primera final de Libertadores tras defender el 5-0 en la altura de La Paz", "Ganó 3-0 en La Paz con goles de arquero", "El partido se suspendió por nevada"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado festejo realizó el delantero uruguayo Sebastián 'Loco' Abreu cuando jugaba en San Lorenzo en 2000-2001?",
+    "respuesta_resumida": "Celebraba cada gol mostrando remeras debajo de la camiseta con mensajes dedicados a su familia, sus amigos y la hinchada azulgrana.",
+    "respuesta_ampliada": "Sebastián Abreu marcó 40 goles en 75 partidos en San Lorenzo, siendo figura clave en el título del Torneo Clausura 2001.",
+    "opciones": ["Mostraba remeras con mensajes dedicados debajo de la casaca", "Daba una vuelta olímpica cada vez que anotaba", "Se subía al alambrado con una bandera uruguaya"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota une al Papa Francisco con el plantel campeón del Campeonato de 1946 de San Lorenzo?",
+    "respuesta_resumida": "De niño iba todos los domingos con su padre al Viejo Gasómetro y recitaba de memoria la formación titular de 1946 (Blazina; Vanzini, Basso; Zubieta, Grecco, Colombo; Imbelloni, Farro, Pontoni, Martino y Silva).",
+    "respuesta_ampliada": "El propio Papa Francisco contó en varias entrevistas que su gol más recordado de la infancia fue uno de René Pontoni en el campeonato de 1946.",
+    "opciones": ["Recitaba de memoria la formación titular campeona de 1946", "Fue aguatero en el Viejo Gasómetro", "Diseñó el escudo del centenario"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el trofeo de la Copa Libertadores 2014 durante los festejos en el Nuevo Gasómetro?",
+    "respuesta_resumida": "El capitán Leandro 'Pipi' Romagnoli y Juan Mercier levantaron juntos la copa en el podio tras haber estado ambos en el club en momentos muy difíciles años antes.",
+    "respuesta_ampliada": "Para Leandro Romagnoli, quien había regresado al club para salvarlo del descenso en 2012, levantar la Copa Libertadores en 2014 fue la culminación perfecta de su carrera.",
+    "opciones": ["Romagnoli y Mercier levantaron juntos la copa en el Nuevo Gasómetro", "Se cayó al foso perimetral durante la vuelta olímpica", "La levantó primero el entrenador rival"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué delantero de San Lorenzo anotó un gol olímpico en el Torneo Clausura 1995 o Apertura 1998 que quedó grabado en la retina azulgrana?",
+    "respuesta_resumida": "Néstor 'Pipo' Gorosito (famoso por sus goles de tiro libre y córner cerrado) y Leandro Romagnoli.",
+    "respuesta_ampliada": "La calidad técnica de enganches históricos como Gorosito y Romagnoli marcó la identidad creativa del mediocampo de Boedo.",
+    "opciones": ["Néstor Gorosito y Leandro Romagnoli", "Blas Giunta", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho singular ocurrió en el partido entre San Lorenzo y Boca Juniors en el Torneo Apertura 2008 en cancha de Racing (triangular final)?",
+    "respuesta_resumida": "San Lorenzo sufrió las expulsiones de Gastón Aguirre y Gonzalo Bergessio sobre el final y terminó cayendo 3-1 en un duelo muy polémico.",
+    "respuesta_ampliada": "A pesar de haber empatado en el primer puesto de la tabla general con 39 puntos, el sistema de desempate en triangular dejó a San Lorenzo en el segundo lugar.",
+    "opciones": ["Sufrió expulsiones sobre el final en el triangular de desempate", "Ganó el partido pero perdió por escritorio", "Se suspendió por corte de luz"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué delantero de San Lorenzo marcó 60 goles en 1975 superando el récord histórico de Arsenio Erico en un mismo año calendario?",
+    "respuesta_resumida": "Héctor 'Gringo' Scotta (anotó 60 goles oficiales entre el Metropolitano y el Nacional de 1975).",
+    "respuesta_ampliada": "La potencia de disparo de Scotta era tan temida que muchos arqueros preferían apartarse de la barrera cuando ejecutaba tiros libres al borde del área.",
+    "opciones": ["Héctor Scotta", "Rodolfo Fischer", "José Sanfilippo"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1915 San Lorenzo estuvo a punto de perder su afiliación antes de ascender a Primera División?",
+    "respuesta_resumida": "Porque no tenía cancha propia reglamentaria y debió conseguir de urgencia el campo de Martínez antes de construir el Viejo Gasómetro en 1916.",
+    "respuesta_ampliada": "La perseverancia de sus jóvenes fundadores y del padre Lorenzo Massa permitió superar los obstáculos iniciales y consolidar al club entre los grandes.",
+    "opciones": ["Por falta de campo de juego propio reglamentario antes de 1916", "Por usar colores prohibidos por la liga", "Porque sus jugadores eran todos menores de 15 años"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol de Gonzalo Bergessio en el Monumental en 2008 es considerado uno de los más gritados en la historia moderna de San Lorenzo?",
+    "respuesta_resumida": "El empate 2-2 en el minuto 75 jugando con nueve hombres frente a River Plate para eliminarlo de la Copa Libertadores.",
+    "respuesta_ampliada": "Aquella noche del 8 de mayo de 2008 quedó bautizada por los hinchas azulgranas como 'El Silencio Atroz'.",
+    "opciones": ["El 2-2 ante River en el Monumental con 9 jugadores en 2008", "Un gol de chilena en la final de 2014", "Un penal picado ante Huracán"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al plantel de San Lorenzo en el partido de vuelta de la final de la Copa Libertadores 2014 minutos antes de salir al campo?",
+    "respuesta_resumida": "Recibieron un mensaje especial de aliento desde el Vaticano enviado por el Papa Francisco.",
+    "respuesta_ampliada": "La conexión espiritual e histórica entre el Sumo Pontífice y el club de sus amores acompañó toda la campaña campeona de 2014.",
+    "opciones": ["Recibieron un mensaje de aliento del Papa Francisco", "Tuvieron que cambiar las camisetas por lluvia", "Ingresaron acompañados por exjugadores de 1908"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso récord comparte San Lorenzo en el Torneo Metropolitano de 1968?",
+    "respuesta_resumida": "Fue el primer club en la historia del profesionalismo argentino en consagrarse campeón invicto (16 victorias y 8 empates en 24 partidos).",
+    "respuesta_ampliada": "El equipo de 'Los Matadores' marcó una bisagra histórica al demostrar que se podía ganar un torneo profesional sin conocer la derrota.",
+    "opciones": ["Primer campeón invicto del profesionalismo argentino (1968)", "Campeón con menor cantidad de goles a favor", "Campeón sin ganar ningún partido de visitante"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de San Lorenzo fue campeón de la Copa Libertadores 2014 y luego campeón del mundo en Qatar 2022 y de América en 2021?",
+    "respuesta_resumida": "Ángel Correa.",
+    "respuesta_ampliada": "Surgido de la cantera azulgrana en la Ciudad Deportiva del Bajo Flores, Ángel Correa debutó en 2013 con apenas 18 años y llevó el sello formativo de Boedo hasta la conquista de la tercera estrella mundialista.",
+    "opciones": ["Ángel Correa", "Julián Álvarez", "Paulo Dybala"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de San Lorenzo disputó 17 partidos con la Selección Argentina, ganó la Copa América 1975 (participó en el ciclo) y jugó el Mundial de Alemania 1974?",
+    "respuesta_resumida": "Roberto 'Oveja' Telch (surgido íntegramente de las inferiores de San Lorenzo).",
+    "respuesta_ampliada": "Roberto Telch representó a la Selección Argentina entre 1964 y 1974, disputando la Copa del Mundo de Alemania Federal 1974 junto a otros compañeros campeones en Boedo.",
+    "opciones": ["Roberto Telch", "Jorge Olguín", "Héctor Scotta"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral surgido de San Lorenzo fue titular indiscutido de la Selección Argentina campeona del mundo en 1978?",
+    "respuesta_resumida": "Jorge Mario Olguín.",
+    "respuesta_ampliada": "Formado en las inferiores de San Lorenzo (debutó en 1971), Jorge Olguín jugó todos los minutos de la Copa Mundial de Argentina 1978, siendo el lateral derecho titular del equipo de César Luis Menotti.",
+    "opciones": ["Jorge Olguín", "Alberto Tarantini", "Luis Galván"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en San Lorenzo brilló en el Mundial de Suecia 1958 y en la Copa América 1962 con la Selección Argentina, anotando 21 goles en 29 partidos internacionales?",
+    "respuesta_resumida": "José Francisco Sanfilippo.",
+    "respuesta_ampliada": "José Sanfilippo posee uno de los mejores promedios de gol en la historia de la Selección Argentina (0,72 goles por partido), disputando dos Copas del Mundo (1958 y 1962).",
+    "opciones": ["José Francisco Sanfilippo", "Rinaldo Martino", "René Pontoni"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en San Lorenzo disputó los Mundiales de Estados Unidos 1994 y Francia 1998 con la Selección Argentina?",
+    "respuesta_resumida": "Oscar Ruggeri (surgido en Boca y campeón en San Lorenzo en 1995) y Néstor Lorenzo / José Chamot / Walter Kannemann (formado en San Lorenzo y seleccionado argentino).",
+    "respuesta_ampliada": "Walter Kannemann se formó íntegramente en las divisiones juveniles de San Lorenzo, ganó la Copa Libertadores 2014 y fue convocado regularmente a la Selección Mayor entre 2018 y 2020.",
+    "opciones": ["Walter Kannemann", "Nicolás Otamendi", "Germán Pezzella"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de San Lorenzo ganó el Mundial Sub-20 de Argentina 2001 como máxima figura del torneo?",
+    "respuesta_resumida": "Leandro 'Pipi' Romagnoli (y Fabricio Coloccini, también formado en San Lorenzo y campeón Sub-20 en 2001).",
+    "respuesta_ampliada": "Tanto Leandro Romagnoli como Fabricio Coloccini surgieron de las inferiores de San Lorenzo y fueron piezas fundamentales de la Selección Sub-20 campeona mundial en Buenos Aires 2001.",
+    "opciones": ["Leandro Romagnoli y Fabricio Coloccini", "Javier Saviola y Andrés D'Alessandro", "Maxi Rodríguez y Nicolás Burdisso"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de San Lorenzo disputó el Mundial de Alemania 2006 y ganó la medalla de oro olímpica en Atenas 2004?",
+    "respuesta_resumida": "Fabricio Coloccini.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de San Lorenzo (donde también regresó en 2016 para retirarse), Fabricio Coloccini jugó 39 partidos con la Selección Mayor y ganó el oro en Atenas 2004.",
+    "opciones": ["Fabricio Coloccini", "Gabriel Heinze", "Roberto Ayala"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral derecho formado en San Lorenzo brilló en el Sevilla de España y disputó el Mundial de Brasil 2014 y la Copa América 2015 con Argentina?",
+    "respuesta_resumida": "Pablo Zabaleta.",
+    "respuesta_ampliada": "Formado desde niño en las inferiores de San Lorenzo, Pablo Zabaleta debutó en 2002, ganó el Mundial Sub-20 de 2005 como capitán y el oro olímpico en Pekín 2008, además de ser subcampeón mundial en 2014.",
+    "opciones": ["Pablo Zabaleta", "Marcos Rojo", "Ezequiel Garay"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de San Lorenzo fue goleador de la Copa América 1945 y 1946 con la Selección Argentina?",
+    "respuesta_resumida": "Rinaldo Martino y René Pontoni (ambos estrellas del campeón de 1946).",
+    "respuesta_ampliada": "René Pontoni anotó 19 goles en 19 partidos con la Selección Argentina (1 gol por encuentro), siendo figura clave en los Campeonatos Sudamericanos de 1945, 1946 y 1947.",
+    "opciones": ["René Pontoni y Rinaldo Martino", "José Manuel Moreno y Adolfo Pedernera", "Herminio Masantonio y Vicente de la Mata"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero consolidado en San Lorenzo ganó la medalla de oro olímpica en Pekín 2008 y fue subcampeón mundial en Brasil 2014?",
+    "respuesta_resumida": "Ezequiel 'Pocho' Lavezzi.",
+    "respuesta_ampliada": "Tras consagrarse campeón con San Lorenzo en el Clausura 2007, Ezequiel Lavezzi disputó 51 partidos con la Selección Argentina, siendo titular en la final del Mundial de Brasil 2014.",
+    "opciones": ["Ezequiel Lavezzi", "Rodrigo Palacio", "Sergio Agüero"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo formado en San Lorenzo disputó las Eliminatorias Sudamericanas y amistosos con la Selección Argentina entre 2015 y 2017?",
+    "respuesta_resumida": "Emmanuel Mas.",
+    "respuesta_ampliada": "Campeón de América con San Lorenzo en 2014, Emmanuel Mas se consolidó en el lateral izquierdo y fue convocado regularmente a la Selección Mayor durante el ciclo 2015-2017.",
+    "opciones": ["Emmanuel Mas", "Julio Buffarini", "Nicolás Tagliafico"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en San Lorenzo integró el plantel argentino en los Juegos Olímpicos de París 2024 y las selecciones juveniles?",
+    "respuesta_resumida": "Gonzalo Luján (formado en las divisiones inferiores de San Lorenzo y representante en París 2024).",
+    "respuesta_ampliada": "Gonzalo Luján surgió de la cantera azulgrana y fue convocado por Javier Mascherano para disputar el Preolímpico y los Juegos Olímpicos de París 2024.",
+    "opciones": ["Gonzalo Luján", "Marco Di Cesare", "Nicolás Otamendi"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en San Lorenzo fue goleador del Preolímpico Sub-23 de 2020 y disputó los Juegos Olímpicos de Tokio 2020?",
+    "respuesta_resumida": "Adolfo Gaich.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de San Lorenzo, Adolfo Gaich debutó en 2018, brilló en las selecciones juveniles Sub-20 y Sub-23 y debutó en la Selección Mayor en 2019.",
+    "opciones": ["Adolfo Gaich", "Matías Palacios", "Agustín Hausch"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista surgido de San Lorenzo fue capitán de la Selección Argentina en los Mundiales de 1962 y 1966?",
+    "respuesta_resumida": "Rafael Albrecht (disputó ambos mundiales como titular en la defensa) y José Varacka / Oscar Rossi.",
+    "respuesta_ampliada": "San Lorenzo aportó figuras esenciales a la Selección Argentina en los Mundiales de Chile 1962 e Inglaterra 1966, incluyendo a Rafael Albrecht, José Sanfilippo, Oscar Rossi y Mario Chaldú.",
+    "opciones": ["Rafael Albrecht y Oscar Rossi", "Antonio Rattín y Silvio Marzolini", "Roberto Perfumo y Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué jugador formado en San Lorenzo ganó la Copa América 1991 y 1993 con la Selección Argentina tras brillar en 'Los Camboyanos'?",
+    "respuesta_resumida": "Leonardo Rodríguez (surgido en Lanús y consagrado en San Lorenzo entre 1990 y 1991) y Blas Giunta (campeón de América en 1991).",
+    "respuesta_ampliada": "Tanto Blas Giunta como Leonardo Rodríguez fueron figuras clave en la Selección de Alfio Basile que conquistó la Copa América 1991 en Chile.",
+    "opciones": ["Blas Giunta y Leonardo Rodríguez", "Diego Simeone y Fernando Redondo", "Gabriel Batistuta y Claudio Caniggia"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo izquierdo de San Lorenzo integró el plantel argentino campeón del mundo en 1978?",
+    "respuesta_resumida": "Oscar Alberto 'Negro' Ortiz (formado en San Lorenzo, campeón en 1972 y 1974 y titular en la final del Mundial 1978).",
+    "respuesta_ampliada": "Surgido de las inferiores de San Lorenzo (debutó en 1971), Oscar Ortiz fue titular en la final ante Países Bajos en el Monumental en junio de 1978.",
+    "opciones": ["Oscar Alberto Ortiz", "René Houseman", "Daniel Bertoni"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en San Lorenzo fue figura en el Mundial Sub-20 de Canadá 2007 y jugó en el fútbol europeo?",
+    "respuesta_resumida": "Alejandro 'Papu' Gómez (surgido en Arsenal y figura en San Lorenzo) y Bruno Centeno / Germán Voboril (formados en San Lorenzo y campeones Sub-20 en 2007).",
+    "respuesta_ampliada": "El arquero Bruno Centeno y el lateral Germán Voboril, ambos formados en las divisiones juveniles de San Lorenzo, integraron el plantel campeón mundial Sub-20 en Canadá 2007.",
+    "opciones": ["Bruno Centeno y Germán Voboril", "Sergio Romero y Éver Banega", "Ángel Di María y Lautaro Acosta"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de San Lorenzo fue capitán del equipo campeón en 2007 y convocado a la Selección Argentina por Alfio Basile y Diego Maradona?",
+    "respuesta_resumida": "Cristian 'Lobo' Ledesma (surgido en Argentinos Juniors y figura en San Lorenzo) y Jonathan Bottinelli / Gonzalo Bergessio.",
+    "respuesta_ampliada": "El zaguero Jonathan Bottinelli, formado íntegramente en las inferiores de San Lorenzo y campeón del Clausura 2007, disputó partidos oficiales con la Selección Mayor.",
+    "opciones": ["Jonathan Bottinelli", "Fabricio Coloccini", "Marcos Senesi"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de las inferiores de San Lorenzo triunfó en el Feyenoord y la Premier League inglesa y debutó en la Selección Argentina en 2022?",
+    "respuesta_resumida": "Marcos Senesi.",
+    "respuesta_ampliada": "Formado en las divisiones juveniles de San Lorenzo desde los 12 años, Marcos Senesi debutó en Primera en 2016 y llegó a la Selección Mayor de Lionel Scaloni.",
+    "opciones": ["Marcos Senesi", "Lisandro Martínez", "Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en San Lorenzo disputó el Mundial Sub-20 de 2001 y fue convocado a la Selección Mayor?",
+    "respuesta_resumida": "Sebastián Saja (formado íntegramente en San Lorenzo, campeón del Clausura 2001, Mercosur 2001 y Sudamericana 2002).",
+    "respuesta_ampliada": "Sebastián Saja surgió de la cantera azulgrana y atajó en la Selección Mayor durante el ciclo de Marcelo Bielsa.",
+    "opciones": ["Sebastián Saja", "Agustín Orion", "Sebastián Torrico"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en San Lorenzo jugó en la década de 1920 los Juegos Olímpicos de Ámsterdam 1928 y ganó dos Campeonatos Sudamericanos con Argentina?",
+    "respuesta_resumida": "Alfredo Carricaberry.",
+    "respuesta_ampliada": "Puntero derecho histórico de San Lorenzo entre 1920 y 1930 (anotó 104 goles en el club), Alfredo Carricaberry ganó la medalla de plata olímpica en 1928 y los Sudamericanos de 1927 y 1929.",
+    "opciones": ["Alfredo Carricaberry", "Luis Monti", "Juan Maglio"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en San Lorenzo fue figura de la Selección Argentina en el Mundial de Uruguay 1930 y luego campeón mundial con Italia en 1934?",
+    "respuesta_resumida": "Luis Felipe Monti.",
+    "respuesta_ampliada": "Luis Monti es el único futbolista en la historia de los mundiales que disputó dos finales de Copa del Mundo defendiendo a dos selecciones diferentes (Argentina 1930 e Italia 1934).",
+    "opciones": ["Luis Monti", "Raimundo Orsi", "Enrique Guaita"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de formación de divisiones inferiores de San Lorenzo de Almagro?",
+    "respuesta_resumida": "En la Ciudad Deportiva del Bajo Flores (Avenida Fernández de la Cruz y Varela).",
+    "respuesta_ampliada": "Inaugurada en la década de 1960, la Ciudad Deportiva cuenta con múltiples canchas de entrenamiento y pensión juvenil de donde surgieron figuras como Romagnoli, Zabaleta, Coloccini, Correa y Senesi.",
+    "opciones": ["En la Ciudad Deportiva del Bajo Flores", "En Ezeiza", "En Villa Domínico"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de San Lorenzo fue campeón del Mundial Sub-20 de Malasia 1997 junto a Juan Román Riquelme y Pablo Aimar?",
+    "respuesta_resumida": "Sebastián 'Chirola' Romero (surgido en Gimnasia) y Walter Samuel (surgido en Newell's); de San Lorenzo surgió Diego Placente (formado en Argentinos y figura en San Lorenzo en 2010) y Eduardo Tuzzio.",
+    "respuesta_ampliada": "Eduardo Tuzzio se formó en las inferiores de San Lorenzo, ganó tres títulos en el club y también integró convocatorias de la Selección Mayor.",
+    "opciones": ["Eduardo Tuzzio", "Pablo Zabaleta", "Fabricio Coloccini"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué resumen refleja el aporte histórico de San Lorenzo al fútbol argentino y mundial?",
+    "respuesta_resumida": "Cuna de 'Los Matadores', 'El Terceto de Oro', campeones mundiales en 1978, 1986 y 2022, y el único club argentino con un Papa como socio activo.",
+    "respuesta_ampliada": "Desde el Oratorio San Antonio en 1908 hasta la conquista de América en 2014 y el regreso a Boedo, San Lorenzo ocupa un lugar irrepetible en la cultura deportiva argentina.",
+    "opciones": ["Un club único por su mística popular, títulos históricos y pertenencia barrial", "Un club fundado exclusivamente por ferroviarios ingleses", "Un club sin participaciones internacionales"],
+    "correcta": 0
+  }
+]
+

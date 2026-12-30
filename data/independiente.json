@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Independiente?",
+    "respuesta_resumida": "El 1 de enero de 1905 (con reunión previa el 4 de agosto de 1904).",
+    "respuesta_ampliada": "Aunque el acta fundacional definitiva se firmó el 1 de enero de 1905, el movimiento nació el 4 de agosto de 1904 cuando un grupo de jóvenes empleados de la tienda 'A la Ciudad de Londres' decidió separarse del club Maipú Banfield.",
+    "opciones": ["1 de enero de 1905 (origen el 4 de agosto de 1904)", "25 de marzo de 1903", "15 de agosto de 1905"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué motivo se eligió el nombre 'Independiente' al fundar la institución?",
+    "respuesta_resumida": "Porque los jóvenes fundadores se independizaron del Maipú Banfield Football Club.",
+    "respuesta_ampliada": "En el Maipú Banfield solo dejaban jugar a los socios mayores y relegaban a los cadetes más jóvenes a pagar cuotas sin entrar a la cancha; al reunirse en un almacén de la calle Victoria (hoy Hipólito Yrigoyen), decidieron fundar su propio club libre e 'Independiente'.",
+    "opciones": ["Por independizarse del Maipú Banfield FC", "En homenaje a la Independencia Argentina de 1816", "Por un club homónimo de Inglaterra"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Independiente?",
+    "respuesta_resumida": "Arístides Langone.",
+    "respuesta_ampliada": "En la asamblea del 1 de enero de 1905, Arístides Langone fue designado como el primer presidente del club, acompañado por Rosendo Degiorgi como primer capitán del equipo.",
+    "opciones": ["Arístides Langone", "Rosendo Degiorgi", "Antonio Sande"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué color era la camiseta original de Independiente entre 1905 y 1908?",
+    "respuesta_resumida": "Blanca con un bolsillo azul sobre el pecho.",
+    "respuesta_ampliada": "Inspirada en el escudo del St. Andrew's Scots School, la primera casaca del 'Independiente Football Club' era blanca con un bolsillo azul marino en el pecho izquierdo donde lucían las siglas 'I.F.C.'.",
+    "opciones": ["Blanca con bolsillo azul", "Roja y blanca a bastones", "Azul marino con cuello blanco"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué equipo inglés se inspiró el presidente Arístides Langone para adoptar la camiseta roja en 1908?",
+    "respuesta_resumida": "Del Nottingham Forest (tras verlo jugar en una gira por Buenos Aires en 1905).",
+    "respuesta_ampliada": "Cautivado por el juego y la casaca escarlata del Nottingham Forest durante su visita a Argentina en 1905, Arístides Langone impulsó el cambio definitivo al color rojo en 1908.",
+    "opciones": ["Nottingham Forest", "Liverpool FC", "Arsenal FC"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué barrio de la Ciudad de Buenos Aires nació Independiente antes de mudarse definitivamente a Avellaneda?",
+    "respuesta_resumida": "En el barrio de Monserrat (centro porteño).",
+    "respuesta_ampliada": "Los fundadores trabajaban en la tienda 'A la Ciudad de Londres' (Perú y Victoria, Monserrat) y tuvieron sus primeras canchas en la Capital Federal hasta instalarse en Crucecita, Avellaneda, en 1907.",
+    "opciones": ["Monserrat", "Boedo", "La Boca"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año se trasladó Independiente a la ciudad de Avellaneda?",
+    "respuesta_resumida": "En 1907 (en el predio de Manuel Ocantos y Camacho, Crucecita).",
+    "respuesta_ampliada": "Tras pasar por canchas en Flores, Palermo y La Paternal, en 1907 Independiente inauguró su campo de juego en Crucecita (Avellaneda), iniciando su histórica rivalidad barrial con Racing Club.",
+    "opciones": ["1907", "1905", "1912"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamó oficialmente el club en sus primeros años antes de adoptar 'Club Atlético Independiente'?",
+    "respuesta_resumida": "Independiente Football Club.",
+    "respuesta_ampliada": "Siguiendo la costumbre británica de principios del siglo XX, nació como 'Independiente Football Club' y años más tarde castellanizó su denominación a 'Club Atlético Independiente'.",
+    "opciones": ["Independiente Football Club", "Club Social Independiente", "Sporting Club Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Independiente por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1912.",
+    "respuesta_ampliada": "Tras disputar los torneos de ascenso desde 1907, Independiente debutó en la máxima categoría en 1912 en la flamante Federación Argentina de Football.",
+    "opciones": ["1912", "1908", "1915"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Independiente su primer campeonato de Primera División?",
+    "respuesta_resumida": "En 1922 (en la era amateur).",
+    "respuesta_ampliada": "Bajo la conducción de figuras como Manuel Seoane y Raimundo Orsi, Independiente obtuvo su primer título de liga en 1922 al ganar el torneo de la Asociación Amateurs de Football con 65 puntos.",
+    "opciones": ["1922", "1926", "1938"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el máximo goleador y gran ídolo de Independiente durante la década de 1920, apodado 'La Chancha'?",
+    "respuesta_resumida": "Manuel Seoane.",
+    "respuesta_ampliada": "Manuel Seoane marcó 241 goles oficiales con la camiseta de Independiente, siendo pieza fundamental en los títulos de 1922 y 1926 y goleador histórico del club en la era amateur.",
+    "opciones": ["Manuel Seoane", "Raimundo Orsi", "Luis Ravaschino"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó Independiente en 1928 al inaugurar su estadio de la calle Alsina y Cordero?",
+    "respuesta_resumida": "Construyó el primer estadio de cemento armado de Sudamérica (La Doble Visera).",
+    "respuesta_ampliada": "El 4 de marzo de 1928, con un amistoso ante Peñarol de Montevideo (2-2), Independiente inauguró el primer estadio de hormigón armado de América del Sur, conocido luego como 'La Doble Visera'.",
+    "opciones": ["Inauguró el primer estadio de cemento de Sudamérica", "Instaló el primer tablero electrónico", "Jugó el primer partido nocturno con luz artificial"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ganó Independiente su primer título de Primera División en la era profesional?",
+    "respuesta_resumida": "En 1938 (y repitió en 1939, logrando el bicampeonato).",
+    "respuesta_ampliada": "Con una delantera inolvidable integrada por Vilariño, De la Mata, Erico, Sastre y Zorrilla, Independiente conquistó el torneo de 1938 anotando 115 goles en 32 partidos.",
+    "opciones": ["1938", "1931", "1948"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué periodista surgió el apodo 'Los Diablos Rojos' para identificar a Independiente?",
+    "respuesta_resumida": "De Hugo Marini (jefe de deportes del diario Crítica en 1926).",
+    "respuesta_ampliada": "Impresionado por la velocidad, el juego diabólico y las camisetas rojas de la delantera formada por Canaveri, Lalín, Ravaschino, Seoane y Orsi en el campeonato invicto de 1926, Hugo Marini los bautizó 'Los Diablos Rojos'.",
+    "opciones": ["Hugo Marini (diario Crítica)", "Borocotó (El Gráfico)", "Dante Panzeri"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero paraguayo fichado por Independiente en 1934 se convirtió en el máximo goleador histórico del fútbol argentino?",
+    "respuesta_resumida": "Arsenio Erico (295 goles oficiales en Primera División).",
+    "respuesta_ampliada": "Conocido como 'El Saltarín Rojo', Arsenio Erico convirtió 295 goles oficiales con la camiseta de Independiente entre 1934 y 1946, récord que aún permanece vigente en la historia del fútbol argentino.",
+    "opciones": ["Arsenio Erico", "Antonio Sastre", "Vicente de la Mata"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Independiente su primera Copa Libertadores de América, siendo el primer club argentino en lograrlo?",
+    "respuesta_resumida": "En 1964.",
+    "respuesta_ampliada": "En agosto de 1964, tras vencer a Nacional de Montevideo en la final (0-0 en Uruguay y 1-0 en Avellaneda con gol de Mario Rodríguez), Independiente se convirtió en el primer equipo argentino campeón de América.",
+    "opciones": ["1964", "1965", "1972"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué presidente de Independiente lideró la era dorada institucional y la construcción de La Doble Visera y el gimnasio Bottaro?",
+    "respuesta_resumida": "Pedro Canaveri (y luego Herminio Sande y Julio Grondona en distintas etapas).",
+    "respuesta_ampliada": "Pedro Canaveri fue jugador campeón y luego presidente clave en el crecimiento patrimonial del club en las décadas de 1920 y 1930, llegando también a presidir la AFA.",
+    "opciones": ["Pedro Canaveri", "Arístides Langone", "Néstor Grindetti"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer trofeo oficial nacional ganado por Independiente en su historia?",
+    "respuesta_resumida": "La Copa de Competencia Jockey Club de 1917.",
+    "respuesta_ampliada": "Antes de su primer campeonato de liga en 1922, Independiente obtuvo en 1917 la Copa de Competencia Jockey Club y la Copa de Honor Municipalidad de Buenos Aires en 1918.",
+    "opciones": ["Copa de Competencia Jockey Club (1917)", "Campeonato de Primera División (1922)", "Copa Ibarguren (1938)"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos años consecutivos permaneció Independiente en la Primera División desde su ascenso en 1912 hasta 2013?",
+    "respuesta_resumida": "101 años ininterrumpidos en la máxima categoría.",
+    "respuesta_ampliada": "Desde 1912 hasta junio de 2013, Independiente disputó más de un siglo sin interrupciones en Primera División, regresando a la máxima categoría tras apenas una temporada en junio de 2014.",
+    "opciones": ["101 años", "85 años", "94 años"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica gira internacional realizó Independiente en 1953 por Europa donde goleó 6-0 al Real Madrid de Alfredo Di Stéfano?",
+    "respuesta_resumida": "La gira europea de 1953-1954 (con el histórico 6-0 en Chamartín el 8 de diciembre de 1953).",
+    "respuesta_ampliada": "Con la célebre delantera Micheli, Cecconato, Lacasia, Grillo y Cruz, Independiente venció 6-0 al Real Madrid en Madrid y 2-1 al Benfica en Lisboa en una de las giras más recordadas del fútbol argentino.",
+    "opciones": ["La gira europea de 1953-1954", "La gira por México en 1948", "La gira por Asia en 1965"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De qué equipo amateur se nutrió Independiente en 1912 cuando varios jugadores de Alumni decidieron sumarse al club de Avellaneda?",
+    "respuesta_resumida": "Del legendario Alumni Athletic Club.",
+    "respuesta_ampliada": "Tras la disolución de Alumni en 1911, figuras como Ernesto Brown y Juan Dodds se incorporaron a Independiente aportando jerarquía y experiencia en su debut en Primera División.",
+    "opciones": ["Alumni Athletic Club", "Lomas Athletic", "Quilmes Athletic"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Independiente su primera Copa Intercontinental, consagrándose campeón del mundo a nivel de clubes?",
+    "respuesta_resumida": "En 1973 (en Roma, frente a la Juventus de Italia).",
+    "respuesta_ampliada": "El 28 de noviembre de 1973, en el Estadio Olímpico de Roma, Independiente derrotó 1-0 a la Juventus con un recordado gol de Ricardo Bochini tras pared con Daniel Bertoni.",
+    "opciones": ["1973", "1972", "1984"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llama la sede social histórica de Independiente ubicada en pleno centro de Avellaneda?",
+    "respuesta_resumida": "Sede Social de Avenida Mitre 470.",
+    "respuesta_ampliada": "Inaugurada en 1935 sobre la Avenida Bartolomé Mitre en Avellaneda, es el corazón institucional, administrativo y deportivo del club.",
+    "opciones": ["Avenida Mitre 470", "Calle Alsina 1050", "Avenida Belgrano 800"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué a Independiente se lo conoce en todo el continente como el 'Rey de Copas'?",
+    "respuesta_resumida": "Por ser el máximo ganador histórico de la Copa Libertadores (7 títulos) y acumular 18 títulos internacionales oficiales.",
+    "respuesta_ampliada": "Con 7 Copas Libertadores (incluyendo 4 consecutivas entre 1972 y 1975), 2 Intercontinentales, 3 Interamericanas, 2 Supercopas, 2 Sudamericanas, 1 Recopa y 1 Suruga Bank, Independiente forjó una mística copera única.",
+    "opciones": ["Por sus 7 Copas Libertadores y 18 títulos internacionales", "Por ganar 10 Copas Argentinas", "Por ser el primer campeón del profesionalismo"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero de Independiente anotó 47 goles en un solo campeonato (1937), marca récord absoluto en una temporada del fútbol argentino?",
+    "respuesta_resumida": "Arsenio Erico (47 goles en 34 partidos en 1937).",
+    "respuesta_ampliada": "En el torneo de 1937, Arsenio Erico estableció el récord insuperable de 47 tantos en una sola temporada oficial de Primera División, superando en 1938 esa marca con otros 43 goles.",
+    "opciones": ["Arsenio Erico", "Manuel Seoane", "Antonio Sastre"],
+    "correcta": 0
+  },
+ {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de Primera División (era amateur y profesional) ha conquistado Independiente?",
+    "respuesta_resumida": "16 campeonatos de Primera División (2 amateurs y 14 profesionales).",
+    "respuesta_ampliada": "Independiente ganó los torneos amateurs de 1922 y 1926, y los campeonatos profesionales de 1938, 1939, 1948, 1960, 1963, Nacional 1967, Metropolitano 1970, Metropolitano 1971, Nacional 1977, Nacional 1978, Metropolitano 1983, 1988/89, Clausura 1994 y Apertura 2002.",
+    "opciones": ["16 títulos de liga", "14 títulos de liga", "18 títulos de liga"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Libertadores de América ganó Independiente, récord absoluto de la competición?",
+    "respuesta_resumida": "7 Copas Libertadores (1964, 1965, 1972, 1973, 1974, 1975 y 1984).",
+    "respuesta_ampliada": "Independiente disputó 7 finales de Copa Libertadores y las ganó todas, manteniendo un invicto histórico en finales del máximo torneo continental.",
+    "opciones": ["7 Copas Libertadores", "6 Copas Libertadores", "8 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hazaña única en la historia del fútbol mundial logró Independiente en la Copa Libertadores entre 1972 y 1975?",
+    "respuesta_resumida": "Ganó 4 Copas Libertadores consecutivas (tetracampeón de América).",
+    "respuesta_ampliada": "Bajo distintos entrenadores y renovando piezas clave, Independiente conquistó las ediciones de 1972 (ante Universitario), 1973 (ante Colo-Colo), 1974 (ante São Paulo) y 1975 (ante Unión Española), marca jamás igualada.",
+    "opciones": ["4 Copas Libertadores consecutivas (1972-1975)", "3 Copas Libertadores consecutivas", "Ganar todas las ediciones de la década de 1970"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Intercontinentales ganó Independiente a lo largo de su historia?",
+    "respuesta_resumida": "2 Copas Intercontinentales (1973 y 1984).",
+    "respuesta_ampliada": "Independiente se consagró campeón mundial de clubes en 1973 venciendo 1-0 a la Juventus en Roma y en 1984 derrotando 1-0 al Liverpool en Tokio con gol de José Percudani.",
+    "opciones": ["2 Copas Intercontinentales (1973 y 1984)", "1 Copa Intercontinental (1973)", "3 Copas Intercontinentales"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos internacionales oficiales reconocidos por CONMEBOL/FIFA posee Independiente en total?",
+    "respuesta_resumida": "18 títulos internacionales oficiales.",
+    "respuesta_ampliada": "Su vitrina internacional incluye 7 Copas Libertadores, 2 Intercontinentales, 3 Interamericanas, 2 Supercopas Sudamericanas, 2 Copas Sudamericanas, 1 Recopa Sudamericana y 1 Copa Suruga Bank.",
+    "opciones": ["18 títulos internacionales", "16 títulos internacionales", "20 títulos internacionales"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué años conquistó Independiente la Copa Sudamericana?",
+    "respuesta_resumida": "En 2010 y en 2017.",
+    "respuesta_ampliada": "En 2010 venció por penales a Goiás en Avellaneda con Antonio Mohamed como DT, y en 2017 se consagró campeón en el Estadio Maracaná frente a Flamengo bajo la dirección de Ariel Holan.",
+    "opciones": ["2010 y 2017", "2002 y 2010", "2017 y 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué heroica hazaña protagonizó Independiente en Córdoba el 25 de enero de 1978 para ganar el Campeonato Nacional 1977?",
+    "respuesta_resumida": "Empató 2-2 ante Talleres con 8 jugadores en cancha (tras tres expulsiones) y salió campeón.",
+    "respuesta_ampliada": "Con goles de Norberto Outes y Ricardo Bochini a los 83 minutos tras el polémico arbitraje de Roberto Barreiro que expulsó a Trossero, Galván y Larrosa, Independiente logró el empate heroico con ocho futbolistas para dar la vuelta olímpica.",
+    "opciones": ["Empató 2-2 con 8 jugadores ante Talleres en Córdoba", "Ganó 3-0 con tres penales atajados", "Remontó un 3-0 en los últimos cinco minutos"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Independiente el título del Metropolitano 1970 en la última fecha del torneo?",
+    "respuesta_resumida": "Venciendo 3-2 a Racing en el Cilindro de Avellaneda.",
+    "respuesta_ampliada": "El 27 de julio de 1970, en un clásico vibrante en cancha de Racing, Independiente ganó 3-2 con goles de Tarabini, Yazalde y Maglioni para consagrarse campeón por diferencia de gol sobre River Plate.",
+    "opciones": ["Venciendo 3-2 a Racing como visitante", "Empatando 0-0 ante Boca", "Goleando 5-0 a San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué años ganó Independiente la Supercopa Sudamericana?",
+    "respuesta_resumida": "En 1994 y 1995 (bicampeón consecutivo).",
+    "respuesta_ampliada": "Dirigido por Miguel Ángel Brindisi en 1994 (venciendo a Boca en la final) y por Miguel Ángel López en 1995 (superando a Flamengo en el Maracaná), Independiente ganó dos ediciones seguidas del torneo de campeones de Libertadores.",
+    "opciones": ["1994 y 1995", "1988 y 1989", "1991 y 1992"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué trofeo internacional ganó Independiente en 1995 en Tokio derrotando 1-0 a Vélez Sarsfield?",
+    "respuesta_resumida": "La Recopa Sudamericana 1995.",
+    "respuesta_ampliada": "El 9 de abril de 1995 en el Estadio Nacional de Tokio, con gol de José Serrizuela, Independiente derrotó al Vélez de Carlos Bianchi y sumó su única Recopa Sudamericana.",
+    "opciones": ["Recopa Sudamericana 1995", "Copa Interamericana 1995", "Copa Master 1995"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Interamericanas ganó Independiente en la década de 1970?",
+    "respuesta_resumida": "3 Copas Interamericanas consecutivas (1973, 1974 y 1976).",
+    "respuesta_ampliada": "Independiente conquistó las ediciones correspondientes a 1972 (jugada en 1973 ante Olimpia de Honduras), 1974 (ante Municipal de Guatemala) y 1975 (jugada en 1976 ante Atlético Español de México).",
+    "opciones": ["3 Copas Interamericanas", "2 Copas Interamericanas", "1 Copa Interamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Independiente anotó 4 goles en la final de vuelta del Campeonato Nacional 1978 frente a River Plate?",
+    "respuesta_resumida": "Ricardo Enrique Bochini (2 goles) en el triunfo 2-0 de enero de 1979.",
+    "respuesta_ampliada": "Tras empatar 0-0 en el Monumental, el 10 de enero de 1979 en Avellaneda Ricardo Bochini marcó los dos goles de la victoria 2-0 ante River que le dio al Rojo el bicampeonato Nacional (1977-1978).",
+    "opciones": ["Ricardo Bochini (2 goles en el 2-0)", "Norberto Outes (3 goles)", "Daniel Bertoni (2 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Con qué marcador goleó Independiente a Huracán en la última fecha del Torneo Clausura 1994 para consagrarse campeón?",
+    "respuesta_resumida": "4 a 0 en La Doble Visera.",
+    "respuesta_ampliada": "El 28 de agosto de 1994, ante una Doble Visera colmada y enfrentando directamente al puntero Huracán, el equipo de Miguel Ángel Brindisi ganó 4-0 con goles de Rambert, Garnero, Couceiro (e/c) y Gareca.",
+    "opciones": ["4 a 0", "3 a 1", "2 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué estadio y ante qué rival ganó Independiente el Torneo Apertura 2002 bajo la conducción de Américo Gallego?",
+    "respuesta_resumida": "En el Nuevo Gasómetro frente a San Lorenzo (3-0).",
+    "respuesta_ampliada": "El 1 de diciembre de 2002, con goles de Federico Insúa, Andrés Silvera y Lucas Pusineri, Independiente venció 3-0 a San Lorenzo como visitante y obtuvo su 16.º título local.",
+    "opciones": ["Ante San Lorenzo (3-0 en el Nuevo Gasómetro)", "Ante Boca Juniors (1-1 en Avellaneda)", "Ante Racing Club (2-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál fue el último título internacional oficial conquistado por Independiente hasta la actualidad?",
+    "respuesta_resumida": "La Copa Suruga Bank 2018 (en Japón, ante Cerezo Osaka).",
+    "respuesta_ampliada": "El 8 de agosto de 2018 en Osaka, Japón, Independiente derrotó 1-0 al Cerezo Osaka con gol de Silvio Romero y alcanzó su 18.ª estrella internacional oficial.",
+    "opciones": ["Copa Suruga Bank 2018", "Copa Sudamericana 2017", "Recopa Sudamericana 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito lograron Independiente y Racing en diciembre de 1983 en el último partido del Torneo Metropolitano?",
+    "respuesta_resumida": "Independiente se consagró campeón venciendo 2-0 a Racing el mismo día en que su clásico rival descendía.",
+    "respuesta_ampliada": "El 22 de diciembre de 1983 en La Doble Visera, con goles de Ricardo Giusti y Enzo Trossero, Independiente derrotó 2-0 a un Racing ya descendido y dio la vuelta olímpica ante su clásico rival.",
+    "opciones": ["Independiente salió campeón ganando 2-0 el clásico en Avellaneda", "Empataron 1-1 y definieron por penales", "Independiente ganó 4-1 en el Cilindro"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos goles anotó Independiente en el campeonato de 1938, estableciendo uno de los mayores registros ofensivos de la historia profesional argentina?",
+    "respuesta_resumida": "115 goles en 32 partidos (3,59 goles por partido).",
+    "respuesta_ampliada": "En 1938 la delantera roja superó la barrera de los cien goles en una sola temporada, repitiendo una cifra similar en 1939 con 103 tantos.",
+    "opciones": ["115 goles", "98 goles", "101 goles"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué equipo brasileño derrotó Independiente en la final de la Copa Libertadores de 1984?",
+    "respuesta_resumida": "A Grêmio de Porto Alegre (1-0 en Brasil y 0-0 en Avellaneda).",
+    "respuesta_ampliada": "Con gol de Jorge Burruchaga en el Estadio Olímpico de Porto Alegre y empate sin goles en la vuelta en Avellaneda, el equipo dirigido por José Omar Pastoriza conquistó la séptima Libertadores.",
+    "opciones": ["Grêmio de Porto Alegre", "Flamengo", "São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué equipo venció Independiente en la final de la Copa Libertadores de 1965 para lograr su primer bicampeonato continental?",
+    "respuesta_resumida": "A Peñarol de Montevideo (en tercer partido de desempate en Santiago de Chile).",
+    "respuesta_ampliada": "Tras ganar 1-0 en Avellaneda y caer 3-1 en Montevideo, Independiente goleó 4-1 a Peñarol en el desempate jugado en el Estadio Nacional de Chile el 15 de abril de 1965.",
+    "opciones": ["Peñarol de Montevideo", "Nacional de Montevideo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Independiente en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "11 a 1 frente a Platense (en 1971).",
+    "respuesta_ampliada": "El 15 de agosto de 1971, en el Torneo Metropolitano que terminaría ganando, Independiente derrotó 11-1 a Platense en Avellaneda.",
+    "opciones": ["11 a 1 contra Platense (1971)", "9 a 0 contra Colón (1970)", "8 a 0 contra Chacarita (1939)"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada de Independiente en un partido de Copa Libertadores?",
+    "respuesta_resumida": "7 a 0 frente a Peñarol (en 1975, o 6-0 ante Deportivo Quito en 1965).",
+    "respuesta_ampliada": "En competiciones internacionales oficiales, Independiente logró memorables goleadas como el 6-0 ante Deportivo Quito (1965) y el 5-0 frente a Peñarol en Montevideo (1964, en el partido previo a su primera final).",
+    "opciones": ["6 a 0 ante Deportivo Quito (y 5-0 a Peñarol en Montevideo)", "8 a 0 ante Bolívar", "7 a 1 ante Alianza Lima"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué año ganó Independiente el campeonato amateur de manera invicta, dando nacimiento al apodo de 'Los Diablos Rojos'?",
+    "respuesta_resumida": "En 1926.",
+    "respuesta_ampliada": "En el certamen de la Asociación Amateurs de Football de 1926, Independiente disputó 25 partidos sin sufrir derrotas (21 victorias y 4 empates).",
+    "opciones": ["1926", "1922", "1938"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero fue el goleador del Torneo Apertura 2002 ganado por Independiente con 16 tantos?",
+    "respuesta_resumida": "Néstor Andrés 'Cuqui' Silvera.",
+    "respuesta_ampliada": "Andrés Silvera anotó 16 goles en 19 fechas durante el Apertura 2002, formando una sociedad letal con Daniel Montenegro, Federico Insúa y Lucas Pusineri.",
+    "opciones": ["Andrés Silvera", "Daniel Montenegro", "Diego Forlán"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Dr. Carlos Ibarguren ganó Independiente entre 1938 y 1939?",
+    "respuesta_resumida": "2 títulos consecutivos (1938 y 1939, venciendo ambas veces a Rosario Central).",
+    "respuesta_ampliada": "Como campeón de Primera División, Independiente derrotó a Rosario Central (campeón de la Liga Rosarina) por 5-3 en 1938 y 5-0 en 1939 para quedarse con el trofeo oficial.",
+    "opciones": ["2 títulos consecutivos (1938 y 1939)", "1 título (1938)", "3 títulos"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué futbolista anotó los dos goles de Independiente en la final de la Copa Sudamericana 2017 ante Flamengo (2-1 en Avellaneda y 1-1 en el Maracaná)?",
+    "respuesta_resumida": "Emanuel Gigliotti (en Avellaneda) y Ezequiel Barco (de penal en el Maracaná).",
+    "respuesta_ampliada": "Tras ganar 2-1 en el Libertadores de América con goles de Gigliotti y Maximiliano Meza, el juvenil Ezequiel Barco convirtió el penal del empate 1-1 en Río de Janeiro para darle al club su 17.ª copa internacional.",
+    "opciones": ["Gigliotti, Meza y Ezequiel Barco", "Silvio Romero y Martín Benítez", "Facundo Parra y Julián Velázquez"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial completo actual del estadio del Club Atlético Independiente?",
+    "respuesta_resumida": "Estadio Libertadores de América - Ricardo Enrique Bochini.",
+    "respuesta_ampliada": "Inaugurado tras su reconstrucción en 2009 como 'Libertadores de América', en diciembre de 2021 se le incorporó oficialmente el nombre de su máximo ídolo, Ricardo Enrique Bochini.",
+    "opciones": ["Estadio Libertadores de América - Ricardo Enrique Bochini", "Estadio La Doble Visera", "Estadio Arsenio Erico"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿Con qué apodo histórico se conoció al antiguo estadio de Independiente inaugurado en 1928?",
+    "respuesta_resumida": "La Doble Visera (de cemento).",
+    "respuesta_ampliada": "Debe su célebre apodo a las dos viseras techadas de hormigón armado construidas sobre las plateas laterales, siendo una obra pionera de la arquitectura deportiva sudamericana en 1928.",
+    "opciones": ["La Doble Visera", "El Cilindro", "El Palacio"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué calles de la ciudad de Avellaneda se encuentra emplazado el estadio de Independiente?",
+    "respuesta_resumida": "En Ricardo Enrique Bochini 751 (ex Cordero) y Pastoriza (ex Alsina).",
+    "respuesta_ampliada": "Ubicado en el corazón de Avellaneda, a menos de 300 metros del estadio de Racing Club, las calles lindantes fueron renombradas en homenaje a ídolos del club como Ricardo Bochini y José Omar Pastoriza.",
+    "opciones": ["Ricardo Bochini 751 y Pastoriza", "Avenida Mitre 470", "Avenida Belgrano e Italia"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró el reconstruido Estadio Libertadores de América tras la demolición de La Doble Visera?",
+    "respuesta_resumida": "El 28 de octubre de 2009 (victoria 3-2 ante Colón de Santa Fe).",
+    "respuesta_ampliada": "Luego de iniciarse las obras en 2007, el nuevo estadio de estilo europeo fue reinaugurado oficialmente el 28 de octubre de 2009 con un triunfo 3-2 frente a Colón por el Torneo Apertura.",
+    "opciones": ["28 de octubre de 2009", "4 de marzo de 1928", "15 de diciembre de 2016"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Quién anotó el primer gol oficial en el inaugurado Estadio Libertadores de América el 28 de octubre de 2009?",
+    "respuesta_resumida": "Andrés 'Cuqui' Silvera.",
+    "respuesta_ampliada": "A los pocos minutos del encuentro inaugural frente a Colón de Santa Fe, el delantero Andrés Silvera convirtió de cabeza el primer tanto oficial en el renovado estadio.",
+    "opciones": ["Andrés Silvera", "Darío Gandín", "Ignacio Piatti"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el último partido oficial disputado en la histórica 'Doble Visera' antes de su demolición?",
+    "respuesta_resumida": "El 8 de diciembre de 2006 frente a Gimnasia y Esgrima de Jujuy (derrota 2-1).",
+    "respuesta_ampliada": "Tras 78 años de gloria ininterrumpida, La Doble Visera cerró sus puertas oficialmente en diciembre de 2006, anotando Federico González el último gol del Rojo en ese mítico escenario.",
+    "opciones": ["8 de diciembre de 2006 ante Gimnasia de Jujuy", "20 de junio de 2007 ante Racing", "15 de noviembre de 2005 ante Boca"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombres reciben las dos cabeceras populares del Estadio Libertadores de América - Ricardo Enrique Bochini?",
+    "respuesta_resumida": "Tribuna Norte (Santoro) y Tribuna Sur (Pavoni).",
+    "respuesta_ampliada": "Las cabeceras populares llevan el nombre de dos leyendas multicampeonas del club: Miguel Ángel 'Pepé' Santoro (Norte) y Ricardo Elbio 'Chivo' Pavoni (Sur).",
+    "opciones": ["Tribuna Norte Santoro y Tribuna Sur Pavoni", "Tribuna Erico y Tribuna Sastre", "Tribuna Pastoriza y Tribuna Bertoni"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombres llevan las dos plateas laterales del estadio de Independiente?",
+    "respuesta_resumida": "Platea Arsenio Erico (Oeste) y Platea Ricardo Bochini (Este).",
+    "respuesta_ampliada": "Las dos tribunas laterales principales homenajean al máximo goleador histórico del club, Arsenio Erico, y al máximo ídolo futbolístico, Ricardo Enrique Bochini.",
+    "opciones": ["Platea Arsenio Erico y Platea Ricardo Bochini", "Platea Seoane y Platea Orsi", "Platea Marangoni y Platea Giusti"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se llamaba la antigua cancha de madera de Independiente en Avellaneda que sufrió un incendio en 1923?",
+    "respuesta_resumida": "La cancha de Crucecita.",
+    "respuesta_ampliada": "Ubicada en Crucecita, Avellaneda, desde 1907, sus instalaciones de madera sufrieron un voraz incendio en 1923 que impulsó a la dirigencia a proyectar el histórico estadio de cemento inaugurado en 1928.",
+    "opciones": ["La cancha de Crucecita", "El Estadio de Alsina", "El Field de Monserrat"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿A qué distancia aproximada se encuentra el estadio de Independiente respecto del estadio de su clásico rival, Racing Club?",
+    "respuesta_resumida": "A menos de 300 metros (es la menor distancia entre estadios de clásicos rivales en el mundo).",
+    "respuesta_ampliada": "Separados apenas por unas pocas cuadras en Avellaneda, el Libertadores de América y el Presidente Perón conforman un caso único en el fútbol mundial por su cercanía geográfica.",
+    "opciones": ["A menos de 300 metros", "A 1,5 kilómetros", "A 3 kilómetros"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de 1928 en La Doble Visera marcó la primera visita del FC Barcelona a la Argentina?",
+    "respuesta_resumida": "El amistoso disputado el 18 de agosto de 1928, donde Independiente goleó 4-1 al Barcelona.",
+    "respuesta_ampliada": "A pocos meses de inaugurar su estadio de cemento, Independiente recibió al FC Barcelona y lo derrotó contundentemente por 4 a 1 con dos goles de Manuel Seoane y dos de Raimundo Orsi.",
+    "opciones": ["Victoria 4-1 de Independiente sobre el FC Barcelona (1928)", "Empate 2-2 frente al Real Madrid", "Triunfo 3-0 ante la Selección de Uruguay"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se completó el cierre definitivo de los cuatro sectores de tribunas del nuevo Estadio Libertadores de América?",
+    "respuesta_resumida": "En diciembre de 2016 (con la inauguración de la Platea Bochini Alta y las Gargantas del Diablo).",
+    "respuesta_ampliada": "Tras una apertura parcial en 2009, en diciembre de 2016 quedaron habilitadas todas las bandejas superiores y esquinas ('Gargantas del Diablo'), llevando la capacidad total a más de 48.000 espectadores.",
+    "opciones": ["Diciembre de 2016", "Octubre de 2009", "Agosto de 2012"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan arquitectónicamente las cuatro torres esquineras de palcos del Estadio Libertadores de América?",
+    "respuesta_resumida": "Las Gargantas del Diablo.",
+    "respuesta_ampliada": "Las cuatro estructuras verticales ubicadas en los vértices del estadio albergan palcos vip, cabinas de prensa y pantallas LED, recibiendo el apodo oficial de 'Gargantas del Diablo'.",
+    "opciones": ["Las Gargantas del Diablo", "Las Torres Rojas", "Los Miradores de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuántas finales de Copa Libertadores se disputaron en el estadio de Independiente?",
+    "respuesta_resumida": "7 finales (todas con consagración o victoria del Rojo).",
+    "respuesta_ampliada": "La Doble Visera fue escenario de las finales de 1964, 1965, 1972, 1973, 1974, 1975 y 1984, manteniendo un invicto histórico como local en instancias decisivas del torneo.",
+    "opciones": ["7 finales", "5 finales", "6 finales"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde se encuentra ubicado el predio de entrenamiento y divisiones inferiores de Independiente?",
+    "respuesta_resumida": "En Villa Domínico (Partido de Avellaneda).",
+    "respuesta_ampliada": "El Centro de Alto Rendimiento y predio formativo de Villa Domínico, sobre la Autopista Buenos Aires - La Plata, es la fábrica de talentos donde entrena el plantel profesional y todas las categorías juveniles.",
+    "opciones": ["En Villa Domínico", "En Ezeiza", "En Wilde"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se instaló el sistema de iluminación artificial en La Doble Visera?",
+    "respuesta_resumida": "En 1937 (estrenado ante Peñarol de Montevideo).",
+    "respuesta_ampliada": "Independiente fue también pionero en partidos nocturnos al inaugurar sus primeras torres de iluminación en 1937, modernizadas posteriormente en 1961 para las noches de Copa Libertadores.",
+    "opciones": ["1937", "1928", "1953"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro club de Primera División utilizó históricamente el estadio de Independiente para jugar de local sus finales de Copa Libertadores en 1968, 1969 y 1970?",
+    "respuesta_resumida": "Estudiantes de La Plata (en algunas instancias internacionales) y también Boca Juniors / Racing en distintas ocasiones.",
+    "respuesta_ampliada": "Debido a su capacidad y reglamentación CONMEBOL, La Doble Visera fue elegida como sede alternativa por varios clubes argentinos en partidos internacionales de las décadas de 1960 y 1970.",
+    "opciones": ["Estudiantes de La Plata y otros clubes argentinos en copas", "Solo la Selección Argentina", "Únicamente equipos del ascenso"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad aproximada actual del Estadio Libertadores de América - Ricardo Enrique Bochini?",
+    "respuesta_resumida": "Alrededor de 48.300 espectadores.",
+    "respuesta_ampliada": "Con sus cuatro tribunas completas y palcos en las Gargantas del Diablo, el estadio tiene una capacidad habilitada cercana a los 48.300 lugares.",
+    "opciones": ["Alrededor de 48.300 espectadores", "Unos 35.000 espectadores", "Más de 65.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa frase aparece pintada en los pasillos y accesos al campo de juego del estadio de Independiente?",
+    "respuesta_resumida": "«Bienvenidos al Infierno» (o «El único Rey de Copas»).",
+    "respuesta_ampliada": "Haciendo honor al apodo de 'Los Diablos Rojos' y a la mística copera intimidante de Avellaneda, los túneles de salida lucen frases emblemáticas como 'Bienvenidos al Infierno'.",
+    "opciones": ["Bienvenidos al Infierno / El único Rey de Copas", "La mitad más uno", "El templo del fútbol"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se celebró en el estadio de Independiente la gran fiesta homenaje por el centenario del club con presencia de sus máximas glorias?",
+    "respuesta_resumida": "En 2005 (en el marco de los 100 años de la institución).",
+    "respuesta_ampliada": "Durante 2005, el club celebró su centenario con caravanas históricas por Avellaneda y eventos en La Doble Visera antes de iniciar su reconstrucción.",
+    "opciones": ["2005", "2004", "2009"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué Selección Nacional jugó un amistoso preparatorio en La Doble Visera antes del Mundial de 1978?",
+    "respuesta_resumida": "La Selección Argentina dirigida por César Luis Menotti.",
+    "respuesta_ampliada": "La Selección Argentina disputó varios encuentros amistosos y oficiales en Avellaneda durante la década de 1970, aprovechando la cercanía del público y el excelente campo de juego.",
+    "opciones": ["La Selección Argentina", "La Selección de Alemania", "La Selección de Inglaterra"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué arquitecto diseñó la estructura original de hormigón armado de La Doble Visera en 1928?",
+    "respuesta_resumida": "El ingeniero y arquitecto Federico Garófalo.",
+    "respuesta_ampliada": "Federico Garófalo proyectó la tribuna oficial techada con doble visera sin columnas intermedias que obstaculizaran la visión, un hito técnico para la época.",
+    "opciones": ["Federico Garófalo", "Viktor Sulčič", "José Luis Delpini"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué detalle especial se inauguró en el acceso principal del estadio en diciembre de 2021 junto al cambio de nombre?",
+    "respuesta_resumida": "Una estatua de bronce de Ricardo Enrique Bochini en tamaño real.",
+    "respuesta_ampliada": "En homenaje al máximo ídolo de la historia del club, se descubrió una escultura de Bochini en el hall de ingreso el mismo día en que el estadio pasó a llevar su nombre.",
+    "opciones": ["Una estatua de Ricardo Enrique Bochini", "Una réplica gigante de la Copa Libertadores", "Un mural de Arsenio Erico"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el primer partido internacional oficial jugado en el renovado Estadio Libertadores de América en 2010?",
+    "respuesta_resumida": "Ante Argentinos Juniors por la Copa Sudamericana 2010 (triunfo 1-0 de Independiente, camino al título).",
+    "respuesta_ampliada": "El 26 de agosto de 2010, Independiente venció 1-0 a Argentinos Juniors con gol de Leonel Galeano en el estreno internacional del nuevo estadio, torneo que terminaría ganando.",
+    "opciones": ["Ante Argentinos Juniors por la Copa Sudamericana 2010", "Ante Santos por la Copa Libertadores 2011", "Ante Flamengo por la Sudamericana 2017"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso recital internacional se realizó por primera vez en La Doble Visera en 1993?",
+    "respuesta_resumida": "El concierto de Rod Stewart (y también de Sting y otros artistas internacionales en los años 90).",
+    "respuesta_ampliada": "Además de ser un templo futbolístico, el estadio de Avellaneda albergó grandes eventos musicales internacionales durante la década de 1990.",
+    "opciones": ["Rod Stewart y Sting", "The Rolling Stones", "U2"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina oficialmente el clásico histórico que protagonizan Independiente y Racing Club?",
+    "respuesta_resumida": "El Clásico de Avellaneda.",
+    "respuesta_ampliada": "Considerado el segundo clásico más importante del fútbol argentino, enfrenta a dos de los cinco grandes del país cuyos estadios están separados por menos de 300 metros en la ciudad de Avellaneda.",
+    "opciones": ["El Clásico de Avellaneda", "El Clásico del Sur", "El Superclásico"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor ventaja histórica que alcanzó Independiente sobre Racing en el historial profesional del Clásico de Avellaneda?",
+    "respuesta_resumida": "Más de 20 partidos de diferencia a favor en el historial profesional.",
+    "respuesta_ampliada": "Independiente domina históricamente el historial oficial ante Racing Club desde la década de 1970, manteniendo una de las ventajas más amplias entre clásicos rivales de Primera División en Argentina.",
+    "opciones": ["Más de 20 partidos de ventaja a favor", "Están empatados en el historial", "Racing lleva 10 partidos de ventaja"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial de Independiente sobre Racing Club en el profesionalismo?",
+    "respuesta_resumida": "7 a 0 (el 3 de noviembre de 1940).",
+    "respuesta_ampliada": "El 3 de noviembre de 1940 en La Doble Visera, Independiente goleó 7-0 a Racing con dobletes de Arsenio Erico, Vicente de la Mata y Juan José Maril, más un tanto de Antonio Sastre.",
+    "opciones": ["7 a 0 (en 1940)", "5 a 0 (en 1974)", "6 a 1 (en 1953)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué año se disputó el primer Clásico de Avellaneda oficial de la historia?",
+    "respuesta_resumida": "En 1907 (en tercera división, con victoria de Independiente 3-2).",
+    "respuesta_ampliada": "El 9 de junio de 1907 se enfrentaron por primera vez en la tercera división amateur; pese a que Racing llegaba invicto, Independiente se impuso por 3 a 2.",
+    "opciones": ["1907", "1912", "1915"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del primer Clásico de Avellaneda jugado en Primera División en 1915?",
+    "respuesta_resumida": "Victoria de Independiente 2 a 1 (aunque luego se le dio por ganado a Racing por un reclamo administrativo).",
+    "respuesta_ampliada": "El 12 de diciembre de 1915 Independiente ganó 2-1 en cancha de Racing con goles de Canaveri y Strittmatter, inaugurando una rivalidad centenaria en la máxima categoría.",
+    "opciones": ["2 a 1 en cancha para Independiente", "0 a 0", "4 a 0 para Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Independiente marcó cuatro goles en un mismo Clásico de Avellaneda en el triunfo 4-1 de 1974?",
+    "respuesta_resumida": "Percy Rojas (en 1975) o Ricardo Bochini (triplete) / Eduardo Maglioni (4 goles en el 4-1 de 1974).",
+    "respuesta_ampliada": "El 24 de marzo de 1974 en La Doble Visera, Eduardo Maglioni anotó cuatro goles en el triunfo 4-1 ante Racing; un año después, en 1975, el peruano Percy Rojas también brilló en otra goleada 5-1.",
+    "opciones": ["Eduardo Maglioni (4 goles en 1974)", "Arsenio Erico (5 goles en 1938)", "Diego Forlán (3 goles en 2001)"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se resolvió el único cruce oficial entre Independiente y Racing por un torneo internacional (Supercopa Sudamericana 1992)?",
+    "respuesta_resumida": "Avanzó Racing (2-1 en la ida y 0-0 en la vuelta).",
+    "respuesta_ampliada": "En los octavos de final de la Supercopa 1992 se produjo el único enfrentamiento oficial internacional entre ambos clubes de Avellaneda.",
+    "opciones": ["En la Supercopa Sudamericana 1992", "En la Copa Libertadores 1967", "En la Copa Sudamericana 2017"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado Clásico de Avellaneda de noviembre de 2017 en el Cilindro donde Independiente ganó con equipo alternativo antes de jugar la Copa Sudamericana?",
+    "respuesta_resumida": "Victoria de Independiente 1 a 0 (con gol de Leandro Fernández).",
+    "respuesta_ampliada": "El 25 de noviembre de 2017, reservando titulares para las semifinales de la Copa Sudamericana, el equipo de Ariel Holan venció 1-0 a Racing como visitante con tanto de Leandro Fernández.",
+    "opciones": ["1 a 0 a favor de Independiente", "2 a 1 a favor de Independiente", "3 a 0 a favor de Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero uruguayo de Independiente marcó dos goles en el Clásico de Avellaneda del Torneo Clausura 2002 (victoria 2-1)?",
+    "respuesta_resumida": "Diego Forlán.",
+    "respuesta_ampliada": "Antes de ser transferido al Manchester United, Diego Forlán brilló en Independiente anotando 37 goles en 80 partidos, incluyendo dobletes memorables frente a Racing.",
+    "opciones": ["Diego Forlán", "Andrés Silvera", "Sebastián Rozental"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué histórico clásico jugó Independiente ante Boca Juniors en la final de la Supercopa Sudamericana de 1994?",
+    "respuesta_resumida": "Empate 1-1 en la Bombonera y victoria de Independiente 1-0 en Avellaneda con gol de Sebastián Rambert.",
+    "respuesta_ampliada": "En noviembre de 1994, Independiente derrotó a Boca Juniors en la final continental con un recordado gol de 'Pascualito' Rambert tras asistencia de Daniel Garnero.",
+    "opciones": ["Victoria global 2-1 (1-1 y 1-0 con gol de Rambert)", "Triunfo por penales en Avellaneda", "Victoria 3-0 en la ida"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado duelo entre Independiente y Boca Juniors en el Torneo Clausura 2012 en La Bombonera?",
+    "respuesta_resumida": "Victoria épica de Independiente 5 a 4 en el último minuto (con triplete de Ernesto Farías).",
+    "respuesta_ampliada": "El 11 de marzo de 2012, en uno de los partidos más vibrantes del fútbol argentino moderno, Independiente venció 5-4 a Boca como visitante cortándole un invicto de 36 partidos con un gol agónico de Ernesto 'Tecla' Farías.",
+    "opciones": ["5 a 4 a favor de Independiente", "4 a 3 a favor de Independiente", "3 a 2 a favor de Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué instancia de la Copa Libertadores 1972 Independiente eliminó a River Plate y São Paulo para ganar la tercera copa?",
+    "respuesta_resumida": "En la semifinal triangular (superando a São Paulo y Barcelona de Ecuador; y en 1966 y 1976 jugó desempates históricos ante River).",
+    "respuesta_ampliada": "Independiente y River protagonizaron duelos intensos en las Copas Libertadores de 1966, 1973 (donde el Rojo lo superó en semifinales), 1976 y 2018.",
+    "opciones": ["En las semifinales de la Copa Libertadores 1973", "En la final de 1964", "En octavos de final de 1984"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada de Independiente sobre Boca Juniors en Primera División?",
+    "respuesta_resumida": "7 a 1 (en el campeonato de 1940).",
+    "respuesta_ampliada": "El 16 de junio de 1940 en La Doble Visera, Independiente aplastó 7-1 a Boca Juniors con una actuación brillante de Arsenio Erico y Vicente de la Mata.",
+    "opciones": ["7 a 1 (en 1940)", "6 a 0 (en 1953)", "5 a 0 (en 1970)"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Independiente frente a River Plate en Primera División?",
+    "respuesta_resumida": "5 a 1 (logrado en 1938 y repetido en 1959).",
+    "respuesta_ampliada": "Independiente venció 5-1 a River en el torneo campeón de 1938 y volvió a repetir ese marcador en 1959.",
+    "opciones": ["5 a 1 (en 1938 y 1959)", "7 a 0 (en 1940)", "6 a 2 (en 1967)"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Independiente le convirtió un gol memorable a Racing en el Apertura 2005 gambeteando desde mitad de cancha, conocido como el 'gol del Kun'?",
+    "respuesta_resumida": "Sergio 'Kun' Agüero (el 11 de septiembre de 2005, triunfo 4-0).",
+    "respuesta_ampliada": "Con apenas 17 años, Sergio Agüero desparramó al defensor Diego Crosa con sucesivos enganches y definió cruzado de zurda para sellar el 4-0 ante Racing en La Doble Visera.",
+    "opciones": ["Sergio 'Kun' Agüero", "Nicolás Frutos", "Lucas Pusineri"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rival internacional sudamericano enfrentó a Independiente en dos finales consecutivas de Copa Libertadores en 1964 y 1965?",
+    "respuesta_resumida": "Los grandes de Uruguay: Nacional (1964) y Peñarol (1965).",
+    "respuesta_ampliada": "En sus primeras dos conquistas de América, Independiente rompió la hegemonía uruguaya venciendo primero a Nacional en 1964 y luego a Peñarol en 1965.",
+    "opciones": ["Nacional (1964) y Peñarol (1965)", "Santos (1964) y Palmeiras (1965)", "Colo-Colo (1964) y Olimpia (1965)"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo chileno fue rival de Independiente en la recordada final de la Copa Libertadores 1973 definida en tres partidos?",
+    "respuesta_resumida": "Colo-Colo (empates 1-1 y 0-0, y victoria 2-1 en el desempate en Montevideo).",
+    "respuesta_ampliada": "El 6 de junio de 1973 en el Estadio Centenario de Montevideo, con goles de Mario Mendoza y Miguel Ángel Giachello en tiempo suplementario, Independiente venció 2-1 a Colo-Colo.",
+    "opciones": ["Colo-Colo", "Universidad de Chile", "Unión Española"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño enfrentó a Independiente en dos finales continentales en el Estadio Maracaná con consagración del Rojo (1995 y 2017)?",
+    "respuesta_resumida": "Flamengo (Supercopa 1995 y Copa Sudamericana 2017).",
+    "respuesta_ampliada": "Independiente dio dos vueltas olímpicas oficiales en el mítico Estadio Maracaná frente a Flamengo: en 1995 por la Supercopa y en 2017 por la Copa Sudamericana.",
+    "opciones": ["Flamengo", "São Paulo", "Grêmio"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del Clásico de Avellaneda del Torneo Apertura 1997 ganado por Independiente en cancha de Racing con dos goles de Jorge Burruchaga?",
+    "respuesta_resumida": "Victoria de Independiente 2 a 1.",
+    "respuesta_ampliada": "En su etapa final como jugador, el campeón mundial Jorge Burruchaga le dio al Rojo un triunfo clave como visitante en el Cilindro.",
+    "opciones": ["2 a 1 a favor de Independiente", "3 a 0 a favor de Independiente", "1 a 0 a favor de Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué récord estableció Independiente en los clásicos frente a San Lorenzo durante el Campeonato Nacional de 1967?",
+    "respuesta_resumida": "Goleó 4-0 en la última fecha para consagrarse campeón invicto del primer Torneo Nacional.",
+    "respuesta_ampliada": "El 17 de diciembre de 1967 en Avellaneda, Independiente derrotó 4-0 a San Lorenzo con goles de Artime (2), Tarabini y Yazalde para ganar el Nacional '67.",
+    "opciones": ["Goleó 4-0 en la última fecha para salir campeón", "Empató 3-3 en el Gasómetro", "Ganó 5-0 como visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué jugador argentino actuó en ambos clubes de Avellaneda pero quedó identificado históricamente con Independiente tras ser campeón de América en 1964 y 1965?",
+    "respuesta_resumida": "Raúl Emilio Bernao (ídolo histórico exclusivo de Independiente) o José Omar Pastoriza (jugó en Racing y fue ídolo máximo como jugador y DT en Independiente).",
+    "respuesta_ampliada": "José Omar Pastoriza tuvo un breve paso por Racing en 1964-1965 antes de convertirse en emblema absoluto de Independiente como capitán campeón de América y luego entrenador multicampeón.",
+    "opciones": ["José Omar Pastoriza", "Ricardo Enrique Bochini", "Arsenio Erico"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el recordado Clásico de Avellaneda del Clausura 2006 disputado en el Cilindro con actuación estelar de Sergio Agüero?",
+    "respuesta_resumida": "Victoria de Independiente 2 a 0 (con dos goles de Sergio Agüero).",
+    "respuesta_ampliada": "El 26 de febrero de 2006, Sergio Agüero volvió a ser pesadilla para Racing marcando los dos tantos de la victoria 2-0 como visitante.",
+    "opciones": ["2 a 0 a favor de Independiente", "3 a 1 a favor de Independiente", "1 a 0 a favor de Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo inglés fue derrotado por Independiente en la Copa Intercontinental de 1984 en Tokio?",
+    "respuesta_resumida": "Liverpool FC (1 a 0).",
+    "respuesta_ampliada": "El 9 de diciembre de 1984 en el Estadio Nacional de Tokio, Independiente superó al poderoso Liverpool inglés por 1-0 con gol de José Percudani tras pase largo de Claudio Marangoni.",
+    "opciones": ["Liverpool FC", "Nottingham Forest", "Aston Villa"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué racha invicta mantuvo Independiente en el Clásico de Avellaneda entre 1974 y 1983?",
+    "respuesta_resumida": "Más de 9 años sin perder contra Racing por torneos oficiales.",
+    "respuesta_ampliada": "Durante toda la era dorada encabezada por Ricardo Bochini entre mediados de los '70 y 1983, Independiente ejerció una marcada superioridad en el clásico barrial.",
+    "opciones": ["Más de 9 años sin derrotas en el clásico", "5 partidos invicto", "2 años sin perder"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue derrotado por Independiente en los cuartos de final de la Copa Libertadores 1984 antes de ganar el título?",
+    "respuesta_resumida": "Estudiantes de La Plata y Olimpia de Paraguay (en el grupo semifinal).",
+    "respuesta_ampliada": "En la edición de 1984, Independiente superó primero a Estudiantes de La Plata y Sportivo Luqueño en fase de grupos, luego dejó en el camino a Nacional de Montevideo y Universidad Católica en semifinales y venció a Grêmio en la final.",
+    "opciones": ["Nacional de Montevideo y Universidad Católica en semifinales", "Boca Juniors en cuartos", "River Plate en semifinales"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es considerado el máximo ídolo futbolístico en toda la historia de Independiente, apodado 'El Bocha'?",
+    "respuesta_resumida": "Ricardo Enrique Bochini.",
+    "respuesta_ampliada": "Jugó toda su carrera profesional en Independiente entre 1972 y 1991, disputando 714 partidos oficiales (récord absoluto del club), anotando 108 goles y ganando 14 títulos, incluidas 4 Copas Libertadores y 2 Intercontinentales.",
+    "opciones": ["Ricardo Enrique Bochini", "Arsenio Erico", "Daniel Bertoni"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo goleador histórico de Independiente y de toda la Primera División del fútbol argentino?",
+    "respuesta_resumida": "Arsenio Erico (295 goles oficiales en Primera División).",
+    "respuesta_ampliada": "El delantero paraguayo convirtió 295 tantos en 325 partidos de liga con Independiente entre 1934 y 1946, además de goles en copas nacionales e internacionales que elevan su cuenta total a más de 300 tantos en el club.",
+    "opciones": ["Arsenio Erico", "Manuel Seoane", "Vicente de la Mata"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de Independiente fue apodado 'Capote' y es recordado por un gol histórico gambeteando a medio equipo de River Plate en 1939?",
+    "respuesta_resumida": "Vicente de la Mata.",
+    "respuesta_ampliada": "Integrante de la legendaria delantera junto a Arsenio Erico y Antonio Sastre, Vicente de la Mata anotó 151 goles en 362 partidos con Independiente y ganó los campeonatos de 1938, 1939 y 1948.",
+    "opciones": ["Vicente de la Mata", "Antonio Sastre", "Ernesto Grillo"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué futbolista polifuncional de Independiente de las décadas de 1930 y 1940 fue apodado 'El Cuila' por jugar con excelencia en casi todos los puestos de la cancha?",
+    "respuesta_resumida": "Antonio Sastre.",
+    "respuesta_ampliada": "Antonio Sastre disputó 340 partidos y marcó 112 goles en Independiente entre 1931 y 1942, destacándose como mediocampista, delantero, defensor e incluso atajando cuando fue necesario.",
+    "opciones": ["Antonio Sastre", "Fernando Bello", "Fermín Lecea"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral izquierdo uruguayo jugó 423 partidos en Independiente entre 1965 y 1976, siendo el capitán más ganador de la era copera?",
+    "respuesta_resumida": "Ricardo Elbio 'Chivo' Pavoni.",
+    "respuesta_ampliada": "Ídolo eterno de la hinchada roja, Ricardo Pavoni conquistó 12 títulos oficiales con Independiente, incluidas 5 Copas Libertadores (1965, 1972, 1973, 1974 y 1975) y la Intercontinental de 1973.",
+    "opciones": ["Ricardo Elbio Pavoni", "Miguel Ángel Santoro", "Francisco Sá"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero formado en Independiente ganó 4 Copas Libertadores y la Intercontinental de 1973, siendo luego formador de arqueros del club?",
+    "respuesta_resumida": "Miguel Ángel 'Pepé' Santoro.",
+    "respuesta_ampliada": "Atajó en 394 partidos oficiales para Independiente entre 1962 y 1974, conquistando 10 títulos oficiales y formando décadas después a arqueros de élite como Emiliano 'Dibu' Martínez.",
+    "opciones": ["Miguel Ángel 'Pepé' Santoro", "Carlos Goyén", "Luis Islas"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho de Independiente fue figura clave en las Copas Libertadores de 1964 y 1965, apodado 'El Poeta de la Derecha'?",
+    "respuesta_resumida": "Raúl Emilio Bernao.",
+    "respuesta_ampliada": "Con una gambeta eléctrica y desborde imparable, Raúl Bernao jugó 274 partidos en Independiente entre 1961 y 1970, siendo ídolo indiscutido de la década del 60.",
+    "opciones": ["Raúl Emilio Bernao", "Mario Rodríguez", "Osvaldo Mura"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué socio inseparable de Ricardo Bochini brilló en la delantera de Independiente en los años 70 y anotó el gol del triunfo en la final del Mundial 1978?",
+    "respuesta_resumida": "Ricardo Daniel Bertoni.",
+    "respuesta_ampliada": "Daniel Bertoni disputó 179 partidos y marcó 80 goles en Independiente entre 1973 y 1977, ganando tres Copas Libertadores, tres Interamericanas, la Intercontinental 1973 y el Nacional 1977.",
+    "opciones": ["Daniel Bertoni", "Agustín Balbuena", "Percy Rojas"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central apodado 'Pancho' ganó 4 Copas Libertadores consecutivas con Independiente (1972-1975) antes de ganar otras 2 con Boca Juniors?",
+    "respuesta_resumida": "Francisco 'Pancho' Sá.",
+    "respuesta_ampliada": "Con 6 Copas Libertadores en su haber, Francisco Sá es el futbolista más ganador en la historia de la competición, siendo pilar de la defensa roja entre 1971 y 1975.",
+    "opciones": ["Francisco Sá", "Miguel Ángel López", "Hugo Villaverde"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué dupla de marcadores centrales marcó una época en Independiente entre 1976 y 1988, recordada por su elegancia y solidez?",
+    "respuesta_resumida": "Hugo Villaverde y Enzo Trossero.",
+    "respuesta_ampliada": "La pareja conformada por Hugo Villaverde (423 partidos en el club) y Enzo Trossero (308 partidos y 55 goles) es considerada una de las mejores zagas centrales en la historia del fútbol argentino.",
+    "opciones": ["Hugo Villaverde y Enzo Trossero", "Francisco Sá y Miguel Ángel López", "Gabriel Milito y Pedro Monzón"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central de Independiente fue campeón de la Libertadores e Intercontinental en 1984 y campeón del mundo con Argentina en México 1986?",
+    "respuesta_resumida": "Ricardo Omar 'El Gringo' Giusti.",
+    "respuesta_ampliada": "Ricardo Giusti jugó 295 partidos oficiales con Independiente entre 1980 y 1991, siendo el motor incansable del mediocampo campeón de América, del mundo y de los torneos locales de 1983 y 1988/89.",
+    "opciones": ["Ricardo Giusti", "Claudio Marangoni", "Gerardo Reinoso"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo campeón de la Libertadores e Intercontinental en 1984 con Independiente anotó luego el gol del título mundial en México 1986?",
+    "respuesta_resumida": "Jorge Luis Burruchaga.",
+    "respuesta_ampliada": "Jorge Burruchaga disputó 234 partidos y marcó 72 goles en dos etapas con Independiente (1982-1985 y 1995-1998), ganando la Libertadores 1984, Intercontinental 1984, Supercopa 1995 y Recopa 1995.",
+    "opciones": ["Jorge Burruchaga", "Alejandro Barberón", "José Percudani"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué elegante volante central brilló en Independiente entre 1982 y 1988 formando un mediocampo de lujo junto a Bochini, Giusti y Burruchaga?",
+    "respuesta_resumida": "Claudio Marangoni.",
+    "respuesta_ampliada": "Claudio Marangoni disputó 239 partidos con la camiseta roja y fue el cerebro en la salida del equipo campeón del Metropolitano 1983, la Libertadores 1984 y la Intercontinental 1984.",
+    "opciones": ["Claudio Marangoni", "Rubén Galván", "Gustavo López"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de Independiente fue el máximo goleador del fútbol argentino en 1966 y 1967 antes de ganar la Bota de Oro en Europa?",
+    "respuesta_resumida": "Luis Artime.",
+    "respuesta_ampliada": "Luis Artime marcó 48 goles en 58 partidos oficiales con Independiente entre 1966 y 1968, liderando la conquista invicta del Campeonato Nacional de 1967.",
+    "opciones": ["Luis Artime", "Héctor Yazalde", "Aníbal Tarabini"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero surgido de Independiente ganó la Bota de Oro europea en 1974 tras brillar en el Rojo entre 1967 y 1971?",
+    "respuesta_resumida": "Héctor Casimiro 'Chirola' Yazalde.",
+    "respuesta_ampliada": "Héctor Yazalde anotó 72 goles en 113 partidos con Independiente, ganando el Nacional 1967 y los Metropolitanos de 1970 y 1971 antes de brillar en el Sporting de Lisboa.",
+    "opciones": ["Héctor Yazalde", "Eduardo Maglioni", "Norberto Outes"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero de Independiente ostenta el récord Guinness del triplete más rápido en la historia del fútbol profesional (3 goles en 1 minuto y 51 segundos en 1973)?",
+    "respuesta_resumida": "Eduardo Maglioni (ante Gimnasia y Esgrima La Plata, el 18 de marzo de 1973).",
+    "respuesta_ampliada": "En menos de dos minutos durante el segundo tiempo en Avellaneda, Eduardo Maglioni convirtió tres tantos consecutivos, marca histórica reconocida mundialmente.",
+    "opciones": ["Eduardo Maglioni", "Arsenio Erico", "Luis Artime"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo de Independiente fue ídolo de la Selección Argentina en los años 50 tras marcarle un gol histórico a Inglaterra en 1953?",
+    "respuesta_resumida": "Ernesto Grillo.",
+    "respuesta_ampliada": "Ernesto Grillo disputó 194 partidos y marcó 90 goles en Independiente entre 1949 y 1957, siendo el conductor de la famosa delantera que goleó 6-0 al Real Madrid.",
+    "opciones": ["Ernesto Grillo", "Carlos Cecconato", "Rodolfo Micheli"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Independiente fue capitán campeón del Apertura 2002, jugó en Barcelona y regresó para retirarse en el club?",
+    "respuesta_resumida": "Gabriel Milito.",
+    "respuesta_ampliada": "Apodado 'El Mariscal', Gabriel Milito fue referente absoluto de la defensa roja entre 1997 y 2003 y en su regreso en 2011-2012, ganando el Apertura 2002 antes de partir al fútbol español.",
+    "opciones": ["Gabriel Milito", "Nicolás Tagliafico", "Guillermo Burdisso"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué enganche zurdo apodado 'El Rolfi' tuvo tres ciclos en Independiente, superando los 240 partidos y anotando 69 goles con la camiseta roja?",
+    "respuesta_resumida": "Daniel 'Rolfi' Montenegro.",
+    "respuesta_ampliada": "Figura clave en la obtención del Torneo Apertura 2002 junto a Federico Insúa y Andrés Silvera, Daniel Montenegro es uno de los máximos referentes del club en el siglo XXI.",
+    "opciones": ["Daniel Montenegro", "Federico Insúa", "Maximiliano Meza"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué capitán de Independiente levantó la Copa Sudamericana 2017 en el Estadio Maracaná antes de consagrarse campeón del mundo con Argentina en 2022?",
+    "respuesta_resumida": "Nicolás Tagliafico.",
+    "respuesta_ampliada": "Con entrega y liderazgo ejemplar, Nicolás Tagliafico capitaneó al equipo de Ariel Holan que conquistó el Maracaná en diciembre de 2017.",
+    "opciones": ["Nicolás Tagliafico", "Fabricio Bustos", "Alan Franco"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo formado en Independiente ganó la Copa Libertadores 1972, 1973, 1974 y 1975 y fue campeón mundial con Argentina en 1978?",
+    "respuesta_resumida": "Rubén 'El Negro' Galván.",
+    "respuesta_ampliada": "Rubén Galván disputó 231 partidos oficiales con Independiente entre 1971 y 1980, destacándose por su dinámica, recuperación y despliegue.",
+    "opciones": ["Rubén Galván", "Alejandro Semenewicz", "Miguel Ángel Raimondo"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero campeón mundial en 1986 atajó en Independiente en dos etapas y ganó el Torneo Clausura 1994 y la Supercopa 1994?",
+    "respuesta_resumida": "Luis Alberto Islas.",
+    "respuesta_ampliada": "Luis Islas disputó 241 partidos oficiales en el arco de Independiente, siendo figura determinante en las consagraciones de 1994 bajo la dirección de Miguel Ángel Brindisi.",
+    "opciones": ["Luis Islas", "Faryd Mondragón", "Martín Campaña"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista formado en Independiente brilló en los años 90 ganando el Clausura 1994 y la Supercopa 1994 antes de jugar en el Celta de Vigo y la Selección?",
+    "respuesta_resumida": "Gustavo Adrián López.",
+    "respuesta_ampliada": "Conocido como 'El Cuervo', Gustavo López surgió de las inferiores del Rojo y fue una de las grandes figuras ofensivas del equipo campeón de 1994.",
+    "opciones": ["Gustavo López", "Daniel Garnero", "Christian Domizzi"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral izquierdo argentino surgido de Vélez se convirtió en ídolo de Independiente ganando la Libertadores 1984, la Intercontinental 1984 y el torneo 1988/89?",
+    "respuesta_resumida": "Carlos Enrique (el 'Loco' Enrique).",
+    "respuesta_ampliada": "Carlos Enrique disputó 172 partidos en Independiente entre 1982 y 1988, recordado por su proyección ofensiva y temperamento ganador.",
+    "opciones": ["Carlos Enrique", "Néstor Clausen", "Pedro Monzón"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral derecho formado en Independiente ganó la Libertadores e Intercontinental de 1984 y fue campeón del mundo en México 1986?",
+    "respuesta_resumida": "Néstor Rolando Clausen.",
+    "respuesta_ampliada": "Néstor Clausen jugó 259 partidos oficiales en Independiente en dos etapas (1980-1988 y 1995-1996), ganando cinco títulos oficiales con el club.",
+    "opciones": ["Néstor Clausen", "Jorge Olguín", "Juan Carlos Ramírez"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién es el director técnico más ganador en la historia de Independiente (6 títulos oficiales entre ellos 2 Libertadores y la Intercontinental 1984)?",
+    "respuesta_resumida": "José Omar 'El Pato' Pastoriza.",
+    "respuesta_ampliada": "Ídolo primero como capitán en cancha y luego como entrenador, José Omar Pastoriza conquistó como DT el Nacional 1977 (la hazaña de los 8 jugadores en Córdoba), Nacional 1978, Metropolitano 1983, Copa Libertadores 1984 y Copa Intercontinental 1984.",
+    "opciones": ["José Omar Pastoriza", "Manuel Giúdice", "Roberto Ferreiro"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico que condujo a Independiente a ganar sus dos primeras Copas Libertadores en 1964 y 1965?",
+    "respuesta_resumida": "Manuel Giúdice.",
+    "respuesta_ampliada": "Conocido como 'El Colorado', Manuel Giúdice ganó también el Campeonato de 1963 y llevó al club a la gloria continental en 1964 y 1965, convirtiendo a Independiente en el primer campeón argentino de América.",
+    "opciones": ["Manuel Giúdice", "Osvaldo Brandão", "Pedro Dellacha"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el entrenador que ganó la Copa Libertadores de 1972 iniciando el histórico ciclo del tetracampeonato continental?",
+    "respuesta_resumida": "Pedro Dellacha.",
+    "respuesta_ampliada": "Pedro Dellacha condujo al Rojo a ganar el Campeonato Metropolitano 1971 y la Copa Libertadores 1972 frente a Universitario de Deportes de Perú, regresando luego en 1975 para conquistar también la cuarta Libertadores consecutiva.",
+    "opciones": ["Pedro Dellacha", "Humberto Maschio", "Roberto Ferreiro"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador conquistó con Independiente la Copa Libertadores de 1973 y la primera Copa Intercontinental en Roma ante Juventus?",
+    "respuesta_resumida": "Roberto 'Pipo' Ferreiro.",
+    "respuesta_ampliada": "Exlateral derecho multicampeón con el club en los años 60, Roberto Ferreiro asumió en 1973 y ganó la Libertadores ante Colo-Colo, la Interamericana y la histórica Intercontinental 1973 frente a la Juventus.",
+    "opciones": ["Roberto Ferreiro", "Manuel Giúdice", "José Omar Pastoriza"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a Independiente en la conquista de la Copa Libertadores de 1974 frente a São Paulo?",
+    "respuesta_resumida": "Roberto Ferreiro (condujo la mayor parte del certamen y la final, tras el inicio de Humberto Maschio).",
+    "respuesta_ampliada": "Roberto Ferreiro mantuvo el dominio continental del Rojo en 1974 derrotando al São Paulo en el desempate de Santiago de Chile para lograr el tricampeonato de América.",
+    "opciones": ["Roberto Ferreiro", "José Varacka", "Néstor Rossi"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Independiente en el bicampeonato profesional de 1938 y 1939?",
+    "respuesta_resumida": "Guillermo Ronzoni.",
+    "respuesta_ampliada": "Guillermo Ronzoni estuvo al frente de la recordada máquina goleadora integrada por Arsenio Erico, Vicente de la Mata y Antonio Sastre que ganó los torneos de 1938 y 1939.",
+    "opciones": ["Guillermo Ronzoni", "Fernando Paternoster", "Emilio Solari"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador brasileño condujo a Independiente a ganar de forma invicta el Campeonato Nacional de 1967?",
+    "respuesta_resumida": "Osvaldo Brandão.",
+    "respuesta_ampliada": "Osvaldo Brandão armó un equipo ofensivo y contundente que conquistó el primer Torneo Nacional de la historia del fútbol argentino en 1967 goleando 4-0 a San Lorenzo en la fecha final.",
+    "opciones": ["Osvaldo Brandão", "Didí", "Tim"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó el Torneo Clausura 1994, la Supercopa Sudamericana 1994 y la Recopa Sudamericana 1995 con Independiente?",
+    "respuesta_resumida": "Miguel Ángel Brindisi.",
+    "respuesta_ampliada": "Con un fútbol vistoso liderado por Gustavo López, Daniel Garnero, Sebastián Rambert y Luis Islas, Miguel Ángel Brindisi devolvió al Rojo a los primeros planos nacionales e internacionales entre 1994 y 1995.",
+    "opciones": ["Miguel Ángel Brindisi", "Jorge Solari", "Ricardo Bochini"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico ganó con Independiente el Torneo Apertura 2002?",
+    "respuesta_resumida": "Américo Rubén 'Tolo' Gallego.",
+    "respuesta_ampliada": "Américo Gallego conformó un equipo dinámico y goleador en el segundo semestre de 2002 con Gabriel Milito, Federico Insúa, Daniel Montenegro, Lucas Pusineri y Andrés Silvera.",
+    "opciones": ["Américo Rubén Gallego", "Néstor Clausen", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico conquistó la Copa Sudamericana 2010 con Independiente venciendo por penales a Goiás?",
+    "respuesta_resumida": "Antonio 'Turco' Mohamed.",
+    "respuesta_ampliada": "El 8 de diciembre de 2010 en el Estadio Libertadores de América, Antonio Mohamed cortó una sequía internacional de 15 años logrando la primera Copa Sudamericana del club.",
+    "opciones": ["Antonio Mohamed", "Daniel Garnero", "Ramón Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el entrenador que ganó la Copa Sudamericana 2017 en el Maracaná y la Copa Suruga Bank 2018 en Japón?",
+    "respuesta_resumida": "Ariel Holan.",
+    "respuesta_ampliada": "Confeso hincha del club, Ariel Holan implementó un estilo ofensivo de presión alta que llevó a Independiente a dar la vuelta olímpica en Río de Janeiro ante Flamengo en diciembre de 2017.",
+    "opciones": ["Ariel Holan", "Gabriel Milito", "Sebastián Beccacece"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Independiente en la obtención del campeonato de Primera División 1988/89?",
+    "respuesta_resumida": "Jorge 'Indio' Solari.",
+    "respuesta_ampliada": "Jorge Solari condujo el último campeonato local en el que participó como futbolista Ricardo Enrique Bochini, coronándose en mayo de 1989 tras vencer 2-1 a Deportivo Armenio en cancha de Ferro.",
+    "opciones": ["Jorge Solari", "José Omar Pastoriza", "Carlos Fren"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista multicampeón del club dirigió a Independiente en la conquista de la Supercopa Sudamericana 1995 en el Maracaná?",
+    "respuesta_resumida": "Miguel Ángel 'Zurdo' López.",
+    "respuesta_ampliada": "Defensor central campeón de cuatro Copas Libertadores con el Rojo en los años 70, Miguel Ángel López asumió en 1995 y conquistó el bicampeonato de la Supercopa frente a Flamengo.",
+    "opciones": ["Miguel Ángel López", "Ricardo Pavoni", "Francisco Sá"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Independiente en el regreso a Primera División en junio de 2014 tras vencer a Huracán en el desempate en La Plata?",
+    "respuesta_resumida": "Omar De Felippe.",
+    "respuesta_ampliada": "Omar De Felippe tomó al equipo en un momento crítico de la temporada 2013/14 y logró el ascenso el 11 de junio de 2014 tras ganar 2-0 el partido desempate ante Huracán en el Estadio Único de La Plata.",
+    "opciones": ["Omar De Felippe", "Miguel Ángel Brindisi", "Jorge Almirón"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién fue el director técnico de Independiente en el campeonato de 1948?",
+    "respuesta_resumida": "Fernando Paternoster.",
+    "respuesta_ampliada": "Subcampeón mundial con Argentina en 1930 como jugador, Fernando Paternoster condujo a Independiente a ganar el campeonato profesional de 1948.",
+    "opciones": ["Fernando Paternoster", "Guillermo Ronzoni", "Roberto Sbarra"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Independiente en la obtención del Campeonato de 1960?",
+    "respuesta_resumida": "Roberto Sbarra.",
+    "respuesta_ampliada": "Roberto Sbarra estuvo al frente del equipo campeón de 1960 que cortó una racha de doce años sin títulos locales y clasificó al club por primera vez a la Copa Libertadores.",
+    "opciones": ["Roberto Sbarra", "Manuel Giúdice", "Osvaldo Brandão"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó el Campeonato Metropolitano 1970 tras vencer 3-2 a Racing en el Cilindro?",
+    "respuesta_resumida": "Manuel Giúdice.",
+    "respuesta_ampliada": "En su segundo ciclo en la institución, Manuel Giúdice volvió a dar una vuelta olímpica conquistando el Metropolitano de 1970 en la última fecha en casa del clásico rival.",
+    "opciones": ["Manuel Giúdice", "Pedro Dellacha", "Osvaldo Brandão"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cuántas etapas diferentes dirigió José Omar Pastoriza a Independiente a lo largo de su carrera?",
+    "respuesta_resumida": "5 etapas (1976-1979, 1983-1984, 1985-1987, 1990-1991 y 2004).",
+    "respuesta_ampliada": "Pastoriza estuvo siempre presente en los momentos más gloriosos y también en las reconstrucciones del club hasta su fallecimiento en agosto de 2004 siendo entrenador del primer equipo.",
+    "opciones": ["5 etapas", "3 etapas", "2 etapas"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exentrenador de la Selección Argentina y campeón mundial en 1978 dirigió a Independiente en la temporada 1996-1997 y en 2005?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "César Luis Menotti condujo a Independiente en dos ciclos (1996-1997 y 2005), dejando equipos recordados por su propuesta ofensiva.",
+    "opciones": ["César Luis Menotti", "Carlos Salvador Bilardo", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué ídolo histórico del club dirigió brevemente a Independiente en 1991 formando dupla técnica con Carlos Fren?",
+    "respuesta_resumida": "Ricardo Enrique Bochini.",
+    "respuesta_ampliada": "Tras retirarse como futbolista en mayo de 1991, Ricardo Bochini asumió junto a Carlos Fren la conducción técnica del primer equipo durante la segunda mitad de ese año.",
+    "opciones": ["Ricardo Enrique Bochini", "Daniel Bertoni", "Ricardo Giusti"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Independiente durante la histórica gira europea de 1953-1954 en la que goleó 6-0 al Real Madrid?",
+    "respuesta_resumida": "José María Minella (o Ernesto Duchini / Fernando Bello en el cuerpo técnico de la época; el DT oficial de esa gira fue Fernando Bello / Ernesto Duchini).",
+    "respuesta_ampliada": "Conducido por el exarquero ídolo del club Fernando Bello, Independiente desplegó un fútbol brillante en Europa venciendo 6-0 al Real Madrid en Chamartín.",
+    "opciones": ["Fernando Bello", "Guillermo Stábile", "Manuel Giúdice"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Independiente en el Torneo Clausura 1996 con una recordada delantera integrada por Burruchaga, Molina, Álvez y Guerrero?",
+    "respuesta_resumida": "Gregorio Pérez.",
+    "respuesta_ampliada": "El técnico uruguayo Gregorio Pérez condujo a Independiente durante la temporada 1995-1996, alcanzando el subcampeonato del Torneo Apertura 1996 (con Menotti en el tramo final).",
+    "opciones": ["Gregorio Pérez", "Miguel Ángel Brindisi", "Humberto Grondona"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón del mundo en 1986 e ídolo del club dirigió a Independiente en 2001 ganando un recordado Clásico de Avellaneda?",
+    "respuesta_resumida": "Néstor Rolando Clausen.",
+    "respuesta_ampliada": "Néstor Clausen dirigió a Independiente entre 2001 y 2002, logrando victorias importantes ante Racing y River antes de la llegada de Américo Gallego.",
+    "opciones": ["Néstor Clausen", "Pedro Monzón", "Enzo Trossero"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador asumió en Independiente en 2023 salvando al equipo del descenso y peleando la clasificación a playoffs en la Copa de la Liga?",
+    "respuesta_resumida": "Carlos Tevez.",
+    "respuesta_ampliada": "En agosto de 2023, Carlos Tevez tomó la conducción de Independiente en zona comprometida de promedios, logró una rápida racha positiva de resultados y aseguró la permanencia en Primera División.",
+    "opciones": ["Carlos Tevez", "Ricardo Zielinski", "Leandro Stillitano"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Independiente en las temporadas 2024-2025 llevando al equipo nuevamente a competir en torneos internacionales CONMEBOL?",
+    "respuesta_resumida": "Julio Vaccari.",
+    "respuesta_ampliada": "Julio Vaccari asumió a mediados de 2024, consolidó una base competitiva en Avellaneda y clasificó a Independiente nuevamente a la Copa Sudamericana.",
+    "opciones": ["Julio Vaccari", "Carlos Tevez", "Eduardo Domínguez"],
+    "correcta": 0
+  },
+ {
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántas participaciones en total tiene Independiente en la Copa Libertadores de América?",
+    "respuesta_resumida": "20 participaciones en la Copa Libertadores (con 7 títulos ganados).",
+    "respuesta_ampliada": "Desde su debut en la edición de 1961, Independiente disputó 20 ediciones del máximo torneo continental, ganando las siete finales que jugó (1964, 1965, 1972, 1973, 1974, 1975 y 1984).",
+    "opciones": ["20 participaciones", "15 participaciones", "25 participaciones"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Independiente su primera Copa Libertadores de América?",
+    "respuesta_resumida": "En 1961 (tras ganar el Campeonato de 1960).",
+    "respuesta_ampliada": "Fue el segundo club argentino en jugar la Copa Libertadores (detrás de San Lorenzo en 1960), cayendo en cuartos de final frente al Palmeiras de Brasil.",
+    "opciones": ["1961", "1964", "1960"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo de Brasil eliminó Independiente en las semifinales de la Copa Libertadores de 1964, logrando una histórica victoria 3-2 en el Maracaná?",
+    "respuesta_resumida": "Al Santos de Pelé (bicampeón vigente en 1962 y 1963).",
+    "respuesta_ampliada": "El 15 de julio de 1964 en Río de Janeiro, tras ir perdiendo 2-0, Independiente remontó y venció 3-2 al poderoso Santos FC, ganando luego también la revancha en Avellaneda por 2-1.",
+    "opciones": ["Santos FC", "Botafogo", "Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se definió la primera Copa Intercontinental que jugó Independiente en 1964 frente al Inter de Milán?",
+    "respuesta_resumida": "En un tercer partido de desempate en Madrid (derrota 1-0 en tiempo suplementario).",
+    "respuesta_ampliada": "Tras ganar 1-0 en Avellaneda con gol de Mario Rodríguez y caer 2-0 en San Siro, Independiente perdió 1-0 en el alargue del desempate jugado en el Estadio Santiago Bernabéu de Madrid.",
+    "opciones": ["En desempate en Madrid (derrota 1-0 en alargue)", "Por penales en Milán", "Por diferencia de gol tras dos empates"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Por qué la Copa Intercontinental de 1973 frente a la Juventus se jugó a partido único en Roma en lugar de ida y vuelta?",
+    "respuesta_resumida": "Porque el Ajax de Países Bajos (campeón de Europa) desistió de jugarla y la Juventus aceptó disputarla a partido único en Italia.",
+    "respuesta_ampliada": "Ante la renuncia del Ajax, el subcampeón europeo Juventus asumió el compromiso en el Estadio Olímpico de Roma el 28 de noviembre de 1973, donde Independiente ganó 1-0 con el recordado gol de Bochini.",
+    "opciones": ["Por renuncia del Ajax, aceptando Juventus jugar a partido único en Roma", "Por una sanción de la UEFA a los estadios sudamericanos", "Porque ese año se estrenó la sede fija en Europa"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué particularidad reglamentaria benefició a Independiente durante su tetracampeonato de Copa Libertadores entre 1972 y 1975?",
+    "respuesta_resumida": "El campeón vigente ingresaba directamente en la segunda fase (semifinales) del torneo siguiente.",
+    "respuesta_ampliada": "Según el formato de la CONMEBOL en la década de 1970, el defensor del título evitaba la fase de grupos inicial y comenzaba su participación directamente en los triangulares semifinales.",
+    "opciones": ["El campeón vigente ingresaba directamente en semifinales", "Jugaba todos los partidos decisivos como local", "Contaba con ventaja deportiva en caso de empate"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo peruano ganó Independiente la Copa Libertadores de 1972?",
+    "respuesta_resumida": "Contra Universitario de Deportes (0-0 en Lima y 2-1 en Avellaneda).",
+    "respuesta_ampliada": "El 24 de mayo de 1972, con dos goles de Eduardo Maglioni en La Doble Visera, Independiente venció 2-1 a Universitario (primer finalista peruano de la historia) y conquistó su tercera Libertadores.",
+    "opciones": ["Universitario de Deportes", "Alianza Lima", "Sporting Cristal"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo derrotó Independiente en el partido de desempate de la final de la Copa Libertadores 1974?",
+    "respuesta_resumida": "Al São Paulo de Brasil (1-0 en Santiago de Chile, con gol de penal de Ricardo Pavoni).",
+    "respuesta_ampliada": "Tras caer 2-1 en Brasil y ganar 2-0 en Avellaneda, Independiente se impuso 1-0 en el Estadio Nacional de Chile el 19 de octubre de 1974 para convertirse en el primer tricampeón seguido de América.",
+    "opciones": ["São Paulo FC", "Palmeiras", "Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué rival venció Independiente en la final de la Copa Libertadores 1975 para completar las cuatro conquistas seguidas?",
+    "respuesta_resumida": "A Unión Española de Chile (en tres partidos, ganando 2-0 el desempate en Asunción).",
+    "respuesta_ampliada": "Tras perder 1-0 en Santiago y ganar 3-1 en Avellaneda, el 29 de junio de 1975 en Asunción del Paraguay Independiente venció 2-0 a Unión Española con goles de Ricardo Ruiz Moreno y Daniel Bertoni.",
+    "opciones": ["Unión Española de Chile", "Colo-Colo", "Cobreloa"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué trofeos internacionales previos al profesionalismo de CONMEBOL ganó Independiente en la era amateur junto a clubes uruguayos?",
+    "respuesta_resumida": "2 Copas Aldao (1938 y 1939, frente a Peñarol y Nacional).",
+    "respuesta_ampliada": "Como campeón del fútbol argentino, Independiente derrotó 3-1 a Peñarol en Montevideo (1938) y goleó 5-0 a Nacional en Buenos Aires (1939) por la histórica Copa Río de la Plata / Dr. Ricardo Aldao.",
+    "opciones": ["2 Copas Aldao (1938 y 1939)", "3 Copas Tie Competition", "1 Copa de Honor Cousenier"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Supercopa Sudamericana participó Independiente?",
+    "respuesta_resumida": "En las 10 ediciones disputadas (1988 a 1997), ganándola en 1994 y 1995.",
+    "respuesta_ampliada": "Al estar reservada exclusivamente para los clubes campeones de la Copa Libertadores, Independiente participó en todas sus ediciones, llegando además a la final de 1989 ante Boca Juniors.",
+    "opciones": ["En las 10 ediciones (1988-1997)", "En 6 ediciones", "En 8 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo derrotó a Independiente en la final de la Copa Intercontinental de 1974 (disputada en marzo y abril de 1975)?",
+    "respuesta_resumida": "El Atlético de Madrid de España (1-0 en Avellaneda y 2-0 en Madrid).",
+    "respuesta_ampliada": "Pese a que el Bayern Múnich había ganado la Copa de Europa, desistió de jugarla y el subcampeón Atlético de Madrid se consagró campeón en el estadio Vicente Calderón.",
+    "opciones": ["Atlético de Madrid", "Bayern Múnich", "Ajax"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo japonés perdió Independiente por penales la Copa Intercontinental de 1972 en Amsterdam?",
+    "respuesta_resumida": "Contra el Ajax de Países Bajos (1-1 en Avellaneda y derrota 3-0 en Ámsterdam, sin penales).",
+    "respuesta_ampliada": "En septiembre de 1972, tras empatar 1-1 en Avellaneda con gol de Francisco Sá, el Ajax liderado por Johan Cruyff ganó 3-0 en Ámsterdam.",
+    "opciones": ["Ajax de Ámsterdam (3-0 en la vuelta)", "Feyenoord", "PSV Eindhoven"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se definió la final de la Copa Sudamericana 2010 que Independiente ganó frente a Goiás de Brasil?",
+    "respuesta_resumida": "Por penales (5-3) en Avellaneda, tras caer 2-0 en Brasil y ganar 3-1 en la vuelta.",
+    "respuesta_ampliada": "El 8 de diciembre de 2010, con goles de Julián Velázquez y un doblete de Facundo Parra, Independiente igualó la serie global 3-3 y convirtió los cinco penales de la tanda para levantar el trofeo.",
+    "opciones": ["5-3 en los penales tras igualar 3-3 en el global", "Victoria 2-0 en tiempo suplementario", "Por regla de gol de visitante"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué instancia de la Copa Libertadores 1987 fue eliminado Independiente por Peñarol de Uruguay, en la que sería su última participación en el siglo XX?",
+    "respuesta_resumida": "En la segunda fase (triangular semifinal junto a Peñarol y River Plate).",
+    "respuesta_ampliada": "En la edición de 1987 Independiente ganó su grupo ante Rosario Central y equipos venezolanos, pero cayó ante Peñarol (futuro campeón) en el triangular semifinal.",
+    "opciones": ["En el triangular semifinal ante Peñarol y River", "En octavos de final", "En la final por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos años pasaron entre la participación de Independiente en la Copa Libertadores 1987 y su regreso al torneo en 1995?",
+    "respuesta_resumida": "8 años (regresó en la edición de 1995 tras ganar el Clausura 1994).",
+    "respuesta_ampliada": "En su regreso a la Libertadores en 1995 alcanzó los octavos de final, donde fue eliminado por Vélez Sarsfield.",
+    "opciones": ["8 años (regresó en 1995)", "5 años (regresó en 1992)", "10 años (regresó en 1997)"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Independiente en los cuartos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "River Plate (0-0 en Avellaneda y 3-1 en el Estadio Monumental).",
+    "respuesta_ampliada": "En su vigésima participación en la Copa Libertadores en 2018, Independiente alcanzó los cuartos de final tras eliminar a Santos FC en octavos, cayendo luego ante River Plate.",
+    "opciones": ["River Plate", "Boca Juniors", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord único mantiene Independiente respecto a las finales internacionales disputadas en el Estadio Maracaná?",
+    "respuesta_resumida": "Ganó dos finales oficiales en el Maracaná frente a Flamengo (Supercopa 1995 y Copa Sudamericana 2017).",
+    "respuesta_ampliada": "En ambas ocasiones Independiente dio la vuelta olímpica en Río de Janeiro: en diciembre de 1995 (ganó 2-0 en Avellaneda y cayó 1-0 en Brasil) y en diciembre de 2017 (ganó 2-1 en Avellaneda y empató 1-1 en Brasil).",
+    "opciones": ["Ganó dos finales oficiales en el Maracaná (1995 y 2017)", "Jugó cuatro finales allí", "Nunca perdió un partido en Brasil"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional ganó Independiente en 1976 en Caracas frente al Atlético Español de México tras empatar 2-2 y 0-0?",
+    "respuesta_resumida": "La Copa Interamericana (definida por penales 4-2).",
+    "respuesta_ampliada": "Disputados ambos encuentros en el Estadio Olímpico de Caracas en agosto de 1976, Independiente conquistó su tercera Copa Interamericana consecutiva.",
+    "opciones": ["Copa Interamericana", "Copa Libertadores", "Copa Simón Bolívar"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Independiente en la Copa Libertadores de América?",
+    "respuesta_resumida": "Luis Artime (con 26 goles en el certamen).",
+    "respuesta_ampliada": "Luis Artime anotó 26 tantos con la camiseta roja en la Copa Libertadores (incluidos 10 goles en la edición de 1966), seguido por Ricardo Bochini y Daniel Bertoni.",
+    "opciones": ["Luis Artime (26 goles)", "Ricardo Bochini (18 goles)", "Arsenio Erico (20 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano sufrió una histórica goleada 6-0 ante Independiente en Avellaneda por la Copa Libertadores 1966?",
+    "respuesta_resumida": "Deportivo Municipal de La Paz (y 6-0 a Deportivo Quito en 1965).",
+    "respuesta_ampliada": "Durante las décadas de 1960 y 1970, La Doble Visera fue una fortaleza inexpugnable donde Independiente consiguió amplias goleadas continentales.",
+    "opciones": ["Deportivo Municipal de La Paz", "The Strongest", "Oriente Petrolero"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Recopa Sudamericana cayó Independiente por penales ante Grêmio de Porto Alegre?",
+    "respuesta_resumida": "En la Recopa Sudamericana 2018 (tras empatar 1-1 en Avellaneda y 0-0 en Porto Alegre).",
+    "respuesta_ampliada": "En febrero de 2018, como campeón de la Copa Sudamericana 2017, Independiente disputó la Recopa ante Grêmio igualando ambos encuentros y cayendo 5-4 en la definición por penales.",
+    "opciones": ["Recopa Sudamericana 2018", "Recopa Sudamericana 1996", "Recopa Sudamericana 2011"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo japonés enfrentó a Independiente en la final de la Copa Suruga Bank de 2011 (derrota por penales)?",
+    "respuesta_resumida": "Júbilo Iwata (empate 2-2 y derrota 4-2 en penales en Shizuoka).",
+    "respuesta_ampliada": "Antes de ganar finalmente el trofeo en 2018 ante Cerezo Osaka, Independiente había disputado la edición de 2011 como campeón de la Sudamericana 2010.",
+    "opciones": ["Júbilo Iwata", "Cerezo Osaka", "Kashima Antlers"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue el único partido que Independiente perdió en condición de local durante toda su campaña en la Copa Sudamericana 2017?",
+    "respuesta_resumida": "Ninguno: ganó los 6 partidos disputados como local en Avellaneda.",
+    "respuesta_ampliada": "El equipo de Ariel Holan tuvo un rendimiento perfecto en el Estadio Libertadores de América durante la Copa Sudamericana 2017, venciendo a Alianza Lima, Deportes Iquique, Atlético Tucumán, Nacional de Paraguay, Libertad y Flamengo.",
+    "opciones": ["Ninguno (ganó los 6 partidos de local)", "Solo cayó en cuartos de final", "Perdió en el debut ante Alianza Lima"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional otorgó la IFFHS a Independiente en 2009 por su trayectoria continental?",
+    "respuesta_resumida": "Lo ubicó como el segundo mejor club sudamericano del siglo XX (detrás de Peñarol).",
+    "respuesta_ampliada": "Gracias a sus siete Copas Libertadores, dos Intercontinentales y múltiples títulos internacionales obtenidos entre 1964 y 1995, la Federación Internacional de Historia y Estadística de Fútbol lo situó en el podio continental del siglo XX.",
+    "opciones": ["Segundo mejor club sudamericano del siglo XX", "Quinto club de Argentina", "Mejor club de la década del 2000"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el apodo más emblemático de Independiente y sus simpatizantes desde la década de 1920?",
+    "respuesta_resumida": "Los Diablos Rojos (o El Rojo).",
+    "respuesta_ampliada": "Nacido en 1926 tras la crónica del periodista Hugo Marini en el diario Crítica por la velocidad y el color de la camiseta del equipo campeón invicto, el apodo 'Diablos Rojos' se convirtió en el símbolo oficial del club.",
+    "opciones": ["Los Diablos Rojos", "La Academia", "Los Matadores"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Con qué expresión se conoce históricamente la forma de jugar que identifica al paladar negro de la hinchada de Independiente?",
+    "respuesta_resumida": "El 'paladar negro' (fútbol ofensivo, técnico, de toque y protagonismo).",
+    "respuesta_ampliada": "Desde las delanteras de Seoane y Erico hasta la sociedad Bochini-Bertoni, la tribuna roja construyó una exigencia estética conocida en el fútbol argentino como 'paladar negro'.",
+    "opciones": ["Paladar negro", "Garra charrúa", "Catenaccio"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué bandera o símbolo internacional acompaña a Independiente en cada partido recordando sus 18 conquistas internacionales?",
+    "respuesta_resumida": "El telón y los escudos con la leyenda «El Único Rey de Copas».",
+    "respuesta_ampliada": "En las tribunas de Avellaneda y en cada viaje por el continente, los hinchas exhiben banderas con las siete Copas Libertadores y las dos Intercontinentales bajo el lema 'Orgullo Nacional - El Único Rey de Copas'.",
+    "opciones": ["El Único Rey de Copas", "La Mitad Más Uno", "El Campeón del Siglo"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa camiseta alternativa utilizó Independiente en los años 90 y reeditó varias veces con gran éxito entre los hinchas?",
+    "respuesta_resumida": "La camiseta azul marino (y también la blanca con detalles rojos).",
+    "respuesta_ampliada": "Aunque el blanco fue el color fundacional de 1905 y se usa habitualmente como casaca suplente, el azul marino se volvió una alternativa muy querida desde la década de 1990 y en la conquista de la Sudamericana 2017.",
+    "opciones": ["Azul marino y blanca", "Verde y amarilla", "Negra con franja violeta"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué tradición histórica mantienen los jugadores de Independiente al salir al campo de juego en partidos importantes desde la década de 1960?",
+    "respuesta_resumida": "El saludo formando una fila horizontal en el centro de la cancha levantando los brazos hacia las cuatro tribunas.",
+    "respuesta_ampliada": "Instaurado durante la era dorada de las Copas Libertadores de los años 60 y 70, el saludo tradicional del Rojo con los brazos en alto mirando a todas las gradas es una ceremonia única en el fútbol argentino.",
+    "opciones": ["Formar una fila en el centro levantando los brazos hacia las tribunas", "Arrodillarse alrededor del círculo central", "Lanzar camisetas a la popular antes del pitazo"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso cantautor argentino era un reconocido fanático de Independiente y le dedicó crónicas y menciones al club y a Ricardo Bochini?",
+    "respuesta_resumida": "Andrés Calamaro (y también figuras como Facundo Cabral, Gustavo Cerati en su juventud y Guillermo Francella en la vereda opuesta de Avellaneda).",
+    "respuesta_ampliada": "Andrés Calamaro ha expresado en reiteradas canciones y entrevistas su fanatismo por Independiente y su admiración por la magia de Ricardo Bochini.",
+    "opciones": ["Andrés Calamaro", "Charly García", "Fito Páez"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de Independiente'?",
+    "respuesta_resumida": "El 26 de marzo (en conmemoración de la histórica caravana del Centenario en 2005).",
+    "respuesta_ampliada": "El 26 de marzo de 2005, más de 100.000 simpatizantes marcharon desde el centro porteño hasta Avellaneda portando una bandera gigante para celebrar los 100 años del club, fecha instituida luego como el Día del Hincha.",
+    "opciones": ["26 de marzo", "1 de enero", "4 de agosto"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la tribuna de Independiente celebra las noches de Copa Libertadores en Avellaneda?",
+    "respuesta_resumida": "«Hay que saltar, hay que saltar, el que no salta no va a Japón» / «Somos los Diablos Rojos, el Rey de Copas».",
+    "respuesta_ampliada": "La identidad copera del club marcó el cancionero popular de sus tribunas, donde el orgullo por las siete Libertadores es el eje central de cada partido.",
+    "opciones": ["Somos los Diablos Rojos, el Rey de Copas", "Dale dale Bo", "El que no salta es de la B"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Independiente en eventos y productos del club?",
+    "respuesta_resumida": "Un diablito rojo con tridente.",
+    "respuesta_ampliada": "Derivado del apodo de 'Los Diablos Rojos' nacido en 1926, la figura del diablo con tridente acompaña la iconografía infantil y popular de la institución.",
+    "opciones": ["Un diablito rojo con tridente", "Un león rojo", "Un águila escarlata"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué escudo especial lucía Independiente en los años 1905-1907 antes de adoptar el tradicional escudo rojo con las siglas CAI?",
+    "respuesta_resumida": "Un escudo azul marino con bordes blancos y las letras 'I.F.C.' en diagonal (inspirado en el St. Andrew's).",
+    "respuesta_ampliada": "Con el paso al color rojo en 1908 se diseñó el escudo rojo de forma suiza con la franja diagonal blanca y las iniciales C.A.I., aunque el escudo azul original sigue usándose en camisetas conmemorativas retro.",
+    "opciones": ["Escudo azul marino con letras I.F.C. en diagonal", "Escudo circular negro y rojo", "Escudo triangular amarillo"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios alcanzó Independiente en sus campañas de fidelización tras la pandemia, ubicándose entre los clubes con más asociados del país?",
+    "respuesta_resumida": "Más de 100.000 socios activos (llegando a superar los 140.000 en 2023-2024).",
+    "respuesta_ampliada": "La masa societaria de Independiente demostró un respaldo histórico incluso en momentos institucionales complejos, superando ampliamente los 100.000 socios al día.",
+    "opciones": ["Más de 100.000 socios", "Unos 30.000 socios", "Alrededor de 50.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental argentina estrenada en 2018 retrató la conquista de la Copa Sudamericana 2017 en el Maracaná?",
+    "respuesta_resumida": "«Independiente, el Rey de Copas» (y el especial «La Noche del Maracanazo»).",
+    "respuesta_ampliada": "La consagración en Río de Janeiro frente a Flamengo dio lugar a producciones audiovisuales y libros celebrando el regreso del club a la gloria continental.",
+    "opciones": ["Independiente, el Rey de Copas", "El Secreto de Avellaneda", "Diablos en el Mundo"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué tradicional colecta solidaria organizada por hinchas y socios en 2023 marcó un hito inédito en el fútbol argentino?",
+    "respuesta_resumida": "La colecta impulsada por Santiago Maratea junto a los hinchas para levantar inhibiciones internacionales del club.",
+    "respuesta_ampliada": "En abril de 2023, miles de simpatizantes de Independiente de todo el país y el exterior aportaron fondos de manera transparente para cancelar deudas urgentes de la institución.",
+    "opciones": ["La colecta de hinchas para levantar inhibiciones en 2023", "La rifa de un estadio nuevo", "Una maratón de 48 horas en el Obelisco"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué otro deporte amateur y profesional tiene una enorme tradición histórica dentro del Club Atlético Independiente?",
+    "respuesta_resumida": "El básquetbol, el futsal, el handball y el patín artístico.",
+    "respuesta_ampliada": "Independiente fue campeón de la Liga Nacional de Básquet en 1994/95 (en su filial de General Pico) y mantiene una fuerte estructura polideportiva en su sede de Avellaneda.",
+    "opciones": ["Básquetbol, futsal, handball y patín", "Polo y golf", "Rugby y críquet"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase célebre de Ricardo Enrique Bochini resume su amor exclusivo por la camiseta de Independiente?",
+    "respuesta_resumida": "«Nunca quise jugar en otro club; Independiente fue mi vida entera».",
+    "respuesta_ampliada": "A diferencia de la mayoría de las figuras de su época, Bochini rechazó ofertas del exterior y de otros clubes argentinos para jugar exclusivamente en Independiente durante 19 temporadas.",
+    "opciones": ["Independiente fue mi vida entera, nunca quise jugar en otro club", "El fútbol es solo un trabajo", "Me hubiera gustado retirarme en Europa"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué calle lindera al estadio fue rebautizada con el nombre de 'José Omar Pastoriza' en homenaje al entrenador multicampeón?",
+    "respuesta_resumida": "La ex calle Alsina (tramo frente al estadio en Avellaneda).",
+    "respuesta_ampliada": "El Concejo Deliberante de Avellaneda aprobó renombrar las calles que rodean el estadio como 'Ricardo Enrique Bochini' (ex Cordero) y 'José Omar Pastoriza' (ex Alsina).",
+    "opciones": ["La ex calle Alsina", "La Avenida Mitre", "La Avenida Belgrano"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa peña y red de filiales posee Independiente tanto en Argentina como en el exterior?",
+    "respuesta_resumida": "Más de 200 peñas oficiales en todas las provincias argentinas y en ciudades como Madrid, Barcelona, Miami y Tokio.",
+    "respuesta_ampliada": "La red de Peñas del Club Atlético Independiente articula actividades sociales, solidarias y viajes hacia Avellaneda desde todo el país y el mundo.",
+    "opciones": ["Más de 200 peñas en Argentina y el mundo", "Solo 10 peñas en el Gran Buenos Aires", "Únicamente peñas en Paraguay"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué periodista y escritor argentino escribió célebres relatos sobre Independiente y Arsenio Erico?",
+    "respuesta_resumida": "Eduardo Galeano (en «El fútbol a sol y sombra») y Roberto Fontanarrosa (en sus crónicas futboleras).",
+    "respuesta_ampliada": "Eduardo Galeano dedicó páginas inolvidables al 'Saltarín Rojo' Arsenio Erico, describiendo sus saltos prodigiosos como si tuviera resortes en los talones.",
+    "opciones": ["Eduardo Galeano", "Jorge Luis Borges", "Julio Cortázar"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué banda de rock argentino tocó en vivo en el Estadio Libertadores de América en los festejos institucionales del club?",
+    "respuesta_resumida": "Bersuit Vergarabat, La Mancha de Rolando y Los Auténticos Decadentes (entre otros artistas hinchas del Rojo).",
+    "respuesta_ampliada": "Reconocidos músicos simpatizantes de Independiente participaron históricamente de las celebraciones de centenario y vueltas olímpicas en Avellaneda.",
+    "opciones": ["La Mancha de Rolando y Bersuit Vergarabat", "Los Redondos", "Soda Stereo"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué color tienen las butacas de las plateas del Estadio Libertadores de América - Ricardo Enrique Bochini?",
+    "respuesta_resumida": "Rojo vibrante con detalles blancos formando las siglas 'C.A.I.' y el año '1905'.",
+    "respuesta_ampliada": "Las tribunas plateas están equipadas con butacas rojas y blancas que dibujan las iniciales del club en la Platea Erico y la Platea Bochini.",
+    "opciones": ["Rojo con detalles blancos formando C.A.I.", "Blancas con bordes azules", "Grises y negras"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Independiente para referirse a su estadio en noches de copas internacionales?",
+    "respuesta_resumida": "«El Infierno» (o «La Caldera del Diablo»).",
+    "respuesta_ampliada": "En alusión directa al apodo de 'Los Diablos Rojos', los simpatizantes llaman 'El Infierno' a la localía en Avellaneda.",
+    "opciones": ["El Infierno", "La Bombonera", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿En qué año se inauguró el Museo Oficial del Club Atlético Independiente dentro del estadio?",
+    "respuesta_resumida": "En 2017 (exhibiendo las 18 copas internacionales y reliquias históricas).",
+    "respuesta_ampliada": "El museo exhibe las réplicas y trofeos originales de las 7 Copas Libertadores, las 2 Intercontinentales, camisetas históricas de Bochini, Erico y Agüero, y trozos originales de La Doble Visera.",
+    "opciones": ["2017", "1995", "2005"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta conmemorativa lanzó Independiente en 2023 en homenaje a los 50 años de la primera Copa Intercontinental ganada en Roma en 1973?",
+    "respuesta_resumida": "Una edición especial roja con cuello blanco clásico y el escudo retro de 1973.",
+    "respuesta_ampliada": "La casaca homenajeó la gesta del 28 de noviembre de 1973 ante Juventus en el Estadio Olímpico de Roma con el gol de Ricardo Bochini.",
+    "opciones": ["Edición especial roja con escudo retro de 1973", "Camiseta dorada completa", "Camiseta a rayas verdes y blancas"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué jugador de Independiente popularizó el festejo simulando tocar el violín tras anotar goles importantes en la década de 2000?",
+    "respuesta_resumida": "Daniel 'Rolfi' Montenegro (y el 'Pocho' Federico Insúa con sus festejos acrobáticos).",
+    "respuesta_ampliada": "Los festejos de Daniel Montenegro y Federico Insúa quedaron grabados en la memoria de la generación que vivió el título del Apertura 2002.",
+    "opciones": ["Daniel 'Rolfi' Montenegro", "Lucas Pusineri", "Andrés Silvera"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuál es el lema institucional que figura en el himno oficial del Club Atlético Independiente?",
+    "respuesta_resumida": "«¡Independiente, orgullo nacional!» / «Somos los Diablos Rojos de Avellaneda».",
+    "respuesta_ampliada": "El himno oficial del club celebra la gallardía, la historia copera y el espíritu independiente de sus fundadores de 1905.",
+    "opciones": ["Independiente, orgullo nacional", "Gloria y honor al campeón", "Siempre adelante sin mirar atrás"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en el partido por la Copa Libertadores 1973 ante Colo-Colo en Avellaneda se convalidó un gol con la pelota supuestamente dentro del arco que generó décadas de debate?",
+    "respuesta_resumida": "El recordado 'gol fantasma' de Mario Mendoza, donde el árbitro entendió que el balón había cruzado la línea tras chocar con el arquero Nef.",
+    "respuesta_ampliada": "En la primera final en La Doble Visera (1-1), el delantero rojo Mario Mendoza atropelló al arquero chileno Adolfo Nef cayendo ambos dentro del arco con el balón, jugada que el árbitro uruguayo Milton Lorenzo sancionó como gol.",
+    "opciones": ["El gol de Mario Mendoza ante Colo-Colo en 1973", "Un gol de chilena de Bochini en 1975", "Un tiro libre de Pavoni en 1965"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito protagonizó el capitán de Independiente, Rubén Galván, en Córdoba antes del segundo tiempo en la final de 1977 con 8 jugadores?",
+    "respuesta_resumida": "Tras las tres expulsiones injustas, Pastoriza les dijo: «Vayan, sean hombres, jueguen y ganen».",
+    "respuesta_ampliada": "Cuando el plantel amagó con retirarse de la cancha en protesta por el arbitraje en la final ante Talleres en enero de 1978, el técnico José Omar Pastoriza los arengó en el vestuario para volver al campo y lograr la histórica igualdad 2-2 con ocho futbolistas.",
+    "opciones": ["La arenga de Pastoriza para volver a la cancha con 8 jugadores", "Jugar sin arquero los últimos 15 minutos", "Cambiar de camisetas en el entretiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué Ricardo Enrique Bochini no jugaba con canilleras ni se ataba del todo los cordones durante los partidos?",
+    "respuesta_resumida": "Porque aseguraba que las canilleras le quitaban sensibilidad y libertad de movimiento en sus tobillos.",
+    "respuesta_ampliada": "A pesar de recibir innumerables patadas de los defensores rivales durante 19 años en Primera División, Bochini disputó casi toda su carrera sin usar canilleras y con las medias bajas.",
+    "opciones": ["Porque sentía que le quitaban sensibilidad y movilidad", "Por una promesa religiosa de juvenil", "Porque el reglamento de la época no las permitía"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero paraguayo Arsenio Erico cuando el club español Barcelona y hasta la selección italiana quisieron nacionalizarlo antes del Mundial de 1938?",
+    "respuesta_resumida": "Rechazó millonarias ofertas de Europa y de nacionalización por amor a Independiente y a su país, Paraguay.",
+    "respuesta_ampliada": "En pleno apogeo goleador entre 1937 y 1938, Arsenio Erico desechó propuestas extraordinarias del fútbol europeo para seguir defendiendo la camiseta de Independiente.",
+    "opciones": ["Rechazó ofertas millonarias para quedarse en Independiente", "Jugó un partido amistoso para Italia", "Se retiró temporalmente para viajar a Inglaterra"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el utilero de Independiente sobre la final de la Copa Intercontinental 1973 en Roma ante la Juventus?",
+    "respuesta_resumida": "El presidente de la Juventus había preparado una fiesta de campeón antes del partido creyendo que ganarían fácil, y Bochini arruinó el festejo.",
+    "respuesta_ampliada": "Con total subestimación hacia el equipo argentino, en Italia ya tenían impresos folletos de celebración; sin embargo, la pared entre Bochini y Bertoni a los 80 minutos silenció el Estadio Olímpico de Roma.",
+    "opciones": ["Juventus ya tenía preparada la fiesta antes de jugar el partido", "Independiente jugó con camisetas prestadas por la Roma", "El trofeo se quedó olvidado en el vestuario italiano"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se gestó el histórico gol de Vicente de la Mata ante River Plate el 12 de octubre de 1939 en el Monumental?",
+    "respuesta_resumida": "Recibió en mitad de cancha, eludió a seis rivales incluido el arquero Sirni y definió sin ángulo junto al palo.",
+    "respuesta_ampliada": "Aquel gol en el triunfo 3-2 sobre River fue tan extraordinario que los propios hinchas locales lo ovacionaron de pie, bautizando la jugada como un monumento al potrero argentino.",
+    "opciones": ["Eludió a seis jugadores incluido el arquero desde mitad de cancha", "Lo convirtió de tiro libre desde su propia área", "Fue un gol olímpico con efecto hacia afuera"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio protagonizó el arquero Miguel Ángel 'Pepé' Santoro en una semifinal de Copa Libertadores en 1965 ante Boca Juniors?",
+    "respuesta_resumida": "Atajó jugando con un dedo fracturado sin avisar al cuerpo técnico para no salir del equipo.",
+    "respuesta_ampliada": "Santoro soportó el dolor durante gran parte del encuentro en La Bombonera y fue figura clave para que Independiente avanzara a la final frente a Peñarol.",
+    "opciones": ["Atajó con un dedo fracturado sin avisar al técnico", "Atajó un penal sin guantes", "Anotó un gol de arco a arco"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con los reflectores de La Doble Visera durante un recordado partido nocturno ante Peñarol en la década de 1960?",
+    "respuesta_resumida": "Un corte de luz dejó el estadio a oscuras en pleno ataque rojo, pero el encuentro pudo reanudarse tras encenderse los generadores.",
+    "respuesta_ampliada": "Las noches de Copa Libertadores en Avellaneda quedaron marcadas por la mística de las viejas torres de iluminación y el aliento ensordecedor de las tribunas.",
+    "opciones": ["Un corte de luz interrumpió el partido en pleno ataque", "Se rompió un travesaño de madera por un pelotazo", "Ingresó un perro y detuvo un penal"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué promesa cumplió el entrenador Ariel Holan tras ganar la Copa Sudamericana 2017 en el Estadio Maracaná?",
+    "respuesta_resumida": "Llevó la Copa Sudamericana al Santuario de la Virgen de Luján y al Museo del Club.",
+    "respuesta_ampliada": "Emocionado por haber salido campeón como técnico del club del cual fue socio e hincha desde niño, Ariel Holan cumplió su promesa religiosa agradeciendo la conquista en Río de Janeiro.",
+    "opciones": ["Llevó la copa al Santuario de Luján", "Se tiñó el pelo de rojo durante un año", "Corrió desde Avellaneda hasta el Obelisco"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué el arquero uruguayo Carlos Goyén se volvió ídolo en 1984 con una atajada acrobática ante Liverpool en Tokio?",
+    "respuesta_resumida": "Porque sacó sobre la línea un cabezazo a quemarropa de Ian Rush volando hacia atrás en la final Intercontinental.",
+    "respuesta_ampliada": "Aquella tapada en el segundo tiempo del 9 de diciembre de 1984 sostuvo el 1-0 logrado con gol de Percudani y permitió a Independiente conquistar su segunda copa del mundo.",
+    "opciones": ["Una atajada sobre la línea ante Ian Rush en Tokio 1984", "Atajar tres penales en la final", "Jugar con la cabeza vendada todo el partido"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une las dos Copas Intercontinentales ganadas por Independiente (1973 y 1984)?",
+    "respuesta_resumida": "Ambas se ganaron por exactamente el mismo marcador (1 a 0) frente a gigantes europeos (Juventus y Liverpool).",
+    "respuesta_ampliada": "Tanto en Roma en 1973 (gol de Bochini a los 80') como en Tokio en 1984 (gol de Percudani a los 6'), Independiente mantuvo su arco invicto y venció por la mínima diferencia.",
+    "opciones": ["Ambas se ganaron 1 a 0 ante campeones europeos", "Ambas se definieron por penales", "En ambas jugó exactamente la misma defensa"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le dijo Diego Maradona a Ricardo Bochini cuando este ingresó en la semifinal del Mundial de México 1986 frente a Bélgica?",
+    "respuesta_resumida": "«Pase, Maestro, lo estábamos esperando».",
+    "respuesta_ampliada": "Diego Maradona siempre reconoció a Ricardo Bochini como su máximo ídolo futbolístico de la infancia en Villa Fiorito, por lo que recibirlo en cancha en un Mundial fue uno de los momentos más emotivos de su carrera.",
+    "opciones": ["Pase, Maestro, lo estábamos esperando", "Hoy hacemos dos goles juntos", "Quédese cerca del área que se la doy"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota vivió el juvenil Sergio 'Kun' Agüero el día de su debut oficial en Primera División con Independiente en julio de 2003?",
+    "respuesta_resumida": "Debutó con apenas 15 años, 1 mes y 3 días, rompiendo el récord histórico de precocidad que tenía Diego Maradona.",
+    "respuesta_ampliada": "El 5 de julio de 2003, el técnico Oscar Ruggeri hizo ingresar a Sergio Agüero frente a San Lorenzo en Avellaneda, convirtiéndolo en el futbolista más joven en debutar en la Primera División argentina.",
+    "opciones": ["Rompió el récord de juventud de Maradona al debutar con 15 años", "Anotó tres goles en su debut", "Entró con una camiseta sin número en la espalda"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo Independiente jugó un partido oficial de Copa Libertadores en 1974 con una camiseta blanca con vivos rojos?",
+    "respuesta_resumida": "Por coincidencia de colores con rivales de camiseta roja como Unión Española y Huracán.",
+    "respuesta_ampliada": "Durante sus campañas coperas de los años 70, Independiente utilizó su casaca blanca suplente en visitas ante equipos que también vestían de rojo, logrando triunfos memorables.",
+    "opciones": ["Por coincidencia cromática con rivales de camiseta roja", "Por extravío de las camisetas titulares", "Por homenaje al centenario"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho singular ocurrió en la final de la Copa Sudamericana 2010 cuando Facundo Parra convirtió sus dos goles ante Goiás?",
+    "respuesta_resumida": "Anotó ambos tantos tras rebotes en el área chica en el primer tiempo, igualando una serie que parecía perdida tras el 0-2 en Brasil.",
+    "respuesta_ampliada": "Con enorme oportunismo goleador, Facundo Parra marcó el 2-1 y el 3-1 parcial antes del descanso, llevando la definición a los penales donde él también convirtió su disparo.",
+    "opciones": ["Marcó dos goles de rebote en el área chica para igualar el 0-2 de la ida", "Hizo un gol de arco a arco", "Convirtió con el talón en el último segundo"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el trofeo original de la Copa Libertadores después de que Independiente ganara su tercera edición seguida en 1974?",
+    "respuesta_resumida": "Por reglamento de la CONMEBOL, Independiente se quedó en propiedad definitiva con el trofeo original.",
+    "respuesta_ampliada": "Al ser el segundo club en ganar tres ediciones consecutivas (tras Estudiantes de La Plata), Independiente obtuvo el derecho a conservar el trofeo original en sus vitrinas de Avellaneda.",
+    "opciones": ["Se quedó en propiedad definitiva con el trofeo original", "Tuvo que devolverlo al año siguiente", "Lo donó al museo de la FIFA en Suiza"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol de Lucas Pusineri en el Torneo Apertura 2002 quedó grabado como el 'gol del campeonato'?",
+    "respuesta_resumida": "El cabezazo agónico en el minuto 88 frente a Boca Juniors en Avellaneda para empatar 1-1 en la anteúltima fecha.",
+    "respuesta_ampliada": "El 24 de noviembre de 2002, cuando Boca ganaba 1-0 y quedaba puntero a una fecha del final, Lucas Pusineri conectó un centro de Federico Insúa para empatar 1-1 y mantener a Independiente líder rumbo al título.",
+    "opciones": ["El cabezazo agónico del 1-1 ante Boca en el Apertura 2002", "Un tiro libre desde 40 metros ante Racing", "Un gol olímpico frente a River"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le respondió el capitán uruguayo Ricardo Pavoni a los dirigentes cuando le ofrecieron regresar a Uruguay en los años 70?",
+    "respuesta_resumida": "Decidió quedarse a vivir para siempre en Avellaneda trabajando en las divisiones inferiores del club.",
+    "respuesta_ampliada": "Tras colgar los botines en 1976, el 'Chivo' Pavoni dedicó décadas a formar juveniles y dirigir interinamente al primer equipo de Independiente.",
+    "opciones": ["Se quedó a vivir en Avellaneda formando juveniles en el club", "Volvió a jugar en Peñarol cinco años más", "Se retiró del fútbol para dedicarse al tenis"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso récord comparte Independiente en el Torneo Metropolitano de 1971 ganado bajo la dirección de Pedro Dellacha?",
+    "respuesta_resumida": "Ganó el título en la última fecha tras aprovechar la derrota de Vélez Sarsfield ante Huracán y vencer 2-0 a Gimnasia.",
+    "respuesta_ampliada": "El 3 de octubre de 1971, Independiente superó 2-0 a Gimnasia en Avellaneda y celebró el campeonato luego de que Vélez cayera como local en Liniers.",
+    "opciones": ["Se coronó en la última fecha tras la caída de Vélez ante Huracán", "Ganó los 38 partidos del torneo", "Salió campeón con diez puntos de ventaja"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la tanda de penales de la Copa Sudamericana 2017 en el Maracaná? ¿Hubo penales o se definió en los 90 minutos?",
+    "respuesta_resumida": "Se definió en los 90 minutos: Independiente empató 1-1 en Río de Janeiro y ganó 3-2 en el marcador global.",
+    "respuesta_ampliada": "Tras el triunfo 2-1 en Avellaneda, el gol de penal de Ezequiel Barco en el primer tiempo en el Maracaná selló el 1-1 definitivo sin necesidad de alargue ni penales.",
+    "opciones": ["Se definió en los 90 minutos (3-2 en el global)", "Ganó 5-4 en los penales", "Ganó con gol de oro en tiempo extra"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famoso jugador paraguayo de Independiente en 1938-1939 era conocido por convertir goles de taco y de tijera en el aire?",
+    "respuesta_resumida": "Arsenio Erico.",
+    "respuesta_ampliada": "En agosto de 1938 frente a Boca Juniors, Arsenio Erico convirtió un gol de taco en el aire conocido como el 'gol del escorpión' o 'balancín', ovacionado por ambos públicos.",
+    "opciones": ["Arsenio Erico", "Luis Alberto Cubilla", "Roberto Acuña"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué detalle especial ocurrió el 5 de mayo de 1991, día del último partido oficial de Ricardo Bochini con la camiseta de Independiente?",
+    "respuesta_resumida": "Se retiró enfrentando a Estudiantes de La Plata en Avellaneda tras recibir una fuerte infracción de Pablo Erbín.",
+    "respuesta_ampliada": "El 5 de mayo de 1991 en La Doble Visera (empate 1-1 ante Estudiantes), Bochini disputó su encuentro oficial número 714 cerrando una trayectoria irrepetible en un mismo club.",
+    "opciones": ["Jugó su partido 714 ante Estudiantes en Avellaneda", "Anotó un gol olímpico en el último minuto", "Atajó un penal en el cierre del partido"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué el arquero paraguayo Faryd Mondragón es tan recordado por los hinchas de Independiente en la década de 1990?",
+    "respuesta_resumida": "Por sus atajadas decisivas en la Supercopa 1995 en el Maracaná y su carisma con la hinchada roja.",
+    "respuesta_ampliada": "El arquero colombiano Faryd Mondragón defendió el arco de Independiente en dos etapas (1995-1998 y 1999-2000), siendo figura clave en el título internacional de 1995.",
+    "opciones": ["Faryd Mondragón (arquero colombiano figura en 1995)", "José Luis Chilavert", "Óscar Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario histórico tuvo Independiente con el club uruguayo Peñarol tras una tragedia aérea o crisis en el siglo XX?",
+    "respuesta_resumida": "La histórica confraternidad rioplatense de partidos benéficos y amistosos de inauguración (como el de La Doble Visera en 1928).",
+    "respuesta_ampliada": "Más allá de las épicas finales de Copa Libertadores de 1965 y semifinales de 1964, Independiente y Peñarol mantuvieron lazos fraternales desde principios del siglo XX.",
+    "opciones": ["Amistosos benéficos y la inauguración de La Doble Visera en 1928", "Compartieron estadio durante dos años", "Intercambiaron escudos en 1950"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué entrenador de Independiente dirigió con una camiseta roja puesta debajo del saco en la final de la Copa Intercontinental 1984 en Tokio?",
+    "respuesta_resumida": "José Omar Pastoriza.",
+    "respuesta_ampliada": "Identificado hasta la médula con los colores del club, 'El Pato' Pastoriza condujo la victoria 1-0 frente al Liverpool en Japón llevando la divisa roja junto al corazón.",
+    "opciones": ["José Omar Pastoriza", "Manuel Giúdice", "Miguel Ángel Brindisi"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero campeón del mundo en Qatar 2022 y bicampeón de América se formó en las divisiones inferiores de Independiente en Villa Domínico?",
+    "respuesta_resumida": "Emiliano 'Dibu' Martínez.",
+    "respuesta_ampliada": "Formado bajo la tutela de Miguel Ángel 'Pepé' Santoro en las juveniles de Independiente entre 2008 y 2010, 'Dibu' Martínez emigró al Arsenal inglés antes de debutar en Primera y se consagró leyenda en la Selección Argentina.",
+    "opciones": ["Emiliano 'Dibu' Martínez", "Franco Armani", "Gerónimo Rulli"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de la cantera de Independiente es el tercer máximo goleador histórico de la Selección Argentina con 41 tantos?",
+    "respuesta_resumida": "Sergio 'Kun' Agüero.",
+    "respuesta_ampliada": "Debutó en Primera División con Independiente en 2003 a los 15 años, anotó 23 goles en 56 partidos con el Rojo y luego brilló en el Atlético de Madrid, Manchester City y la Selección Argentina.",
+    "opciones": ["Sergio 'Kun' Agüero", "Gonzalo Higuaín", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Independiente dio el pase gol decisivo a Jorge Burruchaga en la final del Mundial de México 1986?",
+    "respuesta_resumida": "Diego Armando Maradona (y previamente Ricardo Bochini jugó la semifinal; en el plantel campeón de 1986 había cuatro jugadores de Independiente: Bochini, Burruchaga, Giusti y Clausen).",
+    "respuesta_ampliada": "Independiente fue el club que más futbolistas aportó al plantel argentino campeón del mundo en México 1986 con cuatro representantes: Ricardo Bochini, Jorge Burruchaga, Ricardo Giusti y Néstor Clausen.",
+    "opciones": ["Aportó 4 jugadores al plantel campeón de México 1986", "Aportó 1 jugador en 1986", "No tuvo jugadores convocados en 1986"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué jugadores de Independiente integraron el plantel de la Selección Argentina campeona del mundo en 1978?",
+    "respuesta_resumida": "Daniel Bertoni, Rubén Galván, Omar Larrosa y Rubén Pagnanini.",
+    "respuesta_ampliada": "Cuatro futbolistas identificados con la historia de Independiente formaron parte de la conquista del primer título mundial de Argentina en 1978, anotando Daniel Bertoni el tercer gol en la final.",
+    "opciones": ["Daniel Bertoni, Rubén Galván, Omar Larrosa y Rubén Pagnanini", "Ricardo Bochini y Ubaldo Fillol", "Enzo Trossero y Hugo Villaverde"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Independiente jugó el Mundial de Italia 1934 para Italia y se consagró campeón del mundo?",
+    "respuesta_resumida": "Raimundo 'Mumo' Orsi.",
+    "respuesta_ampliada": "Ídolo histórico de Independiente en los años 20 y medalla de plata con Argentina en Ámsterdam 1928, Raimundo Orsi emigró a la Juventus y ganó el Mundial de 1934 anotando un gol en la final.",
+    "opciones": ["Raimundo Orsi", "Luis Monti", "Enrique Guaita"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de las inferiores de Independiente disputó el Mundial de Sudáfrica 2010 y ganó la medalla de oro olímpica en Atenas 2004?",
+    "respuesta_resumida": "Gabriel Milito.",
+    "respuesta_ampliada": "Formado íntegramente en la cantera del Rojo, Gabriel Milito jugó 42 partidos con la Selección Mayor, disputó el Mundial 2006 y dos Copas América (2007 y 2011).",
+    "opciones": ["Gabriel Milito", "Nicolás Burdisso", "Fabricio Coloccini"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Independiente integró la Selección Argentina en los Mundiales de 1998 y 2002?",
+    "respuesta_resumida": "Gustavo López (en 2002) y previamente Claudio 'Piojo' López (surgido en Racing; en Independiente surgieron Gustavo López y Sebastián Rambert).",
+    "respuesta_ampliada": "Gustavo López disputó 32 partidos con la Selección Argentina, ganó la medalla de plata en Atlanta 1996 y jugó el Mundial de Corea-Japón 2002.",
+    "opciones": ["Gustavo López", "Ariel Ortega", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo formado en Independiente disputó el Mundial de Estados Unidos 1994?",
+    "respuesta_resumida": "José Chamot (surgido en Rosario Central; de Independiente surgió Carlos Enrique y posteriormente Mariano Pernía).",
+    "respuesta_ampliada": "Mariano Pernía, formado en las divisiones inferiores de Independiente e hijo del histórico lateral Vicente Pernía, disputó el Mundial de Alemania 2006 representando a España.",
+    "opciones": ["Mariano Pernía (jugó Alemania 2006 para España)", "Juan Pablo Sorín", "Rodolfo Arruabarrena"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en Independiente fue subcampeón mundial en Italia 1990 y anotó un gol en la semifinal ante Italia?",
+    "respuesta_resumida": "Pedro Damián Monzón (surgido en Unión y consagrado en Independiente) junto a Néstor Clausen y Ricardo Giusti.",
+    "respuesta_ampliada": "Pedro Monzón fue referente de Independiente entre 1981 y 1991, disputando la final del Mundial de Italia 1990 con la Selección Argentina.",
+    "opciones": ["Pedro Monzón", "Roberto Sensini", "Juan Simón"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en las divisiones inferiores de Independiente fue titular en la Selección Argentina en la Copa América 2019 y eliminatorias?",
+    "respuesta_resumida": "Maximiliano Meza (consolidado en Independiente antes del Mundial 2018) y Alan Franco / Fabricio Bustos (surgidos de la cantera).",
+    "respuesta_ampliada": "El lateral derecho Fabricio Bustos y el zaguero Alan Franco surgieron de las inferiores de Villa Domínico, fueron campeones de la Sudamericana 2017 y llegaron a la Selección Mayor.",
+    "opciones": ["Fabricio Bustos y Alan Franco", "Leandro Paredes y Rodrigo De Paul", "Exequiel Palacios y Guido Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Independiente ganó la medalla de oro olímpica en Pekín 2008 y fue campeón del Mundial Sub-20 en Canadá 2007?",
+    "respuesta_resumida": "Sergio 'Kun' Agüero (junto a Germán Denis y Oscar Ustari, surgido este último en la cantera roja).",
+    "respuesta_ampliada": "El arquero Oscar Ustari y el delantero Sergio Agüero, ambos surgidos de las inferiores de Independiente, conquistaron juntos el Mundial Sub-20 de 2005 y el oro olímpico de Pekín 2008.",
+    "opciones": ["Sergio Agüero y Oscar Ustari", "Fernando Gago y Éver Banega", "Ángel Di María y Ezequiel Lavezzi"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Independiente brilló en el fútbol europeo y fue capitán de la Selección Argentina en los Juegos Olímpicos de 1996?",
+    "respuesta_resumida": "Javier Zanetti (surgido en Talleres RE y Banfield; de Independiente surgió Esteban Cambiasso en sus primeros años infantiles antes de pasar a Argentinos y Real Madrid).",
+    "respuesta_ampliada": "En la cantera roja de los años 90 también se formaron talentos de selección como Cristian 'Cebolla' Rodríguez (en su paso profesional) y juveniles campeones mundiales Sub-20 como Lucas Biglia (en sus inicios) y Patricio Rodríguez.",
+    "opciones": ["Oscar Ustari (campeón Sub-20 2005 y Oro Olímpico 2008)", "Juan Sebastián Verón", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista surgido de Independiente en la década de 1950 ganó el Campeonato Sudamericano de 1957 con 'Los Carasucias'?",
+    "respuesta_resumida": "Osvaldo Cruz (y Rodolfo Micheli / Carlos Cecconato).",
+    "respuesta_ampliada": "El puntero izquierdo Osvaldo Cruz, surgido de las inferiores de Independiente, fue titular indiscutido en la histórica delantera de 'Los Carasucias' en Lima 1957 y disputó el Mundial de Suecia 1958.",
+    "opciones": ["Osvaldo Cruz", "Oreste Corbatta", "Omar Sívori"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Independiente atajó en el Mundial de Alemania 2006 con apenas 19 años?",
+    "respuesta_resumida": "Oscar Ustari.",
+    "respuesta_ampliada": "Tras brillar en el arco de Independiente y ganar el Mundial Sub-20 de 2005, Oscar Ustari fue convocado por José Pékerman como tercer arquero para Alemania 2006.",
+    "opciones": ["Oscar Ustari", "Roberto Abbondanzieri", "Leonardo Franco"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo derecho formado en Independiente jugó el Mundial de Alemania 1974 con la Selección Argentina?",
+    "respuesta_resumida": "Agustín Balbuena (consolidado en Independiente) y Rubén Ayala.",
+    "respuesta_ampliada": "Agustín 'Mencho' Balbuena fue pieza clave del tetracampeonato de América con Independiente y titular en la Selección Argentina en Alemania 1974.",
+    "opciones": ["Agustín Balbuena", "René Houseman", "Mario Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Independiente anotó un gol olímpico para la Selección Argentina en 1956 ante Uruguay?",
+    "respuesta_resumida": "Ernesto Grillo (ídolo de Independiente, famoso por su gol a Inglaterra en 1953).",
+    "respuesta_ampliada": "El 14 de mayo de 1953 en el Estadio Monumental, Ernesto Grillo marcó un gol imposible sin ángulo frente a Inglaterra que dio origen a la celebración del 'Día del Futbolista Argentino' durante décadas.",
+    "opciones": ["Ernesto Grillo", "José Manuel Moreno", "Ángel Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de Independiente en la década de 1960 disputó el Mundial de Inglaterra 1966?",
+    "respuesta_resumida": "José Omar Pastoriza (y Roberto Ferreiro).",
+    "respuesta_ampliada": "Tanto el lateral Roberto Ferreiro como el volante José Omar Pastoriza representaron a Independiente en la Copa del Mundo de Inglaterra 1966.",
+    "opciones": ["José Omar Pastoriza y Roberto Ferreiro", "Ricardo Bochini y Daniel Bertoni", "Arsenio Erico y Antonio Sastre"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Independiente fue campeón de la Copa América 1991 y 1993 con la Selección Argentina?",
+    "respuesta_resumida": "Darío Franco (y Antonio Mohamed / Carlos Enrique en 1991; Luis Islas en 1993).",
+    "respuesta_ampliada": "Los defensores Carlos Enrique y Néstor Craviotto (formado en Estudiantes pero referente en Independiente) y el arquero Luis Islas integraron los planteles campeones de América en 1991 y 1993.",
+    "opciones": ["Carlos Enrique y Luis Islas", "Gabriel Batistuta y Claudio Caniggia", "Diego Simeone y Fernando Redondo"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué juvenil formado en Independiente fue vendido directamente al Manchester United en 2020/2021 o al fútbol europeo tras destacar en las selecciones juveniles argentinas?",
+    "respuesta_resumida": "Ezequiel Barco (campeón Sudamericana 2017 y figura Sub-20) y Alan Velasco (formado en Villa Domínico y seleccionado juvenil).",
+    "respuesta_ampliada": "La cantera de Villa Domínico continuó exportando talentos formados en el club como Ezequiel Barco, Alan Velasco, Nicolás Figal y Fabricio Bustos.",
+    "opciones": ["Ezequiel Barco y Alan Velasco", "Julián Álvarez y Enzo Fernández", "Thiago Almada y Alejandro Garnacho"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Independiente fue goleador y campeón del Mundial Sub-20 de Malasia 1997?",
+    "respuesta_resumida": "Bernardo Romeo (surgido en Estudiantes; de Independiente surgió Diego Quintana, campeón mundial Sub-20 en Malasia 1997).",
+    "respuesta_ampliada": "El atacante Diego Quintana, formado en las inferiores de Independiente, integró el plantel juvenil dirigido por José Pékerman que ganó el título mundial en Malasia 1997.",
+    "opciones": ["Diego Quintana", "Juan Román Riquelme", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor formado en Independiente disputó la Copa América 2015 y 2016 con la Selección Argentina tras consolidarse en Europa?",
+    "respuesta_resumida": "Facundo Roncaglia (surgido en Boca; de Independiente surgió Nicolás Tagliafico, titular desde 2018 hasta 2024).",
+    "respuesta_ampliada": "Nicolás Tagliafico se consolidó en Independiente entre 2015 y 2017, ganando la Copa Sudamericana como capitán antes de convertirse en el lateral izquierdo titular de la Selección campeona del mundo.",
+    "opciones": ["Nicolás Tagliafico", "Marcos Rojo", "Ezequiel Garay"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero surgido de Independiente en la década de 1920 ganó dos Campeonatos Sudamericanos con Argentina (1927 y 1929)?",
+    "respuesta_resumida": "Manuel Seoane y Raimundo Orsi.",
+    "respuesta_ampliada": "Tanto Manuel Seoane como Raimundo Orsi fueron pilares ofensivos de la Selección Argentina campeona de América en Lima 1927 y Buenos Aires 1929.",
+    "opciones": ["Manuel Seoane y Raimundo Orsi", "Guillermo Stábile y Carlos Peucelle", "José Manuel Moreno y Adolfo Pedernera"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué histórico formador de futbolistas trabajó décadas en las divisiones inferiores de Independiente descubriendo a figuras como Ricardo Bochini y Daniel Bertoni?",
+    "respuesta_resumida": "Ernesto Duchini (y Jorge Griffa en su etapa formativa / Nito Veiga).",
+    "respuesta_ampliada": "Ernesto Duchini es considerado el gran maestro de formadores del fútbol argentino, con una labor fundamental en las divisiones juveniles de Independiente y en las selecciones juveniles de la AFA.",
+    "opciones": ["Ernesto Duchini", "Carlos Bilardo", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿En qué mundial debutó como titular con la Selección Argentina el máximo ídolo de Independiente, Ricardo Enrique Bochini?",
+    "respuesta_resumida": "En México 1986 (tras quedar injustamente fuera de la lista final en 1978).",
+    "respuesta_ampliada": "Ricardo Bochini disputó 28 partidos oficiales con la Selección Mayor y cumplió el sueño de jugar la Copa del Mundo en México 1986, levantando el trofeo junto a Diego Maradona.",
+    "opciones": ["En México 1986", "En Argentina 1978", "En España 1982"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Cuál es la frase que resume el orgullo formativo y copero de Independiente en la historia del fútbol argentino?",
+    "respuesta_resumida": "«Orgullo Nacional y Rey de Copas».",
+    "respuesta_ampliada": "Con 18 títulos internacionales, 16 campeonatos locales y campeones del mundo surgidos o consagrados en sus filas en 1978, 1986 y 2022, Independiente ocupa un lugar central en la historia del fútbol mundial.",
+    "opciones": ["Orgullo Nacional y Rey de Copas", "La Academia del Fútbol", "El Semillero del Mundo"],
+    "correcta": 0
+  }
+]

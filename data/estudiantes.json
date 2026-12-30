@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Estudiantes de La Plata?",
+    "respuesta_resumida": "El 4 de agosto de 1905.",
+    "respuesta_ampliada": "El 4 de agosto de 1905, en la zapatería 'Nueva York' ubicada en la calle 7 entre 57 y 58 de la ciudad de La Plata, veinte jóvenes estudiantes universitarios firmaron el acta fundacional de la institución.",
+    "opciones": ["4 de agosto de 1905", "1 de enero de 1905", "3 de junio de 1887"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué motivo se fundó Estudiantes de La Plata en agosto de 1905?",
+    "respuesta_resumida": "Porque un grupo de jóvenes futbolistas decidió separarse de Gimnasia y Esgrima La Plata tras el cierre de su cancha y el desinterés dirigencial por el fútbol.",
+    "respuesta_ampliada": "Cuando Gimnasia y Esgrima privilegió las actividades sociales y de esgrima cerrando su campo de juego de las calles 13 y 71, los jóvenes aficionados al fútbol encabezados por Alfredo Lartigue y Tomás Isleño fundaron su propio club dedicado plenamente a este deporte.",
+    "opciones": ["Por separarse de Gimnasia y Esgrima para priorizar la práctica del fútbol", "Por fusión de dos clubes universitarios de Buenos Aires", "Por iniciativa de empleados ferroviarios ingleses"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Estudiantes de La Plata?",
+    "respuesta_resumida": "Miguel Gutiérrez.",
+    "respuesta_ampliada": "En la asamblea fundacional del 4 de agosto de 1905, Miguel Gutiérrez fue designado primer presidente del club, acompañado por Félix Díaz como vicepresidente y Florentino Moreda como secretario.",
+    "opciones": ["Miguel Gutiérrez", "Alfredo Lartigue", "Jorge Hirschi"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde provienen los colores rojo y blanco a bastones verticales de la camiseta de Estudiantes de La Plata?",
+    "respuesta_resumida": "Fueron tomados en homenaje al legendario Alumni Athletic Club, máximo campeón del fútbol argentino de la época.",
+    "respuesta_ampliada": "En febrero de 1906, inspirados en la gloria y caballerosidad deportiva de Alumni (que vestía camiseta roja y blanca a franjas verticales), los fundadores adoptaron esos mismos colores.",
+    "opciones": ["En homenaje al legendario Alumni Athletic Club", "De la bandera de Inglaterra", "De la camiseta del Athletic Club de Bilbao"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año inauguró Estudiantes de La Plata su histórico estadio ubicado en las calles 1 y 57 en el Bosque platense?",
+    "respuesta_resumida": "El 25 de diciembre de 1907.",
+    "respuesta_ampliada": "Tras obtener la cesión de los terrenos fiscales en el Paseo del Bosque en avenida 1 entre 55 y 57, Estudiantes inauguró su cancha el día de Navidad de 1907 con un partido amistoso frente a Nacional de Montevideo.",
+    "opciones": ["25 de diciembre de 1907", "4 de agosto de 1905", "9 de noviembre de 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Estudiantes de La Plata por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1911 (tras ganar el campeonato de Segunda División).",
+    "respuesta_ampliada": "Estudiantes conquistó el torneo de ascenso de 1911 y debutó en la máxima categoría en 1912, obteniendo apenas un año después su primer campeonato de Primera División.",
+    "opciones": ["1911", "1906", "1915"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Estudiantes de La Plata su primer campeonato de Primera División?",
+    "respuesta_resumida": "En 1913 (en la Federación Argentina de Football).",
+    "respuesta_ampliada": "Con un plantel joven que combinaba técnica y velocidad, Estudiantes ganó el torneo de Primera División de 1913 superando a Gimnasia y Esgrima de Buenos Aires y a Independiente.",
+    "opciones": ["1913", "1911", "1931"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamó la legendaria delantera de Estudiantes de La Plata de principios de la década de 1930 que revolucionó el fútbol argentino?",
+    "respuesta_resumida": "«Los Profesores» (Lauri, Scopelli, Zozaya, Ferreira y Guaita).",
+    "respuesta_ampliada": "Integrada por Miguel Ángel Lauri, Alejandro Scopelli, Alberto Zozaya, Manuel Ferreira y Enrique Guaita, esta delantera brilló en el inicio del profesionalismo en 1931 marcando 104 goles en 34 partidos.",
+    "opciones": ["Los Profesores", "La Máquina", "Los Carasucias"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó el centrodelantero de Estudiantes Alberto Zozaya en la primera fecha del profesionalismo argentino en 1931?",
+    "respuesta_resumida": "Convirtió el primer gol oficial de la era profesional del fútbol argentino.",
+    "respuesta_ampliada": "El 31 de mayo de 1931, a los 5 minutos del partido entre Estudiantes y Talleres de Remedios de Escalada en 1 y 57 (victoria 3-0), Alberto Zozaya anotó el primer gol de la historia del profesionalismo.",
+    "opciones": ["Anotó el primer gol oficial del fútbol profesional argentino", "Falló el primer penal del profesionalismo", "Fue el primer expulsado de la era profesional"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hito histórico rompió Estudiantes de La Plata en el Campeonato Metropolitano de 1967?",
+    "respuesta_resumida": "Se convirtió en el primer club fuera de los denominados 'cinco grandes' en salir campeón en la era profesional argentina.",
+    "respuesta_ampliada": "El 6 de agosto de 1967 en el Viejo Gasómetro, dirigido por Osvaldo Zubeldía, Estudiantes venció 3-0 a Racing Club en la final y rompió 36 años de hegemonía de Boca, River, Independiente, Racing y San Lorenzo.",
+    "opciones": ["Primer club fuera de los cinco grandes en ser campeón profesional", "Primer campeón invicto de la era profesional", "Ganó el torneo sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Estudiantes de La Plata su primera Copa Libertadores de América?",
+    "respuesta_resumida": "En 1968 (venciendo al Palmeiras de Brasil en el tercer partido en Montevideo).",
+    "respuesta_ampliada": "En mayo de 1968, tras ganar 2-1 en Avellaneda, caer 3-1 en San Pablo y vencer 2-0 en el desempate en el Estadio Centenario con goles de Felipe Ribaudo y Juan Ramón Verón, Estudiantes alcanzó la gloria continental.",
+    "opciones": ["1968", "1967", "1969"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hazaña mundial logró Estudiantes de La Plata el 16 de octubre de 1968 en Inglaterra?",
+    "respuesta_resumida": "Se consagró campeón de la Copa Intercontinental frente al Manchester United en Old Trafford.",
+    "respuesta_ampliada": "Tras vencer 1-0 en Buenos Aires con gol de Marcos Conigliaro, Estudiantes empató 1-1 en Old Trafford con un recordado cabezazo de Juan Ramón 'La Bruja' Verón para dar la vuelta olímpica en Inglaterra.",
+    "opciones": ["Ganó la Copa Intercontinental ante Manchester United en Old Trafford", "Venció 4-0 al Real Madrid en Wembley", "Ganó la Copa del Mundo de Clubes en Tokio"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el apodo más emblemático de Estudiantes de La Plata y de dónde proviene?",
+    "respuesta_resumida": "«El Pincha» (o 'Pincharratas', nacido a principios del siglo XX por los estudiantes de Medicina de la Universidad de La Plata que hacían prácticas de laboratorio con ratas).",
+    "respuesta_ampliada": "Muchos socios y jugadores fundadores estudiaban Medicina en la UNLP; el apodo surgió de los hinchas rivales y fue adoptado con orgullo por toda la familia albirroja.",
+    "opciones": ["El Pincha / Pincharratas (por los estudiantes de Medicina de la UNLP)", "El León de Tolosa", "El Lobo Platense"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué dirigente médico y exdelantero del club presidió Estudiantes entre 1927 y 1932 y da nombre al actual estadio de 1 y 57?",
+    "respuesta_resumida": "Dr. Jorge Luis Hirschi.",
+    "respuesta_ampliada": "Jorge Hirschi fue delantero campeón en 1913 y luego un presidente visionario que impulsó el crecimiento edilicio y deportivo del club en el inicio del profesionalismo.",
+    "opciones": ["Dr. Jorge Luis Hirschi", "Miguel Gutiérrez", "Mariano Mangano"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue el presidente histórico de Estudiantes de La Plata durante la era dorada tricampeona de América y campeona del mundo (1960-1970)?",
+    "respuesta_resumida": "Don Mariano Mangano.",
+    "respuesta_ampliada": "Mariano Mangano presidió el club durante una década transformadora, impulsando la compra del Country Club de City Bell y contratando a Osvaldo Zubeldía en 1965.",
+    "opciones": ["Mariano Mangano", "Jorge Luis Hirschi", "Juan Sebastián Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año adquirió Estudiantes de La Plata el histórico predio del Country Club en City Bell?",
+    "respuesta_resumida": "En 1964 (inaugurado oficialmente en 1968).",
+    "respuesta_ampliada": "El Country Club Mariano Mangano de City Bell se convirtió en el pulmón social, formativo y de concentración de todos los planteles campeones de la institución.",
+    "opciones": ["1964", "1950", "1982"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué hecho histórico protagonizó Estudiantes de La Plata entre 1968 y 1970 en la Copa Libertadores de América?",
+    "respuesta_resumida": "Fue el primer club en ganar 3 Copas Libertadores consecutivas (tricampeón de América: 1968, 1969 y 1970).",
+    "respuesta_ampliada": "Tras vencer a Palmeiras en 1968, Estudiantes superó a Nacional de Montevideo en 1969 y a Peñarol en 1970, quedándose en propiedad definitiva con el trofeo original.",
+    "opciones": ["Primer tricampeón consecutivo de la Copa Libertadores (1968-1970)", "Ganó cuatro ediciones seguidas", "Salió campeón sin recibir goles en ninguna final"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Estudiantes de La Plata su cuarta Copa Libertadores de América, cortando 39 años sin ganar ese trofeo?",
+    "respuesta_resumida": "En 2009 (venciendo 2-1 a Cruzeiro en Belo Horizonte tras empatar 0-0 en La Plata).",
+    "respuesta_ampliada": "El 15 de julio de 2009 en el Estadio Mineirão, dirigido por Alejandro Sabella y capitaneado por Juan Sebastián Verón, Estudiantes dio vuelta el marcador con goles de Gastón Fernández y Mauro Boselli.",
+    "opciones": ["2009", "2006", "2010"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha reinauguró Estudiantes de La Plata su completamente reconstruido Estadio UNO (Jorge Luis Hirschi) en las calles 1 y 57?",
+    "respuesta_resumida": "El 9 de noviembre de 2019 (con una fiesta histórica ante más de 30.000 hinchas).",
+    "respuesta_ampliada": "Tras 14 años jugando fuera de su casa histórica, Estudiantes inauguró el primer estadio 100% digital y sustentable de Argentina en el mismo predio fundacional de 1 y 57.",
+    "opciones": ["9 de noviembre de 2019", "4 de agosto de 2015", "25 de diciembre de 2007"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico absoluto de Estudiantes de La Plata?",
+    "respuesta_resumida": "Manuel 'El Nolo' Pelegrina (234 goles oficiales en 489 partidos).",
+    "respuesta_ampliada": "Manuel Pelegrina jugó entre 1938 y 1956 (con un breve paso por Huracán en 1953) y es también el futbolista con más partidos disputados en la historia del club.",
+    "opciones": ["Manuel Pelegrina", "Alberto Zozaya", "Ricardo Infante"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos descensos sufrió Estudiantes de La Plata en toda su historia profesional y cuándo regresó en ambas ocasiones?",
+    "respuesta_resumida": "2 descensos (1953 y 1994), regresando inmediatamente campeón en la temporada siguiente en ambos casos (1954 y 1995).",
+    "respuesta_ampliada": "Tanto en 1954 como en la temporada 1994/95 (dirigido por Miguel Ángel Russo y Eduardo Manera), Estudiantes ascendió de forma inmediata obteniendo el campeonato de ascenso con amplio margen.",
+    "opciones": ["2 descensos (1953 y 1994), ascendiendo campeón al año siguiente en ambos", "Nunca descendió", "3 descensos en los años 80"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué centrodelantero de Estudiantes en los años 40 y 50 es recordado mundialmente por haber popularizado el remate de 'rabona' anotando un golazo en 1948?",
+    "respuesta_resumida": "Ricardo 'El Beto' Infante.",
+    "respuesta_ampliada": "El 19 de septiembre de 1948 frente a Rosario Central en 1 y 57, Ricardo Infante ejecutó una rabona desde 35 metros que venció al arquero y quedó inmortalizada como marca registrada del potrero argentino.",
+    "opciones": ["Ricardo Infante", "Manuel Pelegrina", "Alberto Zozaya"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año volvió Juan Sebastián Verón como jugador a Estudiantes tras brillar en Europa para liderar una nueva era dorada?",
+    "respuesta_resumida": "En 2006 (ganando ese mismo año el Torneo Apertura 2006 frente a Boca Juniors).",
+    "respuesta_ampliada": "Con 31 años y vigente en la élite europea, Verón regresó al club de sus amores en junio de 2006 y conquistó el Apertura 2006, la Copa Libertadores 2009 y el Apertura 2010.",
+    "opciones": ["2006", "2009", "2002"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social histórica de Estudiantes de La Plata en el centro platense?",
+    "respuesta_resumida": "En Calle 53 N.º 620, entre 7 y 8 (La Plata).",
+    "respuesta_ampliada": "En pleno eje cívico y comercial de La Plata, la sede de calle 53 concentra las actividades administrativas, culturales y polideportivas de la institución.",
+    "opciones": ["Calle 53 N.º 620 (entre 7 y 8)", "Avenida 1 y 57", "Calle 4 N.º 979"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué famosa frase del entrenador Osvaldo Zubeldía resume la ética de trabajo, estudio táctico y sacrificio que marcó la identidad de Estudiantes?",
+    "respuesta_resumida": "«A la gloria no se llega por un camino de rosas».",
+    "respuesta_ampliada": "Esa frase de Osvaldo Zubeldía quedó grabada en los vestuarios y murales del Country Club de City Bell y del Estadio UNO como mandamiento institucional.",
+    "opciones": ["A la gloria no se llega por un camino de rosas", "Ganar, gustar y golear", "Paso a paso"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos campeonatos oficiales de Primera División (era amateur y profesional) ha ganado Estudiantes de La Plata?",
+    "respuesta_resumida": "6 campeonatos de Primera División (1 amateur en 1913 y 5 profesionales: Metropolitano 1967, Metropolitano 1982, Nacional 1983, Apertura 2006 y Apertura 2010).",
+    "respuesta_ampliada": "Estudiantes conquistó títulos de liga en distintas décadas: 1913 (amateur), 1967 (con Zubeldía), 1982 (con Bilardo), 1983 (con Manera), 2006 (con Simeone) y 2010 (con Sabella).",
+    "opciones": ["6 títulos de liga", "4 títulos de liga", "8 títulos de liga"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas Copas Libertadores de América ha conquistado Estudiantes de La Plata en su historia?",
+    "respuesta_resumida": "4 Copas Libertadores (1968, 1969, 1970 y 2009).",
+    "respuesta_ampliada": "Con cuatro conquistas continentales, Estudiantes es el tercer club argentino más ganador de la Copa Libertadores, detrás de Independiente (7) y Boca Juniors (6) e igualando a River Plate (4).",
+    "opciones": ["4 Copas Libertadores", "3 Copas Libertadores", "5 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos internacionales oficiales reconocidos por CONMEBOL/FIFA posee Estudiantes de La Plata?",
+    "respuesta_resumida": "6 títulos internacionales oficiales (4 Copas Libertadores, 1 Copa Intercontinental en 1968 y 1 Copa Interamericana en 1969).",
+    "respuesta_ampliada": "El palmarés internacional del Pincha lo sitúa entre los clubes más prestigiosos del continente americano.",
+    "opciones": ["6 títulos internacionales oficiales", "4 títulos internacionales oficiales", "8 títulos internacionales oficiales"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Estudiantes de La Plata el Torneo Apertura 2006 tras empatar en puntos con Boca Juniors?",
+    "respuesta_resumida": "Venciendo 2-1 a Boca Juniors en el partido de desempate disputado el 13 de diciembre de 2006 en cancha de Vélez Sarsfield.",
+    "respuesta_ampliada": "Tras remontar cuatro puntos de desventaja en las últimas dos fechas, Estudiantes derrotó 2-1 a Boca en Liniers con goles de tiro libre de José Sosa y de cabeza de Mariano Pavone.",
+    "opciones": ["Venciendo 2-1 a Boca en el desempate en cancha de Vélez", "Por diferencia de gol sin jugar desempate", "Por penales en el Estadio Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copas nacionales oficiales ganó Estudiantes de La Plata entre diciembre de 2023 y mayo de 2024 bajo la dirección de Eduardo Domínguez?",
+    "respuesta_resumida": "La Copa Argentina 2023 (ante Defensa y Justicia) y la Copa de la Liga Profesional 2024 (ante Vélez Sarsfield).",
+    "respuesta_ampliada": "Dirigido por Eduardo Domínguez, Estudiantes sumó dos títulos nacionales consecutivos en menos de cinco meses: venció 1-0 a Defensa y Justicia en Lanús (diciembre 2023) y derrotó por penales a Vélez en Santiago del Estero (mayo 2024), sumando luego el Trofeo de Campeones 2024.",
+    "opciones": ["Copa Argentina 2023, Copa de la Liga 2024 y Trofeo de Campeones 2024", "Supercopa Argentina 2022 y Copa Argentina 2022", "Copa de la Superliga 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hecho heroico protagonizó Estudiantes en las semifinales del Campeonato Metropolitano de 1967 frente a Platense?",
+    "respuesta_resumida": "Remontó un 1-3 en contra jugando con un hombre menos para ganar 4-3 en La Bombonera.",
+    "respuesta_ampliada": "El 3 de agosto de 1967, con goles de Verón, Bilardo y Madero, Estudiantes dio vuelta un partido imposible ante Platense antes de vencer 3-0 a Racing en la final.",
+    "opciones": ["Remontó un 1-3 con un jugador menos para ganar 4-3", "Ganó 5-0 en tiempo suplementario", "Definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué estadio y ante qué rival se consagró Estudiantes campeón del Campeonato Metropolitano de 1982 dirigido por Carlos Bilardo?",
+    "respuesta_resumida": "En Córdoba frente a Talleres (victoria 2-0 el 14 de febrero de 1983, con goles de José Luis Brown de penal y Hugo Gottardi).",
+    "respuesta_ampliada": "Con un mediocampo de lujo integrado por Alejandro Sabella, Marcelo Trobbiani, José Daniel Ponce y Miguel Ángel Russo, Estudiantes ganó el torneo de 1982.",
+    "opciones": ["Ante Talleres en Córdoba (2-0)", "Ante Independiente en Avellaneda (1-1)", "Ante Boca en La Bombonera (3-1)"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Estudiantes el bicampeonato en el Torneo Nacional de 1983 dirigido por Eduardo Manera?",
+    "respuesta_resumida": "Venciendo en la final a doble partido a Independiente (2-0 en La Plata y derrota 2-1 en Avellaneda, global 3-2).",
+    "respuesta_ampliada": "En junio de 1983, tras vencer 2-0 en 1 y 57 con goles de Guillermo Trama y Sergio Gurrieri, el gol de Trama en La Doble Visera selló el 3-2 global ante el Independiente de Bochini.",
+    "opciones": ["Venciendo 3-2 en el global a Independiente en la final", "Por penales ante Ferro Carril Oeste", "Goleando 4-0 a Vélez Sarsfield"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué equipo derrotó Estudiantes en la final de la Copa Libertadores de 1969 para conseguir el bicampeonato continental?",
+    "respuesta_resumida": "A Nacional de Montevideo (1-0 en Uruguay y 2-0 en La Plata).",
+    "respuesta_ampliada": "Con goles de Eduardo Flores en Montevideo y de Flores y Marcos Conigliaro en 1 y 57 en mayo de 1969, Estudiantes ganó de forma invicta su segunda Copa Libertadores.",
+    "opciones": ["Nacional de Montevideo", "Peñarol de Montevideo", "Olimpia de Paraguay"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Contra qué rival uruguayo ganó Estudiantes la Copa Libertadores de 1970 en el Estadio Centenario de Montevideo?",
+    "respuesta_resumida": "Contra Peñarol de Montevideo (1-0 en La Plata y 0-0 en Montevideo).",
+    "respuesta_ampliada": "El 27 de mayo de 1970, tras ganar 1-0 en la ida con gol de Néstor Togneri y resistir el 0-0 en el Centenario, Estudiantes se convirtió en el primer tricampeón consecutivo de América.",
+    "opciones": ["Peñarol de Montevideo", "Nacional de Montevideo", "Cerro"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué copas nacionales oficiales de la década de 1940 conquistó Estudiantes de La Plata?",
+    "respuesta_resumida": "La Copa Adrián C. Escobar 1944 y la Copa de la República (General Pedro Ramírez) 1945.",
+    "respuesta_ampliada": "Liderado por la delantera de Pelegrina, Infante, Gagliardo, Negri y Arbios, Estudiantes obtuvo dos copas nacionales oficiales consecutivas en 1944 y 1945.",
+    "opciones": ["Copa Adrián Escobar 1944 y Copa de la República 1945", "Copa Ibarguren 1941 y 1942", "Copa Británica 1946"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué estadio y ante qué rival ganó Estudiantes el Torneo Apertura 2010 dirigido por Alejandro Sabella?",
+    "respuesta_resumida": "En cancha de Quilmes frente a Arsenal de Sarandí (victoria 2-0 el 12 de diciembre de 2010 con dos goles de Rodrigo López).",
+    "respuesta_ampliada": "Estudiantes cerró el Apertura 2010 con 45 puntos (14 victorias, 3 empates y solo 2 derrotas), ganando todos sus partidos como local.",
+    "opciones": ["Ante Arsenal de Sarandí (2-0 en cancha de Quilmes)", "Ante Vélez Sarsfield (1-0 en Liniers)", "Ante Newell's Old Boys (3-1 en Rosario)"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Estudiantes de La Plata en la Primera División del fútbol argentino?",
+    "respuesta_resumida": "9 a 1 frente a Lanús (en 1935) y 8 a 0 frente a Defensores de Belgrano (en 1914).",
+    "respuesta_ampliada": "En la era profesional, el 7 de abril de 1935 en 1 y 57, Estudiantes goleó 9-1 a Lanús con una actuación brillante de Alberto Zozaya.",
+    "opciones": ["9 a 1 contra Lanús (1935)", "7 a 0 contra Gimnasia LP (2006)", "10 a 2 contra Atlanta (1931)"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Estudiantes fue el máximo goleador de la Copa Libertadores 2009 ganada por el club con 8 tantos?",
+    "respuesta_resumida": "Mauro Boselli.",
+    "respuesta_ampliada": "Mauro Boselli anotó 8 goles en la campaña campeona de 2009, incluido el inolvidable cabezazo del 2-1 definitivo ante Cruzeiro en el Estadio Mineirão.",
+    "opciones": ["Mauro Boselli", "Gastón Fernández", "José Luis Calderón"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord histórico mantuvo Estudiantes de La Plata durante la campaña del Torneo Apertura 2006?",
+    "respuesta_resumida": "Ganó 10 partidos consecutivos (igualando la mejor racha de su historia) y derrotó 7-0 a Gimnasia y Esgrima en el clásico platense.",
+    "respuesta_ampliada": "El equipo de Diego Simeone encadenó diez victorias al hilo en la segunda mitad del torneo para alcanzar a Boca Juniors en la cima y vencerlo en la final.",
+    "opciones": ["10 victorias consecutivas y triunfo 7-0 en el clásico platense", "Salió campeón invicto sin recibir goles", "Ganó todos los partidos de visitante por goleada"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué trofeo internacional oficial ganó Estudiantes de La Plata en febrero de 1969 venciendo al Deportivo Toluca de México en tercer partido en Montevideo?",
+    "respuesta_resumida": "La Copa Interamericana (correspondiente a 1968, ganada 3-0 en el desempate en el Centenario).",
+    "respuesta_ampliada": "Tras ganar 2-1 en México y caer 2-1 en La Plata, Estudiantes goleó 3-0 a Toluca en Montevideo con goles de Eduardo Flores y Marcos Conigliaro (2).",
+    "opciones": ["Copa Interamericana", "Supercopa Sudamericana", "Recopa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿A qué equipo derrotó Estudiantes en la final del Trofeo de Campeones 2024 en Santiago del Estero?",
+    "respuesta_resumida": "A Vélez Sarsfield (3 a 0, el 21 de diciembre de 2024).",
+    "respuesta_ampliada": "En el Estadio Único Madre de Ciudades, Estudiantes goleó 3-0 a Vélez Sarsfield para cerrar el año 2024 con su segundo título oficial de la temporada.",
+    "opciones": ["Vélez Sarsfield (3-0)", "River Plate (2-1)", "Racing Club (2-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Estudiantes fue el máximo goleador del primer campeonato profesional de 1931 con 33 tantos?",
+    "respuesta_resumida": "Alberto Zozaya.",
+    "respuesta_ampliada": "Integrante de 'Los Profesores', Alberto Zozaya anotó 33 goles en 34 partidos en 1931, inaugurando la tabla de goleadores del profesionalismo argentino.",
+    "opciones": ["Alberto Zozaya (33 goles)", "Alejandro Scopelli (31 goles)", "Francisco Varallo (27 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué hito estuvo a minutos de lograr Estudiantes en la final del Mundial de Clubes de la FIFA 2009 frente al FC Barcelona de Pep Guardiola?",
+    "respuesta_resumida": "Ganaba 1-0 hasta el minuto 89 con gol de Mauro Boselli, cayendo finalmente 2-1 en tiempo suplementario tras un gol de pecho de Lionel Messi.",
+    "respuesta_ampliada": "El 19 de diciembre de 2009 en Abu Dabi, Estudiantes realizó un planteo táctico memorable frente al Barcelona campeón de todo, quedando a segundos de la hazaña mundial.",
+    "opciones": ["Ganaba 1-0 hasta el minuto 89 y cayó 2-1 en el alargue ante el Barcelona", "Perdió por penales tras empatar 0-0", "Ganó 1-0 en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Quién anotó el gol de Estudiantes en la final de la Copa Argentina 2023 frente a Defensa y Justicia en Lanús?",
+    "respuesta_resumida": "Guido Carrillo (a los 53 minutos para el 1-0 definitivo).",
+    "respuesta_ampliada": "El 13 de diciembre de 2023, con gol de Guido Carrillo y una gran actuación de Mariano Andújar en su despedida, Estudiantes conquistó su primera Copa Argentina.",
+    "opciones": ["Guido Carrillo", "Mauro Boselli", "Benjamín Rollheiser"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se resolvió la final de la Copa de la Liga Profesional 2024 entre Estudiantes y Vélez Sarsfield en Santiago del Estero?",
+    "respuesta_resumida": "Empate 1-1 en los 120 minutos (gol de Eros Mancuso) y victoria de Estudiantes 4-3 en los penales con tres atajadas de Matías Mansilla.",
+    "respuesta_ampliada": "El 5 de mayo de 2024, el arquero Matías Mansilla se convirtió en héroe al contener tres ejecuciones en la tanda de penales para darle un nuevo título al Pincha.",
+    "opciones": ["Empate 1-1 y 4-3 en penales con tres atajadas de Matías Mansilla", "Victoria 2-0 en los 90 minutos", "Victoria 2-1 en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Estudiantes fue el goleador del Torneo Clausura 2005 con 12 tantos?",
+    "respuesta_resumida": "Mariano Pavone.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores del club, Mariano Pavone fue goleador del Clausura 2005 y autor del gol decisivo en la final del Apertura 2006 ante Boca Juniors.",
+    "opciones": ["Mariano Pavone", "Ernesto Farías", "José Luis Calderón"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero formado en Estudiantes fue goleador del Torneo Apertura 1995 con 13 goles antes de volver para ganar la Libertadores 2009?",
+    "respuesta_resumida": "José Luis 'Caldera' Calderón.",
+    "respuesta_ampliada": "José Luis Calderón brilló en tres etapas en Estudiantes, ganando el ascenso de 1995, el Apertura 2006 y la Copa Libertadores 2009.",
+    "opciones": ["José Luis Calderón", "Martín Palermo", "Bernardo Romeo"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero surgido de Estudiantes fue máximo goleador del Torneo Apertura 2003 con 12 tantos antes de ser transferido al fútbol europeo?",
+    "respuesta_resumida": "Ernesto 'Tecla' Farías (compartiendo el primer puesto de artilleros).",
+    "respuesta_ampliada": "Ernesto Farías anotó 96 goles en 213 partidos oficiales con Estudiantes entre 1998 y 2004, ubicándose entre los máximos goleadores históricos del club.",
+    "opciones": ["Ernesto Farías", "Mariano Pavone", "Luciano Galletti"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos partidos oficiales disputó Estudiantes como local en el Estadio Único de La Plata entre 2006 y 2019 ganando títulos locales e internacionales allí?",
+    "respuesta_resumida": "Conquistó allí el Apertura 2006, la Copa Libertadores 2009 y jugó todo el Apertura 2010 antes de regresar a su renovado Estadio UNO en 2019.",
+    "respuesta_ampliada": "Mientras reconstruía su estadio histórico de 1 y 57, Estudiantes fue protagonista absoluto del fútbol sudamericano en el Estadio Ciudad de La Plata.",
+    "opciones": ["Ganó allí el Apertura 2006 y la Libertadores 2009", "Nunca jugó en el Estadio Único", "Solo jugó amistosos de verano"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial completo del estadio de Estudiantes de La Plata?",
+    "respuesta_resumida": "Estadio Jorge Luis Hirschi (conocido popularmente como 'Estadio UNO').",
+    "respuesta_ampliada": "Ubicado en el Paseo del Bosque de La Plata, lleva el nombre de Jorge Luis Hirschi desde 1970 en honor al exdelantero campeón de 1913 y presidente visionario del club.",
+    "opciones": ["Estadio Jorge Luis Hirschi (Estadio UNO)", "Estadio Mariano Mangano", "Estadio Osvaldo Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la ciudad de La Plata se encuentra emplazado el Estadio UNO?",
+    "respuesta_resumida": "En Avenida 1 entre 55 y 57, dentro del Paseo del Bosque platense.",
+    "respuesta_ampliada": "El predio de 1 y 57 es el hogar histórico de Estudiantes desde la Navidad de 1907, situado a apenas unos cientos de metros del estadio de su clásico rival, Gimnasia y Esgrima.",
+    "opciones": ["Avenida 1 entre 55 y 57 (Paseo del Bosque)", "Calle 53 N.º 620", "Avenida 32 y 25"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿Por qué motivo se lo conoce popularmente como 'Estadio UNO' desde su reinauguración en 2019?",
+    "respuesta_resumida": "Por estar ubicado sobre la Avenida 1 y por ser pionero en Argentina en tecnología digital, conectividad Wi-Fi total y certificación ambiental EDGE.",
+    "respuesta_ampliada": "El nombre 'UNO' sintetiza la dirección histórica del estadio (Avenida 1) y su condición de vanguardia tecnológica en el fútbol sudamericano.",
+    "opciones": ["Por su ubicación en Avenida 1 y por ser pionero en tecnología y sustentabilidad", "Porque tiene capacidad para diez mil personas", "Por el número de camiseta de Mariano Andújar"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el último partido oficial disputado en el antiguo estadio de madera y cemento de 1 y 57 antes de su clausura en 2005?",
+    "respuesta_resumida": "El clásico platense del 28 de agosto de 2005 frente a Gimnasia y Esgrima (victoria 1-0 de Estudiantes con gol de José Luis Calderón).",
+    "respuesta_ampliada": "El cierre de la vieja cancha de 1 y 57 ocurrió con un triunfo en el clásico platense antes de iniciarse el largo proceso de demolición y reconstrucción.",
+    "opciones": ["28 de agosto de 2005 ante Gimnasia LP (1-0 con gol de Calderón)", "13 de diciembre de 2006 ante Boca Juniors", "15 de julio de 2009 ante Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el primer partido oficial por torneos de AFA disputado en el reinaugurado Estadio UNO en noviembre de 2019?",
+    "respuesta_resumida": "El 30 de noviembre de 2019 frente a Atlético Tucumán (empate 1-1, con gol de penal de Ángel González).",
+    "respuesta_ampliada": "Tras los festejos inaugurales del 9 y 10 de noviembre de 2019, el regreso oficial por puntos a 1 y 57 se produjo el 30 de noviembre ante Atlético Tucumán.",
+    "opciones": ["30 de noviembre de 2019 ante Atlético Tucumán (1-1)", "9 de noviembre de 2019 ante Gimnasia LP", "15 de febrero de 2020 ante River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué particularidad arquitectónica tiene el Estadio UNO respecto a la separación entre las tribunas y el campo de juego?",
+    "respuesta_resumida": "No tiene alambrados perimetrales en ningún sector, permitiendo una visión limpia estilo europeo a ras del césped.",
+    "respuesta_ampliada": "Fue uno de los primeros estadios del fútbol argentino en eliminar por completo los alambrados olímpicos alrededor de las cuatro tribunas.",
+    "opciones": ["No tiene alambrados perimetrales en ninguna tribuna", "Tiene techo retráctil completo", "Cuenta con una pista de atletismo olímpica"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual del Estadio Jorge Luis Hirschi (UNO)?",
+    "respuesta_resumida": "Alrededor de 32.500 espectadores (con posibilidad de ampliación a 35.000).",
+    "respuesta_ampliada": "Con plateas sobre Avenida 1 y calle 115 y cabeceras populares sobre calles 55 y 57, el estadio ofrece una acústica intensa y cercanía total al campo.",
+    "opciones": ["Alrededor de 32.500 espectadores", "Unos 18.000 espectadores", "Más de 55.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famosa figura luminosa sorprendió a todo el mundo durante la fiesta de reinauguración del Estadio UNO en noviembre de 2019?",
+    "respuesta_resumida": "Un león gigante de fuego proyectado mediante holograma caminando sobre el techo del estadio y rugiendo hacia el campo.",
+    "respuesta_ampliada": "La proyección holográfica del león de fuego sobre la estructura de calle 115 recorrió los noticieros deportivos de todo el planeta como símbolo del renacimiento del estadio.",
+    "opciones": ["Un león gigante de fuego proyectado mediante holograma sobre el techo", "Una lluvia de pétalos rojos desde helicópteros", "El aterrizaje de paracaidistas en el círculo central"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estadio utilizó Estudiantes de La Plata como local principal durante los 14 años en que se reconstruyó el Estadio UNO (2006-2019)?",
+    "respuesta_resumida": "El Estadio Ciudad de La Plata (Estadio Único Diego Armando Maradona) y ocasionalmente el estadio de Quilmes.",
+    "respuesta_ampliada": "En el Estadio Único de 32 y 25 Estudiantes vivió noches inolvidables como la conquista de la Copa Libertadores 2009 y el Apertura 2010.",
+    "opciones": ["El Estadio Ciudad de La Plata (Estadio Único)", "El Estadio Monumental", "El Estadio Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué predio deportivo de 55 hectáreas en City Bell funciona como centro de entrenamiento y formación de Estudiantes de La Plata?",
+    "respuesta_resumida": "Country Club Mariano Mangano (en City Bell).",
+    "respuesta_ampliada": "Adquirido en 1964 durante la presidencia de Mariano Mangano, cuenta con canchas de césped natural y sintético, hotel de concentración, colegio secundario para futbolistas juveniles y piletas.",
+    "opciones": ["Country Club Mariano Mangano (City Bell)", "Predio Ezeiza", "Ciudad Deportiva Los Hornos"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord histórico estableció la antigua cancha de 1 y 57 en 1937 respecto a la iluminación artificial en Argentina?",
+    "respuesta_resumida": "Fue uno de los primeros estadios del país en inaugurar torres de iluminación para partidos nocturnos (el 14 de diciembre de 1937 ante Peñarol).",
+    "respuesta_ampliada": "Estudiantes fue pionero en infraestructura deportiva tanto en 1937 con sus torres lumínicas como en 2019 con su sistema LED inteligente.",
+    "opciones": ["Inauguró torres de iluminación nocturna en diciembre de 1937", "Instaló el primer césped calefaccionado", "Fue el primer estadio techado de Sudamérica"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan los sectores de tribunas del actual Estadio UNO?",
+    "respuesta_resumida": "Platea Avenida 1 (oficial), Platea calle 115 (con palcos y codos), Cabecera Sur (calle 57) y Cabecera Norte (calle 55).",
+    "respuesta_ampliada": "El diseño integra gastronomía sobre el Paseo del Bosque en calle 115 y modernos palcos corporativos.",
+    "opciones": ["Platea Avenida 1, Platea 115, Cabecera 57 y Cabecera 55", "Tribuna Zubeldía y Tribuna Bilardo", "Platea Erico y Platea Bochini"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué certificación internacional de sustentabilidad obtuvo el Estadio UNO siendo el primero en Sudamérica en lograrlo?",
+    "respuesta_resumida": "La certificación internacional EDGE (Excellence in Design for Greater Efficiencies) otorgada por el Banco Mundial.",
+    "respuesta_ampliada": "Gracias al ahorro energético, aprovechamiento de agua de lluvia e iluminación LED inteligente, el Estadio UNO recibió esta distinción ambiental única en la región.",
+    "opciones": ["Certificación ambiental internacional EDGE", "Certificación ISO 9001 de turismo", "Premio Pritzker de arquitectura"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se jugó la histórica final de ida de la Copa Intercontinental 1968 ante el Manchester United (ya que por capacidad no se jugó en 1 y 57)?",
+    "respuesta_resumida": "Se jugó en La Bombonera el 25 de septiembre de 1968 (victoria 1-0 de Estudiantes con gol de Marcos Conigliaro).",
+    "respuesta_ampliada": "Debido a que la antigua cancha de 1 y 57 tenía tribunas de madera y menor capacidad, Estudiantes disputó las finales de Libertadores e Intercontinental de 1968-1970 en estadios de Buenos Aires como La Bombonera, el Cilindro y el Monumental.",
+    "opciones": ["En La Bombonera (1-0 ante Manchester United)", "En el Estadio Centenario de Montevideo", "En el Estadio Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento musical internacional multitudinario inauguró la actividad artística en el Estadio UNO tras su reapertura?",
+    "respuesta_resumida": "Recitales internacionales y nacionales como Fito Páez, Tini, Andrés Calamaro y La Renga.",
+    "respuesta_ampliada": "El Estadio UNO se consolidó también como uno de los principales escenarios de espectáculos musicales de la provincia de Buenos Aires.",
+    "opciones": ["Fito Páez, Andrés Calamaro y La Renga", "The Rolling Stones en 1995", "Madonna en 1993"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso detalle lleva el túnel de salida al campo de juego del Estadio UNO?",
+    "respuesta_resumida": "El escudo de Estudiantes iluminado y las frases históricas de Osvaldo Zubeldía y Alejandro Sabella.",
+    "respuesta_ampliada": "El recorrido desde los vestuarios hasta el césped rinde tributo a los cuatro títulos de Copa Libertadores y a la mística de la escuela pincharrata.",
+    "opciones": ["Frases históricas de Zubeldía y Sabella junto a las copas", "Un reloj que cuenta los minutos desde 1905", "Una réplica del trofeo Jules Rimet"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué rival enfrentó Estudiantes en el partido inaugural de la antigua cancha de 1 y 57 el 25 de diciembre de 1907?",
+    "respuesta_resumida": "Nacional de Montevideo (campeón uruguayo de la época).",
+    "respuesta_ampliada": "Apenas dos años después de su fundación, Estudiantes inauguró su terreno en el Bosque enfrentando a uno de los clubes más prestigiosos del Río de la Plata.",
+    "opciones": ["Nacional de Montevideo", "Peñarol de Montevideo", "Alumni Athletic Club"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál fue el primer partido de Copa Libertadores disputado en el reconstruido Estadio UNO?",
+    "respuesta_resumida": "Ante Audax Italiano de Chile en marzo de 2022 (victoria 2-0 de Estudiantes en la fase previa de la Copa Libertadores 2022).",
+    "respuesta_ampliada": "Tras 16 años sin noches de Libertadores en 1 y 57, Estudiantes regresó al certamen continental en su nueva casa alcanzando los cuartos de final en 2022.",
+    "opciones": ["Ante Audax Italiano de Chile (2-0 en marzo de 2022)", "Ante Cruzeiro en 2009", "Ante Flamengo en 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué estatua homenajea a uno de los máximos entrenadores de la historia del club en el acceso del Estadio UNO?",
+    "respuesta_resumida": "La estatua de bronce de Carlos Salvador Bilardo (inaugurada en 2022) y homenajes permanentes a Osvaldo Zubeldía y Alejandro Sabella.",
+    "respuesta_ampliada": "En octubre de 2022 se descubrió una escultura de Carlos Salvador Bilardo en la esquina de 1 y 55 celebrando su legado como jugador y técnico campeón en el club.",
+    "opciones": ["Estatua de Carlos Salvador Bilardo", "Estatua de Guillermo Stábile", "Estatua de César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué distancia separa el Estadio UNO de Estudiantes respecto del Estadio Juan Carmelo Zerillo de Gimnasia y Esgrima en el Bosque platense?",
+    "respuesta_resumida": "Aproximadamente 600 metros (ambos ubicados dentro del Paseo del Bosque de La Plata).",
+    "respuesta_ampliada": "Al igual que en Avellaneda, La Plata presenta uno de los casos más cercanos entre estadios de clásicos rivales en el fútbol mundial.",
+    "opciones": ["Aproximadamente 600 metros", "3 kilómetros", "10 kilómetros"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué nombre lleva el museo oficial del club inaugurado dentro del nuevo Estadio UNO?",
+    "respuesta_resumida": "Museo Estudiantes de La Plata (ubicado bajo la Platea Avenida 1).",
+    "respuesta_ampliada": "Exhibe el trofeo original de la Copa Libertadores ganado en propiedad en 1970, la Copa Intercontinental 1968, la Libertadores 2009 y camisetas históricas desde 1905.",
+    "opciones": ["Museo Estudiantes de La Plata", "Salón de los Profesores", "Galería Albirroja"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año jugó la Selección Argentina por primera vez un partido oficial de Eliminatorias o amistoso en el Estadio UNO?",
+    "respuesta_resumida": "El Estadio UNO recibió partidos de selecciones juveniles y femeninas, mientras que la Selección Mayor jugó en el Estadio Ciudad de La Plata en la Copa América 2011.",
+    "respuesta_ampliada": "La ciudad de La Plata consolidó su infraestructura futbolística tanto con el Estadio Único como con el moderno Estadio UNO.",
+    "opciones": ["Fue sede de selecciones juveniles y femeninas argentinas", "Albergó la final del Mundial 1978", "Albergó la final de la Copa América 1987"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué tipo de césped híbrido (combinación de pasto natural y fibras sintéticas) posee el campo de juego del Estadio UNO?",
+    "respuesta_resumida": "Césped híbrido PlayMaster de última generación con drenaje automatizado.",
+    "respuesta_ampliada": "Fue el primer estadio de Argentina en instalar este sistema híbrido que garantiza un piso perfecto incluso bajo lluvias intensas.",
+    "opciones": ["Césped híbrido con drenaje automatizado", "Césped 100% sintético", "Césped de tierra batida"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular del Estadio UNO ocupa tradicionalmente la hinchada local más fervorosa ('Los Leales')?",
+    "respuesta_resumida": "La Cabecera Sur (calle 57).",
+    "respuesta_ampliada": "Detrás del arco que da hacia la calle 57 se ubica el núcleo principal de la hinchada albirroja en cada partido en UNO.",
+    "opciones": ["Cabecera Sur (calle 57)", "Platea Avenida 1", "Codo Norte"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Estudiantes en su regreso a UNO frente a River Plate o Boca Juniors en 2022 y 2024?",
+    "respuesta_resumida": "Venció 1-0 a Boca Juniors en marzo de 2024 (partido reanudado tras la descompensación de Javier Altamirano, con gol de Javier Correa).",
+    "respuesta_ampliada": "En un encuentro cargado de emoción y solidaridad tras el episodio médico de Altamirano, Estudiantes derrotó 1-0 a Boca en UNO camino al título de la Copa de la Liga 2024.",
+    "opciones": ["Triunfo 1-0 ante Boca Juniors en 2024 con gol de Javier Correa", "Goleada 5-0 ante River en 2020", "Empate 4-4 ante Racing en 2021"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se denomina el clásico histórico que protagonizan Estudiantes de La Plata y Gimnasia y Esgrima La Plata?",
+    "respuesta_resumida": "El Clásico Platense.",
+    "respuesta_ampliada": "Disputado oficialmente desde 1916, es el derbi más importante del interior de la provincia de Buenos Aires y uno de los clásicos más apasionantes de Argentina.",
+    "opciones": ["El Clásico Platense", "El Clásico del Sur", "El Clásico del Bosque"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada histórica en el Clásico Platense?",
+    "respuesta_resumida": "7 a 0 a favor de Estudiantes de La Plata (el 15 de octubre de 2006 en el Estadio Único de La Plata).",
+    "respuesta_ampliada": "En el Torneo Apertura 2006, bajo la conducción de Diego Simeone, Estudiantes goleó 7-0 a Gimnasia con triplete de José Luis Calderón, doblete de Diego Galván y tantos de Mariano Pavone y Pablo Lugüercio.",
+    "opciones": ["7 a 0 a favor de Estudiantes (15 de octubre de 2006)", "6 a 1 a favor de Estudiantes (1948)", "5 a 0 a favor de Estudiantes (1968)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿En qué fecha se disputó el primer Clásico Platense oficial de la historia?",
+    "respuesta_resumida": "El 27 de agosto de 1916 (victoria de Gimnasia 1-0; el primer triunfo oficial de Estudiantes llegó en 1917 por 3-0).",
+    "respuesta_ampliada": "Tras el ascenso de Gimnasia en 1916, ambos clubes comenzaron una rivalidad centenaria en la ciudad de las diagonales.",
+    "opciones": ["27 de agosto de 1916", "4 de agosto de 1905", "31 de mayo de 1931"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del primer Clásico Platense jugado en la era profesional en junio de 1931?",
+    "respuesta_resumida": "Empate 1 a 1 en cancha de Gimnasia (con gol de Alberto Zozaya para Estudiantes).",
+    "respuesta_ampliada": "El 14 de junio de 1931 se enfrentaron por primera vez en el profesionalismo, igualando 1-1.",
+    "opciones": ["Empate 1 a 1", "Victoria de Estudiantes 3 a 0", "Victoria de Estudiantes 2 a 1"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué jugador de Estudiantes es el máximo goleador histórico en el Clásico Platense?",
+    "respuesta_resumida": "Manuel 'El Nolo' Pelegrina (con 11 goles oficiales ante Gimnasia).",
+    "respuesta_ampliada": "Manuel Pelegrina lidera la tabla histórica de artilleros del Clásico Platense con 11 tantos, seguido por Ricardo Infante y Alberto Zozaya.",
+    "opciones": ["Manuel Pelegrina (11 goles)", "Juan Ramón Verón (8 goles)", "Mauro Boselli (7 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo se resolvió el único cruce oficial internacional entre Estudiantes y Gimnasia en la Copa Sudamericana 2014?",
+    "respuesta_resumida": "Clasificó Estudiantes de La Plata (empate 0-0 en el Bosque y victoria 1-0 en el Estadio Único con gol de Diego Vera).",
+    "respuesta_ampliada": "En septiembre de 2014 protagonizaron el primer duelo internacional oficial entre ambos clubes platenses, imponiéndose el Pincha dirigido por Mauricio Pellegrino.",
+    "opciones": ["Clasificó Estudiantes (0-0 y 1-0 con gol de Diego Vera)", "Clasificó Gimnasia por penales", "Empataron ambos partidos 1-1"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué racha invicta histórica mantuvo Estudiantes sobre Gimnasia en el Clásico Platense entre 2006 y 2010?",
+    "respuesta_resumida": "9 clásicos consecutivos sin derrotas (con 7 victorias y 2 empates).",
+    "respuesta_ampliada": "Desde el 7-0 de octubre de 2006 hasta 2010, Estudiantes ejerció un dominio contundente en el clásico de la ciudad.",
+    "opciones": ["9 clásicos consecutivos sin derrotas", "4 clásicos consecutivos sin derrotas", "15 clásicos consecutivos sin derrotas"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado Clásico Platense de septiembre de 1995 en cancha de Gimnasia en el regreso de Estudiantes a Primera División?",
+    "respuesta_resumida": "Victoria de Estudiantes 3 a 0 como visitante (con dos goles de José Luis Calderón y uno de Sergio Catán).",
+    "respuesta_ampliada": "El 17 de septiembre de 1995 en el Bosque, recién ascendido de la B Nacional, Estudiantes goleó 3-0 a Gimnasia como visitante.",
+    "opciones": ["3 a 0 a favor de Estudiantes como visitante", "2 a 1 a favor de Estudiantes", "4 a 1 a favor de Estudiantes"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué rival inglés protagonizó una de las rivalidades intercontinentales más recordadas frente a Estudiantes en octubre de 1968?",
+    "respuesta_resumida": "Manchester United (final de la Copa Intercontinental 1968, ganada por Estudiantes tras vencer 1-0 en Buenos Aires y empatar 1-1 en Old Trafford).",
+    "respuesta_ampliada": "La serie ante el Manchester United de Bobby Charlton, George Best y Denis Law quedó en la historia por su intensidad física y la consagración de Estudiantes en Inglaterra.",
+    "opciones": ["Manchester United", "Liverpool FC", "Leeds United"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo italiano fue rival de Estudiantes en la recordada Copa Intercontinental de 1969?",
+    "respuesta_resumida": "AC Milan (derrota 3-0 en San Siro y triunfo 2-1 de Estudiantes en La Bombonera).",
+    "respuesta_ampliada": "En octubre de 1969 protagonizaron una serie sumamente friccionada en Buenos Aires, quedándose el Milan con el trofeo por diferencia de gol global (4-2).",
+    "opciones": ["AC Milan", "Inter de Milán", "Juventus"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Contra qué equipo neerlandés disputó Estudiantes su tercera Copa Intercontinental consecutiva en 1970?",
+    "respuesta_resumida": "Feyenoord de Róterdam (empate 2-2 en La Bombonera y derrota 1-0 en Países Bajos).",
+    "respuesta_ampliada": "Estudiantes es el único club argentino que disputó tres finales consecutivas de la Copa Intercontinental (1968, 1969 y 1970).",
+    "opciones": ["Feyenoord", "Ajax", "PSV Eindhoven"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño fue derrotado por Estudiantes en la final de la Copa Libertadores 2009 en Belo Horizonte?",
+    "respuesta_resumida": "Cruzeiro (0-0 en La Plata y victoria 2-1 en el Estadio Mineirão).",
+    "respuesta_ampliada": "Tras haber caído 3-0 ante Cruzeiro en Belo Horizonte en la fase de grupos de esa misma edición, Estudiantes se tomó revancha en la final ganando 2-1 en el mismo estadio.",
+    "opciones": ["Cruzeiro", "Grêmio", "São Paulo"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Estudiantes de La Plata frente a Boca Juniors en Primera División?",
+    "respuesta_resumida": "6 a 1 (en el Campeonato de 1941 en 1 y 57).",
+    "respuesta_ampliada": "El 21 de septiembre de 1941, Estudiantes goleó 6-1 a Boca Juniors en La Plata con tres goles de Manuel Pelegrina.",
+    "opciones": ["6 a 1 (en 1941)", "5 a 0 (en 1967)", "4 a 0 (en 2006)"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Estudiantes frente a River Plate en Primera División?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de 1945).",
+    "respuesta_ampliada": "Además del 5-1 de 1945, Estudiantes logró triunfos históricos en el Monumental como el 3-1 en la Copa Libertadores 1970 y el 2-0 en 2021.",
+    "opciones": ["5 a 1 (en 1945)", "6 a 0 (en 1931)", "4 a 0 (en 1982)"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Estudiantes y Boca Juniors en las semifinales de la Copa de la Liga Profesional 2024 en Córdoba?",
+    "respuesta_resumida": "Empate 1-1 en los 90 minutos (gol de penal de Edwuin Cetré) y victoria de Estudiantes 3-1 en los penales con Matías Mansilla como figura.",
+    "respuesta_ampliada": "El 30 de abril de 2024 en el Estadio Mario Alberto Kempes, Estudiantes eliminó a Boca Juniors por penales camino al título.",
+    "opciones": ["Empate 1-1 y 3-1 en penales a favor de Estudiantes", "Victoria 2-0 de Estudiantes en los 90 minutos", "Victoria 3-2 en tiempo extra"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Estudiantes anotó el gol del triunfo 1-0 en el Clásico Platense del Torneo Apertura 2014 en cancha de Gimnasia?",
+    "respuesta_resumida": "Guido Carrillo (en la victoria 3-1 en el Bosque en marzo de 2015 o el 1-0 en 2013/2014 con goles de Carrillo y Román Martínez).",
+    "respuesta_ampliada": "Guido Carrillo fue figura determinante en los clásicos platenses de la década de 2010, anotando goles tanto en el Estadio Único como en el Bosque.",
+    "opciones": ["Guido Carrillo", "Mariano Pavone", "Lucas Alario"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista argentino vistió ambas camisetas platenses (Gimnasia y Estudiantes) y fue técnico campeón con Estudiantes en 1982?",
+    "respuesta_resumida": "Carlos Timoteo Griguol dirigió a Gimnasia y Ferro; en Estudiantes y Gimnasia jugaron figuras como Francisco Varallo (emblema de Gimnasia y Boca) o Humberto Zuccarelli y Héctor Vargas.",
+    "respuesta_ampliada": "Debido a la fuerte rivalidad histórica en La Plata, muy pocos futbolistas a lo largo de más de un siglo vistieron ambas camisetas en Primera División.",
+    "opciones": ["Muy pocos jugadores cruzaron de vereda en más de un siglo de rivalidad", "Más de 100 jugadores jugaron en ambos clubes", "Compartieron plantel en 1950"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del Clásico Platense disputado en el Estadio UNO en junio de 2022?",
+    "respuesta_resumida": "Empate 1 a 1 (con gol de Agustín Rogel para Estudiantes).",
+    "respuesta_ampliada": "En julio de 2024 en el Estadio UNO, Estudiantes goleó 4-1 a Gimnasia con goles de Santiago Ascacíbar, Guido Carrillo (2) y José Sosa de penal.",
+    "opciones": ["Empate 1-1 en 2022 y goleada 4-1 de Estudiantes en UNO en 2024", "Victoria de Gimnasia 3-0 en 2022", "Empate 0-0 en ambos encuentros"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿A qué rival clásico eliminó Estudiantes en las semifinales de la Copa Libertadores 1968 tras tres partidos durísimos?",
+    "respuesta_resumida": "A Racing Club (campeón vigente de América y del Mundo).",
+    "respuesta_ampliada": "Tras ganar 2-0 en Avellaneda, caer 3-0 en la revancha y empatar 1-1 en el desempate en el Monumental con una chilena inolvidable de Juan Ramón Verón, Estudiantes clasificó por diferencia de gol a su primera final de Libertadores.",
+    "opciones": ["Racing Club", "Independiente", "Peñarol"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Estudiantes en las semifinales de la Copa Argentina 2023 en Córdoba rumbo al título?",
+    "respuesta_resumida": "Boca Juniors (victoria 3-2 de Estudiantes el 22 de noviembre de 2023 en el Estadio Mario Alberto Kempes).",
+    "respuesta_ampliada": "Con goles de Guido Carrillo, Mauro Boselli y Jorge Figal (en contra), Estudiantes dio vuelta el marcador ante Boca para llegar a la final de la Copa Argentina.",
+    "opciones": ["Boca Juniors (3-2)", "River Plate (2-1)", "San Lorenzo (1-0)"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo uruguayo eliminó a Estudiantes en las semifinales de la Copa Libertadores 2009 camino al título en Belo Horizonte?",
+    "respuesta_resumida": "Nacional de Montevideo (1-0 en La Plata y 2-1 en el Estadio Centenario).",
+    "respuesta_ampliada": "Con goles de Diego Galván en La Plata y de Cristian Cellay y Mauro Boselli en Montevideo, Estudiantes ganó ambos partidos de semifinales ante Nacional.",
+    "opciones": ["Nacional de Montevideo", "Defensor Sporting", "Peñarol"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño eliminó a Estudiantes en los cuartos de final de la Copa Libertadores 2010 por regla de gol de visitante?",
+    "respuesta_resumida": "Internacional de Porto Alegre (derrota 1-0 en Brasil y victoria 2-1 en Quilmes con gol agónico de Giuliano para los brasileños).",
+    "respuesta_ampliada": "Como campeón defensor, Estudiantes quedó a apenas dos minutos de las semifinales de la Copa Libertadores 2010.",
+    "opciones": ["Internacional de Porto Alegre", "Cruzeiro", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué ventaja histórica mantiene Estudiantes sobre Gimnasia en el historial oficial de Primera División del Clásico Platense?",
+    "respuesta_resumida": "Una ventaja superior a los 15 partidos de diferencia a favor del Pincha.",
+    "respuesta_ampliada": "Desde mediados de la década de 1960, Estudiantes revirtió el historial inicial y construyó una sólida paternidad estadística en el Clásico Platense.",
+    "opciones": ["Más de 15 partidos de ventaja a favor", "Están exactamente empatados", "Gimnasia lleva 12 partidos de ventaja"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del recordado partido entre Estudiantes y River Plate en el Torneo Nacional de 1983 en el Monumental?",
+    "respuesta_resumida": "Estudiantes venció 2-1 en Núñez y en la final del torneo derrotó a Independiente para lograr el bicampeonato.",
+    "respuesta_ampliada": "Entre 1982 y 1983 el equipo de Bilardo y luego Eduardo Manera dominó los duelos ante los equipos grandes de Buenos Aires.",
+    "opciones": ["Victoria de Estudiantes en el Monumental rumbo al título de 1983", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué récord mantiene Estudiantes de La Plata como local frente a Gimnasia y Esgrima desde la inauguración del Estadio Único hasta el Estadio UNO entre 2006 y 2024?",
+    "respuesta_resumida": "Más de 18 años sin perder como local frente a Gimnasia en partidos oficiales.",
+    "respuesta_ampliada": "La fortaleza de Estudiantes en condición de local en el Clásico Platense se extendió ininterrumpidamente durante casi dos décadas en el siglo XXI.",
+    "opciones": ["Más de 18 años invicto como local en el clásico", "3 años sin derrotas", "Ganó solo un clásico como local en ese período"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos disputados en toda la historia de Estudiantes de La Plata?",
+    "respuesta_resumida": "Manuel 'El Nolo' Pelegrina (489 partidos oficiales y 234 goles).",
+    "respuesta_ampliada": "Ídolo absoluto entre 1938 y 1956, Manuel Pelegrina lidera tanto la tabla histórica de presencias como la de máximos goleadores en la historia del club.",
+    "opciones": ["Manuel Pelegrina", "Abel Ernesto Herrera", "Juan Sebastián Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo surgido del club es el segundo jugador con más presencias en la historia de Estudiantes con 467 partidos oficiales?",
+    "respuesta_resumida": "Abel Ernesto 'La Vaca' Herrera.",
+    "respuesta_ampliada": "Abel Herrera jugó toda su carrera profesional en Estudiantes entre 1972 y 1988, ganando los campeonatos de 1982 y 1983 y convirtiéndose en símbolo de lealtad al club.",
+    "opciones": ["Abel Ernesto Herrera", "Oscar Malbernat", "Néstor Togneri"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno de Estudiantes de La Plata, campeón de América en 2009 como jugador y luego presidente del club?",
+    "respuesta_resumida": "Juan Sebastián 'La Brujita' Verón.",
+    "respuesta_ampliada": "Formado en las inferiores del club al igual que su padre Juan Ramón, Juan Sebastián Verón regresó de Europa en 2006 para ganar el Apertura 2006, la Copa Libertadores 2009 y el Apertura 2010, antes de liderar institucionalmente la reconstrucción del Estadio UNO.",
+    "opciones": ["Juan Sebastián Verón", "Mauro Boselli", "Mariano Andújar"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo izquierdo apodado 'La Bruja' fue figura determinante en el tricampeonato de América (1968-1970) y autor del gol del título mundial en Old Trafford?",
+    "respuesta_resumida": "Juan Ramón 'La Bruja' Verón.",
+    "respuesta_ampliada": "Juan Ramón Verón disputó 324 partidos y marcó 90 goles en tres ciclos con Estudiantes, convirtiendo tantos decisivos en todas las finales internacionales de la era de Osvaldo Zubeldía.",
+    "opciones": ["Juan Ramón Verón", "Marcos Conigliaro", "Eduardo Flores"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién fue el capitán lateral izquierdo de Estudiantes en la conquista del Metropolitano 1967, las tres Copas Libertadores (1968-1970) y la Intercontinental 1968?",
+    "respuesta_resumida": "Oscar Miguel 'Cacho' Malbernat.",
+    "respuesta_ampliada": "Oscar Malbernat jugó 246 partidos oficiales en Estudiantes y fue el encargado de levantar todos los trofeos nacionales e internacionales de la edad de oro entre 1967 y 1970.",
+    "opciones": ["Oscar Malbernat", "Carlos Pachamé", "Ramón Aguirre Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central fue el socio inseparable de Carlos Bilardo en el mediocampo tricampeón de América y campeón del mundo en 1968?",
+    "respuesta_resumida": "Carlos Oscar Pachamé.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Estudiantes, Carlos Pachamé disputó 273 partidos en el club y se destacó por su despliegue físico, marca y personalidad.",
+    "opciones": ["Carlos Pachamé", "Miguel Ángel Russo", "Juan Sebastián Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central jugó toda su carrera profesional en Estudiantes entre 1975 y 1988 (435 partidos) y fue pieza clave en los títulos de 1982 y 1983?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo disputó toda su trayectoria futbolística únicamente con la camiseta de Estudiantes, antes de convertirse también en director técnico campeón con el club en el ascenso de 1994/95.",
+    "opciones": ["Miguel Ángel Russo", "José Daniel Ponce", "Marcelo Trobbiani"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero es el segundo máximo goleador histórico de Estudiantes en el profesionalismo con 180 goles oficiales?",
+    "respuesta_resumida": "Ricardo 'El Beto' Infante (180 goles en 328 partidos).",
+    "respuesta_ampliada": "Ricardo Infante formó junto a Manuel Pelegrina una de las duplas más goleadoras de la historia del fútbol argentino entre las décadas de 1940 y 1950.",
+    "opciones": ["Ricardo Infante", "Alberto Zozaya", "Mauro Boselli"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero goleador conquistó la Copa Libertadores 2009 con Estudiantes anotando el gol del título en Belo Horizonte y regresó para ganar la Copa Argentina 2023 antes de retirarse?",
+    "respuesta_resumida": "Mauro Boselli.",
+    "respuesta_ampliada": "Mauro Boselli marcó 92 goles oficiales en tres ciclos con Estudiantes, ubicándose como el máximo artillero del club en el siglo XXI.",
+    "opciones": ["Mauro Boselli", "Mariano Pavone", "Guido Carrillo"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero es el guardameta con más partidos disputados en la historia de Estudiantes (más de 450 encuentros) y ganó la Libertadores 2009, el Apertura 2010 y la Copa Argentina 2023?",
+    "respuesta_resumida": "Mariano Andújar.",
+    "respuesta_ampliada": "Con un récord de 800 minutos con la valla invicta en la Copa Libertadores 2009, Mariano Andújar se retiró como capitán campeón en diciembre de 2023 tras más de una década defendiendo el arco pincha.",
+    "opciones": ["Mariano Andújar", "Alberto Poletti", "Gabriel Ogando"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero fue el titular indiscutido del Estudiantes tricampeón de América (1968-1970) y campeón del mundo en Old Trafford?",
+    "respuesta_resumida": "Alberto José 'El Flaco' Poletti.",
+    "respuesta_ampliada": "Formado en las inferiores del club, Alberto Poletti fue figura en la final Intercontinental ante el Manchester United con atajadas decisivas en Inglaterra.",
+    "opciones": ["Alberto Poletti", "Gabriel Ogando", "Carlos Bertero"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso mediocampista ofensivo zurdo brilló en el bicampeonato de 1982-1983 y décadas después condujo a Estudiantes a ganar la Libertadores 2009 y el Apertura 2010 como entrenador?",
+    "respuesta_resumida": "Alejandro 'Pachorra' Sabella.",
+    "respuesta_ampliada": "Alejandro Sabella dejó una huella imborrable tanto dentro de la cancha en el mediocampo de Bilardo como en el banco de suplentes en 2009-2010.",
+    "opciones": ["Alejandro Sabella", "Marcelo Trobbiani", "José Daniel Ponce"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista apodado 'Bocha' brilló en el mediocampo campeón de 1982 y 1983 junto a Sabella, Ponce y Russo, antes de ser campeón mundial en México 1986?",
+    "respuesta_resumida": "Marcelo Trobbiani.",
+    "respuesta_ampliada": "Con su gambeta y visión de juego, Marcelo Trobbiani formó parte del célebre 'mediocampo de los cuatro números 10' del Estudiantes de Carlos Bilardo.",
+    "opciones": ["Marcelo Trobbiani", "Julián Camino", "Hugo Gottardi"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Estudiantes anotó el gol de cabeza de Argentina en la final del Mundial de México 1986 y ganó los torneos de 1982 y 1983 con el Pincha?",
+    "respuesta_resumida": "José Luis 'Tata' Brown.",
+    "respuesta_ampliada": "José Luis Brown disputó 296 partidos en Estudiantes entre 1975 y 1983, siendo capitán y líder defensivo del bicampeonato nacional.",
+    "opciones": ["José Luis Brown", "Rubén Agüero", "Néstor Craviotto"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Estudiantes anotó el primer gol de la historia del profesionalismo argentino en 1931 y marcó 144 goles en el club?",
+    "respuesta_resumida": "Alberto 'Don Padilla' Zozaya.",
+    "respuesta_ampliada": "Eje central de 'Los Profesores', Alberto Zozaya anotó 144 goles en 181 partidos oficiales en Estudiantes.",
+    "opciones": ["Alberto Zozaya", "Alejandro Scopelli", "Manuel Ferreira"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de Estudiantes fue figura en el título del Apertura 2006, jugó en Europa y regresó en 2022 para ganar la Copa Argentina 2023 y la Copa de la Liga 2024?",
+    "respuesta_resumida": "José Ernesto 'Principito' Sosa.",
+    "respuesta_ampliada": "Autor del golazo de tiro libre ante Boca en la final de 2006, José Sosa se consolidó como uno de los grandes referentes históricos del club en el siglo XXI.",
+    "opciones": ["José Sosa", "Rodrigo Braña", "Leandro Benítez"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central apodado 'Chapu' fue el motor de recuperación en los títulos del Apertura 2006, Copa Libertadores 2009 y Apertura 2010?",
+    "respuesta_resumida": "Rodrigo 'Chapu' Braña.",
+    "respuesta_ampliada": "Rodrigo Braña disputó más de 330 partidos oficiales en Estudiantes, ganándose la ovación permanente de la tribuna por su entrega y lectura táctica.",
+    "opciones": ["Rodrigo Braña", "Juan Huerta", "Matías Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central capitaneó a Estudiantes en los títulos de 2006, 2009 y 2010 formando una zaga histórica junto a Rolando Schiavi y Cristian Cellay?",
+    "respuesta_resumida": "Leandro Desábato.",
+    "respuesta_ampliada": "Formado en las inferiores del club, Leandro 'Chavo' Desábato disputó 422 partidos oficiales en Estudiantes, ubicándose entre los cinco futbolistas con más presencias de la historia.",
+    "opciones": ["Leandro Desábato", "Agustín Alayes", "Germán Ré"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Estudiantes anotó el gol del título de la Copa Argentina 2023 y fue bicampeón en 2024?",
+    "respuesta_resumida": "Guido Carrillo.",
+    "respuesta_ampliada": "Oriundo de Magdalena y formado en el Country Club de City Bell, Guido Carrillo regresó desde Europa para liderar las consagraciones nacionales de 2023 y 2024.",
+    "opciones": ["Guido Carrillo", "Javier Correa", "Luciano Giménez"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club, apodado 'Ruso', fue capitán campeón en 2023 y 2024 tras brillar en la Bundesliga alemana?",
+    "respuesta_resumida": "Santiago Ascacíbar.",
+    "respuesta_ampliada": "Santiago Ascacíbar surgió de la cantera albirroja, disputó los Juegos Olímpicos de Río 2016 y regresó al club en 2023 convirtiéndose en emblema y goleador desde el mediocampo.",
+    "opciones": ["Santiago Ascacíbar", "Fernando Zuqui", "Jorge Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Bocha' fue pieza clave en el tricampeonato de América (1968-1970) anotando goles decisivos en las finales de 1969?",
+    "respuesta_resumida": "Eduardo Raúl 'Bocha' Flores.",
+    "respuesta_ampliada": "Eduardo Flores marcó 72 goles en 180 partidos con Estudiantes, brillando por su inteligencia táctica y capacidad goleadora en la era Zubeldía.",
+    "opciones": ["Eduardo Flores", "Marcos Conigliaro", "Felipe Ribaudo"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero anotó el gol de la victoria 1-0 frente al Manchester United en la ida de la Copa Intercontinental 1968?",
+    "respuesta_resumida": "Marcos Norberto Conigliaro.",
+    "respuesta_ampliada": "Marcos Conigliaro fue el socio ofensivo de Juan Ramón Verón en todas las conquistas internacionales de 1968, 1969 y 1970.",
+    "opciones": ["Marcos Conigliaro", "Juan Echecopar", "Christian Rudzki"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central de origen tucumano fue símbolo de firmeza en el tricampeonato de América de Estudiantes entre 1967 y 1970?",
+    "respuesta_resumida": "Ramón Alberto Aguirre Suárez.",
+    "respuesta_ampliada": "Junto a Raúl Madero conformó una de las zagas centrales más recordadas de la historia del club en la década de 1960.",
+    "opciones": ["Ramón Aguirre Suárez", "Raúl Madero", "Néstor Togneri"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero acompañó a José Daniel Ponce y Alejandro Sabella en el ataque campeón de 1982 y 1983?",
+    "respuesta_resumida": "Hugo Ernesto Gottardi (y Guillermo Trama).",
+    "respuesta_ampliada": "Hugo Gottardi fue el goleador de Estudiantes en la conquista del Torneo Metropolitano 1982.",
+    "opciones": ["Hugo Gottardi y Guillermo Trama", "Carlos Tapia y Sergio Gurrieri", "Rubén Galletti y Patricio Hernández"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo apodado 'El Chino' brilló en el Apertura 2006, la Copa Libertadores 2009 y el Apertura 2010 con su pegada en pelotas paradas?",
+    "respuesta_resumida": "Leandro 'Chino' Benítez.",
+    "respuesta_ampliada": "Formado en el club, Leandro Benítez ejecutó el tiro de esquina perfecto para el cabezazo campeón de Mauro Boselli en Belo Horizonte en julio de 2009.",
+    "opciones": ["Leandro Benítez", "Pablo Lugüercio", "Enzo Pérez"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién es el director técnico más emblemático y revolucionario de la historia de Estudiantes de La Plata, ganador de 6 títulos entre 1967 y 1970?",
+    "respuesta_resumida": "Osvaldo Juan Zubeldía.",
+    "respuesta_ampliada": "Asumió en 1965, implementó innovaciones tácticas históricas (como la ley del offside, el estudio de rivales y jugadas preparadas) y conquistó el Metropolitano 1967, tres Copas Libertadores seguidas (1968-1970), la Intercontinental 1968 y la Interamericana 1969.",
+    "opciones": ["Osvaldo Juan Zubeldía", "Carlos Salvador Bilardo", "Alejandro Sabella"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista tricampeón de América con Zubeldía condujo como entrenador a Estudiantes al título del Campeonato Metropolitano de 1982?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "Tras dirigir varios ciclos en el club desde 1971 y salvarlo del descenso en 1971, Carlos Bilardo armó en 1982 un equipo brillante con Sabella, Trobbiani, Ponce y Russo que le valió su designación como DT de la Selección Argentina.",
+    "opciones": ["Carlos Salvador Bilardo", "Eduardo Manera", "Carlos Pachamé"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Quién dirigió a Estudiantes en la conquista del Torneo Nacional de 1983 tras la partida de Carlos Bilardo a la Selección Argentina?",
+    "respuesta_resumida": "Eduardo Luján Manera.",
+    "respuesta_ampliada": "Exlateral derecho multicampeón con Zubeldía en los años 60, Eduardo Manera mantuvo la excelencia futbolística del plantel logrando el bicampeonato en junio de 1983 frente a Independiente y regresando luego para el ascenso de 1994/95.",
+    "opciones": ["Eduardo Manera", "Carlos Pachamé", "Raúl Madero"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico ganó la Copa Libertadores de América 2009 y el Torneo Apertura 2010 con Estudiantes de La Plata?",
+    "respuesta_resumida": "Alejandro 'Pachorra' Sabella.",
+    "respuesta_ampliada": "En su debut absoluto como entrenador principal en 2009, Alejandro Sabella llevó a Estudiantes a conquistar la cuarta Libertadores en Belo Horizonte, rozar la gloria mundial ante Barcelona en Abu Dabi y ganar el Apertura 2010.",
+    "opciones": ["Alejandro Sabella", "Diego Simeone", "Mauricio Pellegrino"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo a Estudiantes al título del Torneo Apertura 2006 cortando 23 años sin campeonatos de Primera División?",
+    "respuesta_resumida": "Diego 'Cholo' Simeone.",
+    "respuesta_ampliada": "En apenas su segundo equipo como entrenador, Diego Simeone lideró una histórica racha de diez triunfos consecutivos y derrotó 2-1 a Boca Juniors en la final de desempate en diciembre de 2006.",
+    "opciones": ["Diego Simeone", "Jorge Burruchaga", "Reinaldo Merlo"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador ganó la Copa Argentina 2023, la Copa de la Liga Profesional 2024 y el Trofeo de Campeones 2024 con Estudiantes de La Plata?",
+    "respuesta_resumida": "Eduardo Domínguez.",
+    "respuesta_ampliada": "Eduardo Domínguez asumió en marzo de 2023, consolidó un equipo competitivo y sumó tres títulos oficiales nacionales consecutivos entre diciembre de 2023 y diciembre de 2024.",
+    "opciones": ["Eduardo Domínguez", "Ricardo Zielinski", "Gabriel Milito"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué dupla técnica condujo a Estudiantes a ganar de forma arrolladora el Campeonato Nacional B 1994/95 para regresar inmediatamente a Primera División?",
+    "respuesta_resumida": "Miguel Ángel Russo y Eduardo Manera.",
+    "respuesta_ampliada": "Dos ídolos históricos del club unieron fuerzas en la temporada 1994/95 para devolver a Estudiantes a Primera con 11 puntos de ventaja sobre el segundo.",
+    "opciones": ["Miguel Ángel Russo y Eduardo Manera", "Carlos Bilardo y Carlos Pachamé", "Juan Ramón Verón y Oscar Malbernat"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en las conquistas de la Copa Adrián Escobar 1944 y la Copa de la República 1945?",
+    "respuesta_resumida": "Alberto Zozaya.",
+    "respuesta_ampliada": "Tras retirarse como goleador histórico de 'Los Profesores', Alberto Zozaya dirigió al club en dos ciclos (1945-1949) conquistando títulos oficiales nacionales.",
+    "opciones": ["Alberto Zozaya", "Alejandro Scopelli", "Manuel Ferreira"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Estudiantes en la final de la Copa Sudamericana 2008 ante Internacional de Porto Alegre?",
+    "respuesta_resumida": "Leonardo Astrada.",
+    "respuesta_ampliada": "En diciembre de 2008, bajo la conducción de Leonardo Astrada, Estudiantes alcanzó por primera vez la final de la Copa Sudamericana cayendo ajustadamente en tiempo suplementario en Porto Alegre.",
+    "opciones": ["Leonardo Astrada", "Roberto Sensini", "Alejandro Sabella"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en el Clausura 2006 previo a la llegada de Diego Simeone, alcanzando los cuartos de final de la Copa Libertadores 2006?",
+    "respuesta_resumida": "Jorge Luis Burruchaga.",
+    "respuesta_ampliada": "Jorge Burruchaga condujo a Estudiantes entre 2005 y mayo de 2006 realizando una destacada campaña en la Copa Libertadores donde cayó por penales ante São Paulo en Brasil.",
+    "opciones": ["Jorge Burruchaga", "Reinaldo Merlo", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Estudiantes en 2021 y 2022 llevando al equipo hasta cuartos de final de la Copa Libertadores 2022?",
+    "respuesta_resumida": "Ricardo 'Ruso' Zielinski.",
+    "respuesta_ampliada": "Ricardo Zielinski devolvió la solidez competitiva al Pincha en el renovado Estadio UNO, alcanzando los cuartos de final de la Libertadores 2022 ante Athletico Paranaense.",
+    "opciones": ["Ricardo Zielinski", "Abel Balbo", "Leandro Desábato"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista del club dirigió a Estudiantes entre 2013 y 2015 disputando los cuartos de final de la Copa Sudamericana 2014 y octavos de Libertadores 2015?",
+    "respuesta_resumida": "Mauricio Pellegrino.",
+    "respuesta_ampliada": "Mauricio Pellegrino consolidó una defensa muy sólida con Gerónimo Rulli, Jonathan Silva y Guido Carrillo antes de iniciar su carrera como entrenador en Europa.",
+    "opciones": ["Mauricio Pellegrino", "Gabriel Milito", "Nelson Vivas"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en el Torneo Apertura 2003 cuando el club celebró el regreso de Carlos Salvador Bilardo como director técnico?",
+    "respuesta_resumida": "Carlos Salvador Bilardo (en su cuarto y último ciclo como entrenador en 2003-2004).",
+    "respuesta_ampliada": "Carlos Bilardo regresó en un momento institucional delicado en 2003 para ordenar el fútbol del club y sentar las bases de las futuras consagraciones.",
+    "opciones": ["Carlos Salvador Bilardo", "Oscar Malbernat", "Néstor Craviotto"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en 1954 cuando el equipo regresó inmediatamente campeón de la Primera B?",
+    "respuesta_resumida": "Saúl Ongaro.",
+    "respuesta_ampliada": "Saúl Ongaro condujo al plantel que conquistó el campeonato de ascenso de 1954 con figuras como Manuel Pelegrina y Ricardo Infante.",
+    "opciones": ["Saúl Ongaro", "Alberto Zozaya", "Guillermo Stábile"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor de la Selección Argentina dirigió a Estudiantes entre 2015 y 2016 y posteriormente en 2019-2020 coincidiendo con la inauguración del Estadio UNO?",
+    "respuesta_resumida": "Gabriel Milito.",
+    "respuesta_ampliada": "Gabriel Milito tuvo dos ciclos como entrenador de Estudiantes, dirigiendo al equipo en el estreno del Estadio UNO en noviembre de 2019 con jugadores como Javier Mascherano y Marcos Rojo.",
+    "opciones": ["Gabriel Milito", "Nelson Vivas", "Lucas Bernardi"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Estudiantes en la temporada 1975 cuando el equipo fue subcampeón del Campeonato Metropolitano con un fútbol altamente ofensivo?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "En 1975 Carlos Bilardo armó un equipo goleador encabezado por Rubén Galletti y Carlos Benito que peleó el título hasta el final.",
+    "opciones": ["Carlos Salvador Bilardo", "Osvaldo Zubeldía", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en la Copa Libertadores de 1971 donde el club alcanzó su cuarta final consecutiva del certamen?",
+    "respuesta_resumida": "Miguel Ignomiriello (tras la salida de Osvaldo Zubeldía a principios de 1971).",
+    "respuesta_ampliada": "Miguel Ignomiriello, histórico formador de las divisiones juveniles del club ('La Tercera que mata'), condujo al equipo hasta la final de la Libertadores 1971 ante Nacional de Montevideo.",
+    "opciones": ["Miguel Ignomiriello", "Osvaldo Zubeldía", "Carlos Pachamé"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Cómo se llamó el histórico entrenador de divisiones inferiores de Estudiantes que formó a la base campeona de Zubeldía en los años 60?",
+    "respuesta_resumida": "Miguel Ignomiriello (conductor de 'La Tercera que mata').",
+    "respuesta_ampliada": "Con futbolistas como Juan Ramón Verón, Carlos Pachamé, Eduardo Flores, Alberto Poletti y Oscar Malbernat, la Tercera División dirigida por Ignomiriello fue la base directa del campeón del mundo de 1968.",
+    "opciones": ["Miguel Ignomiriello", "Ernesto Duchini", "Jorge Griffa"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista del club dirigió a Estudiantes en 2016-2017 logrando el subcampeonato del Campeonato de Primera División 2016/17?",
+    "respuesta_resumida": "Nelson Vivas.",
+    "respuesta_ampliada": "Nelson Vivas realizó una destacada campaña en 2016-2017 manteniendo un largo invicto y clasificando al club nuevamente a la Copa Libertadores.",
+    "opciones": ["Nelson Vivas", "Leandro Benítez", "Gustavo Matosas"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Estudiantes en 1990-1991 tras su retiro como futbolista campeón del mundo?",
+    "respuesta_resumida": "Humberto Zuccarelli.",
+    "respuesta_ampliada": "Humberto Zuccarelli condujo a Estudiantes en varias etapas entre fines de los años 80 y principios de los 90.",
+    "opciones": ["Humberto Zuccarelli", "José Luis Brown", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué recordado ayudante de campo acompañó a Osvaldo Zubeldía en todas sus conquistas en Estudiantes y luego dirigió al club en los años 70?",
+    "respuesta_resumida": "Jorge Kistenmacher (preparador físico histórico) y Antonio Faldutti / Eduardo Manera.",
+    "respuesta_ampliada": "El profesor Jorge Kistenmacher revolucionó la preparación física del fútbol argentino junto a Osvaldo Zubeldía en Estudiantes.",
+    "opciones": ["Jorge Kistenmacher (preparador físico) y Eduardo Manera", "Ricardo Echeverría", "Julio Santella"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en el primer campeonato amateur ganado en 1913?",
+    "respuesta_resumida": "No existía el cargo formal de director técnico (el equipo era conducido por el capitán Manuel Ferreira / Jorge Hirschi y la comisión deportiva).",
+    "respuesta_ampliada": "Como era norma en la era amateur de 1913, los propios referentes del plantel organizaban la táctica y alineación en cada encuentro.",
+    "opciones": ["No existía el cargo formal de DT en 1913", "Alberto Zozaya", "Osvaldo Zubeldía"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón del mundo en 1986 e ídolo del club dirigió interinamente a Estudiantes en 2002?",
+    "respuesta_resumida": "José Luis 'Tata' Brown (y Oscar Malbernat en ciclos anteriores).",
+    "respuesta_ampliada": "José Luis Brown estuvo siempre ligado a la vida técnica y formativa de Estudiantes hasta su fallecimiento en 2019.",
+    "opciones": ["José Luis Brown", "Néstor Clausen", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Estudiantes en la temporada 1997-1998 formando un equipo recordado por jóvenes como Martín Palermo, Luciano Galletti y Bernardo Romeo?",
+    "respuesta_resumida": "Patricio Hernández (exjugador ídolo del club en los años 70).",
+    "respuesta_ampliada": "Patricio Hernández fue figura como mediocampista en Estudiantes entre 1974 y 1981 y regresó como entrenador a fines de los años 90.",
+    "opciones": ["Patricio Hernández", "Daniel Córdoba", "Francisco Ferraro"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador apodado 'El Profe' dirigió a Estudiantes entre 1995 y 1997 logrando un recordado tercer puesto en el Clausura 1996 con Martín Palermo como goleador?",
+    "respuesta_resumida": "Daniel 'Profe' Córdoba.",
+    "respuesta_ampliada": "Daniel Córdoba consolidó en Primera a Martín Palermo, Lionel Scaloni, Bernardo Romeo y Gastón Córdoba con un estilo dinámico y vertical.",
+    "opciones": ["Daniel Córdoba", "Miguel Ángel Russo", "Carlos Bilardo"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántas finales consecutivas de la Copa Libertadores de América disputó Estudiantes de La Plata entre 1968 y 1971?",
+    "respuesta_resumida": "4 finales consecutivas (ganando 1968, 1969 y 1970, y siendo subcampeón en 1971).",
+    "respuesta_ampliada": "Ningún otro club en la historia de la Copa Libertadores disputó cuatro finales seguidas en ese período ganando tres de ellas de manera ininterrumpida.",
+    "opciones": ["4 finales consecutivas (3 ganadas y 1 subcampeonato)", "3 finales consecutivas", "5 finales consecutivas"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo perdió Estudiantes de La Plata su única final de Copa Libertadores disputada (en 1971)?",
+    "respuesta_resumida": "Contra Nacional de Montevideo (en tercer partido de desempate en Lima, Perú, por 2-0).",
+    "respuesta_ampliada": "Tras ganar 1-0 en La Plata con gol de Romeo y caer 1-0 en Montevideo, Estudiantes perdió 2-0 ante Nacional en el desempate jugado en el Estadio Nacional de Lima el 9 de junio de 1971.",
+    "opciones": ["Nacional de Montevideo", "Peñarol de Montevideo", "Olimpia de Paraguay"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Estudiantes de La Plata hasta la actualidad?",
+    "respuesta_resumida": "En 18 participaciones (incluyendo la edición de 2025).",
+    "respuesta_ampliada": "Desde su debut triunfal en 1968, Estudiantes disputó 18 Copas Libertadores y conquistó 4 títulos (1968, 1969, 1970 y 2009).",
+    "opciones": ["18 participaciones", "12 participaciones", "22 participaciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord histórico de imbatibilidad estableció el arquero Mariano Andújar durante la Copa Libertadores 2009 ganada por Estudiantes?",
+    "respuesta_resumida": "800 minutos consecutivos sin recibir goles (récord absoluto en una misma edición de Copa Libertadores).",
+    "respuesta_ampliada": "Desde febrero hasta junio de 2009, Mariano Andújar mantuvo su arco invicto durante ocho partidos completos consecutivos en el máximo certamen continental.",
+    "opciones": ["800 minutos sin recibir goles", "540 minutos sin recibir goles", "920 minutos sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo brasileño eliminó Estudiantes en las semifinales de la Copa Libertadores 1970 antes de vencer a Peñarol en la final?",
+    "respuesta_resumida": "A River Plate (1-0 en el Monumental y 3-1 en La Plata).",
+    "respuesta_ampliada": "Como campeón vigente en 1970, Estudiantes ingresó directamente en semifinales y derrotó en ambos encuentros a River Plate con goles de Juan Ramón Verón, Eduardo Flores y Marcos Conigliaro.",
+    "opciones": ["River Plate (semifinal argentina)", "Santos FC", "Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo derrotó Estudiantes en las semifinales de la Copa Libertadores 1969 ganando ambos encuentros?",
+    "respuesta_resumida": "A Universidad Católica de Chile (3-1 en Santiago y 3-1 en La Plata).",
+    "respuesta_ampliada": "En la edición de 1969, Estudiantes ganó los cuatro partidos que disputó (dos en semifinales ante Universidad Católica y dos en la final ante Nacional de Montevideo).",
+    "opciones": ["Universidad Católica de Chile", "Colo-Colo", "Olimpia"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo español enfrentó Estudiantes en la final de la Copa Mundial de Clubes de la FIFA 2009 en Abu Dabi?",
+    "respuesta_resumida": "El FC Barcelona (derrota 2-1 en tiempo suplementario tras ir ganando hasta el minuto 89).",
+    "respuesta_ampliada": "En las semifinales Estudiantes había derrotado 2-1 al Pohang Steelers de Corea del Sur con dos goles de Leandro Benítez antes de disputar una final memorable frente al Barcelona.",
+    "opciones": ["FC Barcelona", "Real Madrid", "Sevilla FC"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo surcoreano enfrentó Estudiantes en las semifinales del Mundial de Clubes 2009 en Emiratos Árabes Unidos?",
+    "respuesta_resumida": "Pohang Steelers (victoria 2-1 de Estudiantes con dos goles de Leandro Benítez).",
+    "respuesta_ampliada": "El 15 de diciembre de 2009 en Abu Dabi, el doblete de Leandro 'Chino' Benítez clasificó al Pincha a la final del mundo.",
+    "opciones": ["Pohang Steelers", "Ulsan Hyundai", "Jeonbuk Motors"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo brasileño perdió Estudiantes la final de la Copa Sudamericana 2008 en tiempo suplementario?",
+    "respuesta_resumida": "Contra Internacional de Porto Alegre (derrota 1-0 en La Plata, triunfo 1-0 en Brasil en los 90 minutos y caída 2-1 en el global tras el alargue).",
+    "respuesta_ampliada": "El 3 de diciembre de 2008 en el Estadio Beira-Rio, un gol de Agustín Alayes llevó la final al tiempo extra, donde Nilmar marcó el tanto decisivo para el conjunto brasileño.",
+    "opciones": ["Internacional de Porto Alegre", "São Paulo", "Fluminense"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Contra qué equipo ecuatoriano perdió Estudiantes la final de la Recopa Sudamericana 2010?",
+    "respuesta_resumida": "Contra Liga Deportiva Universitaria de Quito (derrota 2-1 en Quito y empate 0-0 en Quilmes).",
+    "respuesta_ampliada": "En agosto y septiembre de 2010, como campeón de la Libertadores 2009, Estudiantes disputó la Recopa ante Liga de Quito (campeón de la Sudamericana 2009).",
+    "opciones": ["Liga de Quito (Ecuador)", "Independiente del Valle", "Emelec"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Estudiantes de La Plata en la Copa Libertadores de América?",
+    "respuesta_resumida": "Juan Ramón Verón (con 13 goles en la competición, seguido por Mauro Boselli con 11).",
+    "respuesta_ampliada": "Juan Ramón Verón anotó goles en las tres ediciones ganadas entre 1968 y 1970, incluyendo tantos decisivos ante Palmeiras, Nacional y River Plate.",
+    "opciones": ["Juan Ramón Verón (13 goles)", "Mauro Boselli (11 goles)", "Marcos Conigliaro (9 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo uruguayo eliminó Estudiantes en los cuartos de final de la Copa Libertadores 2009 tras ganar 1-0 en Montevideo y empatar 0-0 en La Plata?",
+    "respuesta_resumida": "A Defensor Sporting.",
+    "respuesta_ampliada": "Con gol de Leandro Desábato en el Estadio Centenario de Montevideo, Estudiantes superó a Defensor Sporting en cuartos de final camino a la cuarta copa.",
+    "opciones": ["Defensor Sporting", "Danubio", "Liverpool de Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo paraguayo goleó Estudiantes 3-0 en La Plata en los octavos de final de la Copa Libertadores 2009?",
+    "respuesta_resumida": "A Libertad de Paraguay (3-0 en la ida con goles de Gastón Fernández y Mauro Boselli por duplicado, y 0-0 en Asunción).",
+    "respuesta_ampliada": "En mayo de 2009 Estudiantes superó con autoridad a Libertad de Paraguay para meterse entre los ocho mejores del continente.",
+    "opciones": ["Libertad de Paraguay", "Cerro Porteño", "Olimpia"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Supercopa Sudamericana participó Estudiantes de La Plata?",
+    "respuesta_resumida": "En las 10 ediciones disputadas (1988 a 1997), alcanzando las semifinales en 1990.",
+    "respuesta_ampliada": "Por su condición de tricampeón de América, Estudiantes disputó todas las ediciones de la Supercopa Sudamericana.",
+    "opciones": ["En las 10 ediciones (1988-1997)", "En 4 ediciones", "En 7 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño eliminó a Estudiantes en los cuartos de final de la Copa Libertadores 2022 con un gol en el último minuto en el Estadio UNO?",
+    "respuesta_resumida": "Athletico Paranaense (0-0 en Curitiba y victoria visitante 1-0 en La Plata en el minuto 96 con gol de Vitor Roque).",
+    "respuesta_ampliada": "En agosto de 2022, tras eliminar a Fortaleza de Brasil en octavos con una goleada 3-0 en UNO, Estudiantes cayó sobre la hora ante Athletico Paranaense.",
+    "opciones": ["Athletico Paranaense", "Palmeiras", "Flamengo"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord estableció Estudiantes de La Plata en la Copa Libertadores de 1969 respecto a su rendimiento?",
+    "respuesta_resumida": "Ganó el torneo de manera invicta triunfando en todos los partidos disputados (4 victorias en 4 partidos).",
+    "respuesta_ampliada": "Como campeón defensor en 1969 ingresó directamente en semifinales, ganando ambos partidos ante Universidad Católica y ambos encuentros finales ante Nacional.",
+    "opciones": ["Campeón invicto ganando el 100% de los partidos disputados", "Ganó 14 partidos seguidos", "Definió todas las series por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué jugador anotó los dos goles de Estudiantes en la final de vuelta de la Copa Libertadores 2009 frente a Cruzeiro en Belo Horizonte?",
+    "respuesta_resumida": "Gastón 'La Gata' Fernández (empate 1-1) y Mauro Boselli (cabezazo del 2-1 definitivo).",
+    "respuesta_ampliada": "El 15 de julio de 2009 en el Estadio Mineirão, tras comenzar perdiendo 1-0, Gastón Fernández empató tras centro de Christian Cellay y Mauro Boselli sentenció el 2-1 de cabeza.",
+    "opciones": ["Gastón Fernández y Mauro Boselli", "Juan Sebastián Verón y Enzo Pérez", "Rodrigo Braña y Leandro Benítez"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué edición de la Copa Libertadores Estudiantes alcanzó las semifinales en 1983 tras empatar 3-3 ante Grêmio en Porto Alegre remontando un 3-1 con 7 jugadores?",
+    "respuesta_resumida": "En la Copa Libertadores 1983 (el recordado 'Milagro de Porto Alegre' el 8 de julio de 1983).",
+    "respuesta_ampliada": "Con cuatro jugadores expulsados (Trobbiani, Camino, Ponce y Teves) y perdiendo 3-1 ante Grêmio, Estudiantes logró empatar 3-3 con goles de Gurrieri y Miguel Ángel Russo en una noche épica.",
+    "opciones": ["Copa Libertadores 1983 (el 3-3 ante Grêmio con 7 jugadores)", "Copa Libertadores 1976", "Copa Libertadores 2006"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Estudiantes en los octavos de final de la Copa Libertadores 2015?",
+    "respuesta_resumida": "Independiente Santa Fe de Colombia (victoria 2-1 en La Plata y derrota 2-0 en Bogotá).",
+    "respuesta_ampliada": "En 2015 Estudiantes superó un exigente grupo ante Atlético Nacional, Libertad y Barcelona de Guayaquil antes de caer en octavos en Colombia.",
+    "opciones": ["Independiente Santa Fe (Colombia)", "River Plate", "Boca Juniors"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional otorgó la CONMEBOL a Estudiantes tras conquistar su tercera Copa Libertadores seguida en 1970?",
+    "respuesta_resumida": "Le entregó en propiedad definitiva el trofeo original de la Copa Libertadores de América.",
+    "respuesta_ampliada": "Estudiantes fue el primer club en la historia en ganar tres veces seguidas la Copa Libertadores y conservar el trofeo original en sus vitrinas de La Plata.",
+    "opciones": ["La propiedad definitiva del trofeo original de la Copa Libertadores", "La organización perpetua de la final", "Un escudo de oro con tres estrellas"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Estudiantes la Copa Interamericana en el Estadio Centenario de Montevideo?",
+    "respuesta_resumida": "En febrero de 1969 (correspondiente a la edición 1968, venciendo 3-0 en el desempate al Deportivo Toluca de México).",
+    "respuesta_ampliada": "Fue la primera edición de la Copa Interamericana disputada en la historia, sumando un nuevo trofeo internacional a las vitrinas pincharratas.",
+    "opciones": ["Febrero de 1969", "Octubre de 1970", "Diciembre de 1967"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino fue derrotado por Estudiantes en los cuartos de final de la Copa Sudamericana 2008 rumbo a la final?",
+    "respuesta_resumida": "Botafogo de Brasil (en cuartos de final) y Argentinos Juniors (en semifinales).",
+    "respuesta_ampliada": "En 2008 Estudiantes eliminó sucesivamente a Independiente, Arsenal de Sarandí, Botafogo y Argentinos Juniors antes de disputar la final ante Internacional.",
+    "opciones": ["Botafogo en cuartos y Argentinos Juniors en semifinales", "River Plate en semifinales", "Racing Club en cuartos"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál fue la mayor goleada de Estudiantes de La Plata en un partido oficial de Copa Libertadores?",
+    "respuesta_resumida": "5 a 1 frente a Juan Aurich de Perú (en 2010) y 5 a 1 frente a Nacional de Uruguay (en 2018, en la fase de grupos de 2010 goleó 5-1 a Juan Aurich con triplete de Mauro Boselli).",
+    "respuesta_ampliada": "El 11 de febrero de 2010, en su estreno como campeón defensor de América, Estudiantes goleó 5-1 a Juan Aurich con tres goles de Mauro Boselli.",
+    "opciones": ["5 a 1 ante Juan Aurich (2010)", "7 a 0 ante Bolívar (1969)", "6 a 0 ante Colo-Colo (1970)"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista de Estudiantes fue elegido como el Mejor Futbolista de América en 2008 y 2009 por el diario El País de Uruguay?",
+    "respuesta_resumida": "Juan Sebastián Verón (ganó el premio Rey de América dos años consecutivos: 2008 y 2009).",
+    "respuesta_ampliada": "El regreso de Juan Sebastián Verón a Estudiantes fue coronado con dos distinciones seguidas como el mejor jugador del continente americano.",
+    "opciones": ["Juan Sebastián Verón", "Mauro Boselli", "Rodrigo Braña"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue eliminado por Estudiantes en los octavos de final de la Copa Libertadores 2018 tras una definición por penales en Porto Alegre?",
+    "respuesta_resumida": "Grêmio de Porto Alegre eliminó a Estudiantes por penales en agosto de 2018 (tras ganar Estudiantes 2-1 en Quilmes y caer 2-1 en el último minuto en Brasil).",
+    "respuesta_ampliada": "En aquella serie de 2018 Estudiantes había logrado previamente una clasificación épica en fase de grupos venciendo 3-1 a Nacional de Montevideo en la última fecha.",
+    "opciones": ["Se enfrentó a Grêmio en octavos de 2018 (definido por penales)", "Eliminó a Flamengo en cuartos", "Jugó la final ante River Plate"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Estudiantes de La Plata y sus simpatizantes?",
+    "respuesta_resumida": "«El Pincha» (o 'Pincharratas') y «El León».",
+    "respuesta_ampliada": "El apodo 'Pincharratas' nació a principios del siglo XX por los estudiantes de Medicina de la UNLP que integraban el club, mientras que 'El León' simboliza la garra y mística copera de la institución.",
+    "opciones": ["El Pincha y El León", "El Lobo y El Tripero", "El Ciclón y El Santo"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa expresión resume la filosofía de vida, humildad y pertenencia que transmite Estudiantes de La Plata?",
+    "respuesta_resumida": "«La Escuela de Estudiantes» / «Pertenencia, sacrificio y mística».",
+    "respuesta_ampliada": "Forjada desde Osvaldo Zubeldía, Carlos Bilardo y Juan Ramón Verón hasta Alejandro Sabella y Juan Sebastián Verón, 'La Escuela' es el código cultural que identifica al club dentro y fuera de la cancha.",
+    "opciones": ["La Escuela de Estudiantes", "La Máquina del Fútbol", "El Paladar Negro"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra oficialmente el 'Día del Hincha de Estudiantes' y qué gesta histórica conmemora?",
+    "respuesta_resumida": "El 16 de octubre (en conmemoración de la consagración como campeón del mundo en Old Trafford ante el Manchester United en 1968).",
+    "respuesta_ampliada": "El 16 de octubre de 1968 marcó el punto más alto en la historia del club al conquistar la Copa Intercontinental en Inglaterra, fecha instituida para celebrar el orgullo albirrojo.",
+    "opciones": ["16 de octubre (Campeón del Mundo en Old Trafford 1968)", "4 de agosto (fundación del club)", "15 de julio (Libertadores 2009)"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elemento clásico de indumentaria deportiva se asocia históricamente con las conquistas de Estudiantes en los años 60 y 70?",
+    "respuesta_resumida": "La camiseta a bastones verticales rojos y blancos con cuello polo blanco y los números blancos en la espalda (y la casaca blanca alternativa con banda diagonal).",
+    "respuesta_ampliada": "En 1968 Estudiantes ganó la Copa Intercontinental en Old Trafford vistiendo su tradicional camiseta a bastones rojos y blancos con pantalón negro y medias blancas.",
+    "opciones": ["Camiseta a bastones rojos y blancos con pantalón negro", "Camiseta totalmente azul con cuello rojo", "Camiseta a cuadros rojos y blancos"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa bandera o lema de la hinchada de Estudiantes acompaña al equipo en todos los estadios de Argentina y Sudamérica?",
+    "respuesta_resumida": "«Campeón del Mundo» / «La mística sigue intacta».",
+    "respuesta_ampliada": "El orgullo por haber sido el primer club fuera de los cinco grandes en conquistar América y el mundo está presente en todas las banderas de las filiales albirrojas.",
+    "opciones": ["Campeón del Mundo / La mística sigue intacta", "La Mitad Más Uno", "El Primer Grande"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocido actor argentino, ganador de premios internacionales y protagonista de 'El secreto de sus ojos' y 'Nueve reinas', es un confeso hincha de Estudiantes de La Plata?",
+    "respuesta_resumida": "Federico Luppi (histórico hincha fanático platense) y Gastón Pauls / Sebastián Estevanez / Benjamín Rojas.",
+    "respuesta_ampliada": "Federico Luppi fue un emblemático simpatizante de Estudiantes, al igual que artistas platenses como Benjamín Rojas, Nicolás Vázquez (sympathizer) y músicos de la escena rockera de La Plata.",
+    "opciones": ["Federico Luppi y Benjamín Rojas", "Guillermo Francella", "Viggo Mortensen"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué grupo de rock argentino surgido en La Plata tiene integrantes fanáticos de Estudiantes que compusieron canciones para el club?",
+    "respuesta_resumida": "Estelares (liderado por Manuel Moretti, hincha fanático que compuso 'Campeón del Mundo' y tocó en la reinauguración del Estadio UNO) y Virus / Guasones.",
+    "respuesta_ampliada": "Manuel Moretti, cantante de Estelares, compuso emotivas canciones dedicadas al Pincha y participó en los festejos oficiales de la institución.",
+    "opciones": ["Estelares (Manuel Moretti)", "Patricio Rey y sus Redonditos de Ricota", "Los Fabulosos Cadillacs"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué institución educativa pionera en el fútbol argentino funciona dentro del Country Club de City Bell para los jugadores de divisiones inferiores?",
+    "respuesta_resumida": "El Bachillerato para Futbolistas del Club Estudiantes de La Plata (inaugurado en 2010, el primero en el país con escolaridad obligatoria para juveniles).",
+    "respuesta_ampliada": "Fiel a su nombre fundacional de 'Estudiantes', el club instauró la obligación de estudiar y terminar el secundario como requisito indispensable para jugar en las divisiones inferiores.",
+    "opciones": ["El Bachillerato obligatorio para futbolistas juveniles en City Bell", "Una facultad de ingeniería aeronáutica", "Una academia de idiomas para árbitros"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos superó Estudiantes de La Plata tras la reinauguración del Estadio UNO y los títulos de 2023-2024?",
+    "respuesta_resumida": "Más de 55.000 socios activos al día (colmandose el abono de plateas y generales en cada partido).",
+    "respuesta_ampliada": "La vuelta a 1 y 57 generó un crecimiento histórico en la masa societaria del club en La Plata y sus filiales.",
+    "opciones": ["Más de 55.000 socios", "Unos 15.000 socios", "Alrededor de 25.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa mascota o figura simbólica representa al club en eventos infantiles y productos oficiales?",
+    "respuesta_resumida": "Un león rojo y blanco (junto a la histórica caricatura del 'Pincharrata' con guardapolvo médico y jeringa).",
+    "respuesta_ampliada": "Ambos símbolos conviven en la cultura popular albirroja: el 'Pincharrata' nacido en las revistas deportivas de los años 20 y 'El León' de la era copera.",
+    "opciones": ["El León y el Pincharrata", "Un lobo gris", "Un cuervo negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur y profesional además del fútbol tiene una enorme tradición de títulos nacionales en Estudiantes de La Plata?",
+    "respuesta_resumida": "El básquetbol, el vóley femenino (múltiple campeón nacional y sudamericano), el handball y el hockey sobre césped.",
+    "respuesta_ampliada": "Estudiantes es una de las instituciones polideportivas más importantes de la provincia de Buenos Aires, con miles de deportistas federados en su sede de calle 53 y en City Bell.",
+    "opciones": ["Vóley femenino, básquetbol, handball y hockey", "Polo y automovilismo", "Cricket y béisbol"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordada caravana protagonizó la hinchada de Estudiantes en julio de 2009 tras ganar la Copa Libertadores en Belo Horizonte?",
+    "respuesta_resumida": "Más de 150.000 personas colmaron la Plaza Moreno y las diagonales de La Plata para recibir al plantel campeón.",
+    "respuesta_ampliada": "La ciudad de La Plata vivió una de las movilizaciones populares más grandes de su historia para celebrar la cuarta Copa Libertadores.",
+    "opciones": ["Más de 150.000 personas colmaron Plaza Moreno y las diagonales de La Plata", "Caminaron desde Rosario hasta La Plata", "Llenaron la Bombonera de madrugada"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño especial de camiseta alternativa utilizó Estudiantes en la final de la Copa Libertadores 2009 en Belo Horizonte?",
+    "respuesta_resumida": "La camiseta titular a bastones rojos y blancos con pantalón blanco y medias blancas.",
+    "respuesta_ampliada": "En las finales de 2009 ante Cruzeiro, Estudiantes lució su tradicional casaca albirroja que quedó inmortalizada en las fotos de Verón y Boselli levantando el trofeo.",
+    "opciones": ["Camiseta titular a bastones rojos y blancos", "Camiseta totalmente negra", "Camiseta amarilla con vivos azules"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué periodista y escritor argentino escribió memorables crónicas sobre la mística de Estudiantes de La Plata?",
+    "respuesta_resumida": "Osvaldo Ardizzone (en la revista El Gráfico) y Alejandro Apo.",
+    "respuesta_ampliada": "Las crónicas de El Gráfico sobre el equipo de Zubeldía en Old Trafford en 1968 son piezas clásicas del periodismo deportivo argentino.",
+    "opciones": ["Osvaldo Ardizzone (El Gráfico)", "Jorge Luis Borges", "Adolfo Bioy Casares"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué banderín especial entregó Estudiantes en todos sus partidos internacionales durante 2019 y 2020?",
+    "respuesta_resumida": "Un banderín conmemorativo por la reinauguración del Estadio UNO en 1 y 57.",
+    "respuesta_ampliada": "El retorno a su estadio propio tras 14 años fue celebrado con ediciones especiales de camisetas, medallas y banderines.",
+    "opciones": ["Banderín por la reinauguración del Estadio UNO", "Banderín por el centenario de la AFA", "Banderín por los 50 años del Country"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elemento compone el escudo oficial clásico de Estudiantes de La Plata?",
+    "respuesta_resumida": "Un banderín triangular o escudo con bastones verticales rojos y blancos y las siglas 'E. de L.P.' (o la bellota de roble en el escudo histórico).",
+    "respuesta_ampliada": "Estudiantes posee dos emblemas históricos muy queridos: el tradicional banderín a rayas rojas y blancas con las siglas 'E. de L.P.' y el escudo con hojas de roble y bellota que simbolizan sabiduría y fortaleza.",
+    "opciones": ["El banderín rojo y blanco con las siglas E. de L.P. y el emblema de roble", "Un círculo azul con estrellas amarillas", "Un escudo cuadrado con una cruz negra"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa tradición mantienen los planteles campeones de Estudiantes al regresar de conquistar un título?",
+    "respuesta_resumida": "Visitar la Catedral de La Plata frente a Plaza Moreno y saludar a los hinchas desde el balcón del Palacio Municipal.",
+    "respuesta_ampliada": "Tanto en 1967, 1968, 1982, 2006, 2009, 2010 como en 2023 y 2024, Plaza Moreno frente a la Catedral fue el epicentro de las celebraciones.",
+    "opciones": ["Celebrar en Plaza Moreno frente a la Catedral y el Palacio Municipal", "Dar una vuelta en barco por el Río de la Plata", "Subir al Obelisco porteño"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantautor y poeta argentino hincha de Estudiantes escribió canciones dedicadas a La Plata y al club?",
+    "respuesta_resumida": "Manuel Moretti (Estelares) y artistas platenses como Juan Subirá (Bersuit Vergarabat).",
+    "respuesta_ampliada": "La escena musical de La Plata tiene un fuerte vínculo histórico con ambos clubes de la ciudad.",
+    "opciones": ["Manuel Moretti y Juan Subirá", "Andrés Calamaro", "Fito Páez"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Estudiantes para referirse a su capacidad de sobreponerse a pronósticos adversos en partidos decisivos?",
+    "respuesta_resumida": "«La Mística Pincharrata».",
+    "respuesta_ampliada": "Forjada en noches como Old Trafford 1968, Porto Alegre 1983 y Belo Horizonte 2009, 'La Mística' define la convicción competitiva del club.",
+    "opciones": ["La Mística Pincharrata", "El Jogo Bonito", "La Naranja Mecánica"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Estudiantes con Juan Ramón y Juan Sebastián Verón?",
+    "respuesta_resumida": "La camiseta número 11.",
+    "respuesta_ampliada": "Tanto Juan Ramón 'La Bruja' Verón en los años 60 como su hijo Juan Sebastián 'La Brujita' Verón en los años 2000 hicieron legendario el dorsal número 11 en Estudiantes.",
+    "opciones": ["El número 11", "El número 10", "El número 9"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de la fundación de Estudiantes de La Plata cada año?",
+    "respuesta_resumida": "El 4 de agosto.",
+    "respuesta_ampliada": "Cada 4 de agosto los socios e hinchas celebran el aniversario de aquella reunión de 1905 en la zapatería Nueva York de calle 7.",
+    "opciones": ["4 de agosto", "16 de octubre", "9 de noviembre"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso festejo de gol caracterizó a Mariano Pavone durante su etapa en Estudiantes?",
+    "respuesta_resumida": "Correr señalando el escudo y levantando ambos brazos tras luchar cada pelota en el área ('El Tanque').",
+    "respuesta_ampliada": "Mariano Pavone se convirtió en ídolo popular por su entrega física y su gol decisivo en la final de 2006.",
+    "opciones": ["El festejo de 'El Tanque' señalando el escudo", "Hacer el Topo Gigio", "Dar una vuelta carnero"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué museo y recorrido turístico funciona diariamente en el Estadio UNO para socios y visitantes?",
+    "respuesta_resumida": "El Paseo de los Profesores y el Tour UNO (que recorre vestuarios, túnel, campo de juego y vitrinas de trofeos).",
+    "respuesta_ampliada": "El Paseo de los Profesores sobre calle 115 se convirtió en un polo gastronómico y cultural abierto toda la semana en el Bosque platense.",
+    "opciones": ["El Paseo de los Profesores y Tour UNO", "El Camino de la Boca", "La Ruta del Cilindro"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué libro y documental oficial retrató la historia completa de la reconstrucción del Estadio UNO?",
+    "respuesta_resumida": "«Volvimos a Casa» / «UNO: El sueño de todos».",
+    "respuesta_ampliada": "La obra documentó los 14 años de gestiones, obras e ingeniería que permitieron regresar al histórico solar de 1 y 57.",
+    "opciones": ["Volvimos a Casa / UNO", "El Secreto del Bosque", "La Catedral Albirroja"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase célebre de Alejandro Sabella quedó grabada en la cultura de Estudiantes tras su paso como jugador y técnico?",
+    "respuesta_resumida": "«Lo más importante es el grupo, siempre el nosotros por encima del yo».",
+    "respuesta_ampliada": "Los valores humanos y colectivos transmitidos por Alejandro Sabella forman parte esencial de la formación integral en Estudiantes de La Plata.",
+    "opciones": ["Siempre el nosotros por encima del yo", "Ganar a cualquier precio individual", "El espectáculo importa más que el equipo"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en la final de la Copa Intercontinental 1968 en Old Trafford el árbitro expulsó a Nobby Stiles del Manchester United y a José Hugo Medina de Estudiantes?",
+    "respuesta_resumida": "Por la extraordinaria tensión y dureza del partido en Inglaterra, tras la cual los jugadores de Estudiantes dieron la vuelta olímpica en Old Trafford bajo una lluvia de monedas y proyectiles.",
+    "respuesta_ampliada": "El 16 de octubre de 1968, tras empatar 1-1 con el cabezazo de Juan Ramón Verón a los 7 minutos, Estudiantes resistió los ataques del Manchester United de Bobby Charlton y George Best y dio una vuelta olímpica histórica en suelo inglés.",
+    "opciones": ["Por la dureza del duelo tras el cual Estudiantes dio la vuelta olímpica en Old Trafford", "Porque ambos intercambiaron camisetas antes del entretiempo", "Por discutir con los alcanzapelotas"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famosa innovación táctica de Osvaldo Zubeldía desconcertó a todos los rivales de Estudiantes en la década de 1960?",
+    "respuesta_resumida": "El achique sincronizado para dejar en posición adelantada (offside) a los delanteros rivales y los córners ejecutados al primer palo para peinar hacia atrás.",
+    "respuesta_ampliada": "Osvaldo Zubeldía entrenaba horas en City Bell los movimientos coordinados de la defensa para tirar el offside y las jugadas de laboratorio con pelota detenida.",
+    "opciones": ["El achique sincronizado del offside y los córners peinados al primer palo", "Jugar sin arquero durante los últimos diez minutos", "Patear todos los tiros libres de espaldas al arco"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó la célebre 'rabona' de Ricardo Infante en septiembre de 1948 frente a Rosario Central?",
+    "respuesta_resumida": "Al quedarle la pelota sobre su pierna izquierda (la menos hábil) fuera del área, cruzó la pierna derecha por detrás y sacó un remate potente al ángulo.",
+    "respuesta_ampliada": "La revista El Gráfico tituló en tapa 'El infante que hizo la rabona' (en alusión a hacerse la rabona en la escuela), bautizando para siempre a esa jugada en el vocabulario del fútbol mundial.",
+    "opciones": ["Cruzar la pierna derecha por detrás de la izquierda para rematar desde 35 metros", "Patear un penal con el talón", "Hacer un gol olímpico con efecto hacia afuera"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho heroico protagonizó Estudiantes en Porto Alegre el 8 de julio de 1983 por las semifinales de la Copa Libertadores frente a Grêmio?",
+    "respuesta_resumida": "Con cuatro jugadores expulsados (quedando con 7 hombres en cancha) y perdiendo 3-1, empató 3-3 con goles de Sergio Gurrieri y Miguel Ángel Russo.",
+    "respuesta_ampliada": "En aquella noche recordada como 'La Epopeya de Porto Alegre', el técnico Eduardo Manera realizó cambios ofensivos pese a tener siete jugadores y casi gana el partido sobre la hora.",
+    "opciones": ["Empató 3-3 jugando con 7 jugadores tras cuatro expulsiones", "Ganó 4-0 con cuatro goles de penal", "Jugó el segundo tiempo con el arquero lesionado de delantero"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué cábala inolvidable mantuvo el entrenador Carlos Salvador Bilardo durante toda la campaña campeona del Metropolitano 1982?",
+    "respuesta_resumida": "Repitió exactamente el mismo recorrido, comidas y hasta la música en el micro camino a los estadios cada vez que el equipo ganaba.",
+    "respuesta_ampliada": "Bilardo llevó su célebre obsesión por los detalles y las cábalas a la perfección en Estudiantes antes de trasladarla a la Selección Argentina en México 1986.",
+    "opciones": ["Repetir exactamente recorridos, comidas y rituales tras cada victoria", "Usar siempre una camiseta verde debajo del traje", "Entrar saltando en un pie al vestuario"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en la final de la Copa Libertadores 2009 en Belo Horizonte los jugadores de Cruzeiro ya habían preparado remeras de campeón antes de jugar el partido?",
+    "respuesta_resumida": "Porque tras empatar 0-0 en La Plata daban por descontado el triunfo en el Mineirão, pero Estudiantes dio vuelta el marcador 2-1 con goles de Gastón Fernández y Mauro Boselli.",
+    "respuesta_ampliada": "En el vestuario visitante del Mineirão, Juan Sebastián Verón motivó a sus compañeros recordándoles que en Brasil ya celebraban por anticipado.",
+    "opciones": ["Cruzeiro tenía listas remeras de campeón antes de jugar y Estudiantes ganó 2-1", "Se cortó la luz en Belo Horizonte durante dos horas", "El partido se jugó sin público"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el trofeo de la Copa Libertadores 2009 en el vuelo de regreso desde Belo Horizonte hacia Argentina?",
+    "respuesta_resumida": "Juan Sebastián Verón viajó todo el vuelo abrazado al trofeo original en su asiento de avión hasta aterrizar en Ezeiza.",
+    "respuesta_ampliada": "La imagen del capitán albirrojo durmiendo con la Copa Libertadores junto a la ventanilla del avión recorrió todas las portadas deportivas del país.",
+    "opciones": ["Verón viajó todo el vuelo abrazado a la copa en su asiento", "La copa quedó retenida en la aduana brasileña", "Se olvidaron la base de madera en el vestuario"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado episodio protagonizó el defensor Rolando Schiavi en la semifinal y final de la Copa Libertadores 2009?",
+    "respuesta_resumida": "Llegó a préstamo exclusivamente para disputar los últimos cuatro partidos de la Copa Libertadores (semifinales y finales) y fue figura impasable en la defensa campeona.",
+    "respuesta_ampliada": "A pedido de Alejandro Sabella para cubrir lesiones en la zaga, Rolando Schiavi jugó apenas cuatro encuentros oficiales en Estudiantes y ganó la Copa Libertadores.",
+    "opciones": ["Jugó solo los últimos 4 partidos de la copa a préstamo y salió campeón", "Anotó tres goles de tiro libre en la final", "Atajó los últimos minutos por expulsión de Andújar"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le dijo Alejandro Sabella a sus jugadores en el entretiempo de la final del Mundial de Clubes 2009 ante el FC Barcelona en Abu Dabi?",
+    "respuesta_resumida": "Les pidió mantener la calma y el orden táctico tras ir ganando 1-0 con gol de Mauro Boselli frente al mejor Barcelona de Guardiola.",
+    "respuesta_ampliada": "Estudiantes neutralizó durante casi 90 minutos al Barcelona de Messi, Xavi e Iniesta, cayendo recién en el tiempo suplementario por 2-1.",
+    "opciones": ["Mantener el orden táctico tras ir ganando 1-0 al descanso", "Atacar con ocho delanteros en el segundo tiempo", "Cambiar toda la defensa en el entretiempo"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une las conquistas internacionales de Juan Ramón Verón (1968) y su hijo Juan Sebastián Verón (2009) con Estudiantes?",
+    "respuesta_resumida": "Ambos fueron figuras determinantes como jugadores de Estudiantes en finales de Copa Libertadores disputadas en Brasil (Palmeiras en 1968 y Cruzeiro en 2009).",
+    "respuesta_ampliada": "Padre e hijo lograron consagrarse campeones de América defendiendo la misma camiseta número 11 de Estudiantes con 41 años de diferencia.",
+    "opciones": ["Padre e hijo ganaron la Copa Libertadores con la 11 de Estudiantes en Brasil", "Ambos marcaron goles de penal en la misma final", "Ambos fueron arqueros del club"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en el Clásico Platense del 15 de octubre de 2006 (7-0) el técnico Diego Simeone les pidió a sus jugadores en el entretiempo que no bajaran el ritmo?",
+    "respuesta_resumida": "Porque Estudiantes ganaba 3-0 al descanso y Simeone les dijo que en los clásicos había que seguir jugando con máxima intensidad hasta el pitazo final.",
+    "respuesta_ampliada": "En el segundo tiempo Estudiantes anotó otros cuatro goles para sellar el histórico 7-0 ante Gimnasia.",
+    "opciones": ["Les pidió mantener la máxima intensidad tras ir ganando 3-0 al descanso", "Hizo entrar a tres juveniles de 15 años", "Cambió al arquero por un delantero"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al delantero Martín Palermo cuando jugaba en Estudiantes en 1996 y estuvo a punto de ser transferido a San Lorenzo?",
+    "respuesta_resumida": "El pase a San Lorenzo se cayó a último momento, volvió a Estudiantes, explotó como goleador en el Clausura 1997 y luego fue comprado por Boca Juniors.",
+    "respuesta_ampliada": "Aquella transferencia frustrada en 1996 cambió por completo la carrera de Martín Palermo, quien terminó convirtiéndose en el máximo goleador histórico de Boca y mundialista en 2010.",
+    "opciones": ["Se frustró su pase a San Lorenzo y luego explotó como goleador en Estudiantes", "Jugó seis meses como defensor central", "Se retiró temporalmente para estudiar arquitectura"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario histórico realizó Estudiantes de La Plata en 1971 tras una gira por Europa y América?",
+    "respuesta_resumida": "Ayudó económicamente a clubes vecinos de la región platense y fortaleció las instalaciones educativas y deportivas del Country Club de City Bell.",
+    "respuesta_ampliada": "La proyección internacional del tricampeonato de América permitió consolidar el patrimonio social del club en City Bell.",
+    "opciones": ["Consolidó las obras sociales y deportivas del Country Club de City Bell", "Donó su estadio a la municipalidad", "Compró un club en España"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho insólito sucedió en la final de la Copa de la Liga Profesional 2024 cuando el arquero Matías Mansilla atajó tres penales ante Vélez?",
+    "respuesta_resumida": "Adivinó la intención de los ejecutantes estudiando previamente sus remates junto al cuerpo técnico, atajando tres disparos en la tanda en Santiago del Estero.",
+    "respuesta_ampliada": "Fiel a la escuela de estudio minucioso de Osvaldo Zubeldía, Mansilla se convirtió en héroe en las semifinales ante Boca y en la final ante Vélez.",
+    "opciones": ["Estudió previamente a los ejecutantes y atajó tres penales en la final", "Atajó los penales con los ojos vendados", "Pateó y convirtió el penal decisivo de rabona"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1967 Estudiantes de La Plata jugó con camisetas alternativas blancas con una banda roja diagonal en algunos partidos decisivos?",
+    "respuesta_resumida": "Para evitar confusiones cromáticas frente a rivales que también vestían bastones verticales rojos y blancos como Unión de Santa Fe o Instituto.",
+    "respuesta_ampliada": "La camiseta blanca con banda diagonal roja se convirtió en una de las casacas alternativas más tradicionales y queridas por los hinchas.",
+    "opciones": ["Por coincidencia de colores con rivales a bastones rojos y blancos", "Por un extravío del equipaje en avión", "Por obligación de la FIFA"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado episodio protagonizó el técnico Osvaldo Zubeldía en la previa de la final de la Copa Intercontinental 1968 ante Manchester United?",
+    "respuesta_resumida": "Viajó personalmente a Europa semanas antes para filmar y analizar todos los movimientos tácticos del Manchester United de Matt Busby.",
+    "respuesta_ampliada": "En una época sin televisión satelital ni internet, Zubeldía revolucionó el análisis de video tomando apuntes detallados de cada jugador inglés.",
+    "opciones": ["Viajó a Europa a filmar y analizar tácticamente al Manchester United", "Convenció a Pelé de entrenar con el plantel", "Pidió jugar la final en cancha de césped sintético"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué jugador de Estudiantes anotó un gol olímpico en el Campeonato Nacional de 1982 o 1983 que quedó en la memoria de los hinchas?",
+    "respuesta_resumida": "José Daniel 'El Bocha' Ponce (famoso por su pegada extraordinaria en tiros libres y córners en el bicampeonato 1982-1983).",
+    "respuesta_ampliada": "José Daniel Ponce era especialista absoluto en pelotas detenidas dentro del equipo de Bilardo y Manera.",
+    "opciones": ["José Daniel Ponce", "Miguel Ángel Russo", "José Luis Brown"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le ocurrió al plantel de Estudiantes en el partido de desempate del Apertura 2006 frente a Boca Juniors tras sufrir la expulsión de Pablo Lugüercio en el primer tiempo?",
+    "respuesta_resumida": "Estudiantes jugó con 10 futbolistas desde los 38 minutos del primer tiempo, dio vuelta el 0-1 inicial y ganó 2-1 con goles de José Sosa y Mariano Pavone.",
+    "respuesta_ampliada": "El 13 de diciembre de 2006 en cancha de Vélez, pese a empezar perdiendo con gol de Martín Palermo y quedar en inferioridad numérica, Estudiantes logró una remontada histórica.",
+    "opciones": ["Remontó un 0-1 jugando con 10 hombres desde el primer tiempo", "Ganó 4-0 en los primeros veinte minutos", "Empató 2-2 y ganó por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famoso jugador de la Selección Argentina regresó al fútbol argentino en 2020 para jugar sus últimos partidos profesionales en Estudiantes de La Plata?",
+    "respuesta_resumida": "Javier Mascherano.",
+    "respuesta_ampliada": "Convencido por Juan Sebastián Verón y Gabriel Milito, Javier Mascherano disputó en Estudiantes sus últimos encuentros oficiales en 2020 antes de anunciar su retiro.",
+    "opciones": ["Javier Mascherano", "Sergio Agüero", "Gonzalo Higuaín"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió con el mediocampista chileno Javier Altamirano en marzo de 2024 durante un partido entre Estudiantes y Boca Juniors en el Estadio UNO?",
+    "respuesta_resumida": "Sufrió una descompensación neurológica en pleno partido que motivó la suspensión inmediata del encuentro por solidaridad de ambos planteles, recuperándose favorablemente días después.",
+    "respuesta_ampliada": "El rápido accionar médico en el Estadio UNO salvó la vida del futbolista, y semanas más tarde Estudiantes ganó el partido reanudado rumbo al título de la Copa de la Liga 2024.",
+    "opciones": ["Sufrió una descompensación en cancha y se recuperó tras suspenderse el partido", "Anotó cuatro goles en el primer tiempo", "Fue expulsado antes del pitazo inicial"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué delantero de Estudiantes anotó el gol del triunfo 1-0 ante Boca Juniors en el Apertura 2010 con un remate de media distancia en cancha de Quilmes?",
+    "respuesta_resumida": "Marcos Rojo (el 25 de septiembre de 2010, victoria 1-0 de Estudiantes con un zurdazo al ángulo de Marcos Rojo).",
+    "respuesta_ampliada": "Formado en las inferiores del club, Marcos Rojo brilló como lateral izquierdo en el campeón del Apertura 2010 antes de ser transferido al fútbol europeo.",
+    "opciones": ["Marcos Rojo", "Enzo Pérez", "Gastón Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en 1953 Estudiantes de La Plata sufrió la intervención política de su comisión directiva que derivó en su descenso a Primera B?",
+    "respuesta_resumida": "Por conflictos políticos con el gobierno de la época que intervinieron el club y desmantelaron el plantel profesional, aunque regresó campeón inmediatamente en 1954.",
+    "respuesta_ampliada": "Tras recuperar su autonomía institucional, Estudiantes arrasó en el torneo de ascenso de 1954 y volvió rápidamente a Primera División.",
+    "opciones": ["Por intervención institucional en 1953, regresando campeón en 1954", "Por no presentar equipo en cinco fechas", "Por mudarse temporalmente a Mar del Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato ostenta el defensor central Leandro Desábato en la Copa Libertadores 2009?",
+    "respuesta_resumida": "Disputó todos los minutos de los 16 partidos que jugó Estudiantes desde la fase previa hasta la final en Belo Horizonte.",
+    "respuesta_ampliada": "La regularidad y liderazgo de Desábato fueron pilares de la defensa menos vencida del torneo.",
+    "opciones": ["Jugó todos los minutos de los 16 partidos del certamen", "Anotó 10 goles de cabeza", "Atajó los últimos 10 minutos ante Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase célebre pronunció Juan Sebastián Verón en el vestuario del Mineirão antes de salir a jugar la final de vuelta de la Copa Libertadores 2009?",
+    "respuesta_resumida": "«Esta copa es nuestra, salgamos a buscarla con el corazón y la cabeza».",
+    "respuesta_ampliada": "Verón jugó aquella final infiltrado tras sufrir una lesión muscular en el partido de ida y fue elegido el mejor jugador de la final.",
+    "opciones": ["Salgamos a buscarla con el corazón y la cabeza", "Hoy nos conformamos con empatar", "No pasemos la mitad de cancha"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recuerdo especial dejó la despedida oficial de Mariano Andújar en diciembre de 2023?",
+    "respuesta_resumida": "Se retiró levantando la Copa Argentina 2023 como capitán tras mantener la valla invicta en la final ante Defensa y Justicia.",
+    "respuesta_ampliada": "Mariano Andújar cerró su carrera profesional ganando un título oficial en su último partido con la camiseta albirroja.",
+    "opciones": ["Se retiró levantando la Copa Argentina 2023 como capitán", "Anotó un gol de penal en su último partido", "Jugó su último encuentro como delantero"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral formado en las divisiones inferiores de Estudiantes de La Plata fue campeón del mundo en Qatar 2022 y bicampeón de América con la Selección Argentina?",
+    "respuesta_resumida": "Juan Foyth.",
+    "respuesta_ampliada": "Formado en el Country Club de City Bell, Juan Foyth debutó en la Primera de Estudiantes en 2017 antes de pasar al Tottenham y al Villarreal, integrando el plantel campeón mundial en 2022.",
+    "opciones": ["Juan Foyth", "Nahuel Molina", "Gonzalo Montiel"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero surgido de la cantera de Estudiantes en City Bell fue campeón del mundo en Qatar 2022 y bicampeón de América?",
+    "respuesta_resumida": "Gerónimo Rulli.",
+    "respuesta_ampliada": "Formado íntegramente en las inferiores de Estudiantes, Gerónimo Rulli debutó en 2013 estableciendo un récord de imbatibilidad en el club antes de triunfar en Europa y consagrarse en la Selección Mayor.",
+    "opciones": ["Gerónimo Rulli", "Emiliano Martínez", "Franco Armani"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Estudiantes de La Plata disputó los Mundiales de Francia 1998, Corea-Japón 2002 y Sudáfrica 2010 con la Selección Argentina?",
+    "respuesta_resumida": "Juan Sebastián 'La Brujita' Verón.",
+    "respuesta_ampliada": "Juan Sebastián Verón disputó 73 partidos oficiales y anotó 9 goles con la Selección Argentina, participando en tres Copas del Mundo y siendo capitán en varios ciclos.",
+    "opciones": ["Juan Sebastián Verón", "Esteban Cambiasso", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Estudiantes fue titular en las finales del Mundial de Brasil 2014 y de las Copas América 2015 y 2016?",
+    "respuesta_resumida": "Marcos Rojo.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Estudiantes y campeón del Apertura 2010, Marcos Rojo jugó 61 partidos con la Selección Argentina y anotó un gol clave ante Nigeria en Rusia 2018.",
+    "opciones": ["Marcos Rojo", "Nicolás Tagliafico", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de Estudiantes anotó el primer gol de Argentina en la final del Mundial de México 1986 frente a Alemania Federal?",
+    "respuesta_resumida": "José Luis 'Tata' Brown.",
+    "respuesta_ampliada": "El 29 de junio de 1986 en el Estadio Azteca, José Luis Brown conectó de cabeza un tiro libre de Jorge Burruchaga para abrir el marcador en la final mundialista.",
+    "opciones": ["José Luis Brown", "Oscar Ruggeri", "Néstor Clausen"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Estudiantes de La Plata se convirtió en el máximo goleador histórico de Boca Juniors y anotó un gol ante Grecia en el Mundial de Sudáfrica 2010?",
+    "respuesta_resumida": "Martín 'El Titán' Palermo.",
+    "respuesta_ampliada": "Formado en las inferiores de Estudiantes (debutó en 1992 y ganó el ascenso de 1995), Martín Palermo disputó el Mundial 2010 con la Selección Argentina bajo la dirección de Diego Maradona.",
+    "opciones": ["Martín Palermo", "Gabriel Batistuta", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador formado y multicampeón en Estudiantes dirigió a la Selección Argentina campeona del mundo en México 1986 y subcampeona en Italia 1990?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "Carlos Bilardo trasladó a la Selección Argentina el rigor táctico y el espíritu competitivo que aprendió junto a Osvaldo Zubeldía en Estudiantes de La Plata.",
+    "opciones": ["Carlos Salvador Bilardo", "César Luis Menotti", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué exjugador y técnico campeón de América con Estudiantes condujo a la Selección Argentina hasta la final del Mundial de Brasil 2014?",
+    "respuesta_resumida": "Alejandro Sabella.",
+    "respuesta_ampliada": "Tras conquistar la Copa Libertadores 2009 y el Apertura 2010 en La Plata, Alejandro Sabella asumió en la Selección Argentina en 2011 y alcanzó el subcampeonato mundial en 2014.",
+    "opciones": ["Alejandro Sabella", "José Pékerman", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Estudiantes en la década de 1920 fue capitán de la Selección Argentina subcampeona en el primer Mundial de Uruguay 1930?",
+    "respuesta_resumida": "Manuel 'Nolo' Ferreira (integrante de 'Los Profesores').",
+    "respuesta_ampliada": "Manuel Ferreira capitaneó a la Selección Argentina en los Juegos Olímpicos de Ámsterdam 1928, el Sudamericano de 1929 y la Copa del Mundo de Uruguay 1930.",
+    "opciones": ["Manuel Ferreira", "Guillermo Stábile", "Francisco Varallo"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo derecho formado en Estudiantes ganó el Mundial de Italia 1934 defendiendo a la Selección italiana junto a Raimundo Orsi y Luis Monti?",
+    "respuesta_resumida": "Enrique 'El Indio' Guaita (integrante de 'Los Profesores' de Estudiantes).",
+    "respuesta_ampliada": "Tras brillar en Estudiantes entre 1928 y 1933, Enrique Guaita fue transferido a la Roma de Italia y anotó el gol decisivo en la semifinal del Mundial de 1934 ante Austria.",
+    "opciones": ["Enrique Guaita", "Alejandro Scopelli", "Alberto Zozaya"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista consolidado en Estudiantes entre 2007 y 2011 disputó los Mundiales de Brasil 2014 y Rusia 2018 con la Selección Argentina?",
+    "respuesta_resumida": "Enzo Pérez.",
+    "respuesta_ampliada": "Enzo Pérez fue pieza clave en la obtención de la Copa Libertadores 2009 y el Apertura 2010 en Estudiantes, rendimiento que lo llevó a ser titular en la semifinal y final del Mundial 2014.",
+    "opciones": ["Enzo Pérez", "Rodrigo Braña", "Leandro Benítez"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Estudiantes disputó el Mundial de Corea-Japón 2002 con la Selección Argentina tras brillar en el fútbol español?",
+    "respuesta_resumida": "Luciano Galletti.",
+    "respuesta_ampliada": "Hijo del histórico delantero pincharrata Rubén Horacio Galletti, Luciano Galletti surgió de las inferiores de Estudiantes y disputó la Copa Confederaciones 2005 y el ciclo mundialista con Argentina.",
+    "opciones": ["Luciano Galletti", "Ernesto Farías", "Mariano Pavone"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Estudiantes fue suplente en el Mundial de Sudáfrica 2010 y subcampeón mundial en Brasil 2014 con la Selección Argentina?",
+    "respuesta_resumida": "Mariano Andújar (surgido en Huracán y consagrado ídolo en Estudiantes).",
+    "respuesta_ampliada": "Mariano Andújar integró dos planteles mundialistas de la Selección Argentina (2010 y 2014) y cuatro Copas América durante sus etapas en el arco de Estudiantes.",
+    "opciones": ["Mariano Andújar", "Sergio Romero", "Oscar Ustari"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Estudiantes ganó la Copa América 2021 con la Selección Argentina y jugó en Lazio e Inter de Milán?",
+    "respuesta_resumida": "Joaquín 'Tucu' Correa.",
+    "respuesta_ampliada": "Formado en las inferiores de Estudiantes desde los 11 años, Joaquín Correa debutó en Primera en 2012 y fue campeón de América en el Maracaná en julio de 2021.",
+    "opciones": ["Joaquín Correa", "Ángel Correa", "Guido Carrillo"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral derecho formado en Estudiantes fue titular en la Selección Argentina en el Mundial Sub-20 de Malasia 1997 antes de pasar al Deportivo La Coruña?",
+    "respuesta_resumida": "Lionel Scaloni (llegó a Estudiantes desde Newell's en 1996 y desde allí fue convocado al Mundial Sub-20 campeón en Malasia 1997).",
+    "respuesta_ampliada": "Lionel Scaloni vistió la camiseta de Estudiantes entre 1996 y 1997 antes de dar el salto al fútbol europeo y consagrarse décadas después como DT campeón del mundo.",
+    "opciones": ["Lionel Scaloni", "Juan Foyth", "Pablo Zabaleta"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de Estudiantes disputó los Juegos Olímpicos de Río de Janeiro 2016 y debutó en la Selección Mayor?",
+    "respuesta_resumida": "Santiago Ascacíbar.",
+    "respuesta_ampliada": "Santiago Ascacíbar fue capitán de la Selección Sub-20 y representante olímpico en Río 2016 tras surgir del Country Club de City Bell.",
+    "opciones": ["Santiago Ascacíbar", "Leandro Paredes", "Guido Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Estudiantes en los años 90 ganó la Copa América 1991 con la Selección Argentina?",
+    "respuesta_resumida": "Néstor Craviotto (defensor formado en Estudiantes, campeón de América en 1991 y 1993).",
+    "respuesta_ampliada": "Surgido de las divisiones juveniles de Estudiantes (debutó en 1983), Néstor Craviotto fue pieza importante en la Selección bicampeona de América de Alfio Basile.",
+    "opciones": ["Néstor Craviotto", "José Luis Brown", "Marcelo Trobbiani"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista surgido de Estudiantes disputó el Mundial de Inglaterra 1966 con la Selección Argentina?",
+    "respuesta_resumida": "Raúl Madero (y Carlos Bilardo / Oscar Malbernat integraron ciclos de Selección tras 1967).",
+    "respuesta_ampliada": "El Dr. Raúl Madero fue zaguero central multicampeón con Estudiantes y posteriormente médico histórico de la Selección Argentina campeona en México 1986.",
+    "opciones": ["Raúl Madero", "Alberto Poletti", "Juan Ramón Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Estudiantes brilló en el Torneo Apertura 2006 y disputó la Copa América 2011 y Eliminatorias con la Selección Argentina?",
+    "respuesta_resumida": "José Ernesto Sosa (medalla de oro olímpica en Pekín 2008).",
+    "respuesta_ampliada": "Formado íntegramente en City Bell, José Sosa conquistó la medalla de oro en los Juegos Olímpicos de Pekín 2008 y disputó 19 partidos con la Selección Mayor.",
+    "opciones": ["José Sosa", "Rodrigo Braña", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Estudiantes en los años 30 fue goleador de la Selección Argentina en los Campeonatos Sudamericanos de 1935 y 1937?",
+    "respuesta_resumida": "Alberto Zozaya (anotó 8 goles en 9 partidos con la Selección Argentina).",
+    "respuesta_ampliada": "Alberto Zozaya fue figura indiscutida de la Selección Argentina campeona del Sudamericano de 1937 disputado en Buenos Aires.",
+    "opciones": ["Alberto Zozaya", "Manuel Pelegrina", "Ricardo Infante"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral izquierdo formado en las divisiones inferiores de Estudiantes jugó en el Sporting de Lisboa y Boca Juniors y debutó en la Selección Argentina en 2014?",
+    "respuesta_resumida": "Jonathan Silva.",
+    "respuesta_ampliada": "Surgido de las inferiores de Estudiantes, Jonathan Silva debutó en 2012 y fue convocado por Gerardo Martino a la Selección Mayor en 2014.",
+    "opciones": ["Jonathan Silva", "Marcos Rojo", "Juan Foyth"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Estudiantes fue goleador y figura del Campeonato Sudamericano de 1945 con la Selección Argentina?",
+    "respuesta_resumida": "Manuel 'Nolo' Pelegrina.",
+    "respuesta_ampliada": "Manuel Pelegrina disputó 18 partidos con la Selección Argentina y conquistó el Campeonato Sudamericano de Chile 1945.",
+    "opciones": ["Manuel Pelegrina", "Ricardo Infante", "Juan Ramón Verón"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero formado en las divisiones inferiores de Estudiantes fue vendido a la Premier League inglesa en 2021 tras destacar en las selecciones juveniles argentinas?",
+    "respuesta_resumida": "Darío Sarmiento (transferido al Manchester City en 2021 tras debutar en Primera con apenas 16 años).",
+    "respuesta_ampliada": "Formado en City Bell, Darío Sarmiento debutó en Primera División en 2019 bajo la dirección de Gabriel Milito siendo una de las mayores promesas juveniles del club.",
+    "opciones": ["Darío Sarmiento", "Benjamín Rollheiser", "Tiago Palacios"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Cuántos futbolistas formados en la cantera de Estudiantes de La Plata integraron el plantel argentino campeón del mundo en Qatar 2022?",
+    "respuesta_resumida": "2 jugadores formados en el Country Club de City Bell (Gerónimo Rulli y Juan Foyth).",
+    "respuesta_ampliada": "Tanto el arquero Gerónimo Rulli como el defensor Juan Foyth surgieron de las inferiores pincharratas y levantaron la Copa del Mundo en Lusail en diciembre de 2022.",
+    "opciones": ["2 jugadores (Gerónimo Rulli y Juan Foyth)", "Ninguno", "4 jugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lema sintetiza el aporte formativo de Estudiantes de La Plata al fútbol argentino y mundial?",
+    "respuesta_resumida": "«La Escuela de City Bell: formación humana, estudio y mística campeona».",
+    "respuesta_ampliada": "Con cuatro Copas Libertadores, una Copa Intercontinental, Bachillerato obligatorio para juveniles y campeones del mundo en 1986 y 2022, Estudiantes es un modelo institucional único en Sudamérica.",
+    "opciones": ["La Escuela de City Bell: formación humana, estudio y mística campeona", "El Semillero de La Paternal", "La Academia de Avellaneda"],
+    "correcta": 0
+  }
+]

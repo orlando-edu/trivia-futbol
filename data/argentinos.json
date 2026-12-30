@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente la Asociación Atlética Argentinos Juniors?",
+    "respuesta_resumida": "El 15 de agosto de 1904.",
+    "respuesta_ampliada": "Fundada originalmente en el barrio porteño de Villa Crespo (y radicada luego definitivamente en La Paternal), la Asociación Atlética Argentinos Juniors nació el 15 de agosto de 1904 a partir de la unión de dos clubes barriales juveniles: 'Mártires de Chicago' y 'Sol de la Victoria'.",
+    "opciones": ["15 de agosto de 1904", "25 de mayo de 1901", "1 de enero de 1910"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De la unión de qué dos clubes juveniles barriales nació Argentinos Juniors en agosto de 1904?",
+    "respuesta_resumida": "De 'Mártires de Chicago' y 'Sol de la Victoria'.",
+    "respuesta_ampliada": "El nombre 'Mártires de Chicago' rendía tributo a los trabajadores sindicalistas ejecutados en Estados Unidos en 1886 tras la huelga por la jornada laboral de 8 horas, marcando el origen obrero y social de la institución.",
+    "opciones": ["Mártires de Chicago y Sol de la Victoria", "Lanús United y El Progreso", "Santa Fe United y Alumni"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Argentinos Juniors en agosto de 1904?",
+    "respuesta_resumida": "Leandro Ravera Bianchi.",
+    "respuesta_ampliada": "Leandro Ravera Bianchi encabezó la primera comisión directiva en el histórico café 'La Pampa' de Villa Crespo.",
+    "opciones": ["Leandro Ravera Bianchi", "Próspero Consoli", "Cristian Malaspina"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Por qué motivo la camiseta titular de Argentinos Juniors es de color rojo con detalles blancos?",
+    "respuesta_resumida": "Por los ideales socialistas y obreros de sus jóvenes fundadores en 1904, inspirados en el movimiento trabajador que dio origen a 'Mártires de Chicago'.",
+    "respuesta_ampliada": "El color rojo pleno (con detalles blancos o banda blanca en distintas etapas) se convirtió en el emblema histórico del club de La Paternal.",
+    "opciones": ["Por los ideales obreros y socialistas de sus jóvenes fundadores en 1904", "Por regalo de un club inglés llamado Liverpool", "Por los colores de la bandera de Suiza"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'Los Bichos Colorados' (o 'El Bicho') con el que se identifica a Argentinos Juniors?",
+    "respuesta_resumida": "Fue acuñado por el diario porteño 'Clarín' en 1955 tras el ascenso a Primera División, destacando cómo este humilde equipo de camisetas rojas 'picaba' y complicaba a todos los clubes grandes del fútbol argentino.",
+    "respuesta_ampliada": "Desde 1955 el apodo 'El Bicho' y 'Los Bichos Colorados' quedó grabado como sello de identidad del club de La Paternal.",
+    "opciones": ["Acuñado por el diario Clarín en 1955 por cómo complicaba a los clubes grandes", "Porque había una plaga de grillos en el vestuario", "Por el apellido de su primer entrenador"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el otro apodo mundialmente famoso de Argentinos Juniors por haber formado a Diego Maradona, Fernando Redondo, Juan Román Riquelme, Esteban Cambiasso y Alexis Mac Allister?",
+    "respuesta_resumida": "«El Semillero del Mundo».",
+    "respuesta_ampliada": "Ningún otro club argentino ha producido semejante cantidad y calidad de futbolistas campeones mundiales y estrellas internacionales desde sus divisiones inferiores.",
+    "opciones": ["El Semillero del Mundo", "La Máquina", "El Rey de Copas"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué barrio porteño se encuentra ubicado históricamente el estadio y la identidad social de Argentinos Juniors?",
+    "respuesta_resumida": "En el barrio de La Paternal (Ciudad Autónoma de Buenos Aires).",
+    "respuesta_ampliada": "Aunque nació en Villa Crespo en 1904, en la década de 1920 y definitivamente en 1940 se radicó en La Paternal, convirtiéndose en el corazón cultural y deportivo del barrio.",
+    "opciones": ["La Paternal", "Liniers", "Boedo"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué nombre oficial lleva el estadio de Argentinos Juniors ubicado en Gavilán y Boyacá, en La Paternal?",
+    "respuesta_resumida": "Estadio Diego Armando Maradona.",
+    "respuesta_ampliada": "Reinaugurado en diciembre de 2003, homenajea al mejor futbolista de todos los tiempos, quien surgió de las inferiores del club ('Los Cebollitas') y debutó allí en Primera División el 20 de octubre de 1976.",
+    "opciones": ["Estadio Diego Armando Maradona", "Estadio José Amalfitani", "Estadio Tomás Adolfo Ducó"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha debutó oficialmente Diego Armando Maradona en la Primera División del fútbol argentino vistiendo la camiseta de Argentinos Juniors?",
+    "respuesta_resumida": "El 20 de octubre de 1976 (con apenas 15 años —diez días antes de cumplir los 16— frente a Talleres de Córdoba, tirando un histórico caño a Juan Domingo Cabrera en su primera intervención).",
+    "respuesta_ampliada": "Diego Maradona jugó en Argentinos Juniors entre 1976 y 1980, consagrándose goleador en cinco torneos consecutivos de Primera División (1978, 1979 y 1980) y marcando 116 goles en 166 partidos.",
+    "opciones": ["20 de octubre de 1976 frente a Talleres de Córdoba", "25 de junio de 1978 frente a Holanda", "22 de junio de 1986 frente a Inglaterra"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se llamaba el mítico equipo infantil de Argentinos Juniors integrado por Diego Maradona que estuvo más de 136 partidos invicto a principios de los años 70?",
+    "respuesta_resumida": "«Los Cebollitas» (dirigidos por el recordado formador Francis Cornejo).",
+    "respuesta_ampliada": "Los Cebollitas maravillaron al país entero en los Torneos Evita y en entretiempos de Primera División por su juego colectivo y la magia del joven Diego Maradona.",
+    "opciones": ["Los Cebollitas", "Los Globetrotters", "Los Carasucias"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Argentinos Juniors por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1921 (debutando en Primera División en 1922 y logrando el subcampeonato nacional en 1926).",
+    "respuesta_ampliada": "En 1931 fue uno de los 18 clubes fundadores del profesionalismo en el fútbol argentino.",
+    "opciones": ["1921 (debutando en Primera en 1922)", "1955", "1984"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer título oficial de Primera División conquistado por Argentinos Juniors en la era profesional?",
+    "respuesta_resumida": "El Campeonato Metropolitano de 1984 (bajo la dirección técnica de Roberto Saporiti, consagrándose campeón el 23 de diciembre de 1984 venciendo 1-0 a Temperley en La Paternal).",
+    "respuesta_ampliada": "Ese primer título liguero de 1984 clasificó por primera vez a Argentinos Juniors a la Copa Libertadores de 1985, certamen que terminaría ganando.",
+    "opciones": ["Campeonato Metropolitano 1984", "Torneo Apertura 1995", "Copa Argentina 2010"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha conquistó Argentinos Juniors la Copa Libertadores de América por primera vez en su historia?",
+    "respuesta_resumida": "El 24 de octubre de 1985 (venciendo por penales 5-4 al América de Cali en el tercer partido desempate disputado en el Estadio Defensores del Chaco de Asunción del Paraguay).",
+    "respuesta_ampliada": "Dirigido por José Yudica y con figuras como Claudio Borghi, Sergio Batista, Enrique Vidallé, José Luis Pavoni, Emilio Commisso, Carlos Ereros y Pedro Pasculli, el Bicho conquistó América en su primera participación.",
+    "opciones": ["24 de octubre de 1985 (Copa Libertadores 1985)", "8 de diciembre de 1985 (Copa Intercontinental)", "20 de octubre de 1976"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendaria final mundial disputó Argentinos Juniors el 8 de diciembre de 1985 en Tokio (Japón)?",
+    "respuesta_resumida": "La Copa Intercontinental 1985 frente a la Juventus de Michel Platini (empatando 2-2 en los 120 minutos con goles de Carlos Ereros y José Antonio Castro en un partido considerado por muchos especialistas como la mejor final intercontinental de la historia, cayendo por penales).",
+    "respuesta_ampliada": "El despliegue futbolístico de Argentinos Juniors en Tokio ante la Juventus campeona de Europa recibió elogios unánimes en todo el mundo.",
+    "opciones": ["Copa Intercontinental 1985 frente a la Juventus de Michel Platini (2-2 y penales)", "Final del Mundial de Clubes frente al Real Madrid", "Copa Intercontinental 1986 frente al Steaua Bucarest"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Argentinos Juniors en toda la era profesional (con 116 goles oficiales)?",
+    "respuesta_resumida": "Diego Armando Maradona (116 goles oficiales en 166 partidos entre 1976 y 1980, seguido por Héctor Ingunza con 89 tantos).",
+    "respuesta_ampliada": "Diego Maradona es el único futbolista en la historia del fútbol argentino que se consagró máximo goleador de cinco campeonatos consecutivos de Primera División.",
+    "opciones": ["Diego Armando Maradona (116 goles)", "Claudio Borghi (75 goles)", "Juan Román Riquelme (60 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Argentinos Juniors (con 339 presencias)?",
+    "respuesta_resumida": "Oscar Alfredo 'El Chiche' Di Stéfano (339 partidos oficiales entre 1953 y 1965, seguido por Sergio Batista con 272 presencias).",
+    "respuesta_ampliada": "Oscar Di Stéfano es un símbolo eterno de fidelidad en La Paternal durante las décadas de 1950 y 1960.",
+    "opciones": ["Oscar Alfredo Di Stéfano (339 partidos)", "Sergio Batista (272 partidos)", "Diego Maradona (166 partidos)"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de máxima categoría (nacionales e internacionales) posee Argentinos Juniors en su palmarés profesional?",
+    "respuesta_resumida": "5 títulos oficiales de máxima categoría (Campeonato Metropolitano 1984, Campeonato Nacional 1985, Torneo Clausura 2010, Copa Libertadores 1985 y Copa Interamericana 1986), además de títulos de ascenso.",
+    "respuesta_ampliada": "Su cosecha dorada de mediados de los años 80 y el Clausura 2010 dirigido por Claudio Borghi coronaron la identidad futbolística del Semillero del Mundo.",
+    "opciones": ["5 títulos oficiales de máxima categoría (3 nacionales y 2 internacionales)", "1 solo título oficial", "18 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el complejo de entrenamiento y formación juvenil de Argentinos Juniors ubicado en el Bajo Flores (CABA)?",
+    "respuesta_resumida": "Centro de Entrenamiento y Formación del Fútbol Amateur (CEFFA), ubicado en Avenida Lafuente 2105 (Ciudad de Buenos Aires).",
+    "respuesta_ampliada": "Modernizado íntegramente en la década de 2010 y 2020, el CEFFA es el corazón operativo del Semillero del Mundo.",
+    "opciones": ["CEFFA (Centro de Entrenamiento y Formación del Fútbol Amateur)", "Predio Casasol", "Predio Villa Esquiú"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicado el Complejo Polideportivo Las Malvinas de Argentinos Juniors?",
+    "respuesta_resumida": "En calle Tronador 41 (La Paternal, Ciudad Autónoma de Buenos Aires, a pocas cuadras del Estadio Diego Armando Maradona).",
+    "respuesta_ampliada": "En Las Malvinas funcionan el natatorio, gimnasios cubiertos de futsal, básquetbol, vóley, balonmano y actividades sociales para los vecinos del barrio.",
+    "opciones": ["Calle Tronador 41 (La Paternal)", "Avenida 9 de Julio 1680", "Calle Vergara 1635"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón mundial en Qatar 2022 se formó íntegramente en las divisiones inferiores de Argentinos Juniors debutando en Primera en 2016?",
+    "respuesta_resumida": "Alexis Mac Allister (junto a sus hermanos Francis y Kevin Mac Allister, hijos de Carlos Javier Mac Allister, también surgido del club).",
+    "respuesta_ampliada": "Alexis Mac Allister fue campeón del mundo en Qatar 2022 y bicampeón de América (2021 y 2024) llevando el sello del Semillero del Mundo.",
+    "opciones": ["Alexis Mac Allister", "Enzo Fernández", "Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro campeón mundial en Qatar 2022 se formó íntegramente en las divisiones inferiores de Argentinos Juniors debutando en 2016?",
+    "respuesta_resumida": "Nicolás Iván González (bicampeón de América 2021 y 2024 con la Selección Argentina, formado en La Paternal).",
+    "respuesta_ampliada": "Nicolás González debutó en Primera División con Argentinos Juniors en 2016 siendo figura del ascenso de 2017 antes de emigrar a Alemania e Italia.",
+    "opciones": ["Nicolás González", "Lautaro Martínez", "Julián Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Argentinos Juniors su tercer título de liga de Primera División (Torneo Clausura 2010)?",
+    "respuesta_resumida": "El 16 de mayo de 2010 (venciendo 2-1 como visitante a Huracán en Parque Patricios bajo la dirección técnica de Claudio Borghi).",
+    "respuesta_ampliada": "Con figuras como Néstor Ortigoza, Juan Mercier, Ismael Sosa, Emilio Hernández, Matías Caruzzo y Nicolás Blandi, el Bicho dio la vuelta olímpica en el Palacio Ducó.",
+    "opciones": ["16 de mayo de 2010 (Torneo Clausura 2010)", "24 de octubre de 1985", "20 de octubre de 1976"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario mediocampista central formado en Argentinos Juniors brilló en el Real Madrid (ganando dos Champions League) y en la Selección Argentina en los años 90?",
+    "respuesta_resumida": "Fernando Carlos Redondo.",
+    "respuesta_ampliada": "Surgido del Semillero del Mundo, Fernando Redondo debutó en Primera con Argentinos Juniors en 1985 con apenas 16 años y jugó allí hasta 1990.",
+    "opciones": ["Fernando Redondo", "Esteban Cambiasso", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro genio del fútbol argentino se formó en las divisiones inferiores de Argentinos Juniors hasta los 18 años antes de pasar a Boca Juniors en 1996?",
+    "respuesta_resumida": "Juan Román Riquelme (integrante de la famosa categoría 1978 de Argentinos Juniors dirigida por Ramón Maddoni).",
+    "respuesta_ampliada": "Juan Román Riquelme realizó toda su formación juvenil en Argentinos Juniors entre 1987 y 1996.",
+    "opciones": ["Juan Román Riquelme", "Pablo Aimar", "Ariel Ortega"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el orgullo institucional de Argentinos Juniors en todo el planeta?",
+    "respuesta_resumida": "«El Semillero del Mundo: cuna de Maradona, Redondo, Riquelme, Cambiasso y campeones de América».",
+    "respuesta_ampliada": "Con más de 122 años de historia desde aquel 15 de agosto de 1904, Argentinos Juniors es escuela mundial de fútbol.",
+    "opciones": ["El Semillero del Mundo: cuna de Maradona, Redondo, Riquelme y campeones de América", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de máxima categoría (nacionales e internacionales) conquistó Argentinos Juniors en su historia?",
+    "respuesta_resumida": "5 títulos oficiales de máxima categoría (Campeonato Metropolitano 1984, Campeonato Nacional 1985, Torneo Clausura 2010, Copa Libertadores 1985 y Copa Interamericana 1986), además de múltiples títulos oficiales de ascenso (1940, 1948, 1955, 1996/97 y 2016/17).",
+    "respuesta_ampliada": "Con tres ligas de Primera División y dos copas internacionales oficiales, Argentinos Juniors integra el selecto grupo de clubes argentinos campeones de América.",
+    "opciones": ["5 títulos oficiales de máxima categoría (3 nacionales y 2 internacionales)", "1 solo título en toda su historia", "18 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Argentinos Juniors el Campeonato Metropolitano de 1984, el primer título de Primera División de su historia?",
+    "respuesta_resumida": "Sumó 51 puntos en 36 fechas bajo la conducción de Roberto Saporiti, superando por un punto a Ferro Carril Oeste y consagrándose campeón el 23 de diciembre de 1984 al vencer 1-0 a Temperley en La Paternal con gol de penal de Jorge Olguín.",
+    "respuesta_ampliada": "Aquella conquista clasificó por primera vez al Bicho a la Copa Libertadores de América.",
+    "opciones": ["Venció 1-0 a Temperley en la última fecha con gol de penal de Jorge Olguín", "Goleó 5-0 a Boca Juniors en La Bombonera", "Ganó por penales en Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Argentinos Juniors el bicampeonato de Primera División ganando el Campeonato Nacional de 1985 frente a Vélez Sarsfield?",
+    "respuesta_resumida": "Tras igualar 1-1 en la primera final en el Estadio Monumental (gol de Claudio Borghi y victoria de Vélez por penales en ese partido), se disputó una revancha definitiva el 4 de septiembre de 1985 en el Estadio José Amalfitani donde Argentinos ganó 2-1 con goles de José Antonio Castro y Sergio Batista.",
+    "respuesta_ampliada": "Dirigido por José Yudica, Argentinos Juniors conquistó así el bicampeonato argentino apenas semanas antes de ganar la Copa Libertadores.",
+    "opciones": ["Venció 2-1 a Vélez Sarsfield en la final definitiva con goles de Castro y Batista", "Ganó por lanzamiento de moneda", "Empató 0-0 y salió campeón por córners"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Argentinos Juniors su tercer título de liga de Primera División en el Torneo Clausura 2010 bajo la dirección de Claudio Borghi?",
+    "respuesta_resumida": "Sumó 41 puntos en 19 fechas (12 victorias, 5 empates y solo 2 derrotas), coronándose campeón el 16 de mayo de 2010 tras vencer 2-1 como visitante a Huracán en Parque Patricios con goles de Juan Mercier y Facundo Coria.",
+    "respuesta_ampliada": "Previamente en la fecha 18 había protagonizado una remontada épica venciendo 4-3 a Independiente en La Paternal tras ir perdiendo 3-1 a falta de 15 minutos.",
+    "opciones": ["Venció 2-1 a Huracán en Parque Patricios en la última fecha", "Ganó 4-0 en el Estadio Monumental", "Se consagró por sorteo ante Estudiantes"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors en la fecha 18 del Torneo Clausura 2010 en La Paternal camino al título?",
+    "respuesta_resumida": "Perdía 3-1 ante Independiente a los 74 minutos en el Estadio Diego Armando Maradona, pero remontó con tres goles en el cierre (Nicolás Pavlovich, Juan Sabia y Matías Caruzzo a los 93 minutos) para ganar 4-3 y quedar puntero único.",
+    "respuesta_ampliada": "Aquella tarde del 9 de mayo de 2010 en La Paternal es recordada como uno de los partidos más emocionantes de la historia del club.",
+    "opciones": ["Remontó un 1-3 ante Independiente ganando 4-3 en el minuto 93", "Ganó 6-0 en el primer tiempo", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors en la Primera División del fútbol argentino (torneos de AFA)?",
+    "respuesta_resumida": "12 a 0 frente a Talleres de Córdoba (en el Campeonato Nacional de 1986 —el 18 de marzo de 1986 en La Paternal, con cinco goles de Miguel Ángel 'Pampa' Gambier y triplete de Claudio Borghi—) y 8 a 0 frente a Lanús (en 1972).",
+    "respuesta_ampliada": "El 12-0 ante Talleres de Córdoba es la segunda mayor goleada de toda la historia del profesionalismo argentino detrás del 13-1 de Banfield.",
+    "opciones": ["12 a 0 frente a Talleres de Córdoba (1986) y 8 a 0 frente a Lanús (1972)", "9 a 0 frente a Boca Juniors", "10 a 1 frente a River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord único en toda la historia del fútbol argentino estableció Diego Armando Maradona jugando para Argentinos Juniors entre 1978 y 1980?",
+    "respuesta_resumida": "Fue máximo goleador de cinco campeonatos consecutivos de Primera División (Metropolitano 1978, Metropolitano 1979, Nacional 1979, Metropolitano 1980 y Nacional 1980), marca jamás igualada por ningún otro futbolista.",
+    "respuesta_ampliada": "Entre 1978 y 1980 Diego Maradona convirtió 104 goles oficiales en apenas tres años con la camiseta del Bicho.",
+    "opciones": ["Máximo goleador de 5 torneos consecutivos de Primera División", "Atajó 15 penales en una temporada", "Jugó 500 partidos en Primera con el club"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó Argentinos Juniors su mejor participación histórica en la Copa Argentina?",
+    "respuesta_resumida": "Semifinales en dos ediciones: 2013/14 (eliminado por Rosario Central) y 2021 (eliminado por Boca Juniors en Mendoza).",
+    "respuesta_ampliada": "En ambas ediciones el Bicho realizó grandes campañas eliminando a varios equipos de Primera División.",
+    "opciones": ["Semifinales en 2013/14 y 2021", "Campeón en 1985", "Subcampeón en 2010"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Argentinos Juniors el ascenso a Primera División en 1955 tras 18 años en la segunda categoría?",
+    "respuesta_resumida": "Salió campeón de Primera B en 1955 con figuras como Oscar Di Stéfano, Ricardo Trigili y Héctor Pederzoli, momento en que el diario Clarín bautizó al equipo como 'Los Bichos Colorados'.",
+    "respuesta_ampliada": "Aquel ascenso inició una permanencia ininterrumpida de más de cuatro décadas en Primera División (1956-1996).",
+    "opciones": ["Campeón de Primera B 1955 (nacimiento del apodo Los Bichos Colorados)", "Ascendió por escritorio", "Ganó por penales en Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué extraordinaria campaña protagonizó Argentinos Juniors en el Torneo Metropolitano de 1980 con Diego Maradona como figura?",
+    "respuesta_resumida": "Finalizó subcampeón de Primera División con 42 puntos (detrás de River Plate), siendo la mejor campaña liguera de la historia del club antes de los títulos de 1984 y 1985.",
+    "respuesta_ampliada": "En aquel Metropolitano 1980 Diego Maradona anotó 25 goles y condujo al Bicho a pelear el campeonato hasta las últimas fechas.",
+    "opciones": ["Subcampeón del Metropolitano 1980 con Diego Maradona como goleador", "Descendió a Primera B", "Ganó la Copa Intercontinental 1980"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Argentinos Juniors fue máximo goleador del Torneo Apertura 2012 con 13 tantos (compartido con Facundo Ferreyra) tras brillar en La Paternal?",
+    "respuesta_resumida": "Carlos Luna (Tigre) y en Argentinos Juniors fueron goleadores históricos de torneos de Primera División: Diego Maradona (5 veces), Pedro Pasculli (Nacional 1984 con 9 goles), Silvano Espíndola y Rafael Moreno (1972).",
+    "respuesta_ampliada": "Pedro Pablo Pasculli fue goleador del Campeonato Nacional 1984 con Argentinos Juniors antes de ser campeón mundial en México 1986.",
+    "opciones": ["Diego Maradona (5 veces) y Pedro Pablo Pasculli (Nacional 1984)", "Gabriel Batistuta", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors el 9 de noviembre de 1980 frente a Boca Juniors en cancha de Vélez con cuatro goles de Diego Maradona?",
+    "respuesta_resumida": "Goleó 5 a 3 a Boca Juniors con cuatro goles memorables de Diego Armando Maradona (incluido un tiro libre inolvidable al ángulo tras haber dicho Hugo Gatti en la previa que Maradona era 'un gordito').",
+    "respuesta_ampliada": "Aquel partido del 9 de noviembre de 1980 quedó en la historia del fútbol mundial como una de las máximas exhibiciones individuales de Diego Maradona.",
+    "opciones": ["5 a 3 frente a Boca Juniors con cuatro goles de Diego Maradona", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Argentinos Juniors el ascenso a Primera División en la temporada 2016/17 bajo la dirección técnica de Gabriel Heinze?",
+    "respuesta_resumida": "Salió campeón de la Primera B Nacional 2016/17 con 88 puntos en 44 fechas desplegando un fútbol ofensivo brillante con juveniles como Alexis Mac Allister, Nicolás González, Esteban Rolón y Damián Batallini.",
+    "respuesta_ampliada": "Aquel equipo dirigido por Gabriel Heinze ascendió varias fechas antes del final y fue elogiado en todo el país.",
+    "opciones": ["Campeón de Primera B Nacional 2016/17 con 88 puntos bajo Gabriel Heinze", "Ascendió por sorteo", "Ganó por penales ante Quilmes"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato de Primera División de 1962) y 5 a 3 (en noviembre de 1980 con cuatro goles de Diego Maradona).",
+    "respuesta_ampliada": "En la década de 1980 Argentinos Juniors mantuvo un dominio notable sobre Boca Juniors tanto en Buenos Aires como en partidos decisivos.",
+    "opciones": ["5 a 1 (en 1962) y 5 a 3 con cuatro goles de Maradona (1980)", "8 a 0 (en 2010)", "7 a 0 (en 1955)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 2 (en el Campeonato Metropolitano de 1978 y en el Torneo Nacional de 1979 con exhibiciones de Diego Maradona).",
+    "respuesta_ampliada": "En 1978 y 1979 el Bicho venció con amplitud al River Plate multicampeón de Ángel Labruna.",
+    "opciones": ["5 a 2 (en 1978 y 1979)", "7 a 0 (en 1984)", "6 a 0 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1961) y 4 a 0 (en el Torneo Apertura 2006 y Superliga 2018).",
+    "respuesta_ampliada": "En la semifinal de la Copa Libertadores 1985 Argentinos además eliminó al Independiente campeón vigente venciendo 2-1 en Avellaneda.",
+    "opciones": ["5 a 0 (en 1961) y 4 a 0 (en 2006)", "7 a 0 (en 1985)", "6 a 1 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Campeonato Nacional de 1973 y en el Torneo Clausura 2006 en La Paternal).",
+    "respuesta_ampliada": "En la campaña campeona del Clausura 2010 Argentinos también derrotó 1-0 como visitante a Racing en Avellaneda con gol de Ismael Sosa.",
+    "opciones": ["4 a 0 (en 1973 y 2006)", "7 a 0 (en 1984)", "6 a 0 (en 2017)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato Nacional de 1971) y 4 a 0 (en el Torneo Apertura 2007 en La Paternal).",
+    "respuesta_ampliada": "Los enfrentamientos entre Argentinos y San Lorenzo siempre tienen un fuerte atractivo barrial porteño.",
+    "opciones": ["5 a 1 (en 1971) y 4 a 0 (en 2007)", "7 a 0 (en 1985)", "6 a 1 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero goleador argentino formado en el club fue pieza clave de la conquista de la Copa Libertadores 1985 y de la Copa Interamericana 1986?",
+    "respuesta_resumida": "Carlos Alberto 'Carlitos' Ereros (anotó el primer gol de Argentinos en la final de la Copa Intercontinental 1985 ante Juventus y el gol del título en la Copa Interamericana 1986 en Trinidad y Tobago).",
+    "respuesta_ampliada": "Carlos Ereros fue uno de los delanteros más efectivos de la época dorada de los años 80.",
+    "opciones": ["Carlos Ereros", "Gabriel Batistuta", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino formado en el club fue campeón mundial en México 1986 (anotando el gol del triunfo ante Uruguay en octavos) tras ser goleador en Argentinos Juniors?",
+    "respuesta_resumida": "Pedro Pablo Pasculli.",
+    "respuesta_ampliada": "Pedro Pasculli ganó el Metropolitano 1984 con Argentinos Juniors y anotó goles decisivos en la fase inicial de la Copa Libertadores 1985 antes de pasar al Lecce de Italia.",
+    "opciones": ["Pedro Pablo Pasculli", "Jorge Valdano", "Pedro Troglio"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado equipo de Argentinos Juniors en 1960 estuvo a un paso de ganar su primer campeonato profesional bajo la dirección de Carlos Peucelle?",
+    "respuesta_resumida": "El equipo de 1960 integrado por figuras como Oscar Di Stéfano, Martín Pando, Osvaldo Carceo, Mario Sciarra y Juan Carlos Valentino, que peleó el título hasta la última fecha finalizando tercero a dos puntos del campeón.",
+    "respuesta_ampliada": "Aquel equipo de 1960 desplegó un fútbol asociado que consolidó la tradición estética de La Paternal.",
+    "opciones": ["El equipo de 1960 dirigido por Carlos Peucelle", "El equipo de 1931", "El equipo de 1996"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero defendió el arco de Argentinos Juniors en los títulos del Metropolitano 1984, Nacional 1985, Copa Libertadores 1985 y Copa Intercontinental 1985?",
+    "respuesta_resumida": "Enrique Bernardo Vidallé.",
+    "respuesta_ampliada": "Enrique Vidallé fue héroe en las tandas de penales de la Copa Libertadores 1985 en Asunción frente al América de Cali.",
+    "opciones": ["Enrique Vidallé", "Ubaldo Fillol", "Nery Pumpido"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero chileno defendió el arco de Argentinos Juniors en la conquista del Torneo Clausura 2010 bajo la dirección de Claudio Borghi?",
+    "respuesta_resumida": "Nicolás Peric (junto a Luis Ojeda en el tramo final del torneo).",
+    "respuesta_ampliada": "La solidez colectiva del plantel de 2010 permitió conquistar el tercer título liguero del club.",
+    "opciones": ["Nicolás Peric y Luis Ojeda", "Claudio Bravo", "Roberto Rojas"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista central formado en el club fue capitán y figura del campeón del Torneo Clausura 2010?",
+    "respuesta_resumida": "Néstor Ezequiel Ortigoza (formado íntegramente en Argentinos Juniors, acompañado por Juan Ignacio Mercier en el mediocampo campeón).",
+    "respuesta_ampliada": "La dupla central formada por Néstor Ortigoza y Juan Mercier fue el motor futbolístico del campeón de 2010.",
+    "opciones": ["Néstor Ortigoza y Juan Mercier", "Sergio Batista y Fernando Redondo", "Esteban Cambiasso y Alexis Mac Allister"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el palmarés y la filosofía futbolística de Argentinos Juniors?",
+    "respuesta_resumida": "«Campeón de América en 1985, escuela de buen fútbol y El Semillero del Mundo».",
+    "respuesta_ampliada": "En La Paternal la victoria siempre estuvo ligada a la estética del toque, la gambeta y el talento formado en casa.",
+    "opciones": ["Campeón de América en 1985, escuela de buen fútbol y El Semillero del Mundo", "Un club exclusivamente defensivo sin títulos", "El club más joven de Sudamérica"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio de la Asociación Atlética Argentinos Juniors?",
+    "respuesta_resumida": "Estadio Diego Armando Maradona.",
+    "respuesta_ampliada": "Ubicado en el barrio porteño de La Paternal, fue reinaugurado en cemento el 26 de diciembre de 2003 con el nombre de Diego Armando Maradona en homenaje al máximo ídolo surgido de las divisiones inferiores del club.",
+    "opciones": ["Estadio Diego Armando Maradona", "Estadio José Amalfitani", "Estadio Islas Malvinas"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la Ciudad Autónoma de Buenos Aires se encuentra emplazado el Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "En la manzana delimitada por las calles Gavilán, Juan Agustín García, Boyacá y San Blas (Gavilán 2151, barrio de La Paternal, CABA).",
+    "respuesta_ampliada": "Situado en pleno corazón residencial de La Paternal, está rodeado de murales y homenajes artísticos a Diego Maradona y al Semillero del Mundo.",
+    "opciones": ["Gavilán 2151 (entre Boyacá, Juan Agustín García y San Blas, La Paternal)", "Avenida Juan B. Justo 9200 (Liniers)", "Avenida Amancio Alcorta 2570 (Parque Patricios)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró originalmente la cancha de Argentinos Juniors en el actual predio de Boyacá y Juan Agustín García en La Paternal?",
+    "respuesta_resumida": "El 27 de abril de 1940 (con tablones de madera hasta su demolición en 1995 y reinauguración total en hormigón armado el 26 de diciembre de 2003).",
+    "respuesta_ampliada": "En ese mismo terreno de La Paternal debutó oficialmente Diego Armando Maradona en Primera División el 20 de octubre de 1976.",
+    "opciones": ["27 de abril de 1940 (reinaugurado en hormigón en diciembre de 2003)", "15 de agosto de 1904", "24 de octubre de 1985"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "Alrededor de 26.000 espectadores (25.500 a 26.000 localidades habilitadas).",
+    "respuesta_ampliada": "Su diseño compacto y cercano al césped genera una atmósfera íntima y vibrante en cada encuentro de Primera División y copas internacionales.",
+    "opciones": ["Alrededor de 26.000 espectadores", "Unos 9.000 espectadores", "Más de 80.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "Tribuna Popular Local (sobre calle Boyacá), Tribuna Popular Visitante / Familia (sobre calle San Blas), Platea Oficial (sobre calle Gavilán) y Platea Baja / Media (sobre calle Juan Agustín García).",
+    "respuesta_ampliada": "Las tribunas llevan nombres que rinden homenaje a referentes históricos del club y de Los Cebollitas.",
+    "opciones": ["Tribuna Boyacá, Tribuna San Blas, Platea Gavilán y Platea Juan Agustín García", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué hecho histórico protagonizó Lionel Messi en el Estadio Diego Armando Maradona el 29 de junio de 2004?",
+    "respuesta_resumida": "Disputó allí su primer partido oficial en territorio argentino vistiendo la camiseta de la Selección Argentina (un amistoso juvenil Sub-20 frente a Paraguay organizado expresamente por la AFA para asegurar su presencia con Argentina).",
+    "respuesta_ampliada": "Así, tanto Diego Maradona (debut en Primera en 1976) como Lionel Messi (debut en Argentina con la Selección en 2004) quedaron ligados históricamente al estadio de La Paternal.",
+    "opciones": ["Debutó en territorio argentino con la Selección Sub-20 el 29 de junio de 2004", "Jugó su último partido profesional antes del retiro", "Anotó un gol de arco a arco en la final del Mundial"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué museo histórico funciona debajo de las tribunas del Estadio Diego Armando Maradona sobre calle Gavilán?",
+    "respuesta_resumida": "El Museo 'El Templo del Fútbol' (creado e inaugurado por socios e historiadores del club en 2009 para preservar trofeos, camisetas de Diego Maradona, la Copa Libertadores 1985 y reliquias desde 1904).",
+    "respuesta_ampliada": "El Templo del Fútbol recibe miles de visitantes de todo el mundo que viajan a La Paternal para conocer el lugar donde nació futbolísticamente Diego Maradona.",
+    "opciones": ["Museo 'El Templo del Fútbol'", "Museo Granate", "Galería Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde disputó Argentinos Juniors sus partidos como local entre 1995 y 2003 mientras se construía el nuevo estadio de hormigón en La Paternal?",
+    "respuesta_resumida": "Principalmente en el Estadio Arquitecto Ricardo Etcheverri (Ferro Carril Oeste en Caballito) y en el Estadio Tomás Adolfo Ducó / Estadio Ciudad de Lanús.",
+    "respuesta_ampliada": "El regreso a casa el 26 de diciembre de 2003 fue una de las fiestas más emotivas en la historia del barrio de La Paternal.",
+    "opciones": ["En cancha de Ferro Carril Oeste y otros estadios porteños", "En la ciudad de Córdoba", "En Montevideo"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "100 metros de largo por 66 metros de ancho (medidas reglamentarias FIFA dentro de la manzana urbana de La Paternal).",
+    "respuesta_ampliada": "Sus dimensiones dinámicas favorecen el juego rápido, asociado y de presión alta característico del Bicho.",
+    "opciones": ["100 x 66 metros", "120 x 85 metros", "85 x 45 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué monumento conmemorativo inaugurado en 2018 recibe a los visitantes en la esquina de Boyacá y Juan Agustín García frente al estadio?",
+    "respuesta_resumida": "Una monumental escultura metálica de Diego Armando Maradona ejecutando una jugada con la camiseta de Argentinos Juniors.",
+    "respuesta_ampliada": "La escultura se convirtió en punto turístico internacional obligado para fanáticos del fútbol de todo el planeta.",
+    "opciones": ["Escultura monumental de Diego Armando Maradona en Boyacá y Juan Agustín García", "Una estatua de Cristóbal Colón", "Una réplica de la Torre de Pisa"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo internacional logró Argentinos Juniors en el Estadio Diego Armando Maradona en mayo de 2021 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 0 al Club Nacional de Football de Montevideo y 1 a 0 a Atlético Nacional de Medellín para ganar su grupo de la Copa Libertadores 2021 bajo la conducción de Gabriel Milito.",
+    "respuesta_ampliada": "El estadio de La Paternal vivió noches coperas inolvidables en las ediciones de 2021 y 2023.",
+    "opciones": ["Venció a Nacional de Montevideo (2-0) y Atlético Nacional (1-0) en Libertadores 2021", "Perdió 6-0 ante ambos", "Empató todos los partidos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico de octavos de final de la Copa Libertadores 2023 se disputó en el Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "El empate 1 a 1 entre Argentinos Juniors y el Fluminense FC de Brasil (futuro campeón de la Copa Libertadores 2023) el 1 de agosto de 2023 con gol de Gabriel Ávalos.",
+    "respuesta_ampliada": "Argentinos Juniors dominó gran parte del encuentro frente al poderoso equipo brasileño.",
+    "opciones": ["Argentinos Juniors 1 - Fluminense 1 (octavos de final Libertadores 2023)", "Argentinos 0 - Real Madrid 4", "Argentinos 2 - Peñarol 2"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué barrio y ubicación jugaba Argentinos Juniors antes de trasladarse definitivamente a Boyacá y Juan Agustín García en 1940?",
+    "respuesta_resumida": "En la intersección de Avenida San Martín y Punta Arenas (en el límite entre Villa General Mitre y La Paternal, donde jugó entre 1925 y 1937).",
+    "respuesta_ampliada": "En aquella antigua cancha de Avenida San Martín el Bicho obtuvo el subcampeonato de Primera División en 1926.",
+    "opciones": ["Avenida San Martín y Punta Arenas (1925-1937)", "En el barrio de La Boca", "En Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordada remontada épica vivió el Estadio Diego Armando Maradona el 9 de mayo de 2010 camino al título del Clausura 2010?",
+    "respuesta_resumida": "Argentinos Juniors perdía 3-1 frente a Independiente a falta de 16 minutos y lo dio vuelta 4-3 con un cabezazo agónico de Matías Caruzzo en el minuto 93.",
+    "respuesta_ampliada": "Aquella tarde desató una de las celebraciones más memorables en las tribunas de La Paternal.",
+    "opciones": ["Remontó un 1-3 ante Independiente ganando 4-3 en el minuto 93", "Perdió 5-0", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "Torres de iluminación LED de última generación homologadas por CONMEBOL para transmisiones nocturnas internacionales en alta definición.",
+    "respuesta_ampliada": "La renovación lumínica acompañó el regreso continuo del club a la Copa Libertadores y Copa Sudamericana.",
+    "opciones": ["Torres de iluminación LED homologadas por CONMEBOL", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué importante torneo continental de selecciones juveniles utilizó el Estadio Diego Armando Maradona como sede oficial en 2013?",
+    "respuesta_resumida": "El Campeonato Sudamericano Sub-17 de 2013 (albergando partidos oficiales de selecciones sudamericanas en La Paternal).",
+    "respuesta_ampliada": "También ha sido sede de encuentros de las selecciones juveniles argentinas y finales de torneos metropolitanos.",
+    "opciones": ["Campeonato Sudamericano Sub-17 de 2013", "Mundial de Fútbol de 1978", "Juegos Olímpicos de 1968"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué santuario o espacio conmemorativo especial inauguró Argentinos Juniors dentro del estadio tras el fallecimiento de Diego Armando Maradona en noviembre de 2020?",
+    "respuesta_resumida": "El 'Santuario Diego Armando Maradona' (un espacio abierto al público con murales, velas, camisetas y homenajes permanentes debajo de la tribuna de calle Boyacá).",
+    "respuesta_ampliada": "Hinchas y turistas de todos los países visitan diariamente el santuario en La Paternal.",
+    "opciones": ["El Santuario Diego Armando Maradona debajo de la tribuna Boyacá", "Una pista de patinaje sobre hielo", "Un aeropuerto privado"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de Argentinos Juniors ('La Banda de La Paternal')?",
+    "respuesta_resumida": "La Popular Local de calle Boyacá.",
+    "respuesta_ampliada": "Desde la cabecera de calle Boyacá se despliegan los telones rojos y blancos en cada partido.",
+    "opciones": ["Popular Local de calle Boyacá", "Platea Gavilán Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors en el Estadio Diego Armando Maradona frente a Boca Juniors en julio de 2022 por la Liga Profesional?",
+    "respuesta_resumida": "Victoria 2 a 0 el 19 de julio de 2022 con goles de Gabriel Carabajal y Gastón Verón.",
+    "respuesta_ampliada": "Aquel equipo dirigido por Gabriel Milito desplegó un fútbol de alto vuelo en La Paternal.",
+    "opciones": ["2 a 0 frente a Boca Juniors con goles de Carabajal y Verón", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro triunfo recordado logró Argentinos Juniors en el Estadio Diego Armando Maradona frente a River Plate en mayo de 2024 por la Liga Profesional?",
+    "respuesta_resumida": "Victoria 1 a 0 el 25 de mayo de 2024 con un golazo individual de Alan Lescano ante un estadio colmado.",
+    "respuesta_ampliada": "Alan Lescano brilló en aquella tarde patria en La Paternal.",
+    "opciones": ["1 a 0 frente a River Plate con gol de Alan Lescano", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso mural artístico de grandes dimensiones en las paredes del estadio retrata a Diego Maradona con la camiseta de Los Cebollitas y de la Selección Argentina?",
+    "respuesta_resumida": "Los murales del Circuito Turístico Maradona en La Paternal (realizados por artistas muralistas en Boyacá, Gavilán y Juan Agustín García).",
+    "respuesta_ampliada": "Todo el entorno del estadio forma un museo a cielo abierto dedicado al Semillero del Mundo.",
+    "opciones": ["Murales del Circuito Turístico Maradona en Boyacá y Gavilán", "Pinturas sobre la Revolución Industrial inglesa", "Murales sobre paisajes polares"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Argentinos Juniors sus partidos de local durante la campaña campeona de la Copa Libertadores 1985?",
+    "respuesta_resumida": "En el Estadio Arquitecto Ricardo Etcheverri de Ferro Carril Oeste (en Caballito, debido a la mayor capacidad requerida por CONMEBOL en aquella época).",
+    "respuesta_ampliada": "En Caballito el Bicho venció en la final de ida al América de Cali antes de consagrarse en Asunción.",
+    "opciones": ["En el Estadio de Ferro Carril Oeste (Caballito)", "En Montevideo", "En Córdoba capital"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué año se inauguró la moderna bandeja y platea media sobre calle Juan Agustín García completando la remodelación del Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "Entre 2003 y 2011 (sumando palcos, cabinas de transmisión y vestuarios modernos).",
+    "respuesta_ampliada": "En los últimos años el club proyectó además la ampliación de tribunas y techado parcial para llevar la capacidad por encima de los 30.000 lugares.",
+    "opciones": ["Entre 2003 y 2011", "En 1910", "En 1965"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué placa conmemorativa se encuentra ubicada exactamente en el sector donde Diego Maradona ingresó por primera vez en Primera División el 20 de octubre de 1976?",
+    "respuesta_resumida": "Una placa histórica junto a la línea lateral de calle Juan Agustín García recordando el debut profesional de Diego Armando Maradona con la camiseta número 16.",
+    "respuesta_ampliada": "Ese día ingresó en el entretiempo en reemplazo de Rubén Aníbal Giacobetti.",
+    "opciones": ["Placa conmemorativa del debut de Diego Maradona el 20 de octubre de 1976", "Una placa sobre la fundación del rugby", "Un reloj solar romano"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la mística mundial del Estadio Diego Armando Maradona en La Paternal?",
+    "respuesta_resumida": "«El Templo del Fútbol: el único estadio del mundo donde debutaron Diego Maradona y Lionel Messi».",
+    "respuesta_ampliada": "Ubicado en el corazón de La Paternal, es patrimonio sentimental del fútbol mundial.",
+    "opciones": ["El Templo del Fútbol: donde debutaron Diego Maradona y Lionel Messi", "La Fortaleza de Arias y Guidi", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club vecino del oeste porteño protagoniza una histórica rivalidad barrial y futbolística con Argentinos Juniors en los barrios de La Paternal, Villa Crespo, Floresta y Liniers?",
+    "respuesta_resumida": "Club Atlético All Boys (de Floresta) y Club Atlético Vélez Sarsfield (de Liniers, con quien protagonizó finales nacionales como el Campeonato Nacional de 1985), además del histórico duelo barrial con Atlanta (de Villa Crespo).",
+    "respuesta_ampliada": "El duelo frente a All Boys (separados por apenas unas cuadras a través de la Avenida Juan B. Justo) y frente a Vélez Sarsfield constituyen los enfrentamientos más intensos de la zona oeste/centro de la Ciudad de Buenos Aires.",
+    "opciones": ["All Boys, Vélez Sarsfield y Atlanta", "Newell's y Rosario Central", "Talleres y Belgrano"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué histórica final nacional disputaron Argentinos Juniors y Vélez Sarsfield en 1985 por el título de Primera División?",
+    "respuesta_resumida": "La final del Campeonato Nacional de 1985 (tras empatar 1-1 en el primer encuentro y ganar Vélez por penales en esa instancia, se jugó el desempate final el 4 de septiembre de 1985 en el Estadio José Amalfitani donde Argentinos Juniors ganó 2-1 con goles de José Antonio Castro y Sergio Batista para consagrarse bicampeón argentino).",
+    "respuesta_ampliada": "Esa serie decisiva consolidó una intensa rivalidad futbolística entre ambos clubes porteños.",
+    "opciones": ["Final del Campeonato Nacional 1985 (triunfo 2-1 de Argentinos Juniors)", "Final de la Copa Intercontinental 1985", "Final de la Copa Sudamericana 2010"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre All Boys en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato Metropolitano de 1978 en La Paternal, con dos goles de Diego Armando Maradona) y 4 a 0 (en el Torneo Nacional de 1974).",
+    "respuesta_ampliada": "Los enfrentamientos entre La Paternal y Floresta siempre convocaron multitudes en la Ciudad de Buenos Aires.",
+    "opciones": ["5 a 0 (en 1978 con doblete de Maradona) y 4 a 0 (en 1974)", "8 a 0 (en 2010)", "7 a 1 (en 1995)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre Vélez Sarsfield en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Campeonato Metropolitano de 1980 en La Paternal, con doblete de Diego Armando Maradona).",
+    "respuesta_ampliada": "Además del 4-0 de 1980, el triunfo 2-1 en el Estadio José Amalfitani en septiembre de 1985 le dio a Argentinos Juniors el Campeonato Nacional.",
+    "opciones": ["4 a 0 (en 1980) y 2 a 1 en la final del Nacional 1985", "7 a 0 (en 1955)", "6 a 1 (en 2017)"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otro club porteño ubicado en el barrio vecino de Villa Crespo (donde nació Argentinos en 1904) mantiene una rivalidad histórica con el Bicho?",
+    "respuesta_resumida": "El Club Atlético Atlanta (los duelos entre Villa Crespo y La Paternal tuvieron gran protagonismo entre las décadas de 1930 y 1980).",
+    "respuesta_ampliada": "Argentinos Juniors mantiene una amplia ventaja histórica sobre Atlanta en el profesionalismo de Primera División.",
+    "opciones": ["Club Atlético Atlanta", "Gimnasia de Jujuy", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club colombiano fue derrotado por Argentinos Juniors en la histórica final de la Copa Libertadores de América de 1985?",
+    "respuesta_resumida": "América de Cali de Colombia (ganó Argentinos 1-0 en Buenos Aires con gol de Emilio Commisso, ganó América 1-0 en Cali y en el tercer partido desempate en Asunción empataron 1-1 con gol de Emilio Commisso y ganó el Bicho 5-4 por penales).",
+    "respuesta_ampliada": "El 24 de octubre de 1985 en Asunción, Enrique Vidallé atajó el penal decisivo a Antony de Ávila y Mario Videla convirtió el penal del título.",
+    "opciones": ["América de Cali de Colombia (5-4 por penales en Asunción)", "Atlético Nacional", "Millonarios"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿A qué equipo argentino campeón vigente de América y del Mundo eliminó Argentinos Juniors en Avellaneda para clasificar a la final de la Copa Libertadores 1985?",
+    "respuesta_resumida": "A Independiente (empataron 2-2 en Buenos Aires y en el partido decisivo en el Estadio de Independiente el 10 de octubre de 1985 Argentinos ganó 2-1 con goles de José Antonio Castro y Claudio Borghi, atajando Enrique Vidallé un penal a Ricardo Bochini en los minutos finales).",
+    "respuesta_ampliada": "Aquella noche en Avellaneda es una de las mayores hazañas de la historia de Argentinos Juniors.",
+    "opciones": ["Independiente (2-1 como visitante en Avellaneda en octubre de 1985)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante italiano y campeón de Europa enfrentó Argentinos Juniors el 8 de diciembre de 1985 en Tokio por la Copa Intercontinental?",
+    "respuesta_resumida": "Juventus FC de Turín (liderada por Michel Platini, Michael Laudrup y Gaetano Scirea, empatando 2-2 en los 120 minutos y cayendo por penales).",
+    "respuesta_ampliada": "Aquel encuentro en el Estadio Nacional de Tokio es recordado mundialmente por la exhibición técnica de Claudio Borghi y todo el plantel de Argentinos.",
+    "opciones": ["Juventus FC de Italia", "AC Milan", "Inter de Milán"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors frente a Boca Juniors el 9 de noviembre de 1980 con cuatro goles de Diego Maradona?",
+    "respuesta_resumida": "Goleó 5 a 3 a Boca Juniors en cancha de Vélez con cuatro goles memorables de Diego Armando Maradona.",
+    "respuesta_ampliada": "Meses después Diego Maradona pasaría precisamente a Boca Juniors, quedando aquel 5-3 como su máxima exhibición ante el Xeneize.",
+    "opciones": ["5 a 3 con cuatro goles de Diego Maradona", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors frente a River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 2 (en el Campeonato Metropolitano de 1978 y en el Torneo Nacional de 1979 con exhibiciones de Diego Maradona).",
+    "respuesta_ampliada": "En 1978 y 1979 Argentinos Juniors venció reiteradamente al River Plate dirigido por Ángel Labruna.",
+    "opciones": ["5 a 2 (en 1978 y 1979)", "7 a 0 (en 1984)", "6 a 0 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 0 (en el Campeonato Nacional de 1973 y en el Torneo Clausura 2006 en La Paternal).",
+    "respuesta_ampliada": "En el Clausura 2006 el Bicho goleó 4-0 a Racing en el Estadio Diego Armando Maradona.",
+    "opciones": ["4 a 0 (en 1973 y 2006)", "7 a 0 (en 1985)", "6 a 1 (en 2017)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "5 a 1 (en el Campeonato Nacional de 1971) y 4 a 0 (en el Torneo Apertura 2007 en La Paternal).",
+    "respuesta_ampliada": "En el Apertura 2007 Argentinos goleó 4-0 al San Lorenzo campeón vigente en La Paternal.",
+    "opciones": ["5 a 1 (en 1971) y 4 a 0 (en 2007)", "7 a 0 (en 1984)", "6 a 1 (en 2010)"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué triunfo histórico logró Argentinos Juniors en el Estadio Maracaná de Río de Janeiro en abril de 2021 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante al Fluminense FC en el Estadio Maracaná el 28 de abril de 2021 con gol de Gabriel Hauche.",
+    "respuesta_ampliada": "Dirigido por Gabriel Milito, Argentinos Juniors logró una victoria histórica en el mítico Maracaná.",
+    "opciones": ["1 a 0 ante Fluminense en el Estadio Maracaná con gol de Gabriel Hauche", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo de Trinidad y Tobago enfrentó Argentinos Juniors en diciembre de 1986 para conquistar la Copa Interamericana?",
+    "respuesta_resumida": "Defence Force de Trinidad y Tobago (campeón de la Concacaf, venciendo Argentinos 1-0 en Puerto España el 10 de diciembre de 1986 con gol de Carlos Ereros).",
+    "respuesta_ampliada": "Con esa victoria en el Caribe, Argentinos Juniors sumó su segundo título internacional oficial.",
+    "opciones": ["Defence Force de Trinidad y Tobago (1-0 en Puerto España)", "América de México", "Saprissa de Costa Rica"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club vecino del barrio porteño de Caballito mantiene también una tradicional rivalidad metropolitana con Argentinos Juniors?",
+    "respuesta_resumida": "Ferro Carril Oeste (con quien disputó palmo a palmo el Campeonato Metropolitano de 1984 ganado por Argentinos Juniors por un punto de ventaja).",
+    "respuesta_ampliada": "Curiosamente, en el estadio de Ferro Carril Oeste jugó Argentinos sus partidos de local en la Copa Libertadores 1985.",
+    "opciones": ["Ferro Carril Oeste", "Godoy Cruz", "Atlético Tucumán"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors frente a Huracán en Parque Patricios en mayo de 2010 para salir campeón?",
+    "respuesta_resumida": "Victoria 2 a 1 el 16 de mayo de 2010 en el Estadio Tomás Adolfo Ducó (goles de Juan Mercier y Facundo Coria) para conquistar el Torneo Clausura 2010.",
+    "respuesta_ampliada": "Miles de hinchas del Bicho celebraron la vuelta olímpica en Parque Patricios.",
+    "opciones": ["2 a 1 frente a Huracán en el Palacio Ducó para ganar el Clausura 2010", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino eliminó a Argentinos Juniors en los octavos de final de la Copa Libertadores 2021?",
+    "respuesta_resumida": "River Plate (empate 1-1 en el Estadio Monumental con gol de Gabriel Hauche y victoria de River 2-0 en La Paternal en julio de 2021).",
+    "respuesta_ampliada": "Previamente Argentinos Juniors había ganado su grupo delante de Universidad Católica de Chile, Nacional de Uruguay y Atlético Nacional de Colombia.",
+    "opciones": ["River Plate", "Boca Juniors", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño eliminó a Argentinos Juniors en los octavos de final de la Copa Libertadores 2023?",
+    "respuesta_resumida": "Fluminense FC (empate 1-1 en La Paternal y triunfo 2-0 del futuro campeón de América en el Estadio Maracaná en agosto de 2023).",
+    "respuesta_ampliada": "En la fase de grupos de 2023 Argentinos había vencido como visitante a Corinthians en São Paulo (1-0 con gol de Javier Cabrera).",
+    "opciones": ["Fluminense de Brasil", "Flamengo", "Palmeiras"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otro gigante brasileño fue derrotado como visitante por Argentinos Juniors en São Paulo en abril de 2023 por Copa Libertadores?",
+    "respuesta_resumida": "Sport Club Corinthians Paulista (victoria 1-0 de Argentinos Juniors en el Neo Química Arena de São Paulo el 19 de abril de 2023 con gol de cabeza de Javier Cabrera).",
+    "respuesta_ampliada": "Sumado al triunfo en el Maracaná ante Fluminense en 2021, el Bicho logró victorias históricas en los dos estadios más grandes de Brasil.",
+    "opciones": ["Corinthians en São Paulo (1-0 en abril de 2023)", "Santos FC", "Grêmio"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors frente a Boca Juniors en el Torneo Apertura 2004 en La Paternal?",
+    "respuesta_resumida": "Victoria 1 a 0 el 24 de octubre de 2004 con gol de Ariel Seltzer en el día del cumpleaños de la conquista de la Copa Libertadores 1985.",
+    "respuesta_ampliada": "En los años 2000 Argentinos Juniors mantuvo una notable racha positiva recibiendo a Boca Juniors en La Paternal.",
+    "opciones": ["1 a 0 frente a Boca Juniors en La Paternal en octubre de 2004", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Argentinos Juniors anotó un triplete en el histórico 12-0 frente a Talleres de Córdoba en 1986?",
+    "respuesta_resumida": "Claudio Daniel Borghi (3 goles) y Miguel Ángel 'Pampa' Gambier (5 goles).",
+    "respuesta_ampliada": "Aquel encuentro del 18 de marzo de 1986 es la mayor goleada de la historia del club en Primera División.",
+    "opciones": ["Claudio Borghi (3 goles) y Miguel Ángel Gambier (5 goles)", "Diego Maradona", "Juan Román Riquelme"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino eliminó a Argentinos Juniors en las semifinales de la Copa de la Liga Profesional 2024?",
+    "respuesta_resumida": "Vélez Sarsfield (empate 0-0 en San Nicolás y victoria de Vélez por penales en abril de 2024 tras haber eliminado Argentinos a Defensa y Justicia en cuartos de final).",
+    "respuesta_ampliada": "Bajo la conducción de Pablo Guede, el Bicho alcanzó las semifinales del certamen nacional en 2024.",
+    "opciones": ["Vélez Sarsfield (por penales en semifinales)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero paraguayo fue goleador y figura de Argentinos Juniors entre 2020 y 2023 anotando goles decisivos ante River, Boca, Racing y Fluminense?",
+    "respuesta_resumida": "Gabriel Ávalos (anotó 47 goles oficiales en Argentinos Juniors siendo convocado regularmente a la Selección de Paraguay).",
+    "respuesta_ampliada": "Gabriel Ávalos fue el referente ofensivo del ciclo de Gabriel Milito en La Paternal.",
+    "opciones": ["Gabriel Ávalos", "Roque Santa Cruz", "Oscar Cardozo"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo uruguayo fue derrotado 2-0 por Argentinos Juniors en el Estadio Diego Armando Maradona en abril de 2021 por Copa Libertadores?",
+    "respuesta_resumida": "Club Nacional de Football de Montevideo (goles de Gabriel Ávalos y Emanuel Herrera).",
+    "respuesta_ampliada": "El Bicho venció tanto a Nacional de Uruguay como a Fluminense en Brasil en aquella edición.",
+    "opciones": ["Nacional de Montevideo", "Peñarol", "Defensor Sporting"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza el espíritu competitivo de Argentinos Juniors frente a cualquier rival del mundo?",
+    "respuesta_resumida": "«Los Bichos Colorados: el equipo de barrio que enamoró a Tokio y conquistó América».",
+    "respuesta_ampliada": "Fiel a su estilo ofensivo y de toque, Argentinos Juniors compite de igual a igual en todos los estadios del continente.",
+    "opciones": ["Los Bichos Colorados: el equipo de barrio que enamoró a Tokio y conquistó América", "Un club exclusivamente defensivo", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo y máximo goleador histórico de Argentinos Juniors en toda la era profesional con 116 goles oficiales?",
+    "respuesta_resumida": "Diego Armando Maradona (116 goles oficiales en 166 partidos entre 1976 y 1980).",
+    "respuesta_ampliada": "Formado en 'Los Cebollitas', Diego Maradona debutó en Primera División en La Paternal el 20 de octubre de 1976 con 15 años, fue goleador en cinco torneos consecutivos de Primera y da nombre al estadio del club.",
+    "opciones": ["Diego Armando Maradona", "Claudio Daniel Borghi", "Juan Román Riquelme"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche formado en Argentinos Juniors fue figura absoluta del bicampeonato 1984-1985 y de la Copa Libertadores 1985, y luego director técnico campeón del Torneo Clausura 2010 con el club?",
+    "respuesta_resumida": "Claudio Daniel 'El Bichi' Borghi.",
+    "respuesta_ampliada": "Claudio Borghi deslumbró al mundo en la final de la Copa Intercontinental 1985 en Tokio frente a la Juventus de Michel Platini, conquistó el Mundial de México 1986 con Argentina y volvió como entrenador para darle al Bicho el título del Clausura 2010.",
+    "opciones": ["Claudio Daniel Borghi", "Fernando Redondo", "Esteban Cambiasso"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista central formado en Argentinos Juniors disputó 272 partidos oficiales en el club, conquistó la Copa Libertadores 1985 y fue campeón mundial con Argentina en México 1986?",
+    "respuesta_resumida": "Sergio Daniel 'El Checho' Batista.",
+    "respuesta_ampliada": "Surgido del Semillero del Mundo, Sergio Batista anotó el gol decisivo en la final del Campeonato Nacional de 1985 frente a Vélez Sarsfield y es el segundo jugador con más presencias oficiales en la historia del club.",
+    "opciones": ["Sergio Daniel Batista", "Fernando Redondo", "Néstor Ortigoza"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué elegante mediocampista central surgido de Argentinos Juniors debutó con 16 años en 1985 y brilló luego en el Real Madrid (ganando dos Champions League), Milan y la Selección Argentina?",
+    "respuesta_resumida": "Fernando Carlos Redondo.",
+    "respuesta_ampliada": "Fernando Redondo disputó 75 partidos oficiales en Argentinos Juniors entre 1985 y 1990 antes de emigrar a España.",
+    "opciones": ["Fernando Redondo", "Esteban Cambiasso", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Argentinos Juniors con 339 presencias?",
+    "respuesta_resumida": "Oscar Alfredo 'El Chiche' Di Stéfano (339 partidos oficiales entre 1953 y 1965).",
+    "respuesta_ampliada": "Oscar Di Stéfano fue capitán e ídolo histórico del club en las décadas de 1950 y 1960.",
+    "opciones": ["Oscar Alfredo Di Stéfano", "Sergio Batista", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero goleador argentino es el segundo máximo artillero histórico de Argentinos Juniors en Primera División con 89 goles oficiales?",
+    "respuesta_resumida": "Héctor Ingunza (89 goles oficiales en las décadas de 1940 y 1950).",
+    "respuesta_ampliada": "Héctor Ingunza lideró durante casi tres décadas la tabla histórica de goleadores del club hasta ser superado por Diego Maradona en 1980.",
+    "opciones": ["Héctor Ingunza", "Carlos Ereros", "Pedro Pablo Pasculli"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué genio del fútbol argentino se formó íntegramente en las divisiones inferiores de Argentinos Juniors hasta los 18 años antes de triunfar en Boca Juniors y regresar en 2014 para lograr el ascenso con el Bicho?",
+    "respuesta_resumida": "Juan Román Riquelme (regresó en 2014 disputando 18 partidos y anotando 5 goles decisivos para devolver a Argentinos Juniors a Primera División antes de su retiro).",
+    "respuesta_ampliada": "El regreso de Juan Román Riquelme en 2014 al club donde se formó fue uno de los gestos más emotivos del fútbol argentino.",
+    "opciones": ["Juan Román Riquelme", "Pablo Aimar", "Ariel Ortega"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero fue figura determinante en todos los títulos dorados de Argentinos Juniors entre 1984 y 1986 (Metropolitano 1984, Nacional 1985, Copa Libertadores 1985 y Copa Interamericana 1986)?",
+    "respuesta_resumida": "Enrique Bernardo Vidallé.",
+    "respuesta_ampliada": "Enrique Vidallé atajó penales decisivos ante Independiente en Avellaneda y ante América de Cali en Asunción en la Copa Libertadores 1985.",
+    "opciones": ["Enrique Vidallé", "Ubaldo Fillol", "Faryd Mondragón"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club fue capitán y eje futbolístico del Argentinos Juniors campeón del Torneo Clausura 2010?",
+    "respuesta_resumida": "Néstor Ezequiel Ortigoza.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de La Paternal, Néstor Ortigoza disputó más de 140 partidos oficiales en Argentinos Juniors antes de conquistar la Copa Libertadores con San Lorenzo y disputar el Mundial de 2010 con Paraguay.",
+    "opciones": ["Néstor Ortigoza", "Juan Mercier", "Sergio Batista"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero extremo formado en el club anotó el primer gol de Argentinos Juniors en la final de la Copa Intercontinental 1985 en Tokio y el gol del título en la Copa Interamericana 1986?",
+    "respuesta_resumida": "Carlos Alberto 'Carlitos' Ereros.",
+    "respuesta_ampliada": "Carlos Ereros fue pieza fundamental del tridente ofensivo junto a Claudio Borghi y José Antonio Castro.",
+    "opciones": ["Carlos Ereros", "Pedro Pablo Pasculli", "Silvano Espíndola"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero apodado 'Pepe' anotó el segundo gol de Argentinos Juniors en la final de la Copa Intercontinental 1985 frente a Juventus y el primer gol en la final del Nacional 1985?",
+    "respuesta_resumida": "José Antonio 'Pepe' Castro.",
+    "respuesta_ampliada": "José Antonio Castro se destacó por su velocidad y goles en partidos decisivos durante la era dorada de 1984-1986.",
+    "opciones": ["José Antonio Castro", "Carlos Ereros", "Miguel Ángel Gambier"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista central formado en Argentinos Juniors ganó el Mundial Sub-20 de Malasia 1997 y la Champions League 2010 con el Inter de Milán?",
+    "respuesta_resumida": "Esteban Matías 'El Cuchu' Cambiasso.",
+    "respuesta_ampliada": "Surgido del Semillero del Mundo, Esteban Cambiasso es uno de los futbolistas argentinos más ganadores de la historia.",
+    "opciones": ["Esteban Cambiasso", "Fernando Redondo", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Argentinos Juniors fue subcampeón mundial en Italia 1990 y disputó tres Copas América con la Selección Argentina?",
+    "respuesta_resumida": "Carlos Javier 'El Colorado' Mac Allister (padre de Alexis, Kevin y Francis Mac Allister, todos formados también en Argentinos Juniors).",
+    "respuesta_ampliada": "La familia Mac Allister es uno de los mayores símbolos históricos de pertenencia con Argentinos Juniors.",
+    "opciones": ["Carlos Javier Mac Allister", "Juan Pablo Sorín", "Diego Placente"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Argentinos Juniors ganó la Copa Libertadores 1996 con River Plate y fue capitán de la Selección Argentina en el Mundial de Alemania 2006?",
+    "respuesta_resumida": "Juan Pablo 'Juampi' Sorín (junto a Diego Placente, también surgido de La Paternal y mundialista en Corea-Japón 2002).",
+    "respuesta_ampliada": "Juan Pablo Sorín y Diego Placente surgieron de la cantera de Argentinos Juniors en la década de 1990.",
+    "opciones": ["Juan Pablo Sorín y Diego Placente", "Nicolás Tagliafico", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Argentinos Juniors fue capitán y autor del gol agónico ante Independiente en el título del Torneo Clausura 2010?",
+    "respuesta_resumida": "Matías Nicolás Caruzzo.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores del club, Matías Caruzzo disputó más de 160 partidos oficiales en Argentinos Juniors antes de jugar en Boca Juniors, San Lorenzo y la Selección Argentina.",
+    "opciones": ["Matías Caruzzo", "Juan Sabia", "José Luis Pavoni"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central acompañó a Néstor Ortigoza en el mediocampo campeón del Torneo Clausura 2010 y anotó el primer gol en la última fecha ante Huracán?",
+    "respuesta_resumida": "Juan Ignacio 'El Pichi' Mercier.",
+    "respuesta_ampliada": "Juan Mercier formó una sociedad inolvidable con Néstor Ortigoza tanto en el Argentinos campeón de 2010 como años después en San Lorenzo.",
+    "opciones": ["Juan Ignacio Mercier", "Emilio Commisso", "Mario Videla"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Argentinos Juniors anotó goles decisivos en el título del Clausura 2010 antes de brillar en México y la Selección Argentina?",
+    "respuesta_resumida": "Ismael 'El Chuco' Sosa (junto a Nicolás Blandi y Facundo Coria).",
+    "respuesta_ampliada": "Ismael Sosa anotó 9 goles en el Clausura 2010 siendo el máximo artillero del equipo campeón.",
+    "opciones": ["Ismael Sosa", "Gabriel Hauche", "Nicolás González"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino apodado 'El Demonio' brilló en Argentinos Juniors en dos etapas (2006-2009 y 2020-2021) anotando el gol del triunfo histórico en el Estadio Maracaná ante Fluminense?",
+    "respuesta_resumida": "Gabriel Agustín Hauche.",
+    "respuesta_ampliada": "Gabriel Hauche disputó más de 170 partidos oficiales y marcó más de 40 goles con la camiseta del Bicho.",
+    "opciones": ["Gabriel Hauche", "Gabriel Ávalos", "Damián Batallini"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista mendocino anotó el penal decisivo en la final de la Copa Libertadores 1985 en Asunción frente al América de Cali?",
+    "respuesta_resumida": "Mario Hernán Videla (junto a Emilio Commisso, autor de los goles en tiempo reglamentario en las finales de 1985).",
+    "respuesta_ampliada": "Mario Videla y Emilio Commisso fueron figuras indiscutidas del mediocampo campeón de América de 1985.",
+    "opciones": ["Mario Videla y Emilio Commisso", "Sergio Batista", "Claudio Borghi"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario formador de divisiones inferiores descubrió a Diego Armando Maradona en 1969 y dirigió a 'Los Cebollitas'?",
+    "respuesta_resumida": "Francis Gregorio Cornejo (acompañado históricamente por Ramón Maddoni en la captación y formación de talentos del Semillero del Mundo).",
+    "respuesta_ampliada": "Francis Cornejo y Ramón Maddoni moldearon a generaciones enteras de campeones mundiales en La Paternal.",
+    "opciones": ["Francis Cornejo y Ramón Maddoni", "José Pékerman", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero colombiano de selección nacional defendió el arco de Argentinos Juniors en dos ciclos (1993 y 1999-2000)?",
+    "respuesta_resumida": "Faryd Camilo Mondragón (junto a otros grandes arqueros colombianos como Oscar Córdoba en 1997).",
+    "respuesta_ampliada": "Tanto Faryd Mondragón como Oscar Córdoba tuvieron pasos recordados por el arco del Bicho en los años 90.",
+    "opciones": ["Faryd Mondragón y Oscar Córdoba", "René Higuita", "David Ospina"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero paraguayo anotó 47 goles oficiales en Argentinos Juniors entre 2020 y 2023 convirtiéndose en el máximo goleador moderno del club en el siglo XXI?",
+    "respuesta_resumida": "Gabriel Ávalos.",
+    "respuesta_ampliada": "Gabriel Ávalos fue el goleador del ciclo de Gabriel Milito y figura en las Copas Libertadores de 2021 y 2023.",
+    "opciones": ["Gabriel Ávalos", "Lucas Barrios", "Roque Santa Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central campeón del mundo en Argentina 1978 jugó en Argentinos Juniors conquistando el Metropolitano 1984, Nacional 1985 y Copa Libertadores 1985?",
+    "respuesta_resumida": "Jorge Mario Olguín (autor del gol de penal del título del Metropolitano 1984 frente a Temperley).",
+    "respuesta_ampliada": "Jorge Olguín aportó toda su jerarquía mundialista en la defensa campeona de América de 1985.",
+    "opciones": ["Jorge Olguín", "Daniel Passarella", "Alberto Tarantini"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en el club acompañó a Jorge Olguín en la zaga campeona de América de 1985?",
+    "respuesta_resumida": "José Luis 'El Tucu' Pavoni (junto a Carmelo Villalba y Adrián Domenech, capitán del equipo campeón de la Copa Libertadores 1985).",
+    "respuesta_ampliada": "Adrián Domenech levantó la Copa Libertadores de América en Asunción el 24 de octubre de 1985 como capitán del Bicho.",
+    "opciones": ["Adrián Domenech, José Luis Pavoni y Carmelo Villalba", "Matías Caruzzo", "Gabriel Milito"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué joven mediocampista formado en las divisiones inferiores de Argentinos Juniors fue capitán en la Copa Libertadores 2023 antes de pasar al Inter Miami de Lionel Messi?",
+    "respuesta_resumida": "Federico Redondo (hijo de Fernando Redondo, formado íntegramente en La Paternal al igual que su padre).",
+    "respuesta_ampliada": "Federico Redondo continuó la tradición familiar del Semillero del Mundo debutando en Primera en 2022 y jugando luego junto a Lionel Messi.",
+    "opciones": ["Federico Redondo", "Alexis Mac Allister", "Nicolás González"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Argentinos Juniors a conquistar la Copa Libertadores de América 1985, el Campeonato Nacional 1985 y la Copa Interamericana 1986?",
+    "respuesta_resumida": "José Yudica ('El Piojo').",
+    "respuesta_ampliada": "José Yudica asumió a principios de 1985 y potenció al máximo el fútbol ofensivo de aquel plantel histórico (Borghi, Batista, Vidallé, Domenech, Olguín, Commisso, Ereros y Castro), llevándolo a la cima de América y a la recordada final intercontinental frente a Juventus en Tokio.",
+    "opciones": ["José Yudica", "Roberto Saporiti", "Claudio Borghi"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador conquistó con Argentinos Juniors el Campeonato Metropolitano de 1984, el primer título de Primera División en la historia del club?",
+    "respuesta_resumida": "Roberto Marcos Saporiti.",
+    "respuesta_ampliada": "Bajo la conducción de Roberto Saporiti en 1984, Argentinos Juniors desplegó un juego asociado brillante y se consagró campeón el 23 de diciembre de 1984 tras vencer 1-0 a Temperley en La Paternal.",
+    "opciones": ["Roberto Saporiti", "José Yudica", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué máximo ídolo surgido del club regresó como director técnico para conducir a Argentinos Juniors a conquistar el Torneo Clausura 2010?",
+    "respuesta_resumida": "Claudio Daniel 'El Bichi' Borghi.",
+    "respuesta_ampliada": "Campeón de América como jugador en 1985, Claudio Borghi dirigió al Bicho entre 2009 y 2010 implementando un esquema 3-4-1-2 ofensivo que coronó al equipo campeón el 16 de mayo de 2010 frente a Huracán (y volvió en 2014 para lograr el ascenso con Juan Román Riquelme en el plantel).",
+    "opciones": ["Claudio Daniel Borghi", "Sergio Batista", "Fernando Redondo"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista de la Selección Argentina dirigió a Argentinos Juniors entre 2021 y 2023 protagonizando destacadas campañas en las Copas Libertadores de 2021 y 2023?",
+    "respuesta_resumida": "Gabriel Alejandro Milito.",
+    "respuesta_ampliada": "Durante más de dos años y medio en La Paternal, Gabriel Milito consolidó un estilo de posesión y presión alta con el que Argentinos venció a Fluminense en el Maracaná (2021) y a Corinthians en São Paulo (2023).",
+    "opciones": ["Gabriel Milito", "Gabriel Heinze", "Pablo Guede"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en la temporada 2016/17 logrando el título de la Primera B Nacional y el ascenso a Primera División con un fútbol muy elogiado?",
+    "respuesta_resumida": "Gabriel Iván Heinze.",
+    "respuesta_ampliada": "Gabriel Heinze promovió y potenció a jóvenes talentos del club como Alexis Mac Allister, Nicolás González, Esteban Rolón y Damián Batallini, ganando el campeonato con 88 puntos.",
+    "opciones": ["Gabriel Heinze", "Néstor Gorosito", "Diego Dabove"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en la época en que debutó y brilló Diego Armando Maradona entre 1976 y 1980?",
+    "respuesta_resumida": "Juan Carlos Montes (quien hizo debutar oficialmente a Diego Maradona el 20 de octubre de 1976) y Miguel Ángel 'El Zurdo' López (conductor del subcampeonato del Metropolitano 1980).",
+    "respuesta_ampliada": "Juan Carlos Montes quedó en la historia universal del fútbol por darle ingreso a Diego Maradona con 15 años frente a Talleres de Córdoba.",
+    "opciones": ["Juan Carlos Montes y Miguel Ángel López", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué maestro del fútbol argentino dirigió a Argentinos Juniors en 1960 cuando el equipo peleó el campeonato de Primera División hasta la última fecha?",
+    "respuesta_resumida": "Carlos Desiderio Peucelle (histórico integrante de 'La Máquina' de River Plate y mentor de la escuela de toque del fútbol argentino).",
+    "respuesta_ampliada": "Carlos Peucelle dejó una huella estética profunda en La Paternal en 1960.",
+    "opciones": ["Carlos Peucelle", "Osvaldo Zubeldía", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en 2019 y 2020 logrando el subcampeonato de la Superliga 2019/20 y clasificando al club a la Copa Libertadores 2021?",
+    "respuesta_resumida": "Diego Omar Dabove.",
+    "respuesta_ampliada": "Bajo la conducción de Diego Dabove, Argentinos Juniors lideró gran parte de la Superliga 2019/20 y regresó a la Copa Libertadores tras una década.",
+    "opciones": ["Diego Dabove", "Alfredo Berti", "Pablo Guede"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en la temporada 1996/97 conquistando el campeonato de Primera B Nacional y devolviendo al club a Primera División?",
+    "respuesta_resumida": "Osvaldo 'Chiche' Sosa (entrenador muy identificado con La Paternal, dirigió al Bicho en varias etapas entre los años 70, 80 y 90).",
+    "respuesta_ampliada": "Osvaldo Sosa devolvió a Argentinos Juniors a Primera División en 1997 tras una temporada en el ascenso.",
+    "opciones": ["Osvaldo 'Chiche' Sosa", "Reinaldo Merlo", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Argentinos Juniors entre 2007 y 2008 alcanzando las semifinales de la Copa Sudamericana 2008?",
+    "respuesta_resumida": "Néstor Raúl 'Pipo' Gorosito.",
+    "respuesta_ampliada": "En la Copa Sudamericana 2008 Néstor Gorosito condujo a Argentinos Juniors hasta semifinales (eliminado por Estudiantes de La Plata) tras dejar en el camino a San Lorenzo, San Luis de México y Palmeiras de Brasil.",
+    "opciones": ["Néstor Gorosito", "Ricardo Caruso Lombardi", "Pedro Troglio"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en el Torneo Apertura 2011 cuando el equipo finalizó quinto con 30 puntos?",
+    "respuesta_resumida": "Pedro Antonio Troglio (campeón mundial como jugador en 1986/subcampeón en 1990, dirigió a Argentinos entre 2010 y 2011).",
+    "respuesta_ampliada": "Pedro Troglio tuvo un paso destacado por La Paternal tras el título de Claudio Borghi.",
+    "opciones": ["Pedro Troglio", "Diego Simeone", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en la temporada 2017/18 realizando una gran campaña en Primera División tras el ascenso de Gabriel Heinze?",
+    "respuesta_resumida": "Alfredo Jesús Berti.",
+    "respuesta_ampliada": "Bajo la dirección técnica de Alfredo Berti, Argentinos Juniors logró triunfos recordados ante Boca Juniors y Racing Club en La Paternal.",
+    "opciones": ["Alfredo Berti", "Gabriel Milito", "Pablo Guede"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Argentinos Juniors entre 2023 y 2024 alcanzando las semifinales de la Copa de la Liga Profesional 2024?",
+    "respuesta_resumida": "Pablo Adrián Guede.",
+    "respuesta_ampliada": "Pablo Guede mantuvo la propuesta ofensiva del Bicho llevándolo entre los cuatro mejores del torneo nacional en 2024.",
+    "opciones": ["Pablo Guede", "Ricardo Zielinski", "Julio César Falcioni"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en la temporada 1982/83 sentando las bases tácticas del equipo que luego sería campeón en 1984 y 1985?",
+    "respuesta_resumida": "Ángel Tulio Zof (el maestro rosarino dirigió a Argentinos Juniors en 1982-1983 consolidando a Claudio Borghi, Sergio Batista y Mario Videla).",
+    "respuesta_ampliada": "Ángel Tulio Zof implantó el juego asociado que luego coronaron Roberto Saporiti y José Yudica.",
+    "opciones": ["Ángel Tulio Zof", "Carlos Bilardo", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club dirigió a Argentinos Juniors en la década de 1990 potenciando a juveniles como Juan Pablo Sorín, Esteban Cambiasso y Diego Placente?",
+    "respuesta_resumida": "Carlos Fren (histórico mediocampista de Argentinos en los años 70, dirigió al club en 1994-1995) y Jorge Olguín.",
+    "respuesta_ampliada": "Carlos Fren fue compañero de Diego Maradona en Argentinos Juniors y luego técnico en La Paternal.",
+    "opciones": ["Carlos Fren y Jorge Olguín", "Diego Maradona", "Fernando Redondo"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a José Yudica en la conquista de la Copa Libertadores 1985 y la final ante Juventus en Tokio?",
+    "respuesta_resumida": "Profesor Ricardo Echevarría (junto a Osvaldo Crosta como ayudante de campo).",
+    "respuesta_ampliada": "El despliegue físico durante los 120 minutos en Tokio ante la Juventus fue uno de los aspectos más elogiados de aquel plantel.",
+    "opciones": ["Profesor Ricardo Echevarría y Osvaldo Crosta", "Profesor Luis María Bonini", "Profesor Javier Valdecantos"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en el Torneo Clausura 2004 logrando el ascenso desde la Primera B Nacional tras vencer en la Promoción a Talleres de Córdoba?",
+    "respuesta_resumida": "Sergio 'El Checho' Batista (ídolo como jugador en 1985, regresó como entrenador para devolver al Bicho a Primera División en julio de 2004).",
+    "respuesta_ampliada": "Bajo la conducción de Sergio Batista, Argentinos venció 2-1 tanto en Buenos Aires como en Córdoba a Talleres para ascender en 2004.",
+    "opciones": ["Sergio Batista", "Claudio Borghi", "Néstor Gorosito"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en el campeonato de Primera B de 1955 cuando el diario Clarín bautizó al equipo como 'Los Bichos Colorados'?",
+    "respuesta_resumida": "Francisco Fandiño.",
+    "respuesta_ampliada": "Con Francisco Fandiño en el banco, Argentinos regresó a Primera División en 1955 tras 18 años en el ascenso.",
+    "opciones": ["Francisco Fandiño", "Roberto Saporiti", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico argentino asumió la dirección técnica de Argentinos Juniors para la temporada 2025?",
+    "respuesta_resumida": "Nicolás Diez (exfutbolista surgido de Argentinos Juniors y ayudante de campo de Sebastián Beccacece y Jorge Sampaoli, asumió en 2025).",
+    "respuesta_ampliada": "Formado en las divisiones inferiores del club y campeón mundial Sub-20 en 1997, Nicolás Diez regresó a La Paternal como entrenador principal.",
+    "opciones": ["Nicolás Diez", "Carlos Bianchi", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club dirigió a Argentinos Juniors en 2013 logrando salvar al equipo del descenso con una recordada campaña?",
+    "respuesta_resumida": "Ricardo Caruso Lombardi (dirigió a Argentinos en 2007 y 2013, logrando triunfos clave para mantener la categoría).",
+    "respuesta_ampliada": "Ricardo Caruso Lombardi también jugó en Argentinos Juniors en los años 80 antes de dirigirlo en Primera División.",
+    "opciones": ["Ricardo Caruso Lombardi", "Américo Gallego", "Ramón Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en 1988-1989 potenciando a Fernando Redondo y Carlos Mac Allister?",
+    "respuesta_resumida": "Nito Veiga / Fernando Areán.",
+    "respuesta_ampliada": "A fines de los años 80 Argentinos continuó nutriendo al fútbol mundial con joyas de su cantera.",
+    "opciones": ["Nito Veiga y Fernando Areán", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón del mundo en 1986 dirigió a Argentinos Juniors en el Torneo Apertura 2005?",
+    "respuesta_resumida": "Gregorio Pérez (uruguayo) y Adrián Domenech (el capitán campeón de la Copa Libertadores 1985, quien también dirigió al primer equipo y coordinó las inferiores).",
+    "respuesta_ampliada": "Adrián Domenech dedicó décadas de su vida a Argentinos Juniors tanto dentro de la cancha como en la dirección técnica y formativa.",
+    "opciones": ["Adrián Domenech y Gregorio Pérez", "Oscar Ruggeri", "Jorge Valdano"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Argentinos Juniors en el Torneo Nacional de 1979 cuando Diego Maradona anotó 26 goles en el año?",
+    "respuesta_resumida": "Miguel Ángel 'El Zurdo' López (exdefensor multicampeón con Independiente, condujo el brillante equipo de 1979-1980).",
+    "respuesta_ampliada": "Con Miguel Ángel López en el banco, Argentinos fue subcampeón del Metropolitano 1980.",
+    "opciones": ["Miguel Ángel López", "José Yudica", "Roberto Saporiti"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Claudio Borghi en la conquista del Torneo Clausura 2010?",
+    "respuesta_resumida": "Profesor Hernán Torres (junto a Adrián Domenech como ayudante de campo).",
+    "respuesta_ampliada": "La dupla técnica Borghi-Domenech reunió nuevamente a dos héroes de la Copa Libertadores 1985 para ganar el título de 2010.",
+    "opciones": ["Profesor Hernán Torres y Adrián Domenech", "Profesor Jorge Castelli", "Profesor Ricardo Pizzarotti"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exigencia futbolística histórica plantea la hinchada de Argentinos Juniors a cada director técnico que asume en La Paternal?",
+    "respuesta_resumida": "Respetar el estilo histórico de buen juego asociado, protagonismo ofensivo y promoción permanente de juveniles del Semillero del Mundo.",
+    "respuesta_ampliada": "En La Paternal la identidad estética es un patrimonio irrenunciable transmitido de generación en generación.",
+    "opciones": ["Buen juego asociado, protagonismo ofensivo y promoción del Semillero del Mundo", "Jugar únicamente al pelotazo defensivo", "No utilizar jugadores juveniles"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos títulos internacionales oficiales organizados por CONMEBOL y Concacaf conquistó Argentinos Juniors en su historia?",
+    "respuesta_resumida": "2 títulos internacionales oficiales (la Copa Libertadores de América 1985 y la Copa Interamericana 1986).",
+    "respuesta_ampliada": "Además de esas dos conquistas internacionales oficiales, disputó la memorable final de la Copa Intercontinental 1985 en Tokio frente a la Juventus de Italia.",
+    "opciones": ["2 títulos internacionales oficiales (Copa Libertadores 1985 y Copa Interamericana 1986)", "Ningún título internacional", "7 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año debutó Argentinos Juniors en competiciones internacionales oficiales y qué logró en esa primera participación?",
+    "respuesta_resumida": "Debutó en 1985 en la Copa Libertadores de América y se consagró campeón en su primera participación histórica tras vencer al América de Cali en la final.",
+    "respuesta_ampliada": "Bajo la conducción de José Yudica, el Bicho eliminó en primera fase a Ferro Carril Oeste, Fluminense y Vasco da Gama, luego dejó atrás a Independiente y Blooming de Bolivia en semifinales, y levantó la copa en Asunción.",
+    "opciones": ["En 1985, consagrándose campeón de la Copa Libertadores en su debut", "En 1966, cayendo en primera ronda", "En 2010, en la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se resolvió la final de la Copa Libertadores 1985 entre Argentinos Juniors y América de Cali de Colombia?",
+    "respuesta_resumida": "Argentinos Juniors ganó 1-0 en Buenos Aires (gol de Emilio Commisso), América de Cali ganó 1-0 en Cali y en el tercer partido desempate disputado el 24 de octubre de 1985 en Asunción empataron 1-1 (gol de Emilio Commisso), imponiéndose el Bicho 5-4 en los penales.",
+    "respuesta_ampliada": "En la tanda decisiva en el Estadio Defensores del Chaco, Enrique Vidallé atajó el disparo de Antony de Ávila y Mario Videla convirtió el penal del título.",
+    "opciones": ["1-0 en Buenos Aires, 0-1 en Cali y triunfo 5-4 por penales en Asunción tras empatar 1-1", "Goleó 4-0 en ambos encuentros", "Ganó por sorteo de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista de Argentinos Juniors anotó los dos goles en tiempo reglamentario del equipo en las finales de la Copa Libertadores 1985 (en Buenos Aires y en Asunción)?",
+    "respuesta_resumida": "Emilio Nicolás Commisso.",
+    "respuesta_ampliada": "Emilio Commisso convirtió el 1-0 en el partido de ida en el Estadio Monumental y abrió el marcador en el tercer encuentro decisivo en Asunción.",
+    "opciones": ["Emilio Commisso", "Claudio Borghi", "Sergio Batista"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo conquistó Argentinos Juniors su segundo título internacional oficial en la Copa Interamericana 1986?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante al Defence Force de Trinidad y Tobago (campeón de la Concacaf) en partido único disputado el 10 de diciembre de 1986 en Puerto España con gol de Carlos Ereros.",
+    "respuesta_ampliada": "Con esa conquista en el Caribe, el Bicho cerró el ciclo dorado internacional de mediados de los años 80.",
+    "opciones": ["Venció 1-0 a Defence Force en Puerto España (Trinidad y Tobago)", "Goleó 5-0 a América de México", "Ganó por penales en Miami"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué ocurrió el 8 de diciembre de 1985 en el Estadio Nacional de Tokio en la final de la Copa Intercontinental entre Juventus y Argentinos Juniors?",
+    "respuesta_resumida": "Empataron 2 a 2 en los 120 minutos (goles de Carlos Ereros y José Antonio Castro para Argentinos Juniors; Michel Platini de penal y Michael Laudrup para Juventus) y el equipo italiano se impuso 4-2 en la tanda de penales.",
+    "respuesta_ampliada": "La exhibición futbolística de Claudio Borghi y todo el equipo de José Yudica en Tokio es considerada por la prensa mundial como una de las mejores actuaciones de un club sudamericano en la Copa Intercontinental.",
+    "opciones": ["Empataron 2-2 en 120 minutos y Juventus ganó 4-2 por penales", "Juventus ganó 5-0", "Argentinos Juniors ganó 3-0"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Argentinos Juniors?",
+    "respuesta_resumida": "En 5 ediciones (1985, 1986, 2011, 2021 y 2023).",
+    "respuesta_ampliada": "Fue campeón en 1985, semifinalista en 1986 y alcanzó los octavos de final tanto en 2021 como en 2023.",
+    "opciones": ["5 ediciones (1985, 1986, 2011, 2021 y 2023)", "1 sola edición", "16 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Argentinos Juniors en competiciones internacionales oficiales?",
+    "respuesta_resumida": "Carlos Alberto 'Carlitos' Ereros (con 7 goles internacionales oficiales en Copa Libertadores, Copa Intercontinental y Copa Interamericana).",
+    "respuesta_ampliada": "Carlos Ereros anotó goles clave en la fase final de la Libertadores 1985, en la Intercontinental ante Juventus y en la Copa Interamericana 1986.",
+    "opciones": ["Carlos Ereros (7 goles internacionales)", "Diego Maradona (12 goles)", "Juan Román Riquelme (9 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Argentinos Juniors en la Copa Sudamericana?",
+    "respuesta_resumida": "Semifinales en la Copa Sudamericana 2008 (eliminado por Estudiantes de La Plata tras haber dejado en el camino a San Lorenzo, San Luis de México y Palmeiras de Brasil).",
+    "respuesta_ampliada": "En aquella edición el Bicho venció 1-0 como visitante a Palmeiras en Brasil y 2-0 en La Paternal.",
+    "opciones": ["Semifinales en 2008", "Campeón en 2010", "Subcampeón en 2021"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Argentinos Juniors?",
+    "respuesta_resumida": "En 7 ediciones (2008, 2010, 2011, 2012, 2019, 2020 y 2024).",
+    "respuesta_ampliada": "Su mejor campaña fue alcanzar las semifinales en 2008 bajo la conducción de Néstor Gorosito.",
+    "opciones": ["7 ediciones", "1 sola edición", "19 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable hazaña internacional logró Argentinos Juniors en el Estadio Maracaná de Río de Janeiro en abril de 2021 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante al Fluminense FC el 28 de abril de 2021 con gol de Gabriel Hauche.",
+    "respuesta_ampliada": "Con ese triunfo en el Maracaná y victorias ante Nacional de Uruguay y Atlético Nacional de Colombia, el Bicho ganó invicto las primeras jornadas de su grupo.",
+    "opciones": ["1 a 0 ante Fluminense en el Estadio Maracaná con gol de Gabriel Hauche", "Perdió 6 a 0", "Empató 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué otro gigante brasileño fue derrotado como visitante por Argentinos Juniors en São Paulo en abril de 2023 por Copa Libertadores?",
+    "respuesta_resumida": "Corinthians (victoria 1-0 de Argentinos Juniors en el Neo Química Arena de São Paulo el 19 de abril de 2023 con gol de cabeza de Javier Cabrera).",
+    "respuesta_ampliada": "Argentinos Juniors se convirtió en uno de los pocos equipos argentinos en ganar en el siglo XXI tanto en el Maracaná como en casa de Corinthians por Copa Libertadores.",
+    "opciones": ["Corinthians en São Paulo (1-0 en abril de 2023)", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue eliminado por Argentinos Juniors en los cuartos de final de la Copa Sudamericana 2008?",
+    "respuesta_resumida": "Sociedade Esportiva Palmeiras (victoria 1-0 de Argentinos Juniors en el Estadio Parque Antarctica de São Paulo con gol de Sergio Escudero y triunfo 2-0 en La Paternal con goles de Gabriel Hauche y Nicolás Pavlovich, global 3-0).",
+    "respuesta_ampliada": "El Bicho ganó ambos encuentros frente a Palmeiras para meterse en las semifinales continentales de 2008.",
+    "opciones": ["Palmeiras de Brasil (global 3-0)", "São Paulo FC", "Cruzeiro"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue derrotado 2-1 como visitante por Argentinos Juniors en el Estadio Maracaná en la primera fase de la Copa Libertadores 1985?",
+    "respuesta_resumida": "Vasco da Gama de Río de Janeiro (victoria 2-1 de Argentinos Juniors en el Maracaná el 6 de agosto de 1985 con goles de Pedro Pablo Pasculli y Jorge Olguín).",
+    "respuesta_ampliada": "Desde su debut en 1985 hasta 2021, el Estadio Maracaná fue escenario de victorias memorables para el Bicho.",
+    "opciones": ["Vasco da Gama (2-1 en el Maracaná en 1985)", "Botafogo", "Grêmio"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo mexicano sufrió una derrota 4-2 en La Paternal frente a Argentinos Juniors en la Copa Libertadores 2011?",
+    "respuesta_resumida": "Club América de México (victoria 3-1 de Argentinos Juniors el 24 de febrero de 2011 en el Estadio Diego Armando Maradona con dos goles de Santiago Salcedo y uno de Cristian Sánchez Prette).",
+    "respuesta_ampliada": "Aquella noche en La Paternal el Bicho superó ampliamente al conjunto mexicano.",
+    "opciones": ["Club América de México (3-1 en La Paternal)", "Chivas de Guadalajara", "Tigres UANL"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Supercopa Sudamericana (torneo exclusivo para campeones de Copa Libertadores) participó Argentinos Juniors?",
+    "respuesta_resumida": "En 9 ediciones consecutivas (desde la edición inaugural de 1988 hasta 1996, alcanzando las semifinales en 1989).",
+    "respuesta_ampliada": "Su condición de campeón de la Copa Libertadores 1985 le otorgó el privilegio de disputar este certamen de élite.",
+    "opciones": ["9 ediciones consecutivas (1988-1996, semifinalista en 1989)", "Ninguna edición", "1 sola edición"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Argentinos Juniors en las semifinales de la Copa Libertadores 1986 (donde el Bicho ingresó directamente en semifinales como campeón vigente)?",
+    "respuesta_resumida": "River Plate (empataron 0-0 en el primer partido, River ganó 2-0 el segundo y empataron 1-1 en el tercer encuentro desempate en el Estadio José Amalfitani avanzando River por diferencia de gol).",
+    "respuesta_ampliada": "Ese equipo de River Plate terminaría ganando aquella Copa Libertadores 1986.",
+    "opciones": ["River Plate", "Boca Juniors", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordada gira mundial realizó Argentinos Juniors con Diego Armando Maradona en 1980?",
+    "respuesta_resumida": "Realizó giras internacionales por Europa, Asia y América enfrentando a grandes clubes como Napoli, Valencia, Arsenal y seleccionados nacionales con Diego Maradona como atracción mundial.",
+    "respuesta_ampliada": "En cada ciudad que visitaba, el joven Maradona deslumbraba al público internacional con la camiseta roja de Argentinos.",
+    "opciones": ["Giras internacionales por Europa, Asia y América con Diego Maradona en 1980", "Nunca salió de Buenos Aires antes de 2020", "Participó en los Juegos Olímpicos de Invierno"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Argentinos Juniors en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "3 a 0 frente a Liverpool de Uruguay (en la Copa Libertadores 2023 en La Paternal) y 3 a 1 frente a América de México (2011) y Fluminense (1985).",
+    "respuesta_ampliada": "En el 3-0 frente a Liverpool de Uruguay en junio de 2023 brillaron Luciano Gondou, Federico Redondo y Gabriel Ávalos.",
+    "opciones": ["3 a 0 ante Liverpool de Uruguay (2023) y 3 a 1 ante América de México (2011)", "8 a 0 ante Real Madrid", "7 a 0 ante Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero paraguayo anotó goles clave para Argentinos Juniors en las Copas Libertadores de 2021 y 2023?",
+    "respuesta_resumida": "Gabriel Ávalos.",
+    "respuesta_ampliada": "Gabriel Ávalos fue el referente goleador del club en sus últimas participaciones continentales.",
+    "opciones": ["Gabriel Ávalos", "Roque Santa Cruz", "Nelson Haedo Valdez"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Argentinos Juniors en el histórico triunfo en el Maracaná ante Fluminense en 2021?",
+    "respuesta_resumida": "Lucas Chaves (formado en las divisiones inferiores del club).",
+    "respuesta_ampliada": "Lucas Chaves tuvo actuaciones sobresalientes en toda la Copa Libertadores 2021.",
+    "opciones": ["Lucas Chaves", "Enrique Vidallé", "Faryd Mondragón"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano fue derrotado por Argentinos Juniors tanto en Colombia (2-0 en Pereira) como en Buenos Aires (1-0) en la Copa Libertadores 2021?",
+    "respuesta_resumida": "Atlético Nacional de Medellín.",
+    "respuesta_ampliada": "Con esos dos triunfos ante el bicampeón colombiano, Argentinos Juniors aseguró el primer lugar de su grupo en 2021.",
+    "opciones": ["Atlético Nacional de Medellín", "Millonarios", "Junior de Barranquilla"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional única posee Argentinos Juniors respecto a la Copa Libertadores de América?",
+    "respuesta_resumida": "Es uno de los pocos clubes sudamericanos que conquistó la Copa Libertadores de América en su primera participación histórica (1985) y derrotó en ella a los tres campeones argentinos vigentes de la época (Ferro, Independiente y el bicampeón del mundo).",
+    "respuesta_ampliada": "La conquista de 1985 es una de las gestas más admiradas de la historia del torneo.",
+    "opciones": ["Ganó la Copa Libertadores en su primera participación histórica en 1985", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano fue eliminado por Argentinos Juniors en Santa Cruz de la Sierra en las semifinales de la Copa Libertadores 1985?",
+    "respuesta_resumida": "Club Blooming de Bolivia (empate 2-2 en Buenos Aires y victoria 2-1 de Argentinos Juniors en Santa Cruz de la Sierra).",
+    "respuesta_ampliada": "Ese triunfo en Bolivia junto a la victoria 2-1 sobre Independiente en Avellaneda le dio el pase a la final de 1985.",
+    "opciones": ["Club Blooming de Bolivia", "Bolívar", "The Strongest"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase resume el legado internacional de Argentinos Juniors en el mundo del fútbol?",
+    "respuesta_resumida": "«Campeón de América en 1985, campeón Interamericano en 1986 y protagonista de la mejor final Intercontinental de Tokio».",
+    "respuesta_ampliada": "La estrella dorada de la Copa Libertadores 1985 luce orgullosa sobre el escudo de La Paternal.",
+    "opciones": ["Campeón de América en 1985 y protagonista de la final de Tokio", "Nunca jugó fuera de Argentina", "Disputó la final del Mundial de Rugby"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Argentinos Juniors y sus simpatizantes en todo el mundo?",
+    "respuesta_resumida": "«Los Bichos Colorados» (o 'El Bicho') y «El Semillero del Mundo».",
+    "respuesta_ampliada": "El apodo 'Los Bichos Colorados' nació en el diario Clarín en 1955 tras el ascenso a Primera División, mientras que 'El Semillero del Mundo' refleja su inigualable historia formando genios como Diego Maradona, Fernando Redondo, Juan Román Riquelme, Esteban Cambiasso y Alexis Mac Allister.",
+    "opciones": ["Los Bichos Colorados / El Semillero del Mundo", "El Taladro / El Decano", "Los Sabaleros / Rojinegros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada de Argentinos Juniors?",
+    "respuesta_resumida": "«La Banda de La Paternal» (y el pueblo bicho).",
+    "respuesta_ampliada": "Con fuerte sentido de pertenencia en el barrio porteño de La Paternal, ocupa tradicionalmente la tribuna popular local de calle Boyacá.",
+    "opciones": ["La Banda de La Paternal", "La Guardia Imperial", "La Barra 14"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la escuela futbolística y cultural que defiende Argentinos Juniors desde 1904?",
+    "respuesta_resumida": "«En La Paternal no solo importa ganar, importa jugar bien» (la escuela histórica del toque, la gambeta y el talento formado en el club).",
+    "respuesta_ampliada": "Este legado estético fue transmitido por maestros como Carlos Peucelle, Francis Cornejo, Ángel Tulio Zof, José Yudica, Claudio Borghi y Gabriel Milito.",
+    "opciones": ["En La Paternal importa jugar bien y formar talento propio", "Ganar de cualquier manera sin tocar la pelota", "El Paladar Negro de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cantante y músico argentino de rock y tango, autor de obras emblemáticas de la música porteña y nacido en La Paternal, es símbolo cultural del barrio?",
+    "respuesta_resumida": "Osvaldo Pugliese (el maestro del tango vivió y compuso gran parte de su obra en Villa Crespo/La Paternal, barrios fundacionales del club) y músicos contemporáneos hinchas confesos del Bicho como Ciro Pertusi (Attaque 77) y referentes del rock barrial porteño.",
+    "respuesta_ampliada": "La identidad tanguera y rockera de La Paternal y Villa Crespo está íntimamente ligada a la historia social del club.",
+    "opciones": ["Referentes del tango y el rock porteño vinculados a La Paternal y Villa Crespo", "Elvis Presley", "Frank Sinatra"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso periodista, escritor y conductor argentino es uno de los hinchas más reconocidos y apasionados de Argentinos Juniors?",
+    "respuesta_resumida": "Alejandro Apo (junto al relator y periodista deportivo Walter Nelson / el actor Ernesto Claudio / el escritor Eduardo Sacheri en sus crónicas sobre el Semillero del Mundo).",
+    "respuesta_ampliada": "Alejandro Apo difundió permanentemente en la radio y la literatura futbolera la mística del Semillero del Mundo.",
+    "opciones": ["Alejandro Apo y referentes del periodismo y la cultura argentina", "Julio Verne", "William Shakespeare"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto del barrio de La Paternal es el epicentro tradicional de los festejos de los hinchas de Argentinos Juniors?",
+    "respuesta_resumida": "La esquina de Avenida San Martín y Juan Agustín García (y el cruce de Boyacá y Juan Agustín García frente al Estadio Diego Armando Maradona).",
+    "respuesta_ampliada": "Tanto en los títulos de 1984 y 1985 como en el Clausura 2010, multitudes rojas y blancas colmaron Avenida San Martín y Juan Agustín García.",
+    "opciones": ["Avenida San Martín y Juan Agustín García (La Paternal)", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra el aniversario de fundación de Argentinos Juniors cada año?",
+    "respuesta_resumida": "El 15 de agosto.",
+    "respuesta_ampliada": "Cada 15 de agosto se celebran actos conmemorativos, caravanas barriales y homenajes a los fundadores de 1904 en La Paternal.",
+    "opciones": ["15 de agosto", "20 de octubre", "24 de octubre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Argentinos Juniors como el día del debut del más grande jugador de todos los tiempos en su cancha?",
+    "respuesta_resumida": "El 20 de octubre (en conmemoración del debut oficial de Diego Armando Maradona en Primera División el 20 de octubre de 1976 frente a Talleres de Córdoba).",
+    "respuesta_ampliada": "Cada 20 de octubre se realizan homenajes en el Estadio Diego Armando Maradona y en el Museo El Templo del Fútbol.",
+    "opciones": ["20 de octubre (debut de Diego Maradona en 1976)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Argentinos Juniors?",
+    "respuesta_resumida": "Camiseta blanca con detalles rojos (o camiseta blanca con banda diagonal roja, utilizada también en la histórica final intercontinental de 1985 en Tokio).",
+    "respuesta_ampliada": "La camiseta blanca con banda roja es un diseño de culto para los hinchas del Bicho.",
+    "opciones": ["Camiseta blanca con detalles rojos o banda diagonal roja", "Camiseta verde y negra a cuadros", "Camiseta amarilla fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elemento compone el escudo oficial de la Asociación Atlética Argentinos Juniors?",
+    "respuesta_resumida": "Un escudo circular de fondo rojo con borde blanco que contiene en su centro las siglas 'A.A.A.J.' en blanco y está coronado por cinco estrellas doradas que representan sus títulos oficiales de Primera División e internacionales.",
+    "respuesta_ampliada": "Las cinco estrellas sobre el escudo simbolizan el Metropolitano 1984, Nacional 1985, Copa Libertadores 1985, Copa Interamericana 1986 y Clausura 2010.",
+    "opciones": ["Escudo circular rojo con siglas A.A.A.J. y cinco estrellas doradas", "Un triángulo azul y amarillo", "Un cuadrado verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó inmortalizado en Argentinos Juniors por Diego Armando Maradona durante su etapa goleadora entre 1976 y 1980?",
+    "respuesta_resumida": "El número 10 (tras haber debutado en octubre de 1976 con la camiseta número 16).",
+    "respuesta_ampliada": "Con la camiseta número 10 roja de Argentinos Juniors, Diego Maradona anotó 116 goles oficiales.",
+    "opciones": ["El número 10 (debutando con el 16)", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó Fernando Redondo durante su etapa formativa y profesional en Argentinos Juniors?",
+    "respuesta_resumida": "El número 5.",
+    "respuesta_ampliada": "La camiseta número 5 es un símbolo histórico del Semillero del Mundo (usada por Sergio Batista, Fernando Redondo, Esteban Cambiasso, Néstor Ortigoza y Federico Redondo).",
+    "opciones": ["El número 5", "El número 1", "El número 11"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Argentinos Juniors suena en cada partido en el Estadio Diego Armando Maradona?",
+    "respuesta_resumida": "«Yo soy del Bicho, soy de La Paternal...» / «Dale Bicho, que tenemos que ganar, esta hinchada loca no te deja de alentar...».",
+    "respuesta_ampliada": "La cercanía de las tribunas del Estadio Diego Armando Maradona potencia el canto barrial en cada encuentro.",
+    "opciones": ["Yo soy del Bicho, soy de La Paternal", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué museo histórico creado por socios e hinchas de Argentinos Juniors es visitado por turistas de todo el mundo en La Paternal?",
+    "respuesta_resumida": "El Museo 'El Templo del Fútbol' (ubicado en calle Gavilán 2151, debajo de las plateas del estadio, declarado de Interés Cultural y Turístico por la Legislatura Porteña).",
+    "respuesta_ampliada": "Exhibe camisetas originales de Diego Maradona, trofeos originales y la historia completa de Los Cebollitas.",
+    "opciones": ["Museo 'El Templo del Fútbol'", "Museo Granate", "Museo de la Pasión Boquense"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Argentinos Juniors?",
+    "respuesta_resumida": "El Bicho Colorado (una figura simpática roja que homenajea el apodo nacido en 1955).",
+    "respuesta_ampliada": "El Bicho Colorado acompaña al equipo y a los niños en el Estadio Diego Armando Maradona.",
+    "opciones": ["El Bicho Colorado", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué casa histórica del barrio de La Paternal fue declarada Museo y Monumento Histórico Nacional por haber sido el primer hogar propio de Diego Armando Maradona en 1978?",
+    "respuesta_resumida": "La casa de calle Lascano 2257 ('La Casa de D10S'), entregada por Argentinos Juniors a la familia Maradona en 1978 y convertida hoy en museo abierto al público.",
+    "respuesta_ampliada": "Conserva el mobiliario original de fines de los años 70 y es parada obligada en el circuito maradoniano de La Paternal.",
+    "opciones": ["La Casa de D10S (calle Lascano 2257, La Paternal)", "La Casa Rosada", "El Cabildo de Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur y federado además del fútbol tiene gran desarrollo en el Polideportivo Las Malvinas de Argentinos Juniors?",
+    "respuesta_resumida": "El futsal, el balonmano (handball), el básquetbol, el vóley, el patín artístico, el tenis y la natación.",
+    "respuesta_ampliada": "El Polideportivo Las Malvinas es el centro social y deportivo más importante del barrio de La Paternal.",
+    "opciones": ["Futsal, balonmano, básquetbol, vóley, tenis y natación", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué camiseta conmemorativa especial utilizó Argentinos Juniors en 2020-2021 para homenajear eternamente a Diego Armando Maradona?",
+    "respuesta_resumida": "Una camiseta especial con la silueta dorada de Diego Maradona jugando en el club, el dorsal 10 homenaje y la inscripción 'El Semillero del Mundo' en el pecho.",
+    "respuesta_ampliada": "Fue una de las camisetas más vendidas y buscadas por coleccionistas de todo el planeta.",
+    "opciones": ["Camiseta homenaje con la silueta dorada de Diego Maradona y 'El Semillero del Mundo'", "Camiseta totalmente verde", "Camiseta a lunares negros y amarillos"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Argentinos Juniors tras las ampliaciones de su estadio y polideportivo?",
+    "respuesta_resumida": "Más de 22.000 socios activos al día, colmando regularmente los 26.000 lugares del Estadio Diego Armando Maradona.",
+    "respuesta_ampliada": "La masa societaria creció sostenidamente gracias a la participación activa de los vecinos de La Paternal y Villa Crespo.",
+    "opciones": ["Más de 22.000 socios activos", "Unos 1.200 socios", "Más de 200.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué escuela primaria y secundaria propia impulsó Argentinos Juniors junto a su estructura formativa?",
+    "respuesta_resumida": "El Instituto Educativo Argentinos Juniors (donde estudian los juveniles del CEFFA y niños del barrio).",
+    "respuesta_ampliada": "Al igual que los clubes modelo del país, prioriza la formación académica junto con el desarrollo futbolístico.",
+    "opciones": ["Instituto Educativo Argentinos Juniors", "Universidad Nacional de Córdoba", "Escuela Naval Militar"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tuvo Argentinos Juniors con los trabajadores ferroviarios y gráficos en su fundación en 1904?",
+    "respuesta_resumida": "Sus jóvenes fundadores eran trabajadores y estudiantes de ideas socialistas y obreras que bautizaron originalmente a uno de los grupos fundadores como 'Mártires de Chicago'.",
+    "respuesta_ampliada": "Esa raíz obrera, solidaria y popular marcó la identidad democrática del club durante toda su historia.",
+    "opciones": ["Origen obrero y solidario inspirado en los Mártires de Chicago de 1886", "Fundado por nobles europeos en el siglo XVIII", "Nació como empresa bancaria"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase de Diego Armando Maradona resume su amor eterno por Argentinos Juniors?",
+    "respuesta_resumida": "«Argentinos Juniors es mi casa, el lugar donde fui feliz y donde aprendí todo lo que sé de fútbol».",
+    "respuesta_ampliada": "Diego Maradona siempre reivindicó sus años en Los Cebollitas y en La Paternal como la etapa más pura de su vida.",
+    "opciones": ["Argentinos Juniors es mi casa y donde aprendí todo lo que sé de fútbol", "Nunca jugué en Buenos Aires", "Mi primer club fue en Italia"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué iniciativa solidaria y social realiza la Fundación Social Argentinos Juniors en La Paternal?",
+    "respuesta_resumida": "Programas de inclusión deportiva, apoyo escolar, donaciones comunitarias y actividades culturales abiertas a todo el barrio de La Paternal.",
+    "respuesta_ampliada": "El club mantiene una integración permanente con las escuelas, bibliotecas y centros culturales de la Comuna 15.",
+    "opciones": ["Inclusión deportiva, apoyo escolar y programas comunitarios en La Paternal", "Una aerolínea comercial", "Un casino internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Argentinos Juniors para destacar su orgullo frente a clubes con mayor presupuesto?",
+    "respuesta_resumida": "«Los jugadores se compran, los ídolos se fabrican: El Semillero del Mundo».",
+    "respuesta_ampliada": "Resume la filosofía de formar talentos propios en lugar de depender únicamente de compras millonarias.",
+    "opciones": ["Los jugadores se compran, los ídolos se fabrican: El Semillero del Mundo", "El Único Grande de Córdoba", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de Argentinos Juniors desde 1904?",
+    "respuesta_resumida": "«El Semillero del Mundo: cuna eterna del fútbol argentino, escuela de buen juego y orgullo de La Paternal».",
+    "respuesta_ampliada": "Con más de 122 años de historia, Argentinos Juniors es patrimonio universal del fútbol.",
+    "opciones": ["El Semillero del Mundo: cuna eterna del fútbol argentino y orgullo de La Paternal", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué jugada inolvidable realizó Diego Armando Maradona apenas segundos después de ingresar por primera vez en Primera División el 20 de octubre de 1976?",
+    "respuesta_resumida": "Recibió de espaldas sobre la banda izquierda en el viejo estadio de La Paternal y le tiró un caño impecable al mediocampista de Talleres de Córdoba Juan Domingo Cabrera, levantando a toda la tribuna con apenas 15 años de edad.",
+    "respuesta_ampliada": "El técnico Juan Carlos Montes le había dicho antes de entrar: «Vaya, juegue como usted sabe y, si puede, tire un caño».",
+    "opciones": ["Tiró un caño en su primera pelota tocada ante Juan Domingo Cabrera", "Anotó un gol olímpico desde el córner derecho", "Atajó un penal en el último minuto"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué famosa anécdota ocurrió en noviembre de 1980 entre el arquero de Boca Juniors Hugo Gatti y Diego Armando Maradona en la previa del partido ante Argentinos Juniors?",
+    "respuesta_resumida": "En la semana previa Hugo Gatti declaró a la prensa que Maradona era «un gordito» que estaba inflado por el periodismo; Maradona respondió el domingo 9 de noviembre de 1980 anotándole cuatro goles (dos de jugada, uno de penal y un tiro libre al ángulo) en el triunfo 5-3 de Argentinos Juniors.",
+    "respuesta_ampliada": "Antes del partido, el técnico Miguel Ángel López le había preguntado a Maradona cuántos goles iba a hacerle y Diego respondió: «Le voy a hacer cuatro».",
+    "opciones": ["Gatti lo llamó 'gordito' en la previa y Maradona le convirtió cuatro goles en el 5-3", "Maradona jugó ese partido como arquero", "El encuentro terminó 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho singular sucedió el 29 de junio de 2004 en el Estadio Diego Armando Maradona con un joven Lionel Messi de 17 años?",
+    "respuesta_resumida": "La AFA organizó de urgencia un partido amistoso Sub-20 entre Argentina y Paraguay en el estadio de Argentinos Juniors exclusivamente para que Lionel Messi jugara oficialmente con la camiseta argentina y quedara blindado ante el interés de la Selección de España.",
+    "respuesta_ampliada": "De este modo, tanto Diego Maradona (1976) como Lionel Messi (2004) debutaron en suelo argentino en el mismo estadio de La Paternal.",
+    "opciones": ["Lionel Messi jugó allí su primer partido en Argentina con la Selección Sub-20", "Messi jugó una temporada completa en Argentinos Juniors", "Se jugó a puertas cerradas sin árbitro"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo surgió el apodo «Los Cebollitas» del equipo infantil de Argentinos Juniors integrado por Diego Maradona a principios de los años 70?",
+    "respuesta_resumida": "Porque al inscribirse en los Torneos Evita en 1973 el reglamento exigía un nombre de fantasía distinto al oficial del club, y por la baja estatura y picardía de sus niños jugadores los bautizaron 'Los Cebollitas', permaneciendo más de 136 partidos invictos.",
+    "respuesta_ampliada": "Dirigidos por Francis Cornejo, ganaron todos los torneos infantiles del país y se volvieron famosos en la televisión argentina.",
+    "opciones": ["Por la baja estatura de sus jugadores al inscribirse con nombre de fantasía en los Torneos Evita", "Porque entrenaban en una huerta de cebollas", "Por el apellido de su patrocinador"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 8 de diciembre de 1985 en Tokio durante la final de la Copa Intercontinental entre Juventus y Argentinos Juniors?",
+    "respuesta_resumida": "Claudio Borghi brindó una exhibición mundial de pisadas, rabonas y pases filtrados frente a Michel Platini y Gaetano Scirea en un empate 2-2 electrizante que solo se definió por penales a favor de los italianos, tras lo cual la prensa mundial calificó el duelo como el mejor partido de la historia de la Copa Intercontinental.",
+    "respuesta_ampliada": "Incluso el presidente de Juventus, Gianni Agnelli, bajó al vestuario a felicitar personalmente a Claudio Borghi y al plantel de Argentinos.",
+    "opciones": ["Exhibición de Claudio Borghi ante Juventus en el empate 2-2 en Tokio", "Juventus ganó 6-0 en el primer tiempo", "El partido se suspendió por tifón"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 18 de marzo de 1986 en La Paternal en el partido entre Argentinos Juniors y Talleres de Córdoba?",
+    "respuesta_resumida": "Argentinos Juniors desplegó una ráfaga goleadora histórica y venció 12 a 0 a Talleres de Córdoba (con cinco goles de Miguel Ángel 'Pampa' Gambier y triplete de Claudio Borghi), logrando la segunda mayor goleada de toda la historia del profesionalismo argentino.",
+    "respuesta_ampliada": "El Bicho venía de consagrarse campeón de América meses antes y mantenía un poderío ofensivo imparable.",
+    "opciones": ["Argentinos Juniors goleó 12 a 0 a Talleres de Córdoba", "Talleres ganó 5 a 0", "Empataron 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el regreso de Juan Román Riquelme a Argentinos Juniors en agosto de 2014?",
+    "respuesta_resumida": "Tras despedirse de Boca Juniors, Riquelme eligió cerrar su carrera profesional jugando en la Primera B Nacional con Argentinos Juniors —el club donde se había formado en inferiores— para devolverlo a Primera División, debutando con un golazo ante Boca Unidos en La Paternal.",
+    "respuesta_ampliada": "En diciembre de 2014 cumplió su palabra logrando el ascenso a Primera División antes de anunciar su retiro.",
+    "opciones": ["Regresó en 2014 al club donde se formó para ascenderlo a Primera División", "Jugó como arquero suplente", "Solo jugó un amistoso en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio épico ocurrió el 9 de mayo de 2010 en el Estadio Diego Armando Maradona frente a Independiente en la anteúltima fecha del Torneo Clausura 2010?",
+    "respuesta_resumida": "Independiente ganaba 3-1 a falta de 16 minutos y parecía arrebatarle el campeonato al Bicho, pero Argentinos Juniors anotó tres goles seguidos (Nicolás Pavlovich, Juan Sabia y Matías Caruzzo de cabeza en el minuto 93) para ganar 4-3 en un final inolvidable.",
+    "respuesta_ampliada": "El técnico Claudio Borghi celebró emocionado aquella remontada que dejó al equipo a un paso del título.",
+    "opciones": ["Remontó un 1-3 ante Independiente ganando 4-3 con gol agónico de Matías Caruzzo", "Perdió 6-0", "El partido se suspendió por niebla"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 10 de octubre de 1985 en Avellaneda en el partido decisivo semifinal de la Copa Libertadores entre Independiente y Argentinos Juniors?",
+    "respuesta_resumida": "Argentinos ganaba 2-1 sobre el final cuando el árbitro sancionó un penal para Independiente; el ídolo rojo Ricardo Bochini ejecutó el disparo y el arquero Enrique Vidallé lo atajó en el minuto 89 para meter a Argentinos en la final de América.",
+    "respuesta_ampliada": "Aquella atajada de Vidallé ante Bochini en Avellaneda es una de las postales eternas del club.",
+    "opciones": ["Enrique Vidallé le atajó un penal a Ricardo Bochini en el minuto 89 en Avellaneda", "Independiente ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió a Argentinos Juniors en 1904 cuando intentó afiliarse por primera vez a la liga oficial de fútbol?",
+    "respuesta_resumida": "Sus jóvenes fundadores eran tan humildes que no tenían dinero para pagar la cuota de inscripción ni camisetas reglamentarias, por lo que debieron jugar inicialmente en ligas independientes de barrio hasta reunir los fondos trabajando y organizando rifas.",
+    "respuesta_ampliada": "El esfuerzo comunitario de sus socios jóvenes permitió consolidar la institución desde sus primeros pasos.",
+    "opciones": ["Sus jóvenes fundadores recaudaron fondos con rifas en el barrio para poder afiliarse", "Fueron financiados por la corona británica", "Compraron un estadio de 80.000 lugares el primer día"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a tres hermanos nacidos en una misma familia con Argentinos Juniors entre 2016 y 2019?",
+    "respuesta_resumida": "Los tres hermanos Alexis, Francis y Kevin Mac Allister (hijos del exfutbolista surgido del club Carlos Javier Mac Allister) jugaron juntos en la Primera División de Argentinos Juniors, llegando a coincidir en cancha en el mismo partido oficial.",
+    "respuesta_ampliada": "Cinco años después, Alexis Mac Allister se consagraría campeón mundial con la Selección Argentina en Qatar 2022.",
+    "opciones": ["Los tres hermanos Alexis, Francis y Kevin Mac Allister jugaron juntos en Primera", "Tres arqueros trillizos atajaron al mismo tiempo", "Nunca debutó ningún familiar de exjugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el primer partido oficial de Argentinos Juniors en el Estadio Maracaná en agosto de 1985?",
+    "respuesta_resumida": "Argentinos Juniors visitó por primera vez el mítico Estadio Maracaná enfrentando al Vasco da Gama de Roberto Dinamita y ganó 2-1 con goles de Pedro Pablo Pasculli y Jorge Olguín en su camino hacia el título continental.",
+    "respuesta_ampliada": "Aquel triunfo demostró que el Bicho no se achicaba en ningún estadio del continente.",
+    "opciones": ["Venció 2-1 a Vasco da Gama en su primera visita oficial al Maracaná en 1985", "Perdió 7-0", "Empató 0-0 sin tiros al arco"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó Diego Maradona con Argentinos Juniors en 1980 frente a Deportivo Pereira en Colombia durante una gira amistosa?",
+    "respuesta_resumida": "Eludió a seis jugadores rivales incluido el arquero desde mitad de cancha en un gol considerado por quienes lo vieron como un anticipo exacto del 'Gol del Siglo' que marcaría seis años después ante Inglaterra en México 1986.",
+    "respuesta_ampliada": "El estadio entero de Pereira ovacionó de pie al joven de 19 años.",
+    "opciones": ["Eludió a seis rivales incluido el arquero anticipando su Gol del Siglo de 1986", "Marcó un gol de arco a arco con el viento", "Erró un penal sin arquero"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué en la final de la Copa Intercontinental 1985 en Tokio Argentinos Juniors jugó con camiseta blanca con banda diagonal roja en lugar de su tradicional camiseta roja?",
+    "respuesta_resumida": "Porque tanto Juventus (blanca y negra) como Argentinos (roja) tenían contraste suficiente, pero por disposición televisiva de la época y tradición de camiseta alternativa internacional el Bicho lució su recordada casaca blanca con banda diagonal roja.",
+    "respuesta_ampliada": "Aquella camiseta blanca con banda roja quedó inmortalizada como una de las más icónicas del fútbol argentino.",
+    "opciones": ["Lució su camiseta alternativa blanca con banda diagonal roja en Tokio", "Porque se olvidaron las camisetas rojas en Buenos Aires", "Por sorteo con el árbitro"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato tuvo la definición por penales de la final de la Copa Libertadores 1985 en Asunción entre Argentinos Juniors y América de Cali?",
+    "respuesta_resumida": "Los cinco ejecutantes de Argentinos Juniors (Jorge Olguín, Sergio Batista, José Luis Pavoni, Claudio Borghi y Mario Videla) convirtieron todos sus penales con absoluta precisión, mientras Enrique Vidallé atajó el quinto disparo colombiano a Antony de Ávila.",
+    "respuesta_ampliada": "La efectividad del 100% en los penales le dio la Copa Libertadores de América al club de La Paternal.",
+    "opciones": ["Argentinos convirtió los 5 penales y Vidallé atajó el quinto disparo colombiano", "Se ejecutaron 34 penales", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 28 de abril de 2021 en el Estadio Maracaná en el partido entre Fluminense y Argentinos Juniors por Copa Libertadores?",
+    "respuesta_resumida": "Argentinos Juniors ganó 1-0 con una definición cruzada de Gabriel Hauche tras asistencia de Elías Gómez, logrando una victoria histórica en Río de Janeiro 36 años después de su primer triunfo en el Maracaná.",
+    "respuesta_ampliada": "El equipo dirigido por Gabriel Milito fue elogiado por su personalidad futbolística en Brasil.",
+    "opciones": ["Triunfo 1-0 en el Maracaná con gol de Gabriel Hauche", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué detalle especial tuvo el ascenso de Argentinos Juniors en 2017 bajo la dirección técnica de Gabriel Heinze?",
+    "respuesta_resumida": "El equipo sumó 88 puntos y aseguró el ascenso cuatro fechas antes del final con una base de juveniles formados en el CEFFA (Alexis Mac Allister, Nicolás González, Esteban Rolón, Damián Batallini y Lucas Chaves).",
+    "respuesta_ampliada": "El estilo ofensivo de aquel equipo consolidó el retorno definitivo del Bicho a Primera División.",
+    "opciones": ["Ascendió 4 fechas antes con 88 puntos y una base de juveniles del club", "Ascendió por escritorio", "Ganó por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué relación familiar une a Fernando Redondo con Federico Redondo en la historia de Argentinos Juniors?",
+    "respuesta_resumida": "Son padre e hijo: ambos se formaron íntegramente en las divisiones inferiores de Argentinos Juniors, ambos debutaron en Primera División con la camiseta número 5 del Bicho y ambos fueron convocados a la Selección Argentina.",
+    "respuesta_ampliada": "Es uno de los linajes futbolísticos más elegantes surgidos del Semillero del Mundo.",
+    "opciones": ["Padre e hijo, ambos formados en el club y mediocampistas centrales de selección", "Son hermanos gemelos", "No tienen ningún parentesco"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en el partido de vuelta de la final del Campeonato Nacional de 1985 entre Vélez Sarsfield y Argentinos Juniors?",
+    "respuesta_resumida": "Como el formato del torneo otorgaba ventaja deportiva a Argentinos Juniors por venir de la ronda de ganadores, tras perder por penales la primera final tuvo derecho a un partido desempate final que ganó 2-1 con un golazo de media distancia de Sergio Batista.",
+    "respuesta_ampliada": "Con ese título Argentinos Juniors obtuvo el bicampeonato argentino en 1984-1985.",
+    "opciones": ["Argentinos ganó 2-1 el desempate final con gol de Sergio Batista", "Vélez ganó 5-0", "El torneo quedó desierto"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario tuvo la dirigencia de Argentinos Juniors con la familia de Diego Maradona en 1978?",
+    "respuesta_resumida": "Le entregó una casa propia en calle Lascano 2257 (a pocas cuadras del estadio en La Paternal) para que Diego dejara de viajar horas en tren desde Villa Fiorito todos los días; hoy esa vivienda es museo histórico.",
+    "respuesta_ampliada": "La casa conserva los recuerdos familiares de los inicios de Diego en Primera División.",
+    "opciones": ["Le entregó una casa en calle Lascano 2257 en La Paternal, hoy museo histórico", "Le regaló un castillo en Escocia", "Le compró un avión privado"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Argentinos Juniors en São Paulo en abril de 2023 frente a Corinthians?",
+    "respuesta_resumida": "Venció 1-0 como visitante en el Neo Química Arena de São Paulo con un cabezazo de Javier Cabrera a los 13 minutos del primer tiempo.",
+    "respuesta_ampliada": "Fue una de las victorias más resonantes de la Copa Libertadores 2023.",
+    "opciones": ["1-0 ante Corinthians en São Paulo con gol de Javier Cabrera", "Derrota 4-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord mantuvo Diego Maradona en 1979 cuando fue elegido Olimpia de Oro y Futbolista Sudamericano del Año jugando en Argentinos Juniors?",
+    "respuesta_resumida": "Con apenas 19 años ganó el Premio Olimpia de Oro como mejor deportista argentino del año y el premio al Mejor Futbolista de América jugando en un club de barrio como Argentinos Juniors.",
+    "respuesta_ampliada": "Ese mismo año 1979 capitaneó a la Selección Juvenil campeona del mundo en Japón.",
+    "opciones": ["Ganó el Olimpia de Oro y fue elegido Mejor Futbolista de América jugando en el Bicho", "Se retiró del fútbol a los 19 años", "Jugó en la NBA"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato distingue al escudo de Argentinos Juniors respecto a la cantidad de estrellas?",
+    "respuesta_resumida": "Luce exactamente 5 estrellas doradas sobre el escudo circular rojo que representan sus 3 campeonatos de Primera División (1984, 1985 y 2010) y sus 2 copas internacionales oficiales (Libertadores 1985 e Interamericana 1986).",
+    "respuesta_ampliada": "Cada estrella refleja una conquista oficial de máxima categoría.",
+    "opciones": ["5 estrellas doradas por sus 3 ligas de Primera y 2 copas internacionales", "50 estrellas blancas", "No tiene ninguna estrella"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué equipo argentino fue derrotado 2-1 por Argentinos Juniors en la última fecha del Torneo Clausura 2010 en Parque Patricios?",
+    "respuesta_resumida": "Club Atlético Huracán (el 16 de mayo de 2010 en el Estadio Tomás Adolfo Ducó, consagrando campeón al equipo de Claudio Borghi).",
+    "respuesta_ampliada": "Con goles de Juan Mercier y Facundo Coria, el Bicho celebró su tercera estrella nacional.",
+    "opciones": ["Huracán en Parque Patricios (2-1)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza la magia histórica de Argentinos Juniors en el fútbol mundial?",
+    "respuesta_resumida": "«El Semillero del Mundo: donde nació Diego Maradona, debutó Lionel Messi y se formaron campeones mundiales».",
+    "respuesta_ampliada": "Pocas instituciones en el planeta pueden exhibir semejante patrimonio futbolístico.",
+    "opciones": ["El Semillero del Mundo: donde nació Maradona y debutó Messi en Argentina", "El club más antiguo de Inglaterra", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué campeón mundial en México 1986 y máximo ídolo histórico del fútbol argentino se formó en 'Los Cebollitas' y debutó en Primera División con Argentinos Juniors?",
+    "respuesta_resumida": "Diego Armando Maradona.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de La Paternal desde los 9 años, Diego Maradona debutó en Primera con Argentinos Juniors en octubre de 1976 y conquistó el Mundial Sub-20 de 1979 y la Copa del Mundo de México 1986.",
+    "opciones": ["Diego Armando Maradona", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué dos campeones del mundo con la Selección Argentina en México 1986 integraron simultáneamente el plantel de Argentinos Juniors campeón de América en 1985?",
+    "respuesta_resumida": "Sergio Daniel 'El Checho' Batista y Claudio Daniel 'El Bichi' Borghi (junto a Pedro Pablo Pasculli, también formado en Argentinos Juniors y campeón mundial en México 1986).",
+    "respuesta_ampliada": "Argentinos Juniors aportó tres campeones mundiales al plantel argentino que levantó la Copa del Mundo en el Estadio Azteca en 1986.",
+    "opciones": ["Sergio Batista, Claudio Borghi y Pedro Pablo Pasculli", "Oscar Ruggeri y Jorge Burruchaga", "Nery Pumpido y Ricardo Giusti"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué dos campeones del mundo con la Selección Argentina en Qatar 2022 y bicampeones de América (2021 y 2024) se formaron íntegramente en las divisiones inferiores de Argentinos Juniors?",
+    "respuesta_resumida": "Alexis Mac Allister y Nicolás Iván González.",
+    "respuesta_ampliada": "Ambos debutaron en la Primera División de Argentinos Juniors en 2016 bajo la conducción de Gabriel Heinze antes de brillar en Europa y conquistar América y el mundo con la Selección Nacional.",
+    "opciones": ["Alexis Mac Allister y Nicolás González", "Enzo Fernández y Julián Álvarez", "Rodrigo De Paul y Leandro Paredes"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué genio del fútbol argentino se formó en las divisiones inferiores de Argentinos Juniors entre 1987 y 1996 antes de ganar la medalla de oro olímpica en Pekín 2008 y jugar el Mundial de Alemania 2006?",
+    "respuesta_resumida": "Juan Román Riquelme.",
+    "respuesta_ampliada": "Juan Román Riquelme se formó en La Paternal junto a Ramón Maddoni y regresó en 2014 para lograr el ascenso con el Bicho antes de retirarse.",
+    "opciones": ["Juan Román Riquelme", "Pablo Aimar", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué elegante mediocampista central formado en Argentinos Juniors ganó la Copa América 1993 y disputó el Mundial de Estados Unidos 1994 con la Selección Argentina?",
+    "respuesta_resumida": "Fernando Carlos Redondo.",
+    "respuesta_ampliada": "Surgido del Semillero del Mundo, Fernando Redondo debutó en Argentinos Juniors en 1985 antes de convertirse en leyenda del Real Madrid y la Selección Nacional.",
+    "opciones": ["Fernando Redondo", "Diego Simeone", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en Argentinos Juniors ganó el Mundial Sub-20 de Malasia 1997, la Copa Confederaciones 2005 y disputó el Mundial de Alemania 2006 con Argentina?",
+    "respuesta_resumida": "Esteban Matías 'El Cuchu' Cambiasso.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de La Paternal, Esteban Cambiasso conquistó más de 20 títulos en Europa y la Selección Argentina.",
+    "opciones": ["Esteban Cambiasso", "Javier Mascherano", "Lucas Biglia"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Argentinos Juniors fue capitán de la Selección Argentina en el Mundial de Alemania 2006 y campeón mundial Sub-20 en Qatar 1995?",
+    "respuesta_resumida": "Juan Pablo 'Juampi' Sorín.",
+    "respuesta_ampliada": "Surgido de La Paternal, Juan Pablo Sorín debutó en Primera con Argentinos Juniors en 1994 antes de triunfar en River Plate, Europa y la Selección Mayor.",
+    "opciones": ["Juan Pablo Sorín", "Gabriel Heinze", "Nicolás Tagliafico"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué otro defensor lateral izquierdo formado en Argentinos Juniors ganó el Mundial Sub-20 de Malasia 1997 y disputó el Mundial de Corea-Japón 2002 con Argentina?",
+    "respuesta_resumida": "Diego Rodolfo Placente.",
+    "respuesta_ampliada": "Formado en el Semillero del Mundo, Diego Placente brilló en Argentinos Juniors en los años 90 antes de pasar a River Plate y el Bayer Leverkusen alemán.",
+    "opciones": ["Diego Placente", "Rodolfo Arruabarrena", "Marcos Acuña"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Argentinos Juniors fue subcampeón del mundo en Italia 1990 con la Selección Argentina?",
+    "respuesta_resumida": "Carlos Javier 'El Colorado' Mac Allister (y Néstor Lorenzo, formado en Argentinos Juniors en los años 80 y también titular en la final del Mundial de Italia 1990).",
+    "respuesta_ampliada": "Tanto Néstor Lorenzo como Carlos Mac Allister surgieron del Semillero del Mundo en la década de 1980.",
+    "opciones": ["Néstor Lorenzo y Carlos Javier Mac Allister", "Oscar Ruggeri", "José Serrizuela"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en Argentinos Juniors disputó el Mundial de Brasil 2014 y ganó la Copa América 2015 con la Selección Nacional de Chile?",
+    "respuesta_resumida": "Gonzalo Jara (chileno) y en Argentinos Juniors se formó Matías Caruzzo / Juan Sabia / Nehuén Pérez (defensor central formado íntegramente en Argentinos Juniors, capitán juvenil y convocado por Lionel Scaloni a la Selección Mayor Argentina).",
+    "respuesta_ampliada": "Nehuén Pérez surgió del CEFFA, fue capitán de las selecciones juveniles argentinas y se consolidó en el fútbol europeo y la Selección Mayor.",
+    "opciones": ["Nehuén Pérez", "Cristian Romero", "Lisandro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en Argentinos Juniors disputó el Mundial de Sudáfrica 2010 alcanzando los cuartos de final con la Selección de Paraguay?",
+    "respuesta_resumida": "Néstor Ezequiel Ortigoza.",
+    "respuesta_ampliada": "Formado en La Paternal y campeón del Clausura 2010 con Argentinos Juniors, Néstor Ortigoza fue figura de la Selección Paraguaya en el Mundial 2010 y la Copa América 2011.",
+    "opciones": ["Néstor Ortigoza", "Carlos Paredes", "Víctor Cáceres"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Argentinos Juniors en los años 90 jugó en el fútbol europeo y en la Selección Argentina?",
+    "respuesta_resumida": "Raúl Sanzotti y Nicolás Cambiasso (hermano mayor de Esteban Cambiasso, surgido también de La Paternal) y Lucas Chaves.",
+    "respuesta_ampliada": "La cantera del Bicho formó destacados arqueros a lo largo de todas las décadas.",
+    "opciones": ["Raúl Sanzotti, Nicolás Cambiasso y Lucas Chaves", "Ubaldo Fillol", "Emiliano Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Argentinos Juniors en los años 90 fue goleador en el fútbol europeo y convocado a la Selección Argentina?",
+    "respuesta_resumida": "Roberto 'El Toro' Acuña (mediocampista mundialista con Paraguay formado en Argentinos Juniors en los años 90) y Leonardo Pisculichi (talentoso enganche formado en Argentinos Juniors que brilló en el Bicho, en Europa y en River Plate).",
+    "respuesta_ampliada": "Leonardo Pisculichi surgió de las divisiones inferiores de Argentinos Juniors debutando en 2002 y anotando goles inolvidables en La Paternal.",
+    "opciones": ["Leonardo Pisculichi y Roberto 'Toro' Acuña", "Martín Palermo", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero formado en las divisiones inferiores de Argentinos Juniors ganó la medalla de oro olímpica en París 2024 o el Preolímpico Sudamericano Sub-23?",
+    "respuesta_resumida": "Luciano Gondou (goleador decisivo que anotó el gol de la clasificación argentina a los Juegos Olímpicos de París 2024 frente a Brasil y disputó los Juegos Olímpicos de París 2024 junto a Federico Redondo, también formado en Argentinos Juniors).",
+    "respuesta_ampliada": "Luciano Gondou y Federico Redondo representaron al Semillero del Mundo en los Juegos Olímpicos de París 2024.",
+    "opciones": ["Luciano Gondou y Federico Redondo", "Julián Álvarez", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Argentinos Juniors fue campeón del Sudamericano Sub-20 y brilló en el fútbol español e italiano en los años 2000?",
+    "respuesta_resumida": "Julio Arca (formado en Argentinos Juniors, campeón mundial Sub-20 en 2001 y leyenda del Sunderland y Middlesbrough en Inglaterra).",
+    "respuesta_ampliada": "Julio Arca surgió de La Paternal y jugó más de una década en la Premier League inglesa.",
+    "opciones": ["Julio Arca", "Pablo Aimar", "Javier Saviola"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Argentinos Juniors ganó el Mundial Sub-20 de Malasia 1997 junto a Juan Román Riquelme, Esteban Cambiasso y Diego Placente?",
+    "respuesta_resumida": "Nicolás Diez (formado en Argentinos Juniors, campeón mundial Sub-20 en Malasia 1997 y posteriormente entrenador del primer equipo en 2025).",
+    "respuesta_ampliada": "Aquella selección campeona mundial Sub-20 de 1997 tuvo una fuerte base formada en La Paternal.",
+    "opciones": ["Nicolás Diez", "Walter Samuel", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Argentinos Juniors brilló en el Olympique de Marsella, Galatasaray y la Selección Argentina en los años 2000?",
+    "respuesta_resumida": "Lucas Biglia (formado en las divisiones inferiores de Argentinos Juniors, debutó en Primera en 2004 antes de jugar los Mundiales de Brasil 2014 y Rusia 2018 con la Selección Argentina).",
+    "respuesta_ampliada": "Lucas Biglia realizó toda su etapa formativa en el Semillero del Mundo.",
+    "opciones": ["Lucas Biglia", "Fernando Gago", "Éver Banega"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Argentinos Juniors fue figura en la Copa Libertadores 2021 y goleador en el fútbol mexicano?",
+    "respuesta_resumida": "Ismael 'El Chuco' Sosa y Nicolás Blandi (quien fue campeón del Clausura 2010 con Argentinos Juniors).",
+    "respuesta_ampliada": "La producción ofensiva del Semillero del Mundo abastece continuamente a las principales ligas de América y Europa.",
+    "opciones": ["Ismael Sosa y Nicolás Blandi", "Darío Benedetto", "Mauro Icardi"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador argentino que dirigió a Argentinos Juniors en 2004 condujo luego a la Selección Argentina en el Mundial de Sudáfrica 2010 y ganó la Copa América 2011?",
+    "respuesta_resumida": "Sergio 'El Checho' Batista (campeón de América con Argentinos en 1985 y medalla de oro olímpica como técnico en Pekín 2008).",
+    "respuesta_ampliada": "Sergio Batista llevó la identidad formativa de Argentinos Juniors a las selecciones nacionales.",
+    "opciones": ["Sergio Batista", "Lionel Scaloni", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué otro exfutbolista formado en Argentinos Juniors condujo a la Selección Nacional de Colombia a disputar la Copa América 2024 y liderar las Eliminatorias Sudamericanas?",
+    "respuesta_resumida": "Néstor Lorenzo (formado en Argentinos Juniors en los años 80 y subcampeón mundial en Italia 1990).",
+    "respuesta_ampliada": "Néstor Lorenzo es otro exponente de la escuela de futbolistas y entrenadores surgida en La Paternal.",
+    "opciones": ["Néstor Lorenzo", "José Pékerman", "Reinaldo Rueda"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué young delantero formado en las divisiones inferiores de Argentinos Juniors brilló en 2024-2025 siendo convocado a la Selección Argentina Sub-20?",
+    "respuesta_resumida": "Tobías Palacio, Román Vega (lateral izquierdo formado en Argentinos Juniors que jugó en el Barcelona Atlètic y en las selecciones juveniles argentinas) y Mateo Coronel.",
+    "respuesta_ampliada": "Román Vega y Tobías Palacio son dos de las joyas recientes surgidas del CEFFA.",
+    "opciones": ["Román Vega y Tobías Palacio", "Claudio Echeverri", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de Argentinos Juniors?",
+    "respuesta_resumida": "En el Centro de Entrenamiento y Formación del Fútbol Amateur (CEFFA), ubicado en Avenida Lafuente 2105 (Ciudad Autónoma de Buenos Aires).",
+    "respuesta_ampliada": "Allí se formaron Diego Maradona, Fernando Redondo, Juan Román Riquelme, Esteban Cambiasso, Juan Pablo Sorín, Diego Placente, Lucas Biglia, Alexis Mac Allister, Nicolás González, Nehuén Pérez y Federico Redondo.",
+    "opciones": ["CEFFA (Avenida Lafuente 2105, CABA)", "Predio Casasol", "Polideportivo Lorenzo D'Ángelo"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué futbolista formado en Argentinos Juniors anotó un gol en la final de la Copa Mundial de Qatar 2022 frente a Francia y dio una asistencia magistral para el segundo gol de Ángel Di María?",
+    "respuesta_resumida": "Alexis Mac Allister.",
+    "respuesta_ampliada": "Alexis Mac Allister llevó el orgullo del Semillero del Mundo a la final de la Copa del Mundo en Lusail el 18 de diciembre de 2022.",
+    "opciones": ["Alexis Mac Allister", "Enzo Fernández", "Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué recordado mediocampista formado en Argentinos Juniors en los años 60 y 70 fue símbolo del fútbol técnico antes de la aparición de Maradona?",
+    "respuesta_resumida": "José Néstor Pékerman (formado en Argentinos Juniors, debutó en Primera División en 1970 y luego fue tres veces campeón mundial Sub-20 como entrenador de la Selección Argentina y técnico en los Mundiales de 2006, 2014 y 2018).",
+    "respuesta_ampliada": "José Pékerman se formó futbolísticamente en Argentinos Juniors antes de marcar una era histórica en las selecciones juveniles argentinas.",
+    "opciones": ["José Néstor Pékerman", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar único de Argentinos Juniors en la historia del fútbol mundial?",
+    "respuesta_resumida": "«El Semillero del Mundo: la fábrica eterna de campeones mundiales y belleza futbolística de La Paternal».",
+    "respuesta_ampliada": "Desde 1904 hasta hoy, Argentinos Juniors es patrimonio cultural e histórico del fútbol universal.",
+    "opciones": ["El Semillero del Mundo: fábrica eterna de campeones mundiales de La Paternal", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]

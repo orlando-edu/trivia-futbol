@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia PWA - Fútbol Argentino</title>
+  <link rel="manifest" href="manifest.json">
+
+<link rel="icon" href="./assets/icon-192.png" type="image/png">
+
+  <style>
+    /* ==========================================================================
+       VARIABLES BASE Y PALETAS DE 21 CLUBES + SELECCIÓN ARGENTINA
+       ========================================================================== */
+    :root {
+      --bg-main: #0c1017;
+      --bg-card: rgba(18, 24, 38, 0.95);
+      --text-main: #ffffff;
+      --text-secondary: #a0aec0;
+      --primary: #002b66;
+      --secondary: #ffcc00;
+      --border-color: rgba(255, 204, 0, 0.3);
+      --correct: #28a745;
+      --incorrect: #dc3545;
+    }
+
+    [data-theme="argentina"] {
+      --primary: #75aadb; --secondary: #ffffff; --bg-card: rgba(14, 34, 56, 0.96);
+      --text-main: #ffffff; --text-secondary: #e0f2fe; --border-color: #f6b40e;
+    }
+    [data-theme="argentinos"] {
+      --primary: #e30613; --secondary: #ffffff; --bg-card: rgba(45, 8, 12, 0.95);
+      --text-main: #ffffff; --text-secondary: #fecaca; --border-color: #ffffff;
+    }
+    [data-theme="atleticotucuman"] {
+      --primary: #5bc2e7; --secondary: #ffffff; --bg-card: rgba(12, 32, 48, 0.95);
+      --text-main: #ffffff; --text-secondary: #e0f2fe; --border-color: #5bc2e7;
+    }
+    [data-theme="banfield"] {
+      --primary: #007a3d; --secondary: #ffffff; --bg-card: rgba(8, 36, 22, 0.95);
+      --text-main: #ffffff; --text-secondary: #d1fae5; --border-color: #00a854;
+    }
+    [data-theme="belgrano"] {
+      --primary: #009fe3; --secondary: #ffffff; --bg-card: rgba(10, 32, 48, 0.95);
+      --text-main: #ffffff; --text-secondary: #bae6fd; --border-color: #009fe3;
+    }
+    [data-theme="boca"] {
+      --primary: #002b66; --secondary: #ffcc00; --bg-card: rgba(0, 32, 77, 0.94);
+      --text-main: #ffffff; --text-secondary: #d1d5db; --border-color: #ffcc00;
+    }
+    [data-theme="central"] {
+      --primary: #00205b; --secondary: #ffd100; --bg-card: rgba(0, 24, 69, 0.95);
+      --text-main: #ffffff; --text-secondary: #cbd5e0; --border-color: #ffd100;
+    }
+    [data-theme="colon"] {
+      --primary: #d50000; --secondary: #ffffff; --bg-card: rgba(22, 12, 12, 0.96);
+      --text-main: #ffffff; --text-secondary: #e2e8f0; --border-color: #d50000;
+    }
+    [data-theme="estudiantes"] {
+      --primary: #d90429; --secondary: #ffffff; --bg-card: rgba(38, 10, 14, 0.95);
+      --text-main: #ffffff; --text-secondary: #f1f5f9; --border-color: #ffffff;
+    }
+    [data-theme="gimnasia"] {
+      --primary: #002b5c; --secondary: #ffffff; --bg-card: rgba(248, 250, 252, 0.96);
+      --text-main: #0f172a; --text-secondary: #475569; --border-color: #002b5c;
+    }
+    [data-theme="godoycruz"] {
+      --primary: #004b93; --secondary: #ffffff; --bg-card: rgba(10, 28, 54, 0.95);
+      --text-main: #ffffff; --text-secondary: #dbeafe; --border-color: #38bdf8;
+    }
+    [data-theme="huracan"] {
+      --primary: #e30613; --secondary: #ffffff; --bg-card: rgba(255, 255, 255, 0.96);
+      --text-main: #1a1a1a; --text-secondary: #4a5568; --border-color: #e30613;
+    }
+    [data-theme="independiente"] {
+      --primary: #cc0000; --secondary: #ffffff; --bg-card: rgba(28, 12, 12, 0.95);
+      --text-main: #ffffff; --text-secondary: #e2e8f0; --border-color: #cc0000;
+    }
+    [data-theme="lanus"] {
+      --primary: #7a1c33; --secondary: #ffffff; --bg-card: rgba(38, 12, 20, 0.96);
+      --text-main: #ffffff; --text-secondary: #fce7f3; --border-color: #be185d;
+    }
+    [data-theme="newells"] {
+      --primary: #c8102e; --secondary: #ffffff; --bg-card: rgba(16, 16, 16, 0.96);
+      --text-main: #ffffff; --text-secondary: #e2e8f0; --border-color: #c8102e;
+    }
+    [data-theme="racing"] {
+      --primary: #6cabdd; --secondary: #ffffff; --bg-card: rgba(15, 35, 55, 0.95);
+      --text-main: #ffffff; --text-secondary: #dbeafe; --border-color: #6cabdd;
+    }
+    [data-theme="river"] {
+      --primary: #d90429; --secondary: #ffffff; --bg-card: rgba(255, 255, 255, 0.96);
+      --text-main: #1a1a1a; --text-secondary: #4a5568; --border-color: #d90429;
+    }
+    [data-theme="sanlorenzo"] {
+      --primary: #002b5c; --secondary: #ce1126; --bg-card: rgba(15, 23, 42, 0.95);
+      --text-main: #ffffff; --text-secondary: #cbd5e1; --border-color: #ce1126;
+    }
+    [data-theme="talleres"] {
+      --primary: #002855; --secondary: #ffffff; --bg-card: rgba(10, 24, 46, 0.96);
+      --text-main: #ffffff; --text-secondary: #e2e8f0; --border-color: #ffffff;
+    }
+    [data-theme="tigre"] {
+      --primary: #003da5; --secondary: #e30613; --bg-card: rgba(12, 26, 56, 0.95);
+      --text-main: #ffffff; --text-secondary: #dbeafe; --border-color: #e30613;
+    }
+    [data-theme="union"] {
+      --primary: #e30613; --secondary: #ffffff; --bg-card: rgba(36, 12, 14, 0.95);
+      --text-main: #ffffff; --text-secondary: #fee2e2; --border-color: #ffffff;
+    }
+    [data-theme="velez"] {
+      --primary: #00338d; --secondary: #ffffff; --bg-card: rgba(250, 252, 255, 0.96);
+      --text-main: #0f172a; --text-secondary: #475569; --border-color: #00338d;
+    }
+
+    /* ==========================================================================
+       ESTILOS GENERALES Y LAYOUT PWA
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      background-image: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05), transparent 70%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: var(--text-main);
+    }
+
+    header {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .header-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .club-crest {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.5));
+      display: none;
+    }
+
+    .header-brand h1 {
+      font-size: 1.5rem;
+    }
+
+    .install-btn {
+      display: none;
+      padding: 7px 14px;
+      background: var(--primary);
+      color: var(--secondary);
+      border: 2px solid var(--border-color);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .record-bar {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+
+    /* Controles: Club, Categoría y Cantidad de Preguntas */
+    .controls-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 0.8fr;
+      gap: 8px;
+    }
+
+    @media (max-width: 560px) {
+      .controls-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .custom-select {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* Tarjeta de Trivia */
+    .quiz-card {
+      background: var(--bg-card);
+      width: 100%;
+      max-width: 600px;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      border: 2px solid var(--border-color);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .category-badge {
+      background: var(--primary);
+      color: var(--secondary);
+      padding: 6px 12px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      border: 1px solid var(--border-color);
+    }
+
+    .progress-badge {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .question-text {
+      font-size: 1.2rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      color: var(--text-main);
+    }
+
+    .options-container {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      background: rgba(128, 128, 128, 0.12);
+      border: 2px solid var(--border-color);
+      color: var(--text-main);
+      padding: 14px 18px;
+      border-radius: 10px;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: var(--primary);
+      color: var(--secondary);
+    }
+
+    .option-btn.correct {
+      background-color: var(--correct) !important;
+      color: #ffffff !important;
+      border-color: var(--correct) !important;
+    }
+
+    .option-btn.incorrect {
+      background-color: var(--incorrect) !important;
+      color: #ffffff !important;
+      border-color: var(--incorrect) !important;
+    }
+
+    .explanation-box {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 10px;
+      background: rgba(128, 128, 128, 0.12);
+      border-left: 4px solid var(--secondary);
+      display: none;
+    }
+
+    .explanation-title {
+      font-weight: bold;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .explanation-text {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .next-btn {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      background: var(--primary);
+      color: var(--secondary);
+      border: 2px solid var(--border-color);
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      display: none;
+    }
+
+    .final-stats {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 10px;
+      background: rgba(128, 128, 128, 0.14);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+ /* === BANNER INSTITUCIONAL ROTATIVO === */
+
+ .inst-banner-wrapper {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0 0 0;
+    padding: 0;
+    box-sizing: border-box;
+    transform: none;
+    z-index: auto;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+  .inst-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #ffffff;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 10px 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+
+  .inst-banner.fade-out {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  .inst-banner-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .inst-banner-icon {
+    font-size: 1.45rem;
+    flex-shrink: 0;
+  }
+
+  .inst-banner-text {
+    font-size: 0.82rem;
+    line-height: 1.35;
+    color: #f1f5f9;
+  }
+
+  .inst-banner-text strong {
+    color: #fde68a;
+    display: block;
+    font-size: 0.86rem;
+    margin-bottom: 1px;
+  }
+
+  .inst-banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .inst-banner-cta {
+    background-color: #f97316;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: background 0.2s;
+  }
+
+  .inst-banner-cta:hover {
+    background-color: #ea580c;
+  }
+
+  .inst-banner-close {
+    background: rgba(255, 255, 255, 0.12);
+    border: none;
+    color: #cbd5e1;
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .inst-banner-close:hover {
+    background: rgba(239, 68, 68, 0.8);
+    color: #ffffff;
+  }
+
+  /* Botón flotante para volver a mostrar */
+  .inst-banner-restore {
+    position: fixed;
+    bottom: 10px;
+    right: 12px;
+    z-index: 998;
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    display: none;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .inst-banner-restore:hover {
+    background-color: #0f172a;
+  }
+
+
+  </style>
+</head>
+<body data-theme="central">
+
+  <header>
+    <div class="header-brand">
+      <img id="club-crest" class="club-crest" alt="Escudo del club">
+      <h1>Trivia Fútbol Argentino</h1>
+      <button id="install-btn" class="install-btn">📲 Instalar App</button>
+<button type="button" id="btnEstadoLicencia" class="install-btn" style="display:inline-block;" onclick="abrirModalDemo()">🔓 Desbloquear Clubes</button>
+
+    </div>
+
+    <div class="record-bar" id="record-display">🏆 Récord del club: 0 aciertos</div>
+
+    <div class="controls-grid">
+      <select id="club-select" class="custom-select" onchange="changeClub(this.value)"></select>
+      <select id="category-select" class="custom-select" onchange="applyFiltersAndStart()"></select>
+      <select id="limit-select" class="custom-select" onchange="applyFiltersAndStart()">
+        <option value="10">10 Preguntas</option>
+        <option value="20">20 Preguntas</option>
+        <option value="ALL">Todas (Mezcladas)</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="quiz-card">
+    <div class="card-header">
+      <span class="category-badge" id="category">Cargando...</span>
+      <span class="progress-badge" id="progress">0 / 0 | Aciertos: 0</span>
+    </div>
+
+    <div class="question-text" id="question">Selecciona un equipo para comenzar...</div>
+    <div class="options-container" id="options"></div>
+
+    <div class="explanation-box" id="explanation">
+      <div class="explanation-title" id="exp-title"></div>
+      <div class="explanation-text" id="exp-text"></div>
+    </div>
+
+    <button class="next-btn" id="next-btn" onclick="nextQuestion()">Siguiente Pregunta</button>
+
+     <div class="inst-banner-wrapper" id="instBannerWrapper">
+  <div class="inst-banner" id="instBanner">
+    <div class="inst-banner-content">
+      <span class="inst-banner-icon" id="bannerIcon">🎓</span>
+      <div class="inst-banner-text">
+        <strong id="bannerTitle">¿Tenés hijos en Secundaria?</strong>
+        <span id="bannerDesc">Conocé Exactas App: Matemática, Física y Química de 1º a 6º año.</span>
+      </div>
+    </div>
+    <div class="inst-banner-actions">
+      <a href="TU_LINK_APP_EXACTAS" target="_blank" class="inst-banner-cta" id="bannerCta">Ver más</a>
+      <button class="inst-banner-close" id="bannerHideBtn" title="Ocultar avisos">✕</button>
+    </div>
+  </div>
+</div>
+
+<button class="inst-banner-restore" id="bannerShowBtn" title="Mostrar avisos institucionales">
+  📢 Avisos
+</button>
+
+  </main>
+
+   <script src="./licencias.js"></script>
+
+  <script>
+    // ==========================================================================
+    // 1. CATÁLOGO MAESTRO DE 22 ARCHIVOS JSON Y CONTROL DE LICENCIA
+    // ==========================================================================
+    const CLUBES_CATALOGO = [
+      { id: "argentina", nombre: "🇦🇷 Selección Argentina", archivo: "data/argentina.json" },
+      { id: "argentinos", nombre: "Argentinos Juniors", archivo: "data/argentinos.json" },
+      { id: "atleticotucuman", nombre: "Atlético Tucumán", archivo: "data/atleticotucuman.json" },
+      { id: "banfield", nombre: "Banfield", archivo: "data/banfield.json" },
+      { id: "belgrano", nombre: "Belgrano", archivo: "data/belgrano.json" },
+      { id: "boca", nombre: "Boca Juniors", archivo: "data/boca.json" },
+      { id: "colon", nombre: "Colón", archivo: "data/colon.json" },
+      { id: "estudiantes", nombre: "Estudiantes (LP)", archivo: "data/estudiantes.json" },
+      { id: "gimnasia", nombre: "Gimnasia (LP)", archivo: "data/gimnasia.json" },
+      { id: "godoycruz", nombre: "Godoy Cruz", archivo: "data/godoycruz.json" },
+      { id: "huracan", nombre: "Huracán", archivo: "data/huracan.json" },
+      { id: "independiente", nombre: "Independiente", archivo: "data/independiente.json" },
+      { id: "lanus", nombre: "Lanús", archivo: "data/lanus.json" },
+      { id: "newells", nombre: "Newell's Old Boys", archivo: "data/newells.json" },
+      { id: "racing", nombre: "Racing Club", archivo: "data/racing.json" },
+      { id: "river", nombre: "River Plate", archivo: "data/river.json" },
+      { id: "central", nombre: "Rosario Central", archivo: "data/central.json" },
+      { id: "sanlorenzo", nombre: "San Lorenzo", archivo: "data/sanlorenzo.json" },
+      { id: "talleres", nombre: "Talleres", archivo: "data/talleres.json" },
+      { id: "tigre", nombre: "Tigre", archivo: "data/tigre.json" },
+      { id: "union", nombre: "Unión", archivo: "data/union.json" },
+      { id: "velez", nombre: "Vélez Sarsfield", archivo: "data/velez.json" }
+    ];
+
+    const CLUBES_MUESTRA_AMPLIADA = ["argentina", "central", "newells"];
+
+    function esTriviaDesbloqueada() {
+      return typeof tieneAccesoPremium === 'function' && tieneAccesoPremium();
+    }
+
+    function actualizarEstadoVisualLicenciaTF() {
+      const btn = document.getElementById('btnEstadoLicencia');
+      if (!btn) return;
+      if (esTriviaDesbloqueada()) {
+        btn.textContent = '✅ Acceso Completo';
+        btn.style.background = '#16a34a';
+        btn.style.color = '#ffffff';
+        btn.style.borderColor = '#4ade80';
+      } else {
+        btn.textContent = '🔓 Desbloquear Clubes';
+      }
+    }
+
+    let currentClubId = "central";
+    let allClubQuestions = [];
+    let activeQuestions = [];
+    let currentIndex = 0;
+    let score = 0;
+
+    // ==========================================================================
+    // 2. INICIALIZACIÓN, ESCUDO Y RÉCORDS (LOCALSTORAGE)
+    // ==========================================================================
+    function initApp() {
+      actualizarEstadoVisualLicenciaTF();
+      const clubSelect = document.getElementById('club-select');
+      CLUBES_CATALOGO.forEach(club => {
+        const option = document.createElement('option');
+        option.value = club.id;
+        option.textContent = club.nombre;
+        clubSelect.appendChild(option);
+      });
+
+      const defaultClub = "central";
+      clubSelect.value = defaultClub;
+      changeClub(defaultClub);
+    }
+
+    function updateCrest(clubId) {
+      const crestImg = document.getElementById('club-crest');
+      crestImg.style.display = 'none';
+      crestImg.src = `./assets/escudo-${clubId}.png`;
+      crestImg.onload = () => { crestImg.style.display = 'inline-block'; };
+      crestImg.onerror = () => { crestImg.style.display = 'none'; };
+    }
+
+    function getBestScore(clubId) {
+      const records = JSON.parse(localStorage.getItem('trivia_futbol_records') || '{}');
+      return records[clubId] || { aciertos: 0, total: 0 };
+    }
+
+    function saveBestScore(clubId, aciertos, total) {
+      const records = JSON.parse(localStorage.getItem('trivia_futbol_records') || '{}');
+      const prev = records[clubId] || { aciertos: 0, total: 0 };
+      let isNewRecord = false;
+
+      if (aciertos > prev.aciertos) {
+        records[clubId] = { aciertos, total };
+        localStorage.setItem('trivia_futbol_records', JSON.stringify(records));
+        isNewRecord = true;
+      }
+      renderRecordBar(clubId);
+      return isNewRecord;
+    }
+
+    function renderRecordBar(clubId) {
+      const best = getBestScore(clubId);
+      const recordEl = document.getElementById('record-display');
+      recordEl.innerText = best.aciertos > 0
+        ? `🏆 Récord del club: ${best.aciertos} aciertos (en ronda de ${best.total})`
+        : `🏆 Récord del club: Sin partidas registradas`;
+    }
+
+     // =========================================================
+  // GUÍA RÁPIDA Y BANNERS INSTITUCIONALES
+  // =========================================================
+  (function () {
+    const avisosInstitucionales = [
+      {
+        icon: "🎓",
+        title: "¿Tenés hijos en Secundaria?",
+        desc: "Conocé Exactas App: Matemática, Física y Química de 1º a 6º año.",
+        ctaText: "Probar Demo",
+        ctaUrl: "https://n9.cl"
+      },
+      {
+        icon: "📐",
+        title: "Evitá materias previas en Secundaria",
+        desc: "Practicá Exactas sin internet con explicaciones paso a paso.",
+        ctaText: "Conocer",
+        ctaUrl: "https://n9.cl"
+      },
+      {
+        icon: "🌙",
+        title: "¿Estudiás a la tarde o de noche?",
+        desc: "Activá el Modo Oscuro arriba a la derecha para cuidar la vista.",
+        ctaText: "",
+        ctaUrl: ""
+      },
+      {
+        icon: "📲",
+        title: "Usala 100% sin Wi-Fi ni datos",
+        desc: "Tocá 'Instalar App' en el menú superior y tenela en tu inicio.",
+        ctaText: "",
+        ctaUrl: ""
+      },
+      {
+        icon: "🚀",
+        title: "Nuevos proyectos en desarrollo",
+        desc: "Seguimos creando apps educativas en Rosario para todos los niveles.",
+        ctaText: "",
+        ctaUrl: ""
+      },
+      {
+        icon: "🤝",
+        title: "¿Te sirvió la app en casa?",
+        desc: "Compartila con otras familias o docentes de tu escuela en Rosario.",
+        ctaText: "",
+        ctaUrl: ""
+      }
+    ];
+
+      const closeModalBtn = document.getElementById('closeModalBtn');
+    const acceptModalBtn = document.getElementById('acceptModalBtn');
+    const modalOverlay = document.getElementById('customModal');
+    const dontShowCheckbox = document.getElementById('dontShowAgain');
+    const STORAGE_KEY_GUIA = 'ocultarInstruccionesModal_ED';
+
+    function openModal() {
+      if (modalOverlay) modalOverlay.classList.add('active');
+    }
+
+    function closeModal() {
+      if (modalOverlay) {
+        modalOverlay.classList.remove('active');
+        if (dontShowCheckbox && dontShowCheckbox.checked) {
+          localStorage.setItem(STORAGE_KEY_GUIA, 'true');
+        }
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (!localStorage.getItem(STORAGE_KEY_GUIA)) {
+        setTimeout(openModal, 1500);
+      }
+    });
+
+    if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+    if (acceptModalBtn) acceptModalBtn.addEventListener('click', closeModal);
+    if (modalOverlay) {
+      modalOverlay.addEventListener('click', (event) => {
+        if (event.target === modalOverlay) closeModal();
+      });
+    }
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && modalOverlay && modalOverlay.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    const wrapper = document.getElementById("instBannerWrapper");
+    const banner = document.getElementById("instBanner");
+    const iconEl = document.getElementById("bannerIcon");
+    const titleEl = document.getElementById("bannerTitle");
+    const descEl = document.getElementById("bannerDesc");
+    const ctaEl = document.getElementById("bannerCta");
+    const hideBtn = document.getElementById("bannerHideBtn");
+    const showBtn = document.getElementById("bannerShowBtn");
+
+    let currentIndex = 0;
+    let rotationInterval = null;
+
+    function renderAviso(index) {
+      const item = avisosInstitucionales[index];
+      banner.classList.add("fade-out");
+
+      setTimeout(() => {
+        iconEl.textContent = item.icon;
+        titleEl.textContent = item.title;
+        descEl.textContent = item.desc;
+
+        if (item.ctaText && item.ctaUrl) {
+          ctaEl.textContent = item.ctaText;
+          ctaEl.href = item.ctaUrl;
+          ctaEl.style.display = "inline-block";
+        } else {
+          ctaEl.style.display = "none";
+        }
+
+        banner.classList.remove("fade-out");
+      }, 300);
+    }
+
+    function startRotation() {
+      stopRotation();
+      rotationInterval = setInterval(() => {
+        currentIndex = (currentIndex + 1) % avisosInstitucionales.length;
+        renderAviso(currentIndex);
+      }, 8000);
+    }
+
+    function stopRotation() {
+      if (rotationInterval) clearInterval(rotationInterval);
+    }
+
+    hideBtn.addEventListener("click", () => {
+      wrapper.style.display = "none";
+      showBtn.style.display = "flex";
+      stopRotation();
+      localStorage.setItem("instBannerHidden", "true");
+    });
+
+    showBtn.addEventListener("click", () => {
+      wrapper.style.display = "block";
+      showBtn.style.display = "none";
+      localStorage.setItem("instBannerHidden", "false");
+      startRotation();
+    });
+
+      if (localStorage.getItem("instBannerHidden") === "true") {
+      wrapper.style.display = "none";
+      showBtn.style.display = "flex";
+    } else {
+      renderAviso(0);
+      startRotation();
+    }
+  })();
+
+    //==========================================================================
+    // 4. CARGA DE JSON, FILTROS Y LÓGICA DEMO vs COMPLETA
+    // ==========================================================================
+    function shuffleArray(array) {
+      const copy = [...array];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    async function changeClub(clubId) {
+      const clubInfo = CLUBES_CATALOGO.find(c => c.id === clubId);
+      if (!clubInfo) return;
+
+      currentClubId = clubId;
+      document.body.setAttribute('data-theme', clubId);
+      updateCrest(clubId);
+      renderRecordBar(clubId);
+
+      document.getElementById('question').innerText = `Cargando preguntas de ${clubInfo.nombre}...`;
+      document.getElementById('options').innerHTML = '';
+      document.getElementById('explanation').style.display = 'none';
+      document.getElementById('next-btn').style.display = 'none';
+
+      try {
+        const response = await fetch(clubInfo.archivo);
+        if (!response.ok) throw new Error("Archivo no encontrado");
+        
+        const datosCompletos = await response.json();
+
+        // Si está desbloqueada usa el archivo entero; si es DEMO limita a 5 o 1 pregunta de muestra
+        if (esTriviaDesbloqueada()) {
+          allClubQuestions = datosCompletos;
+        } else {
+          const limiteMuestra = CLUBES_MUESTRA_AMPLIADA.includes(clubId) ? 5 : 1;
+          allClubQuestions = datosCompletos.slice(0, limiteMuestra);
+        }
+
+        populateCategoryFilter(allClubQuestions, datosCompletos.length);
+        applyFiltersAndStart();
+      } catch (error) {
+        document.getElementById('category').innerText = "Error de carga";
+        document.getElementById('question').innerText = `No se pudo cargar ${clubInfo.archivo}. Verifica la carpeta data/.`;
+      }
+    }
+
+    function populateCategoryFilter(questions, totalRealEnJson) {
+      const catSelect = document.getElementById('category-select');
+      const categoriasUnicas = [...new Set(questions.map(q => q.categoria).filter(Boolean))];
+      const sufijoMuestra = esTriviaDesbloqueada() ? "" : ` - Muestra de ${totalRealEnJson}`;
+
+      catSelect.innerHTML = `<option value="TODAS">Todas (${questions.length}${sufijoMuestra})</option>`;
+      categoriasUnicas.forEach(cat => {
+        const count = questions.filter(q => q.categoria === cat).length;
+        const option = document.createElement('option');
+        option.value = cat;
+        option.textContent = `${cat} (${count})`;
+        catSelect.appendChild(option);
+      });
+    }
+
+    function applyFiltersAndStart() {
+      const selectedCat = document.getElementById('category-select').value;
+      const limitVal = document.getElementById('limit-select').value;
+
+      let pool = (selectedCat === "TODAS")
+        ? [...allClubQuestions]
+        : allClubQuestions.filter(q => q.categoria === selectedCat);
+
+      pool = shuffleArray(pool);
+
+      if (limitVal !== "ALL") {
+        pool = pool.slice(0, parseInt(limitVal, 10));
+      }
+
+      activeQuestions = pool;
+      currentIndex = 0;
+      score = 0;
+      renderQuestion();
+    }
+
+    // ==========================================================================
+    // 5. RENDERIZADO DE PREGUNTAS, RESPUESTAS Y RESULTADO FINAL
+    // ==========================================================================
+    function shuffleOptions(opciones, correctaIndex) {
+      const mapped = opciones.map((texto, idx) => ({
+        texto,
+        esCorrecta: idx === correctaIndex
+      }));
+      return shuffleArray(mapped);
+    }
+
+    function renderQuestion() {
+      if (activeQuestions.length === 0) {
+        document.getElementById('question').innerText = "No hay preguntas disponibles para esta selección.";
+        return;
+      }
+
+      if (currentIndex >= activeQuestions.length) {
+        showFinalScore();
+        return;
+      }
+
+      const q = activeQuestions[currentIndex];
+      document.getElementById('category').innerText = q.categoria || "General";
+      document.getElementById('progress').innerText = `Pregunta ${currentIndex + 1} / ${activeQuestions.length} | Aciertos: ${score}`;
+      document.getElementById('question').innerText = q.pregunta;
+
+      const optionsContainer = document.getElementById('options');
+      optionsContainer.innerHTML = '';
+      document.getElementById('explanation').style.display = 'none';
+      document.getElementById('next-btn').style.display = 'none';
+
+      const opcionesMezcladas = shuffleOptions(q.opciones, q.correcta);
+
+      opcionesMezcladas.forEach(optObj => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.innerText = optObj.texto;
+        btn.dataset.correcta = optObj.esCorrecta;
+        btn.onclick = () => selectOption(btn, optObj.esCorrecta, q.respuesta_resumida, q.respuesta_ampliada);
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function selectOption(selectedBtn, isCorrect, resumida, ampliada) {
+      const buttons = document.querySelectorAll('.option-btn');
+      buttons.forEach(btn => {
+        btn.disabled = true;
+        if (btn.dataset.correcta === "true") {
+          btn.classList.add('correct');
+        }
+      });
+
+      if (isCorrect) {
+        score++;
+      } else {
+        selectedBtn.classList.add('incorrect');
+      }
+
+      document.getElementById('progress').innerText = `Pregunta ${currentIndex + 1} / ${activeQuestions.length} | Aciertos: ${score}`;
+
+      const expBox = document.getElementById('explanation');
+      document.getElementById('exp-title').innerText = (isCorrect ? "¡Correcto! " : "Incorrecto. ") + (resumida || "");
+      document.getElementById('exp-text').innerText = ampliada || "";
+      expBox.style.display = 'block';
+
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.innerText = (currentIndex + 1 < activeQuestions.length) ? "Siguiente Pregunta" : "Ver Resultado Final";
+      nextBtn.onclick = nextQuestion;
+      nextBtn.style.display = 'block';
+    }
+
+    function nextQuestion() {
+      currentIndex++;
+      renderQuestion();
+    }
+
+    function showFinalScore() {
+      const total = activeQuestions.length;
+      const porcentaje = Math.round((score / total) * 100);
+      const isNewRecord = saveBestScore(currentClubId, score, total);
+      const desbloqueada = esTriviaDesbloqueada();
+
+      let mensajeNivel = "";
+      if (porcentaje === 100) mensajeNivel = "¡Puntaje perfecto! Sos un verdadero historiador del club.";
+      else if (porcentaje >= 75) mensajeNivel = "¡Excelente campaña! Demostraste un gran conocimiento.";
+      else if (porcentaje >= 50) mensajeNivel = "¡Buen partido! Aprobaste con lo justo, pero podés ir por más.";
+      else mensajeNivel = "Faltó pretemporada. ¡Volvé a intentarlo para mejorar tu marca!";
+
+      document.getElementById('category').innerText = isNewRecord ? "🎉 ¡Nuevo Récord!" : "Resultado Final";
+      document.getElementById('question').innerText = `Obtuviste ${score} de ${total} aciertos (${porcentaje}%).`;
+
+      let htmlExtraDemo = "";
+      if (!desbloqueada) {
+        htmlExtraDemo = `
+          <div style="margin-top: 14px; padding: 12px; border-radius: 10px; background: rgba(0, 158, 227, 0.15); border: 1px solid #009ee3; text-align: center;">
+            <p style="margin-bottom: 10px; font-size: 0.9rem;">🔒 Estás jugando la <strong>Muestra Gratuita</strong>. Desbloqueá los 22 clubes y miles de preguntas sin conexión.</p>
+            <button type="button" onclick="abrirModalDemo()" style="background: #009ee3; color: #fff; border: none; border-radius: 8px; padding: 10px 16px; font-weight: 700; cursor: pointer; width: 100%;">🔓 Activar Versión Completa</button>
+          </div>
+        `;
+      }
+
+      document.getElementById('options').innerHTML = `
+        <div class="final-stats">
+          <p><strong>Evaluación:</strong> ${mensajeNivel}</p>
+          ${isNewRecord ? '<p style="margin-top:8px; color: var(--correct); font-weight: bold;">🏆 ¡Superaste tu récord anterior en este equipo!</p>' : ''}
+          ${htmlExtraDemo}
+        </div>
+      `;
+      document.getElementById('explanation').style.display = 'none';
+
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.innerText = "Jugar otra ronda mezclada";
+      nextBtn.onclick = applyFiltersAndStart;
+      nextBtn.style.display = 'block';
+    }
+
+    // ==========================================================================
+    // 6. INSTALACIÓN PWA Y SERVICE WORKER
+    // ==========================================================================
+    let deferredPrompt;
+    const installBtn = document.getElementById('install-btn');
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.style.display = 'inline-block';
+    });
+
+    installBtn.addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      if (outcome === 'accepted') installBtn.style.display = 'none';
+      deferredPrompt = null;
+    });
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+          .catch(err => console.error('Error SW:', err));
+      });
+    }
+
+    initApp();
+  </script>
+
+  <!-- MODAL DE COMPRA Y ACTIVACIÓN MANUAL (TRIVIA DE FÚTBOL ARGENTINO) -->
+  <style>
+    #modal-demo-compra {
+      display: none; position: fixed; inset: 0; z-index: 2147483647;
+      background: rgba(12, 16, 23, 0.85); backdrop-filter: blur(4px);
+      align-items: center; justify-content: center; padding: 16px;
+      box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif;
+      overflow-y: auto;
+    }
+    .modal-tf-caja {
+      background: #ffffff; color: #1e293b; border-radius: 16px;
+      max-width: 420px; width: 100%; padding: 22px; position: relative;
+      text-align: center; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.35);
+      margin: auto;
+    }
+    .modal-tf-cerrar {
+      position: absolute; top: 12px; right: 12px; width: 34px; height: 34px;
+      border: none; border-radius: 50%; background: #f1f5f9; color: #334155;
+      font-size: 16px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .modal-tf-badge {
+      display: inline-block; background: #dbeafe; color: #002b66;
+      font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px;
+      margin-bottom: 6px; text-transform: uppercase;
+    }
+    .modal-tf-caja h2 { margin: 4px 0 6px; font-size: 20px; color: #0f172a; }
+    .modal-tf-subtitulo { font-size: 13.5px; color: #475569; margin: 0 0 14px; }
+    .tf-box {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: 14px; text-align: left;
+    }
+    .tf-box.destacada { border-color: #009ee3; background: #f0f9ff; }
+    .tf-box h3 { margin: 0 0 4px; font-size: 15px; color: #0f172a; }
+    .tf-box p { margin: 0 0 10px; font-size: 12.5px; color: #475569; }
+    .btn-tf-mp {
+      display: block; text-align: center; background: #009ee3; color: #ffffff;
+      text-decoration: none; font-weight: 700; padding: 12px; border-radius: 8px;
+      font-size: 14px; transition: background 0.2s;
+    }
+    .btn-tf-mp:hover { background: #0082ba; }
+    .tf-separador {
+      margin: 12px 0; font-size: 12px; font-weight: 600; color: #64748b;
+      text-align: center;
+    }
+    .tf-box label {
+      display: block; font-size: 12.5px; font-weight: 700; color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .tf-input-grupo { display: flex; gap: 8px; }
+    .tf-input-grupo input {
+      flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px;
+      font-size: 14px; text-transform: uppercase; min-width: 0; font-weight: 600;
+    }
+    .tf-input-grupo button {
+      background: #002b66; color: #ffffff; border: none; border-radius: 8px;
+      padding: 0 16px; font-weight: 700; font-size: 13.5px; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .tf-input-grupo button:hover { background: #001d44; }
+    .tf-mensaje-estado {
+      margin: 8px 0 0 !important; font-weight: 600; font-size: 12.5px;
+      line-height: 1.35;
+    }
+    .tf-soporte-box {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0;
+    }
+    .tf-aviso {
+      background: #fef3c7; color: #92400e; font-size: 12px; padding: 8px 10px;
+      border-radius: 8px; margin: 0 0 8px; line-height: 1.35; text-align: left;
+    }
+    .btn-tf-wa {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: #22c55e; color: #ffffff; text-decoration: none; font-weight: 700;
+      font-size: 13px; padding: 10px 16px; border-radius: 8px; width: 100%;
+      box-sizing: border-box; box-shadow: 0 2px 4px rgba(34, 197, 94, 0.25);
+      transition: background 0.2s;
+    }
+    .btn-tf-wa:hover { background: #16a34a; }
+  </style>
+
+  <div id="modal-demo-compra">
+    <div class="modal-tf-caja">
+      <button type="button" id="cerrar-modal-demo" class="modal-tf-cerrar" aria-label="Cerrar">✕</button>
+
+      <div class="modal-tf-badge">Acceso Completo • Todos los Clubes</div>
+      <h2>Desbloqueá todos los clubes y miles de preguntas</h2>
+      <p class="modal-tf-subtitulo">Jugá sin límites y 100% sin conexión a internet.</p>
+
+      <div class="tf-box destacada">
+        <h3>⚽ Pase Completo Anual (1 Año)</h3>
+        <p>Acceso total a la Selección y los 21 clubes. Pago único, sin suscripciones.</p>
+        <a href="https://mpago.la/2ZsvM3G" target="_blank" rel="noopener noreferrer" class="btn-tf-mp">
+          💳 Activar Pase Completo ($14.900)
+        </a>
+      </div>
+
+      <div class="tf-separador">— ¿Ya tenés tu código de activación? —</div>
+
+      <div class="tf-box">
+        <label for="input-codigo-tf">🔑 Ingresá tu Código de Activación:</label>
+        <div class="tf-input-grupo">
+          <input type="text" id="input-codigo-tf" placeholder="Ej: TF27-23J8" maxlength="20" autocomplete="off">
+          <button type="button" id="btn-validar-codigo-tf">Validar</button>
+        </div>
+        <p id="mensaje-codigo-tf" class="tf-mensaje-estado"></p>
+      </div>
+
+      <div class="tf-soporte-box">
+        <p class="tf-aviso">
+          📱 <strong>Importante:</strong> Activá el código en el celular y navegador (Chrome/Safari) donde vas a jugar e instalar la app.
+        </p>
+        <p class="tf-aviso">
+          Al finalizar el pago en Mercado Pago, envíanos tu comprobante por WhatsApp para recibir tu Código de Activación en el acto.
+        </p>
+        <a href="https://wa.me/5493413568689?text=Hola!%20Ya%20realic%C3%A9%20el%20pago%20de%20Trivia%20de%20F%C3%BAtbol%20Argentino%20y%20te%20env%C3%ADo%20mi%20comprobante" 
+         target="_blank" 
+         class="btn-wa">
+        💬 Enviar comprobante por WhatsApp
+      </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirModalDemo() {
+      const m = document.getElementById('modal-demo-compra');
+      if (m) {
+        m.style.display = 'flex';
+        const msg = document.getElementById('mensaje-codigo-tf');
+        if (msg) msg.textContent = '';
+      }
+    }
+
+    function abrirModalDesbloqueo() { abrirModalDemo(); }
+    function cerrarModalDemo() {
+      const m = document.getElementById('modal-demo-compra');
+      if (m) m.style.display = 'none';
+    }
+    function cerrarModalDesbloqueo() { cerrarModalDemo(); }
+
+    function procesarValidacionCodigoTF() {
+      const input = document.getElementById('input-codigo-tf');
+      const mensaje = document.getElementById('mensaje-codigo-tf');
+      if (!input || !mensaje) return;
+
+      if (typeof canjearCodigoManual !== 'function') {
+        mensaje.style.color = '#dc2626';
+        mensaje.textContent = '⚠️ Error: No se cargó el archivo licencias.js.';
+        return;
+      }
+
+      const resultado = canjearCodigoManual(input.value);
+      mensaje.style.color = resultado.exito ? '#16a34a' : '#dc2626';
+      mensaje.textContent = resultado.mensaje;
+
+      if (resultado.exito) {
+        input.value = '';
+        actualizarEstadoVisualLicenciaTF();
+        setTimeout(() => {
+          cerrarModalDemo();
+          changeClub(currentClubId);
+        }, 1200);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const btnCerrar = document.getElementById('cerrar-modal-demo');
+      if (btnCerrar) btnCerrar.addEventListener('click', cerrarModalDemo);
+
+      const modal = document.getElementById('modal-demo-compra');
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target.id === 'modal-demo-compra') cerrarModalDemo();
+        });
+      }
+
+      const btnValidar = document.getElementById('btn-validar-codigo-tf');
+      if (btnValidar) btnValidar.addEventListener('click', procesarValidacionCodigoTF);
+
+      const inputCodigo = document.getElementById('input-codigo-tf');
+      if (inputCodigo) {
+        inputCodigo.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            procesarValidacionCodigoTF();
+          }
+        });
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') cerrarModalDemo();
+    });
+  </script>
+</body>
+</html>
+

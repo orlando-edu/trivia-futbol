@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿En qué año se fundó el Club Atlético Boca Juniors?",
+    "respuesta_resumida": "1905 (3 de abril).",
+    "respuesta_ampliada": "Fue fundado el 3 de abril de 1905 en la Plaza Solís del barrio de La Boca por un grupo de jóvenes inmigrantes italianos (Teodoro Farenga, Juan Antonio Farenga, Alfredo Bricchetto, Pedro Sana y Giorgio Aicardi).",
+    "opciones": ["3 de abril de 1905", "25 de mayo de 1901", "12 de octubre de 1908"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿De dónde surge la elección de los colores azul y amarillo (oro) de la camiseta?",
+    "respuesta_resumida": "De la bandera del primer barco que ingresó al puerto.",
+    "respuesta_ampliada": "Según cuenta la tradición histórica, los fundadores decidieron adoptar los colores de la bandera del primer barco que ingresara al puerto de La Boca, el cual resultó ser de nacionalidad sueca (azul y amarillo).",
+    "opciones": ["De la bandera de Suecia", "De los colores de la ciudad de Génova", "De un club europeo fundador"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cuál fue el motivo original del diseño de la franja horizontal amarilla en la camiseta?",
+    "respuesta_resumida": "Implementada en 1913 tras un partido de desempate.",
+    "respuesta_ampliada": "En sus inicios, Boca usó camisetas rosadas, a rayas verticales negras y blancas, y azul con una franja blanca. La mítica franja horizontal amarilla se oficializó en 1913 luego de un partido de desempate contra Nottingham de Almagro.",
+    "opciones": ["Para diferenciarse de otro equipo", "Implementada en 1913 en un desempate", "Sugerencia directa de los socios fundadores"],
+    "correcta": 1
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué apodo histórico recibieron los hinchas y jugadores de Boca en sus primeros años?",
+    "respuesta_resumida": "Los 'Xeneizes'.",
+    "respuesta_ampliada": "El apodo 'Xeneize' proviene de la deformación dialectal de 'zeneise', que en genovés significa 'genovés', debido a la enorme cantidad de inmigrantes de esa región italiana instalados en el barrio de La Boca.",
+    "opciones": ["Los Bosteros", "Los Xeneizes", "Los Boquenses"],
+    "correcta": 1
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿En qué año consiguió Boca Juniors el ascenso a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En el año 1913.",
+    "respuesta_ampliada": "Boca ascendió a la máxima categoría de la Asociación Argentina de Football en 1913, año en que se reestructuró el torneo y se amplió el número de equipos participantes, consolidándose desde entonces en Primera sin descender.",
+    "opciones": ["1905", "1913", "1920"],
+    "correcta": 1
+  },
+{
+    "id": 6,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cuál fue el primer título oficial de la era amateur que ganó Boca Juniors en Primera División?",
+    "respuesta_resumida": "El Campeonato de Primera División de 1919.",
+    "respuesta_ampliada": "Boca se consagró campeón invicto del torneo de 1919 de la Asociación Argentina de Football, ganando 14 de los 18 partidos disputados y marcando el inicio de su época dorada en el amateurismo.",
+    "opciones": ["Campeonato de 1919", "Copa Competencia 1908", "Campeonato de 1915"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué hito histórico logró Boca Juniors en el campeonato amateur del año 1925?",
+    "respuesta_resumida": "Realizó la histórica Gira Europea de 1925.",
+    "respuesta_ampliada": "Boca realizó una inolvidable gira por Europa (España, Alemania y Francia), jugando 19 partidos con 15 triunfos. Por este motivo, la Asociación Argentina le otorgó el título honorífico de 'Campeón de Honor' de 1925.",
+    "opciones": ["Invicto de 60 partidos", "Gira Europea de 1925", "Primer tricampeonato amateur"],
+    "correcta": 1
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Quién fue el legendario delantero y máximo goleador de Boca durante la década de 1920 y el amateurismo?",
+    "respuesta_resumida": "Roberto Cherro.",
+    "respuesta_ampliada": "Roberto 'Desiderio' Cherro fue un emblema indiscutido del club, formando una delantera temible y consagrándose como uno de los máximos artilleros históricos de la institución antes de la llegada de Delfín Benítez Cáceres y Francisco Varallo.",
+    "opciones": ["Domingo Tarasconi", "Roberto Cherro", "Alfredo Garasini"],
+    "correcta": 1
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Contra qué equipo jugó Boca el primer partido oficial de la historia del profesionalismo en Argentina en 1931?",
+    "respuesta_resumida": "Contra Chacarita Juniors.",
+    "respuesta_ampliada": "El 31 de mayo de 1931 dio inicio el primer torneo profesional de la AFA. Boca enfrentó a Chacarita Juniors en condición de visitante, imponiéndose por 3 a 1 con goles de Mario Evaristo y un doblete de Francisco Varallo.",
+    "opciones": ["River Plate", "Chacarita Juniors", "San Lorenzo"],
+    "correcta": 1
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué delantero histórico de Boca, apodado 'Cañoncito', fue subcampeón del mundo con la Selección en 1930 y figura clave del profesionalismo temprano?",
+    "respuesta_resumida": "Francisco Varallo.",
+    "respuesta_ampliada": "Francisco 'Pancho' Varallo es una de las máximas leyendas del club. Fue goleador implacable y durante décadas ostentó el récord de máximo artillero histórico de Boca en el profesionalismo hasta la llegada de Martín Palermo.",
+    "opciones": ["Delfín Benítez Cáceres", "Francisco Varallo", "Jaime Sarlanga"],
+    "correcta": 1
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿En qué año ganó Boca su primer campeonato oficial de la era profesional?",
+    "respuesta_resumida": "En el año 1931.",
+    "respuesta_ampliada": "En el torneo inaugural del profesionalismo en 1931, Boca realizó una campaña fantástica y se consagró como el primer campeón oficial de la era rentada del fútbol argentino bajo la conducción técnica de Francisco Olazar.",
+    "opciones": ["1931", "1934", "1935"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cómo se denominaba la mítica cancha donde Boca hizo de local en sus primeros años antes de tener su estadio definitivo en Brandsen y Del Valle Iberlucea?",
+    "respuesta_resumida": "La cancha de Ministro Brin y Senguer (y potreros de Dársena Sur).",
+    "respuesta_ampliada": "Antes de asentarse en el predio de la actual Bombonera, Boca deambuló por varios terrenos baldíos y canchas precarias en el barrio de La Boca y Dársena Sur, siendo la de Ministro Brin una de las más recordadas de la época amateur.",
+    "opciones": ["El Gasómetro", "Ministro Brin y Senguer", "La vieja Ojo de Agua"],
+    "correcta": 1
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué histórico defensor y capitán de la década del 30 y 40 es recordado por su férrea marca y liderazgo en la defensa xeneize?",
+    "respuesta_resumida": "Víctor Valussi.",
+    "respuesta_ampliada": "Víctor Valussi formó parte de la columna vertebral de los equipos campeones de 1940 y 1943, destacándose por su temperamento aguerrido y siendo el arquetipo del defensor central duro y respetado de esa época.",
+    "opciones": ["Víctor Valussi", "Segundo Medrano", "José Marante"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cuál fue el apodo con el que se conoció popularmente al equipo bicampeón de Boca Juniors de los años 1943 y 1944?",
+    "respuesta_resumida": "La Máquina Xeneize (o los equipos sólidos de la década del 40).",
+    "respuesta_ampliada": "Con una delantera temible integrada por figuras como Severino Varela, Pío Corcuera y Jaime Sarlanga, Boca dominó el fútbol argentino a comienzos de los años 40 con un juego vistoso y contundente.",
+    "opciones": ["Los Dragones", "La Máquina Xeneize", "Los Gladiadores"],
+    "correcta": 1
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué jugador uruguayo, famoso por usar una boina blanca dentro de la cancha, se convirtió en ídolo absoluto de Boca en la década del 40?",
+    "respuesta_resumida": "Severino Varela.",
+    "respuesta_ampliada": "Severino Varela, apodado 'La Boina Fantasma', brilló en Boca entre 1943 y 1945. Su clase, goles decisivos en los superclásicos y su característico sombrero lo convirtieron en un personaje inolvidable de la historia xeneize.",
+    "opciones": ["Severino Varela", "Ernesto Lazzatti", "Conrado Häberli"],
+    "correcta": 0
+  },
+{
+    "id": 16,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué mediocampista histórico de Boca, apodado 'Pechito' y símbolo de elegancia, brilló en los años 40 ganando múltiples títulos?",
+    "respuesta_resumida": "Ernesto Lazzatti.",
+    "respuesta_ampliada": "Ernesto Lazzatti es considerado uno de los mejores mediocampistas centrales de la historia del fútbol argentino. Jugó más de 400 partidos en Boca y jamás fue expulsado, ganándose el respeto de propios y extraños por su caballerosidad y categoría.",
+    "opciones": ["Ernesto Lazzatti", "Natalio Pescia", "Carlos Sosa"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué histórico mediocampista de marca y entrega inagotable da nombre a una de las tribunas de La Bombonera y jugó toda su carrera en Boca en los años 40 y 50?",
+    "respuesta_resumida": "Natalio Pescia.",
+    "respuesta_ampliada": "Natalio Agustín Pescia fue el fiel reflejo de la garra xeneize. Debutó en 1942 y defendió la camiseta azul y amarilla durante toda su carrera profesional, ganándose la idolatría eterna de la hinchada.",
+    "opciones": ["Natalio Pescia", "Eliseo Mouriño", "Antonio Rattín"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿En qué año se inauguró el estadio de Boca Juniors, conocido mundialmente como La Bombonera?",
+    "respuesta_resumida": "En el año 1940 (25 de mayo).",
+    "respuesta_ampliada": "La Bombonera fue inaugurada oficialmente el 25 de mayo de 1940 con un partido amistoso frente a San Lorenzo, el cual Boca ganó por 2 a 0 con un gol histórico de Ildefonso Ganzo.",
+    "opciones": ["1935", "1940", "1948"],
+    "correcta": 1
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Quién fue el arquitecto visionario encargado del innovador diseño de las bandejas superpuestas de La Bombonera?",
+    "respuesta_resumida": "José Luis Delpini.",
+    "respuesta_ampliada": "El ingeniero arquitecto José Luis Delpini fue el cerebro detrás de la estructura vanguardista de La Bombonera, logrando resolver el problema del espacio reducido del terreno con un diseño de bandejas verticales único en el mundo.",
+    "opciones": ["José Luis Delpini", "Viktor Sulcic", "Amancio Williams"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cuál fue el resultado del primer partido oficial de campeonato local disputado en el nuevo estadio de Brandsen y Del Valle Iberlucea en 1940?",
+    "respuesta_resumida": "Triunfo de Boca 2-0 ante Newell's Old Boys.",
+    "respuesta_ampliada": "El primer encuentro oficial por los puntos en la historia de La Bombonera se disputó el 2 de junio de 1940, donde Boca derrotó categóricamente a Newell's Old Boys por 2 a 0 con goles de Ricardo Alarcón.",
+    "opciones": ["Boca 3 - River 1", "Boca 2 - Newell's 0", "Boca 4 - Independiente 2"],
+    "correcta": 1
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué célebre presidente de Boca Juniors estuvo al frente de la institución durante la construcción e inauguración de La Bombonera?",
+    "respuesta_resumida": "Eduardo Sánchez Terrero.",
+    "respuesta_ampliada": "Bajo la gestión presidencial de Eduardo Sánchez Terrero se impulsó y concretó la compra de los terrenos y la posterior edificación del imponente estadio que cambiaría para siempre la historia del club.",
+    "opciones": ["Alberto J. Armando", "Eduardo Sánchez Terrero", "Camilo Cichero"],
+    "correcta": 1
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Cómo se denominaba popularmente al sector que completó la estructura definitiva de La Bombonera con la construcción de los palcos en la década de 1990?",
+    "respuesta_resumida": "La 'Fiambrera' (luego transformados en palcos modernos).",
+    "respuesta_ampliada": "El sector que daba a la calle Del Valle Iberlucea contaba originalmente con una estructura baja y oficinas, conocida popularmente por los hinchas como la 'fiambrera', hasta que fue demolida para erigir los palcos actuales.",
+    "opciones": ["La Platea Preferencial", "La 'Fiambrera'", "La Tribuna del Riachuelo"],
+    "correcta": 1
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué importante delantero paraguayo brilló en Boca a comienzos de los años 40 formando parte del ataque letal xeneize?",
+    "respuesta_resumida": "Delfín Benítez Cáceres.",
+    "respuesta_ampliada": "Delfín Benítez Cáceres fue un delantero fenomenal que deslumbró con su técnica y capacidad goleadora en la primera mitad de la década del 40, siendo clave en la obtención de los torneos de 1940 y 1943.",
+    "opciones": ["Delfín Benítez Cáceres", "Herminio Masantonio", "Jaime Sarlanga"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué goleador histórico argentino, proveniente de Tigre, se convirtió en una de las figuras consulares de Boca en los títulos de la década del 40?",
+    "respuesta_resumida": "Jaime Sarlanga.",
+    "respuesta_ampliada": "Jaime Sarlanga, apodado 'Pata Dura', fue un delantero potente, inteligente y de gran calidad técnica, autor de goles memorables en los superclásicos y pieza fundamental en las consagraciones de 1940, 1943 y 1944.",
+    "opciones": ["Jaime Sarlanga", "Mario Boyé", "Bernardo Gandulla"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Origen en la Boca",
+    "pregunta": "¿Qué extremo derecho de potente remate y gran temperamento, apodado 'El Atómico', se consagró como ídolo indiscutido de Boca en los años 40?",
+    "respuesta_resumida": "Mario Boyé.",
+    "respuesta_ampliada": "Mario Boyé, 'El Atómico', poseía un disparo furibundo con su pierna derecha y un carácter indomable. Fue el goleador del equipo campeón de 1946 y uno de los extremos más temidos del fútbol sudamericano de la época.",
+    "opciones": ["Ernesto Grillo", "Mario Boyé", "Francisco Lomuto"],
+    "correcta": 1
+  },
+{
+    "id": 26,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Por qué motivo popular el estadio de Boca Juniors es universalmente conocido como 'La Bombonera'?",
+    "respuesta_resumida": "Por su forma de caja de bombones que le dio su creador.",
+    "respuesta_ampliada": "El apodo nació cuando el arquitecto Viktor Sulcic recibió una caja de bombones como regalo de cumpleaños y se dio cuenta de que su forma coincidía exactamente con el diseño compacto y vertical que había proyectado para el estadio.",
+    "opciones": ["Por los colores dorados de sus tribunas", "Por la forma de una caja de bombones que regalaron al arquitecto", "Porque los hinchas arrojaban dulces en los festejos"],
+    "correcta": 1
+  },
+  {
+    "id": 27,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué frase popular y mítica sobre la estructura del estadio se le atribuye al exjugador y DT Silvio Marzolini (y a la mística popular)?",
+    "respuesta_resumida": "'La cancha no tiembla, late'.",
+    "respuesta_ampliada": "Debido a su estructura en voladizo (bandejas colgantes), el estadio genera un movimiento físico real cuando la hinchada salta y alienta al unísono, dando la sensación viva de que el cemento 'late'.",
+    "opciones": ["'La cancha no tiembla, late'", "'Acá se respira historia'", "'El templo del fútbol mundial'"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿En qué año se inauguró el sistema de iluminación artificial nocturna en La Bombonera?",
+    "respuesta_resumida": "En el año 1949.",
+    "respuesta_ampliada": "El 12 de febrero de 1949, Boca inauguró las torres de iluminación artificial en un partido amistoso internacional frente a San Lorenzo, permitiendo disputar encuentros oficiales en horario nocturno.",
+    "opciones": ["1940", "1949", "1955"],
+    "correcta": 1
+  },
+  {
+    "id": 29,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Cómo se denomina oficialmente al estadio de Boca Juniors desde el año 2000?",
+    "respuesta_resumida": "Estadio Alberto J. Armando.",
+    "respuesta_ampliada": "El estadio fue rebautizado oficialmente en honor a Alberto J. Armando, uno de los presidentes más influyentes y exitosos de la historia de la institución, quien gobernó el club durante largos periodos.",
+    "opciones": ["Estadio Camilo Cichero", "Estadio Alberto J. Armando", "Estadio Diego Armando Maradona"],
+    "correcta": 1
+  },
+  {
+    "id": 30,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué histórico sector del estadio alberga tradicionalmente a la barra brava y a los hinchas más fervorosos de pie?",
+    "respuesta_resumida": "La tribuna popular sur (y la bandeja central norte según la época).",
+    "respuesta_ampliada": "La popular baja y media que da espaldas a la Casa Amarilla y la calle Del Valle Iberlucea es el epicentro del color, los bombos y el aliento ininterrumpido que caracteriza a la feligresía xeneize.",
+    "opciones": ["La Platea Baja", "La Tribuna Popular (La 12)", "Las Plateas Preferenciales"],
+    "correcta": 1
+  },
+  {
+    "id": 31,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Cuál es la capacidad aproximada que tiene en la actualidad La Bombonera?",
+    "respuesta_resumida": "Aproximadamente 54.000 espectadores.",
+    "respuesta_ampliada": "A pesar de las constantes discusiones sobre ampliaciones y proyectos futuros, la capacidad oficial habilitada ronda los 54.000 lugares, colmándose en cada presentación del equipo.",
+    "opciones": ["40.000 espectadores", "54.000 espectadores", "75.000 espectadores"],
+    "correcta": 1
+  },
+  {
+    "id": 32,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué selección nacional disputó partidos de eliminatorias memorables en La Bombonera, adoptándola como su casa en momentos cruciales?",
+    "respuesta_resumida": "La Selección Argentina.",
+    "respuesta_ampliada": "La Selección Argentina ha utilizado La Bombonera en múltiples procesos clasificatorios mundialistas (como en 1973, 1997, 2017 y 2022), destacando la presión única que ejerce el público sobre el rival.",
+    "opciones": ["La Selección de Brasil", "La Selección Argentina", "La Selección de Uruguay"],
+    "correcta": 1
+  },
+  {
+    "id": 33,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué famoso artista plástico diseñó los murales y pinturas características que adornan los blindex y paredes externas e internas de La Bombonera?",
+    "respuesta_resumida": "Rómulo Macció y Pérez Celis.",
+    "respuesta_ampliada": "En diferentes etapas de remodelación artística, reconocidos pintores argentinos como Pérez Celis y Rómulo Macció plasmaron la cultura boquense, los colores y la pasión del barrio en los murales del estadio.",
+    "opciones": ["Benito Quinquela Martín y Pérez Celis", "Rómulo Macció y Pérez Celis", "Antonio Berni y Solar"],
+    "correcta": 1
+  },
+  {
+    "id": 34,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué récord de partidos invicto como local ostenta Boca Juniors en la historia de su estadio durante el profesionalismo?",
+    "respuesta_resumida": "Una racha superior a los 40 partidos sin perder (varias veces histórica).",
+    "respuesta_ampliada": "A lo largo de su historia, La Bombonera ha sido un reducto extremadamente difícil de vulnerar, registrando rachas invictas larguísimas que se extendieron por más de un año y medio a dos temporadas completas.",
+    "opciones": ["15 partidos", "25 partidos", "Más de 40 partidos"],
+    "correcta": 2
+  },
+  {
+    "id": 35,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué particular característica arquitectónica posee el lado del estadio que da a la calle Del Valle Iberlucea?",
+    "respuesta_resumida": "Es totalmente vertical y recta, sin bandejas escalonadas.",
+    "respuesta_ampliada": "Debido a que no se pudieron adquirir los terrenos linderos de esa manzana, esa tribuna se construyó de manera completamente vertical (recta) con los palcos VIP superpuestos, conformando la postal única del estadio.",
+    "opciones": ["Tiene un techo corredizo", "Es completamente abierta al río", "Es totalmente vertical y recta con palcos"],
+    "correcta": 2
+  },
+{
+    "id": 36,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué célebre jugador brasileño, tricampeón mundial, afirmó que La Bombonera era el único estadio donde sintió que la cancha temblaba?",
+    "respuesta_resumida": "Pelé.",
+    "respuesta_ampliada": "Edson Arantes do Nascimento, 'Pelé', declaró en numerosas entrevistas que jugar en La Bombonera con el Santos era una experiencia intimidante única, reconociendo que la presión del público y el movimiento del estadio no se comparaban con ningún otro lugar del mundo.",
+    "opciones": ["Zico", "Pelé", "Rivaldo"],
+    "correcta": 1
+  },
+  {
+    "id": 37,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué entrenador europeo de renombre mundial visitó La Bombonera y quedó maravillado expresando que 'no es un estadio, es un templo del fútbol'?",
+    "respuesta_resumida": "Carlo Ancelotti (y otros técnicos de élite).",
+    "respuesta_ampliada": "Diversas figuras de la élite mundial del fútbol, incluidos estrategas como Carlo Ancelotti o jugadores como Daniele De Rossi, han manifestado su asombro ante la mística y la acústica inigualable que se vive en Brandsen 805.",
+    "opciones": ["Josep Guardiola", "Carlo Ancelotti", "Alex Ferguson"],
+    "correcta": 1
+  },
+  {
+    "id": 38,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué evento no futbolístico de gran magnitud internacional albergó La Bombonera en su historia?",
+    "respuesta_resumida": "Conciertos musicales y veladas de boxeo históricas.",
+    "respuesta_ampliada": "Además del fútbol, el estadio ha sido escenario de memorables veladas de boxeo de proyección internacional y eventos masivos, aunque su uso principal y casi exclusivo ha estado ligado a la gesta deportiva del club.",
+    "opciones": ["Partidos de rugby de Los Pumas y recitales", "Veladas de boxeo mundial y conciertos", "Exhibiciones de tenis profesional"],
+    "correcta": 1
+  },
+  {
+    "id": 39,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Cómo se denominaba el antiguo campo de juego previo a la construcción de la estructura de cemento definitiva de 1940?",
+    "respuesta_resumida": "La vieja cancha de tablones de madera.",
+    "respuesta_ampliada": "Antes de la obra monumental de ingeniería de los años 40, Boca poseía un estadio con tribunas de tablones de madera en el mismo predio, el cual fue desmantelado para dar lugar al coliseo de cemento armado.",
+    "opciones": ["El Gasómetro de madera", "La cancha de tablones de Brandsen", "El Estadio de Dársena Sur"],
+    "correcta": 1
+  },
+  {
+    "id": 40,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué particularidad tienen los vestuarios de La Bombonera en cuanto a su acceso al campo de juego?",
+    "respuesta_resumida": "Están conectados por un túnel directo que pasa bajo la platea.",
+    "respuesta_ampliada": "Los vestuarios locales y visitantes poseen accesos directos mediante mangas y túneles hacia el césped, donde los jugadores sienten de inmediato la cercanía y el sonido ensordecedor de la hinchada al pisar el verde césped.",
+    "opciones": ["Salen directamente al sector de palcos", "Están conectados por un túnel directo al campo", "Se encuentran fuera del perímetro del estadio"],
+    "correcta": 1
+  },
+  {
+    "id": 41,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué presidente de Boca impulsó fuertemente la remodelación y modernización tecnológica del estadio a fines de los años 90 con la construcción de los palcos VIP?",
+    "respuesta_resumida": "Mauricio Macri.",
+    "respuesta_ampliada": "Durante la gestión presidencial de Mauricio Macri se demolió la antigua estructura baja que daba a la calle Del Valle Iberlucea para levantar la moderna torre de palcos vidriados que completó la silueta clásica del estadio.",
+    "opciones": ["Antonio Alegre", "Mauricio Macri", "Pedro Pompilio"],
+    "correcta": 1
+  },
+  {
+    "id": 42,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Cuál es la orientación geográfica aproximada que tiene el campo de juego de La Bombonera?",
+    "respuesta_resumida": "De norte a sur (con ligera inclinación reglamentaria).",
+    "respuesta_ampliada": "Como la gran mayoría de los estadios modernos y profesionales, el terreno de juego está orientado longitudinalmente para optimizar la incidencia de la luz solar sobre el césped durante los partidos diurnos.",
+    "opciones": ["De este a oeste", "De norte a sur", "En diagonal al río"],
+    "correcta": 1
+  },
+  {
+    "id": 43,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué apodo artístico recibió el sector de los murales exteriores pintados por Pérez Celis en la fachada de Brandsen?",
+    "respuesta_resumida": "La Galería de Arte Boquense al aire libre.",
+    "respuesta_ampliada": "Los imponentes murales reflejan la esencia del barrio, la pasión popular, los colores azul y oro y las figuras icónicas de la historia xeneize, convirtiendo al estadio en un referente cultural de la Ciudad de Buenos Aires.",
+    "opciones": ["Los murales de la pasión", "La Galería de Arte al aire libre", "El museo callejero de La Boca"],
+    "correcta": 1
+  },
+  {
+    "id": 44,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué reconocimiento internacional otorgan habitualmente revistas y diarios deportivos europeos a La Bombonera?",
+    "respuesta_resumida": "Como uno de los estadios más emblemáticos y pasionales del planeta.",
+    "respuesta_ampliada": "Medios de todo el mundo la ubican sistemáticamente en el podio de los estadios que todo amante del fútbol debe visitar antes de morir, destacando su atmósfera única y la cercanía del público.",
+    "opciones": ["El estadio más grande del continente", "Uno de los estadios más pasionales del planeta", "El estadio con mejor tecnología lumínica"],
+    "correcta": 1
+  },
+  {
+    "id": 45,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué partido internacional de carácter oficial o final épica disputó la Selección Argentina en La Bombonera camino al Mundial de 1978?",
+    "respuesta_resumida": "El recordado amistoso y partidos preparatorios previos.",
+    "respuesta_ampliada": "Durante el ciclo preparatorio previo a la Copa del Mundo de 1978 dirigido por César Luis Menotti, el combinado nacional disputó varios encuentros de fogueo con base local en el estadio de Boca.",
+    "opciones": ["Eliminatorias frente a Perú", "Partidos preparatorios del ciclo Menotti", "La final de la Copa América"],
+    "correcta": 1
+  },
+{
+    "id": 46,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué famoso exfutbolista italiano campeón del mundo confesó que su gran sueño era jugar un partido oficial en La Bombonera?",
+    "respuesta_resumida": "Daniele De Rossi.",
+    "respuesta_ampliada": "Daniele De Rossi, leyenda de la Roma y de la Selección de Italia, manifestó durante años su fanatismo por Boca Juniors y cumplió su sueño de retirarse jugando y vistiendo la camiseta azul y oro en el césped de La Bombonera en 2019.",
+    "opciones": ["Andrea Pirlo", "Daniele De Rossi", "Gianluigi Buffon"],
+    "correcta": 1
+  },
+  {
+    "id": 47,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Cómo se llama el museo oficial ubicado dentro de las instalaciones del estadio de Boca Juniors?",
+    "respuesta_resumida": "Museo de la Pasión Boquense.",
+    "respuesta_ampliada": "Inaugurado a fines de 2001, fue el primer museo temático de fútbol del país. Cuenta con tecnología de punta, pantallas gigantes, copas originales, camisetas históricas y un recorrido interactivo por toda la gloria xeneize.",
+    "opciones": ["Museo Xeneize", "Museo de la Pasión Boquense", "Salón de la Fama de La Boca"],
+    "correcta": 1
+  },
+  {
+    "id": 48,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué particularidad acústica se destaca habitualmente en La Bombonera debido a su estructura cerrada y vertical?",
+    "respuesta_resumida": "El sonido del aliento se amplifica como una caja de resonancia.",
+    "respuesta_ampliada": "Gracias a las bandejas superpuestas y la cercanía de las tribunas al campo, el sonido de los cánticos de la hinchada rebota y se concentra, generando una presión sonora ensordecedora para cualquier equipo visitante.",
+    "opciones": ["Absorbe el ruido externo", "El sonido se amplifica como una caja de resonancia", "Tiene una cúpula acústica especial"],
+    "correcta": 1
+  },
+  {
+    "id": 49,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué histórico partido de Copa Libertadores frente al Real Madrid vivió La Bombonera antes de la consagración en Japón 2000?",
+    "respuesta_resumida": "Partidos despedida y amistosos previos a hitos internacionales.",
+    "respuesta_ampliada": "La Bombonera ha sido el escenario donde el equipo se preparaba y despedía antes de viajar a disputar las finales intercontinentales más gloriosas de su historia moderna bajo la dirección de Carlos Bianchi.",
+    "opciones": ["Despedidas previas a giras e hitos coperos", "La Supercopa sudamericana", "El partido homenaje a Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "La Bombonera: El Templo",
+    "pregunta": "¿Qué emblema arquitectónico o monumento histórico rodea simbólicamente la zona donde se emplaza el club en el barrio?",
+    "respuesta_resumida": "El Riachuelo y los conventillos históricos de Caminito.",
+    "respuesta_ampliada": "El estadio se encuentra inmerso en el corazón del barrio de La Boca, rodeado por el Riachuelo, las pintorescas casitas de chapa y madera de Caminito y una identidad cultural portuaria inconfundible.",
+    "opciones": ["El Riachuelo y los conventillos de Caminito", "Puerto Madero y los diques antiguos", "La Costanera Sur y la Reserva Ecológica"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Quién es considerado por la gran mayoría de los hinchas como el máximo ídolo y jugador más determinante de la historia de Boca Juniors?",
+    "respuesta_resumida": "Juan Román Riquelme.",
+    "respuesta_ampliada": "Juan Román Riquelme, dueño de una inteligencia táctica única, elegancia pisando la pelota y una jerarquía superlativa en la Copa Libertadores, es el máximo referente futbolístico de la historia moderna del club y actual presidente de la institución.",
+    "opciones": ["Diego Maradona", "Juan Román Riquelme", "Martín Palermo"],
+    "correcta": 1
+  },
+  {
+    "id": 52,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Quién ostenta el récord absoluto de ser el máximo goleador histórico en partidos oficiales de la era profesional de Boca Juniors?",
+    "respuesta_resumida": "Martín Palermo (236 goles).",
+    "respuesta_ampliada": "Martín Palermo, 'El Titán', convirtió 236 goles con la camiseta xeneize, transformándose en el máximo artillero de la historia profesional del club, protagonista de goles inolvidables, penales históricos y hazañas memorables.",
+    "opciones": ["Francisco Varallo", "Martín Palermo", "Roberto Cherro"],
+    "correcta": 1
+  },
+  {
+    "id": 53,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿En qué año debutó Diego Armando Maradona oficialmente en la Primera División con la camiseta de Boca Juniors?",
+    "respuesta_resumida": "En el año 1981 (22 de febrero).",
+    "respuesta_ampliada": "Diego Maradona debutó el 22 de febrero de 1981 en La Bombonera ante Talleres de Córdoba, anotando dos goles en el triunfo por 3 a 1, y siendo la gran figura en la obtención del Campeonato Metropolitano de ese mismo año.",
+    "opciones": ["1978", "1981", "1985"],
+    "correcta": 1
+  },
+  {
+    "id": 54,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué legendario defensor central y capitán de los años 60, apodado 'El Rojito', disputó más de 400 partidos en Boca y tres Mundiales con la Selección?",
+    "respuesta_resumida": "Antonio Rattín.",
+    "respuesta_ampliada": "Antonio Ubaldo Rattín fue el símbolo absoluto de la garra y la lealtad a los colores durante toda su carrera en Boca, club al que defendió exclusivamente desde sus inferiores hasta su retiro, ganando múltiples títulos locales.",
+    "opciones": ["Silvio Marzolini", "Antonio Rattín", "Roberto Mouzo"],
+    "correcta": 1
+  },
+  {
+    "id": 55,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué histórico marcador lateral izquierdo, de exquisita técnica y elegancia inigualable, es considerado el mejor en su puesto en la historia del fútbol argentino y símbolo xeneize?",
+    "respuesta_resumida": "Silvio Marzolini.",
+    "respuesta_ampliada": "Silvio Marzolini brilló en Boca durante la década del 60 y comienzos de los 70, destacándose por su clase defensiva, proyecciones ofensivas y su distinción dentro y fuera de la cancha. Años más tarde también sería DT campeón.",
+    "opciones": ["Alberto Tarantini", "Silvio Marzolini", "Nahuel Zárate"],
+    "correcta": 1
+  },
+  {
+    "id": 56,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero letal de la década del 60, apodado 'El Tanque', fue el goleador implacable y figura de los campeonatos de 1962, 1964 y 1965?",
+    "respuesta_resumida": "Paulo Valentim.",
+    "respuesta_ampliada": "El brasileño Paulo Valentim se metió en el corazón de los hinchas de Boca por sus formidables actuaciones y una estadística imborrable: es el máximo goleador histórico en los Superclásicos frente a River Plate.",
+    "opciones": ["Norberto Menéndez", "Paulo Valentim", "Alfredo Rojas"],
+    "correcta": 1
+  },
+  {
+    "id": 57,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero histórico de Boca detuvo penales cruciales y se consagró como el guardián de los títulos de la era del Toto Lorenzo a fines de los 70?",
+    "respuesta_resumida": "Hugo Orlando Gatti ('El Loco').",
+    "respuesta_ampliada": "Hugo Orlando Gatti es uno de los arqueros más emblemáticos y revolucionarios del fútbol argentino. Atajó en Boca durante más de una década, siendo clave en las primeras Copas Libertadores de 1977 y 1978.",
+    "opciones": ["Carlos Fernando Navarro Montoya", "Hugo Orlando Gatti", "Oscar Ustari"],
+    "correcta": 1
+  },
+  {
+    "id": 58,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué defensor central y símbolo de los años 70 y 80 ostenta el récord de mayor cantidad de partidos jugados con la camiseta de Boca Juniors?",
+    "respuesta_resumida": "Roberto Mouzo (426 partidos).",
+    "respuesta_ampliada": "Roberto Mouzo disputó 426 partidos oficiales defendiendo la camiseta azul y oro con una entrega inquebrantable, consagrándose bicampeón de América y campeón del mundo en 1978.",
+    "opciones": ["Vicente Pernía", "Roberto Mouzo", "Blas Giunta"],
+    "correcta": 1
+  },
+  {
+    "id": 59,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista aguerrido y de marca feroz, ídolo total de los años 90, se ganó el cántico histórico de la hinchada: 'Huevo, huevo, huevo'?",
+    "respuesta_resumida": "Blas Armando Giunta.",
+    "respuesta_ampliada": "Blas Giunta encarnó como pocos el espíritu combativo y la entrega física que la parcialidad xeneize demanda en el mediocampo, siendo el alma del equipo durante la conquista del Apertura 1992 y la Supercopa.",
+    "opciones": ["Diego Cagna", "Blas Armando Giunta", "Alberto Márcico"],
+    "correcta": 1
+  },
+  {
+    "id": 60,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué talentoso enganche y creador de juego, apodado 'Beto', brilló en Boca en la década de los 80 aportando magia y conducción?",
+    "respuesta_resumida": "Diego Latorre (y en los 80 brilló el gran 'Beto' Márcico en los 90).",
+    "respuesta_ampliada": "Aunque Alberto 'Beto' Márcico brilló intensamente en los primeros años de los 90 (campeón 1992), los años 80 tuvieron a figuras como Diego Latorre deslumbrando con su talento y capacidad goleadora al lado de Gabriel Batistuta.",
+    "opciones": ["Claudio Marangoni", "Alberto Márcico", "Diego Latorre"],
+    "correcta": 1
+  },
+{
+    "id": 61,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero letal, integrante de la inolvidable dupla con Diego Maradona en 1981, dejó su huella goleadora en el club?",
+    "respuesta_resumida": "Miguel Ángel Brindisi.",
+    "respuesta_ampliada": "Miguel Ángel Brindisi llegó a Boca en 1981 y aportó una categoría y una inteligencia táctica formidables, anotando tres goles en su debut y siendo el socio ideal de Diego Maradona en la consagración del Metropolitano.",
+    "opciones": ["Ricardo Gareca", "Miguel Ángel Brindisi", "Carlos Morete"],
+    "correcta": 1
+  },
+  {
+    "id": 62,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero histórico de los años 90, apodado 'Mono', se convirtió en ídolo por sus grandes actuaciones y su carisma inigualable bajo los tres palos?",
+    "respuesta_resumida": "Carlos Fernando Navarro Montoya.",
+    "respuesta_ampliada": "Carlos Fernando Navarro Montoya, 'El Mono', defendió el arco de Boca durante más de 400 partidos en la década de los 90, ganando la Supercopa 1989, el Apertura 1992 y transformándose en uno de los porteros más queridos por la hinchada.",
+    "opciones": ["Hugo Orlando Gatti", "Carlos Fernando Navarro Montoya", "Óscar Córdoba"],
+    "correcta": 1
+  },
+  {
+    "id": 63,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero potente y goleador, ídolo de los años 90, formó una dupla temible y fue campeón del Apertura 1992?",
+    "respuesta_resumida": "Sergio Martínez ('Manteca').",
+    "respuesta_ampliada": "El uruguayo Sergio Daniel Martínez, conocido como el 'Manteca', se ganó el fervor eterno de La Bombonera con sus goles decisivos en los superclásicos y su inolvidable festejo trepándose al alambrado.",
+    "opciones": ["Rubén Da Silva", "Sergio Martínez", "Albeiro Usuriaga"],
+    "correcta": 1
+  },
+  {
+    "id": 64,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero colombiano, figura de la era dorada de Carlos Bianchi, se consagró en las definiciones por penales de la Copa Libertadores y la Intercontinental?",
+    "respuesta_resumida": "Óscar Córdoba.",
+    "respuesta_ampliada": "Óscar Córdoba fue un pilar fundamental en el ciclo más glorioso del club a nivel internacional, recordado por sus atajadas decisivas en series de penales memorables (como ante River en 2000 y Palmeiras) y en Tokio frente al Real Madrid.",
+    "opciones": ["Rene Higuita", "Óscar Córdoba", "Faryd Mondragón"],
+    "correcta": 1
+  },
+  {
+    "id": 65,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué defensor central colombiano, apodado 'Patrón', se convirtió en símbolo de liderazgo, temperamento y calidad técnica en la defensa xeneize?",
+    "respuesta_resumida": "Jorge Bermúdez.",
+    "respuesta_ampliada": "Jorge Hernán Bermúdez, 'El Patrón', fue el líder indiscutido de la última línea de Boca bicampeón de América y campeón del mundo, recordado también por convertir el penal definitivo en la definición ante Palmeiras en el año 2000.",
+    "opciones": ["Mauricio Serna", "Jorge Bermúdez", "Carlos Amarilla"],
+    "correcta": 1
+  },
+  {
+    "id": 66,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista central colombiano, famoso por su despliegue físico y quite limpio, se ganó la adoración de la hinchada boquense?",
+    "respuesta_resumida": "Mauricio Serna ('Chicho').",
+    "respuesta_ampliada": "Mauricio 'Chicho' Serna combinó la garra tradicional del mediocampo de Boca con una técnica depurada para la distribución del balón, siendo una pieza táctica clave en el mediocampo del equipo de Carlos Bianchi.",
+    "opciones": ["Fabián Vargas", "Mauricio Serna", "John Jairo Velásquez"],
+    "correcta": 1
+  },
+  {
+    "id": 67,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero desequilibrante, apodado 'Chelo', fue una de las grandes figuras de los títulos locales e internacionales de principios de los 2000?",
+    "respuesta_resumida": "Marcelo Delgado.",
+    "respuesta_ampliada": "Marcelo Alejandro Delgado brilló por su potente pegada de media distancia, sus centros precisos y goles decisivos en fases finales de Copa Libertadores frente a rivales de jerarquía.",
+    "opciones": ["Guillermo Barros Schelotto", "Marcelo Delgado", "Antonio Barijho"],
+    "correcta": 1
+  },
+  {
+    "id": 68,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero carismático, veloz y de gran inteligencia táctica, apodado 'Mellizo', se convirtió en ídolo absoluto y símbolo de la era dorada?",
+    "respuesta_resumida": "Guillermo Barros Schelotto.",
+    "respuesta_ampliada": "Guillermo Barros Schelotto cautivó a La Bombonera con su picardía, habilidad para fabricar faltas, carácter ganador y sociedad futbolística perfecta con Martín Palermo y Juan Román Riquelme.",
+    "opciones": ["Gustavo Barros Schelotto", "Guillermo Barros Schelotto", "Rodrigo Palacio"],
+    "correcta": 1
+  },
+  {
+    "id": 69,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero veloz y desequilibrante, surgido de Banfield, brilló en el Boca bicampeón de América de mediados de los 2000 junto a Martín Palermo?",
+    "respuesta_resumida": "Rodrigo Palacio.",
+    "respuesta_ampliada": "Rodrigo Palacio, famoso por su característica trenza en la nuca, aportó velocidad, desborde, inteligencia y goles fundamentales en las consagraciones internacionales y locales del club bajo la conducción de Alfio Basile y Miguel Russo.",
+    "opciones": ["Neri Cardozo", "Rodrigo Palacio", "Lucas Viatri"],
+    "correcta": 1
+  },
+  {
+    "id": 70,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero surgido de las inferiores, multicampeón e ídolo moderno de los hinchas, regresó al club en varias etapas para ganar títulos tras su paso por Europa y China?",
+    "respuesta_resumida": "Carlos Tevez ('El Apache').",
+    "respuesta_ampliada": "Carlos Tevez, 'El Apache', debutó en 2001 y fue figura estelar en la conquista de la Libertadores e Intercontinental de 2003. Regresó en su madurez futbolística para sumar nuevos campeonatos locales a su exitoso palmarés.",
+    "opciones": ["Fernando Gago", "Carlos Tevez", "Ever Banega"],
+    "correcta": 1
+  },
+{
+    "id": 71,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué mediocampista central de gran elegancia, surgido de las inferiores del club, brilló en la primera década de los 2000 antes de su exitoso paso por el Real Madrid?",
+    "respuesta_resumida": "Fernando Gago.",
+    "respuesta_ampliada": "Fernando Gago se destacó por su visión de juego, precisión en los pases largos y su jerarquía para manejar los tiempos del equipo en el mediocampo, siendo pieza clave en la obtención del Apertura 2006 y la Recopa Sudamericana.",
+    "opciones": ["Ever Banega", "Fernando Gago", "Sebastián Battaglia"],
+    "correcta": 1
+  },
+  {
+    "id": 72,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Quién es el jugador que ostenta el récord absoluto de mayor cantidad de títulos oficiales ganados en la historia como jugador de Boca Juniors?",
+    "respuesta_resumida": "Sebastián Battaglia (17 títulos).",
+    "respuesta_ampliada": "Sebastián Battaglia, símbolo inquebrantable del mediocampo xeneize y producto genuino de las divisiones inferiores, cosechó la impresionante marca de 17 títulos oficiales con la camiseta azul y oro, sumando torneos locales e internacionales.",
+    "opciones": ["Martín Palermo", "Sebastián Battaglia", "Juan Román Riquelme"],
+    "correcta": 1
+  },
+  {
+    "id": 73,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué arquero clave de la etapa moderna, apodado 'Chiquito', se convirtió en héroe en las definiciones por penales de la Copa Libertadores 2023?",
+    "respuesta_resumida": "Sergio Romero ('Chiquito').",
+    "respuesta_ampliada": "Sergio Romero se ganó la idolatría inmediata de los hinchas gracias a sus extraordinarias actuaciones y su enorme eficacia atajando penales en las fases de eliminación directa rumbo a la final de la Copa Libertadores 2023.",
+    "opciones": ["Agustín Rossi", "Sergio Romero", "Esteban Andrada"],
+    "correcta": 1
+  },
+  {
+    "id": 74,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué defensor central multicampeón de los años 70, apodado 'El Mariscal', dejó una huella imborrable en la zaga xeneize?",
+    "respuesta_resumida": "Roberto Rogel.",
+    "respuesta_ampliada": "Roberto Rogel formó parte de la sólida defensa de Boca a comienzos de los años 70, destacándose por su firmeza en el juego aéreo, su liderazgo dentro del campo y su contribución a la conquista de títulos locales.",
+    "opciones": ["Roberto Rogel", "Vicente Pernía", "Miguel Ángel López"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "Máximos Ídolos y Leyendas",
+    "pregunta": "¿Qué delantero histórico de los años 60 y 70, apodado 'El Ratón', brilló con su velocidad y desequilibrio en la delantera de Boca?",
+    "respuesta_resumida": "Norberto Madurga ('El Muñeco').",
+    "respuesta_ampliada": "Aunque Norberto 'Rojitas' Madurga fue el gran cerebro de esa época, la delantera contó con valores notables como Norberto Menéndez y veloces extremos que le dieron grandes alegrías a la institución.",
+    "opciones": ["Norberto Menéndez", "Alfredo Rojas", "Ignacio Peña"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año ganó Boca Juniors su primera Copa Libertadores de América?",
+    "respuesta_resumida": "En el año 1977.",
+    "respuesta_ampliada": "Boca se consagró por primera vez campeón de América en 1977 al derrotar en una recordada final a doble partido (y un desempate en Montevideo) al Cruzeiro de Brasil, con un gol agónico de Juan José Haedo.",
+    "opciones": ["1963", "1977", "1978"],
+    "correcta": 1
+  },
+  {
+    "id": 77,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué director técnico conducía a Boca Juniors en la histórica obtención de su primera Copa Libertadores en 1977?",
+    "respuesta_resumida": "Juan Carlos Lorenzo ('El Toto').",
+    "respuesta_ampliada": "Juan Carlos Lorenzo, un estratega meticuloso, detallista y adelantado a su época, revolucionó la cultura táctica de Boca y lo llevó a la cima de América y del mundo por primera vez en su historia.",
+    "opciones": ["Ángel Labruna", "Juan Carlos Lorenzo", "Alfio Basile"],
+    "correcta": 1
+  },
+  {
+    "id": 78,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué histórico equipo europeo derrotó Boca en 1978 para consagrarse Campeón del Mundo por primera vez (Copa Intercontinental)?",
+    "respuesta_resumida": "Al Borussia Mönchengladbach de Alemania.",
+    "respuesta_ampliada": "Tras la negativa del Liverpool a disputar el torneo, Boca enfrentó al subcampeón europeo, el Borussia Mönchengladbach. Tras igualar en Buenos Aires, lo aplastó por 3 a 0 en Alemania con goles de Mastrángelo, Ribeca y Saldaño.",
+    "opciones": ["Real Madrid", "AC Milan", "Borussia Mönchengladbach"],
+    "correcta": 2
+  },
+  {
+    "id": 79,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Contra qué equipo y en qué año logró Boca Juniors el bicampeonato consecutivo de la Copa Libertadores de América?",
+    "respuesta_resumida": "En 1978 frente al Deportivo Cali de Colombia.",
+    "respuesta_ampliada": "Boca revalidó su corona continental en 1978. Tras empatar en Colombia, vapuleó al Deportivo Cali por 4 a 0 en La Bombonera con una actuación estelar de Norberto 'Rojitas' / Mastrángelo y compañía.",
+    "opciones": ["Peñarol de Uruguay", "Deportivo Cali de Colombia", "Olimpia de Paraguay"],
+    "correcta": 1
+  },
+  {
+    "id": 80,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué director técnico asumió la conducción del club a fines de 1998 dando inicio a la etapa más gloriosa e internacional de la historia moderna de Boca?",
+    "respuesta_resumida": "Carlos Bianchi.",
+    "respuesta_ampliada": "Carlos 'Virrey' Bianchi transformó a Boca en una máquina competitiva imbatible, logrando una era dorada plagada de títulos locales, tricampeonatos de América y conquistas intercontinentales memorables.",
+    "opciones": ["Héctor Veira", "Carlos Bianchi", "Óscar Tabárez"],
+    "correcta": 1
+  },
+  {
+    "id": 81,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año cortó Boca una sequía de 22 años sin ganar la Copa Libertadores, venciénd al Palmeiras por penales?",
+    "respuesta_resumida": "En el año 2000.",
+    "respuesta_ampliada": "El 21 de junio de 2000, tras empatar en Buenos Aires y en São Paulo, Boca se impuso en la dramática tanda de penales ante Palmeiras con una actuación monumental del arquero Óscar Córdoba.",
+    "opciones": ["1998", "2000", "2001"],
+    "correcta": 1
+  },
+  {
+    "id": 82,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué gigante europeo derrotó Boca Juniors en Japón para consagrarse Campeón del Mundo por segunda vez en el año 2000?",
+    "respuesta_resumida": "Al Real Madrid.",
+    "respuesta_ampliada": "El 28 de noviembre de 2000 en Tokio, con un comienzo furioso y dos goles inolvidables de Martín Palermo asistido por Juan Román Riquelme, Boca derrotó por 2 a 1 al poderoso Real Madrid de los galácticos.",
+    "opciones": ["Bayern Múnich", "Real Madrid", "Juventus"],
+    "correcta": 1
+  },
+  {
+    "id": 83,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué selección o equipo fue la víctima de Boca en la final de la Copa Libertadores 2001, logrando el bicampeonato de la mano de Riquelme?",
+    "respuesta_resumida": "El Cruz Azul de México.",
+    "respuesta_ampliada": "Boca repitió la gloria continental en 2001. Tras definir la serie de ida y vuelta, se impuso nuevamente en una sufrida y emocionante tanda de penales en La Bombonera ante el conjunto mexicano.",
+    "opciones": ["Olimpia de Paraguay", "Cruz Azul de México", "Santos de Brasil"],
+    "correcta": 1
+  },
+  {
+    "id": 84,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año obtuvo Boca su quinta Copa Libertadores de América, goleando al Santos en Brasil con una actuación estelar de Riquelme?",
+    "respuesta_resumida": "En el año 2003.",
+    "respuesta_ampliada": "En la edición 2003 de la Copa Libertadores, Boca ratificó su hegemonía internacional barriendo al Santos en el estadio Morumbí por 3 a 1, con un rendimiento superlativo y goles de Juan Román Riquelme.",
+    "opciones": ["2003", "2007", "2012"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué potencia europea derrotó Boca Juniors en la final de la Copa Intercontinental 2003 en Japón?",
+    "respuesta_resumida": "Al AC Milan de Italia.",
+    "respuesta_ampliada": "El 14 de diciembre de 2003, tras empatar 1 a 1 en los 120 minutos (con gol de Matías Donnet), Boca se impuso por 3 a 1 en los penales ante el poderoso AC Milan, con un agigantado Roberto Abbondanzieri.",
+    "opciones": ["FC Barcelona", "AC Milan", "Manchester United"],
+    "correcta": 1
+  },
+{
+    "id": 86,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año conquistó Boca su sexta Copa Libertadores de la mano de Miguel Ángel Russo y con una actuación estelar e inolvidable de Juan Román Riquelme?",
+    "respuesta_resumida": "En el año 2007.",
+    "respuesta_ampliada": "En la edición de 2007, Riquelme desplegó uno de los niveles individuales más superlativos en la historia del torneo, liderando al equipo a vencer en la final a Grêmio con un global aplastante de 5 a 0.",
+    "opciones": ["2005", "2007", "2012"],
+    "correcta": 1
+  },
+  {
+    "id": 87,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué rival brasileño derrotó Boca en la final de la Copa Libertadores 2007 con un resultado global de 5 a 0?",
+    "respuesta_resumida": "A Grêmio de Porto Alegre.",
+    "respuesta_ampliada": "Boca venció 3 a 0 en La Bombonera y 2 a 0 en el Estadio Olímpico de Porto Alegre con dos golazos inolvidables de Juan Román Riquelme para cerrar un torneo perfecto.",
+    "opciones": ["Fluminense", "Grêmio", "São Paulo"],
+    "correcta": 1
+  },
+  {
+    "id": 88,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué recordada copa internacional de Conmebol ganó Boca por primera vez en 1989 derrotando a Independiente por penales?",
+    "respuesta_resumida": "La Supercopa Sudamericana.",
+    "respuesta_ampliada": "Boca conquistó la Supercopa Sudamericana 1989 dirigida por el 'Cai' Aimar, venciendo en la final a Independiente tras dos empates sin goles y una definición por penales con un zurdazo decisivo de Blas Giunta.",
+    "opciones": ["Copa Mercosur", "Supercopa Sudamericana", "Copa Máster"],
+    "correcta": 1
+  },
+  {
+    "id": 89,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año se consagró Boca bicampeón consecutivo de la Copa Sudamericana bajo la conducción de Alfio Basile?",
+    "respuesta_resumida": "Años 2004 y 2005.",
+    "respuesta_ampliada": "Boca logró un hito histórico al coronarse campeón de la Copa Sudamericana en 2004 (frente a Bolívar) y revalidar el título en 2005 (frente a Pumas de México), consolidando un ciclo multicampeón.",
+    "opciones": ["2002 y 2003", "2004 y 2005", "2007 y 2008"],
+    "correcta": 1
+  },
+  {
+    "id": 90,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué club mexicano derrotó Boca por penales para ganar la Copa Sudamericana 2005 con una noche consagratoria de Roberto Abbondanzieri?",
+    "respuesta_resumida": "A Pumas UNAM de México.",
+    "respuesta_ampliada": "En la final de vuelta en La Bombonera, 'El Pato' Abbondanzieri atajó dos penales y convirtió el penal decisivo de la definición para consagrar campeón a Boca Juniors.",
+    "opciones": ["América de México", "Pumas UNAM", "Cruz Azul"],
+    "correcta": 1
+  },
+  {
+    "id": 91,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Cuántas Recopas Sudamericanas ostenta Boca Juniors en su abultado palmarés internacional?",
+    "respuesta_resumida": "4 Recopas Sudamericanas (1990, 2005, 2006 y 2008).",
+    "respuesta_ampliada": "Boca es uno de los clubes más ganadores de la Recopa Sudamericana, habiéndola conquistado en cuatro oportunidades frente a rivales de la talla de Atlético Nacional, Once Caldas, São Paulo y Arsenal de Sarandí.",
+    "opciones": ["2 Recopas", "4 Recopas", "6 Recopas"],
+    "correcta": 1
+  },
+  {
+    "id": 92,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué arquero histórico de Boca fue clave en la obtención de las Copas Libertadores 2000, 2001, 2003 y de las copas internacionales de la era Bianchi/Basile?",
+    "respuesta_resumida": "Roberto Abbondanzieri ('Pato').",
+    "respuesta_ampliada": "Roberto Abbondanzieri ocupó con enorme solvencia el lugar de Óscar Córdoba y se convirtió en leyenda por su especialidad en atajar penales en instancias decisivas alrededor del mundo.",
+    "opciones": ["Cristian Muñoz", "Roberto Abbondanzieri", "Agustín Orion"],
+    "correcta": 1
+  },
+  {
+    "id": 93,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué torneo internacional oficial de Conmebol ganó Boca en 1992 tras vencer a Atlético Mineiro en la final?",
+    "respuesta_resumida": "La Copa Master de Supercopa.",
+    "respuesta_ampliada": "Organizada entre los campeones de la Supercopa Sudamericana, Boca se alzó con la Copa Master de 1992 bajo la dirección técnica del 'Maestro' Óscar Washington Tabárez.",
+    "opciones": ["Copa Conmebol", "Copa Master de Supercopa", "Copa de Oro Nicolás Leoz"],
+    "correcta": 1
+  },
+  {
+    "id": 94,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué torneo oficial obtuvo Boca en 1993 derrotando en la final al Atlético Mineiro por un marcador global de 1 a 0?",
+    "respuesta_resumida": "La Copa de Oro Nicolás Leoz.",
+    "respuesta_ampliada": "Boca sumó otra estrella internacional a sus vitrinas al conquistar la Copa de Oro 1993, enfrentando a campeones de otros certámenes de la Conmebol en aquella época.",
+    "opciones": ["Copa de Oro Nicolás Leoz", "Copa Mercosur", "Copa Interamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué récord global de títulos internacionales se ubica Boca Juniors entre los clubes con más copas del mundo?",
+    "respuesta_resumida": "18 títulos internacionales oficiales Conmebol/FIFA.",
+    "respuesta_ampliada": "Con sus 18 trofeos internacionales oficiales, Boca Juniors se ubica en el lote de vanguardia mundial junto a gigantes de la talla del Real Madrid, Milan y Al-Ahly.",
+    "opciones": ["12 títulos", "18 títulos", "22 títulos"],
+    "correcta": 1
+  },
+{
+    "id": 96,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué recordado defensor central anotó el gol de cabeza ante el AC Milan en la final de la Copa Intercontinental 2003 que igualó el partido 1 a 1?",
+    "respuesta_resumida": "Matías Donnet.",
+    "respuesta_ampliada": "Matías Donnet fue la gran figura de esa final disputada en Yokohama, convirtiendo el gol del empate y siendo elegido el mejor jugador del partido antes de la definición por penales.",
+    "opciones": ["Rolando Schiavi", "Matías Donnet", "Luis Amaranto Perea"],
+    "correcta": 1
+  },
+  {
+    "id": 97,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿A qué rival brasileño eliminó Boca en semifinales de la Copa Libertadores 2001 tras una dramática definición por penales en el Parque Antártica?",
+    "respuesta_resumida": "A Palmeiras.",
+    "respuesta_ampliada": "Boca repitió la hazaña del año 2000 en el estadio del Palmeiras, empatando un partido electrizante 2 a 2 en los 90 minutos y clasificándose a la final desde los doce pasos.",
+    "opciones": ["Vasco da Gama", "Palmeiras", "Corinthians"],
+    "correcta": 1
+  },
+  {
+    "id": 98,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Qué mediocampista zurdo, apodado 'El Pocho', fue figura clave en la obtención de la Recopa Sudamericana y la Copa Sudamericana 2005 bajo la conducción del Coco Basile?",
+    "respuesta_resumida": "Federico Insúa.",
+    "respuesta_ampliada": "Federico 'Pocho' Insúa aportó desequilibrio, visión de juego y goles determinantes en un mediocampo de lujo que brilló durante la temporada 2005-2006.",
+    "opciones": ["Guillermo Marino", "Federico Insúa", "Jesús Dátolo"],
+    "correcta": 1
+  },
+  {
+    "id": 99,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿En qué año se disputó la célebre final de la Copa Intercontinental en Tokio donde Boca venció 2 a 1 al Real Madrid con dos goles de Martín Palermo?",
+    "respuesta_resumida": "En el año 2000 (28 de noviembre).",
+    "respuesta_ampliada": "Aquel 28 de noviembre de 2000 en Japón quedó marcado a fuego en la historia del fútbol mundial por la contundencia con la que Boca sorprendió al poderoso equipo español en apenas cinco minutos.",
+    "opciones": ["1998", "2000", "2003"],
+    "correcta": 1
+  },
+  {
+    "id": 100,
+    "categoria": "Copas Libertadores e Internacionales",
+    "pregunta": "¿Cuántas Copas Intercontinentales (títulos mundiales de clubes) ostenta Boca Juniors en sus vitrinas oficiales?",
+    "respuesta_resumida": "3 Copas Intercontinentales (1977, 2000 y 2003).",
+    "respuesta_ampliada": "Boca es uno de los pocos clubes en el mundo en haberse consagrado tres veces Campeón del Mundo, venciendo al Borussia Mönchengladbach, al Real Madrid y al AC Milan.",
+    "opciones": ["2 Copas Intercontinentales", "3 Copas Intercontinentales", "5 Copas Intercontinentales"],
+    "correcta": 1
+  },
+{
+    "id": 101,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué célebre director técnico revolucionó la táctica, la disciplina y la mística ganadora de Boca Juniors a fines de la década de 1970?",
+    "respuesta_resumida": "Juan Carlos Lorenzo ('El Toto').",
+    "respuesta_ampliada": "Juan Carlos Lorenzo asumió la dirección técnica en 1976 e impuso un profesionalismo absoluto, concentraciones rigurosas, picardía táctica y un sistema que llevó a Boca a ganar sus dos primeras Copas Libertadores y la Intercontinental.",
+    "opciones": ["Ángel Labruna", "Juan Carlos Lorenzo", "Alfio Basile"],
+    "correcta": 1
+  },
+  {
+    "id": 102,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico es el máximo ganador de títulos internacionales y piedra angular de la era más dorada de la historia moderna de Boca Juniors?",
+    "respuesta_resumida": "Carlos Bianchi ('El Virrey').",
+    "respuesta_ampliada": "Carlos Bianchi transformó al club en una potencia mundial imparable entre 1998 y 2004, conquistando tres Copas Libertadores, dos Intercontinentales y múltiples torneos locales con una inteligencia táctica inigualable.",
+    "opciones": ["Óscar Washington Tabárez", "Carlos Bianchi", "Miguel Ángel Russo"],
+    "correcta": 1
+  },
+  {
+    "id": 103,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador uruguayo condujo a Boca a la obtención del recordado Campeonato Apertura 1992 cortando una sequía de 11 años sin títulos locales?",
+    "respuesta_resumida": "Óscar Washington Tabárez ('El Maestro').",
+    "respuesta_ampliada": "Óscar Washington Tabárez logró armar un equipo sólido y equilibrado que se consagró campeón del torneo Apertura 1992, devolviéndole la alegría y la gloria local a los hinchas boquenses tras más de una década.",
+    "opciones": ["César Luis Menotti", "Óscar Washington Tabárez", "Carlos Aimar"],
+    "correcta": 1
+  },
+  {
+    "id": 104,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador argentino condujo a Boca a la consagración invicta en el Torneo Metropolitano 1981 con Diego Maradona como máxima figura?",
+    "respuesta_resumida": "Silvio Marzolini.",
+    "respuesta_ampliada": "Silvio Marzolini, leyenda absoluta del club como jugador, demostró su enorme capacidad desde el banco de suplentes al gestionar con maestría un plantel plagado de estrellas para ganar el campeonato de 1981.",
+    "opciones": ["Carmelo Faraone", "Silvio Marzolini", "José Varacka"],
+    "correcta": 1
+  },
+  {
+    "id": 105,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué técnico asumió la conducción en 2007 para obtener la sexta Copa Libertadores de América con un nivel superlativo de Juan Román Riquelme?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo construyó un equipo vistoso, ofensivo y letal que dominó la Copa Libertadores 2007 de principio a fin, logrando una conexión perfecta con el plantel y la hinchada.",
+    "opciones": ["Alfio Basile", "Miguel Ángel Russo", "Claudio Borghi"],
+    "correcta": 1
+  },
+  {
+    "id": 106,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exitoso director técnico conquistó un inolvidable bicampeonato y dos copas internacionales (Sudamericana y Recopa) entre 2004 y 2005?",
+    "respuesta_resumida": "Alfio Basile ('El Coco').",
+    "respuesta_ampliada": "Alfio Basile asumió en 2005 y armó un equipo de memoria, vistoso y arrollador, ganando de forma consecutiva la Recopa Sudamericana, la Copa Sudamericana y el bicampeonato local (Apertura 2005 y Clausura 2006).",
+    "opciones": ["Ricardo La Volpe", "Alfio Basile", "Carlos Ischia"],
+    "correcta": 1
+  },
+  {
+    "id": 107,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador interino y luego confirmado condujo a Boca al título del Torneo Apertura 2008 en una dramática definición triangular?",
+    "respuesta_resumida": "Carlos Ischia.",
+    "respuesta_ampliada": "Carlos Ischia, de recordado paso como ayudante de campo de Carlos Bianchi, tomó las riendas del primer equipo y se consagró campeón del Torneo Apertura 2008 tras ganarle el desempate triangular a San Lorenzo y Tigre.",
+    "opciones": ["Julio César Falcioni", "Carlos Ischia", "Rodolfo Arruabarrena"],
+    "correcta": 1
+  },
+  {
+    "id": 108,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico llevó a Boca a consagrarse campeón invicto del Torneo Apertura 2011 con una defensa inexpugnable?",
+    "respuesta_resumida": "Julio César Falcioni.",
+    "respuesta_ampliada": "Julio César Falcioni armó un equipo tácticamente muy ordenado, sólido y pragmático que logró la impresionante marca de consagrarse campeón invicto del torneo local en 2011 y alcanzar la final de la Copa Libertadores 2012.",
+    "opciones": ["Guillermo Barros Schelotto", "Julio César Falcioni", "Rodolfo Arruabarrena"],
+    "correcta": 1
+  },
+  {
+    "id": 109,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exjugador e ídolo del club condujo al equipo a un bicampeonato de la Superliga Argentina entre 2016 y 2018 con un estilo ofensivo?",
+    "respuesta_resumida": "Guillermo Barros Schelotto.",
+    "respuesta_ampliada": "Guillermo Barros Schelotto asumió como director técnico en 2016, imprimiéndole dinámica y vocación ofensiva al equipo para consagrarse bicampeones consecutivos del fútbol argentino.",
+    "opciones": ["Martín Palermo", "Guillermo Barros Schelotto", "Rolando Schiavi"],
+    "correcta": 1
+  },
+  {
+    "id": 110,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador multicampeón de los años 40 condujo a Boca a la gloria de los campeonatos de 1943 y 1944 con la famosa Máquina Xeneize?",
+    "respuesta_resumida": "Alfredo Cátulo Gabardini (y el ciclo de los años 40).",
+    "respuesta_ampliada": "Durante la década de 1940, técnicos de la talla de Alfredo Cátulo y Enrique Sobral supieron administrar un plantel fenomenal dotado de gran jerarquía que marcó época en el fútbol nacional.",
+    "opciones": ["Enrique Sobral y Alfredo Cátulo", "Renato Cesarini", "Emérico Hirschl"],
+    "correcta": 0
+  },
+{
+    "id": 111,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico húngaro, de gran paso por el fútbol sudamericano, condujo a Boca al título en el campeonato de 1937?",
+    "respuesta_resumida": "Emérico Hirschl.",
+    "respuesta_ampliada": "Emérico Hirschl fue un innovador entrenador de origen húngaro que introdujo conceptos tácticos europeos avanzados en el fútbol argentino, logrando plasmar un estilo vistoso y eficaz en la institución durante los años 30.",
+    "opciones": ["Renato Cesarini", "Emérico Hirschl", "Adolfo Pedernera"],
+    "correcta": 1
+  },
+  {
+    "id": 112,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador argentino conquistó el Campeonato de Primera División de 1954, cortando una racha de una década sin títulos locales para el club?",
+    "respuesta_resumida": "Ernesto Lazzatti.",
+    "respuesta_ampliada": "Ernesto Lazzatti, quien ya era una leyenda indiscutida del club por su etapa como jugador intachable, asumió como director técnico y guió al equipo a la consagración en el torneo de 1954 con una campaña memorable.",
+    "opciones": ["Ernesto Lazzatti", "Alfredo Foni", "José D'Amico"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico italiano, campeón mundial como jugador con su país, dirigió a Boca Juniors en la temporada de 1961?",
+    "respuesta_resumida": "Alfredo Foni.",
+    "respuesta_ampliada": "Alfredo Foni intentó aplicar en Boca esquemas tácticos ultradefensivos inspirados en el 'catenaccio' europeo, un hecho poco usual y de fuerte repercusión mediática en el fútbol argentino de aquella época.",
+    "opciones": ["Alfredo Foni", "Renato Cesarini", "Victorio Spinetto"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador consagrado condujo a Boca Juniors a la obtención del Campeonato de Primera División de 1962 con goles memorables?",
+    "respuesta_resumida": "Adolfo Pedernera.",
+    "respuesta_ampliada": "Adolfo Pedernera, integrante de la mítica 'Máquina' de River como jugador, demostró su enorme capacidad como estratega al mando de Boca, coronándose campeón en 1962 tras una recordada victoria ante River en la última fecha.",
+    "opciones": ["José María Silvero", "Adolfo Pedernera", "Néstor Rossi"],
+    "correcta": 1
+  },
+  {
+    "id": 115,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico llevó a Boca a consagrarse bicampeón del fútbol argentino en los años 1964 y 1965 con un equipo de gran jerarquía?",
+    "respuesta_resumida": "Alberto J. Armando (como presidente respaldando a José D'Amico / Néstor Rossi).",
+    "respuesta_ampliada": "Durante los años 60, ciclos técnicos como los encabezados por Néstor 'Pipo' Rossi y Alfredo Pérez estructuraron planteles ganadores que cimentaron la época dorada del club en el ámbito local.",
+    "opciones": ["Néstor Rossi y Alfredo Pérez", "Juan Carlos Lorenzo", "Carlos Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué recordado entrenador condujo a Boca Juniors a la consagración en el Campeonato Nacional de 1969?",
+    "respuesta_resumida": "Alfredo Di Stéfano.",
+    "respuesta_ampliada": "Alfredo Di Stéfano, una de las máximas leyendas mundiales del fútbol, volcó su sabiduría táctica como director técnico, logrando dar la vuelta olímpica en el estadio de River Plate en el Nacional de 1969.",
+    "opciones": ["Alfredo Di Stéfano", "Ángel Labruna", "José Varacka"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico obtuvo el Torneo Metropolitano y el Torneo Nacional de 1976, marcando el inicio de la era más ganadora de la década?",
+    "respuesta_resumida": "Juan Carlos Lorenzo.",
+    "respuesta_ampliada": "'El Toto' Lorenzo no solo ganó las copas internacionales, sino que estructuró un equipo extremadamente competitivo que se quedó con los torneos locales de 1976, imponiendo un sello de rigor táctico absoluto.",
+    "opciones": ["Rogelio Domínguez", "Juan Carlos Lorenzo", "Carmelo Faraone"],
+    "correcta": 1
+  },
+  {
+    "id": 118,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exarquero y técnico argentino dirigió a Boca en la transición de los años 80 y 90, dejando su sello en el club?",
+    "respuesta_resumida": "Rogelio Domínguez (y posteriormente el 'Cai' Aimar).",
+    "respuesta_ampliada": "Tras la salida de los ciclos exitosos, entrenadores como Rogelios Domínguez y Carlos Aimar mantuvieron al equipo en puestos de protagonismo y obtuvieron títulos internacionales como la Supercopa 1989.",
+    "opciones": ["Rogelio Domínguez", "José Pastoriza", "Roberto Rogel"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué recordado director técnico de gran trayectoria nacional condujo a Boca Juniors a comienzos de la década de 1980?",
+    "respuesta_resumida": "Vladislao Cap (y posteriormente Silvio Marzolini en el 81).",
+    "respuesta_ampliada": "Vladislao Cap estuvo al frente del plantel profesional en una etapa compleja de transición institucional y deportiva previa a la llegada rutilante de Diego Maradona en 1981.",
+    "opciones": ["Vladislao Cap", "José Ramos Delgado", "Ángel Labruna"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador argentino dirigió a Boca Juniors en el año 1984 en un contexto económico e institucional muy adverso?",
+    "respuesta_resumida": "Dino Sani (y posteriormente Alfredo Di Stéfano en su segundo ciclo).",
+    "respuesta_ampliada": "A mediados de los años 80, Boca atravesó una profunda crisis financiera que obligó a diversos cuerpos técnicos a sostener al equipo principalmente con juveniles y esfuerzo colectivo.",
+    "opciones": ["Dino Sani", "César Luis Menotti", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué célebre director técnico campeón del mundo en 1978 asumió la dirección técnica de Boca Juniors en la temporada 1987-1988?",
+    "respuesta_resumida": "César Luis Menotti.",
+    "respuesta_ampliada": "César Luis Menotti implantó su conocida filosofía de buen trato de pelota, estética ofensiva y juego asociado, generando una gran expectativa en los hinchas durante su paso por la institución.",
+    "opciones": ["Carlos Bilardo", "César Luis Menotti", "José Yudica"],
+    "correcta": 1
+  },
+  {
+    "id": 122,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico subcampeón del mundo en Italia 1990 dirigió a Boca Juniors entre 1996 y 1997?",
+    "respuesta_resumida": "Carlos Salvador Bilardo.",
+    "respuesta_ampliada": "Carlos Bilardo asumió en 1996 con la llegada de figuras como Diego Maradona y Caniggia, imprimiendo su rigor táctico, intensidad y exigencia máxima en el día a día del club.",
+    "opciones": ["Carlos Bilardo", "Héctor Veira", "Jorge Castelli"],
+    "correcta": 0
+  },
+{
+    "id": 123,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué recordado director técnico de exitosa trayectoria en el fútbol argentino asumió la conducción de Boca a mediados de los 90 sucediendo a Bilardo?",
+    "respuesta_resumida": "Héctor Veira ('El Bambino').",
+    "respuesta_ampliada": "Héctor 'Bambino' Veira dirigió a Boca entre 1997 y 1998, apostando por un fútbol ofensivo y un manejo relajado del vestuario, siendo el antecesor inmediato de la llegada gloriosa de Carlos Bianchi.",
+    "opciones": ["Héctor Veira", "Juan Carlos Orestes Corbatta", "Jorge Habbegger"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico interino condujo al equipo de manera brillante en los meses previos a la llegada de Carlos Bianchi a fines de 1998?",
+    "respuesta_resumida": "Carlos García Cambón.",
+    "respuesta_ampliada": "Carlos García Cambón, histórico exjugador de Boca recordado por sus cuatro goles a River en su debut, cumplió un rol interino eficaz antes de la asunción del ciclo más ganador de la historia del club.",
+    "opciones": ["Osvaldo Piazza", "Carlos García Cambón", "Abel Alves"],
+    "correcta": 1
+  },
+  {
+    "id": 125,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador dirigió a Boca en la etapa posterior al exitoso primer ciclo de Carlos Bianchi, logrando mantener el protagonismo internacional en 2004?",
+    "respuesta_resumida": "Miguel Ángel Brindisi.",
+    "respuesta_ampliada": "Miguel Ángel Brindisi asumió la conducción técnica a mediados de 2004, llevando al equipo a disputar la final de la Copa Libertadores de ese año antes de ceder su lugar a la llegada de Alfio Basile.",
+    "opciones": ["Miguel Ángel Brindisi", "Jorge Benítez", "Claudio Borghi"],
+    "correcta": 0
+  },
+  {
+    "id": 126,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exjugador campeón del mundo con el club asumió como DT interino y condujo a Boca a ganar la Copa Sudamericana 2004?",
+    "respuesta_resumida": "Jorge Benítez ('El Chino').",
+    "respuesta_ampliada": "Jorge 'Chino' Benítez tomó la dirección técnica de manera interina y logró estructurar al equipo para consagrarse campeón de la Copa Sudamericana 2004 frente a Bolívar en La Bombonera.",
+    "opciones": ["Abel Alves", "Jorge Benítez", "Roberto Mouzo"],
+    "correcta": 1
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico asumió la conducción del plantel profesional tras el alejamiento de Alfio Basile a fines de 2006?",
+    "respuesta_resumida": "Ricardo La Volpe.",
+    "respuesta_ampliada": "Ricardo La Volpe asumió en el segundo semestre de 2006 con la difícil misión de mantener el nivel del tricampeonato, dirigiendo al equipo en un tramo exigente del torneo local antes de la llegada de Miguel Ángel Russo.",
+    "opciones": ["Ricardo La Volpe", "Carlos Ischia", "Abel Alves"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿En qué año asumió por tercera vez la dirección técnica de Boca Juniors el histórico Carlos Bianchi, en un ciclo de menor suceso?",
+    "respuesta_resumida": "En el año 2013.",
+    "respuesta_ampliada": "Carlos 'Virrey' Bianchi tuvo un tercer ciclo como entrenador de Boca entre 2013 y 2014, aunque en esta oportunidad los resultados deportivos no acompañaron las expectativas generadas por su enorme chapa histórica.",
+    "opciones": ["2010", "2013", "2015"],
+    "correcta": 1
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico condujo a Boca a la consagración en el Campeonato de Primera División 2015 y la Copa Argentina del mismo año?",
+    "respuesta_resumida": "Rodolfo Arruabarrena ('El Vasco').",
+    "respuesta_ampliada": "Rodolfo Arruabarrena, de exitoso paso como jugador del club, asumió como DT en 2014 y logró el doblete local (Torneo de Primera División y Copa Argentina) en la temporada 2015.",
+    "opciones": ["Rodolfo Arruabarrena", "Guillermo Barros Schelotto", "Miguel Ángel Russo"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador asumió en 2020 y condujo a Boca a consagrarse bicampeón de la Copa de la Liga y la Superliga del fútbol argentino?",
+    "respuesta_resumida": "Miguel Ángel Russo (en su segundo ciclo).",
+    "respuesta_ampliada": "En su retorno al club en 2020 de la mano de la nueva conducción directiva, Miguel Ángel Russo dotó de solidez al equipo para arrebatarle el campeonato a River en la última fecha y sumar nuevos títulos locales.",
+    "opciones": ["Sebastián Battaglia", "Miguel Ángel Russo", "Hugo Ibarra"],
+    "correcta": 1
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exmediocampista histórico y máximo ganador de títulos como jugador asumió como DT y ganó la Copa Argentina y la Copa de la Liga?",
+    "respuesta_resumida": "Sebastián Battaglia.",
+    "respuesta_ampliada": "Sebastián Battaglia asumió la dirección técnica del primer equipo en un momento de recambio institucional, logrando sumar dos nuevas estrellas oficiales a las vitrinas del club desde el banco de suplentes.",
+    "opciones": ["Hugo Ibarra", "Sebastián Battaglia", "Mariano Herrón"],
+    "correcta": 1
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué exdefensor lateral multicampeón con el club dirigió tácticamente al primer equipo obteniendo la Liga Profesional 2022?",
+    "respuesta_resumida": "Hugo Ibarra ('El Negro').",
+    "respuesta_ampliada": "Hugo Ibarra tomó las riendas del plantel profesional y, tras una remontada futbolística notable en el tramo final del torneo de 2022, se consagró campeón de la Liga Profesional de Fútbol.",
+    "opciones": ["Hugo Ibarra", "Rolando Schiavi", "Claudio Morel Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué director técnico condujo a Boca a disputar la final de la Copa Libertadores de América en la edición del año 2023?",
+    "respuesta_resumida": "Jorge Almirón.",
+    "respuesta_ampliada": "Jorge Almirón asumió la dirección técnica en 2023 y estructuró una campaña basada en la solidez defensiva y la eficacia en los penales que depositaron a Boca en la final continental disputada en el estadio Maracaná.",
+    "opciones": ["Diego Martínez", "Jorge Almirón", "Fernando Gago"],
+    "correcta": 1
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué entrenador argentino asumió la conducción técnica del primer equipo de Boca Juniors en el año 2024?",
+    "respuesta_resumida": "Diego Martínez.",
+    "respuesta_ampliada": "Diego Martínez asumió el desafío de comandar al plantel profesional xeneize a comienzos de 2024, buscando imprimirle intensidad, protagonismo y un funcionamiento dinámico al equipo en todas las competencias.",
+    "opciones": ["Diego Martínez", "Fernando Gago", "Guillermo Barros Schelotto"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos de Época",
+    "pregunta": "¿Qué característica metodológica común compartieron la gran mayoría de los directores técnicos más exitosos de la historia de Boca Juniors?",
+    "respuesta_resumida": "Un fuerte liderazgo, disciplina táctica y carácter ganador.",
+    "respuesta_ampliada": "Los estrategas que lograron trascender en el club (como Lorenzo, Bianchi, Tabárez, Basile y Russo) se caracterizaron por comprender a la perfección la exigencia de la institución: gestión de egos, pragmatismo en momentos críticos y carácter competitivo inquebrantable.",
+    "opciones": ["Un juego exclusivamente defensivo y especulativo", "Un fuerte liderazgo, disciplina táctica y carácter ganador", "Apostar únicamente a juveniles sin refuerzos"],
+    "correcta": 1
+  },
+{
+    "id": 136,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cómo se disputó y quién ganó el primer Superclásico oficial de la historia del profesionalismo en Argentina en 1931?",
+    "respuesta_resumida": "Empate 1 a 1 (con un polémico desarrollo y final suspendido).",
+    "respuesta_ampliada": "El primer superclásico de la era rentada se jugó el 20 de septiembre de 1931. Boca empataba 1-1 y, tras una jugada polémica y la expulsión de varios jugadores xeneizes por protestar, el partido debió ser suspendido por el árbitro.",
+    "opciones": ["Triunfo de Boca 2 a 1", "Empate 1 a 1 (suspendido)", "Triunfo de River 3 a 0"],
+    "correcta": 1
+  },
+  {
+    "id": 137,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué jugador de Boca Juniors ostenta el récord absoluto de ser el máximo goleador histórico en los Superclásicos frente a River Plate?",
+    "respuesta_resumida": "Paulo Valentim (10 goles).",
+    "respuesta_ampliada": "El delantero brasileño Paulo Valentim marcó una época dorada en los años 60 convirtiendo 10 goles oficiales ante River Plate, siendo un verdadero verdugo del clásico rival y quedando inmortalizado en la memoria de los hinchas.",
+    "opciones": ["Martín Palermo", "Paulo Valentim", "Roberto Cherro"],
+    "correcta": 1
+  },
+  {
+    "id": 138,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué histórico delantero de Boca convirtió cuatro goles en un mismo partido oficial de campeonato frente a River en el año 1972?",
+    "respuesta_resumida": "Carlos María García Cambón.",
+    "respuesta_ampliada": "El 3 de febrero de 1972, en su debut absoluto con la camiseta de Boca, Carlos María García Cambón tuvo una actuación de ensueño al anotar cuatro goles en la goleada por 4 a 0 ante River en el Estadio Monumental.",
+    "opciones": ["Hugo Curioni", "Carlos María García Cambón", "Alfredo Rojas"],
+    "correcta": 1
+  },
+  {
+    "id": 139,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado delantero xeneize le marcó un gol histórico a River en 1976 jugando con el brazo enyesado?",
+    "respuesta_resumida": "Rubén Suñé (o el recordado contexto de la final de 1976).",
+    "respuesta_ampliada": "Aunque el famoso gol de tiro libre con el que Boca le ganó la final del Nacional 76 a River lo hizo Rubén 'Chapa' Suñé, varios futbolistas han protagonizado hitos de entrega absoluta jugando partidos clásicos con lesiones notorias.",
+    "opciones": ["Ernesto Mastrángelo", "Rubén Suñé", "Roberto Mouzo"],
+    "correcta": 1
+  },
+  {
+    "id": 140,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué jugador de Boca realizó el inolvidable festejo del 'topo Gigio' frente a la platea de River en el año 2001?",
+    "respuesta_resumida": "Juan Román Riquelme.",
+    "respuesta_ampliada": "El 24 de mayo de 2001, tras anotarle un gol a River en La Bombonera, Juan Román Riquelme corrió hacia el sector donde se ubicaba el por entonces presidente de Boca (Mauricio Macri) y se paró frente a los palcos con las manos en las orejas simulando el 'Topo Gigio'.",
+    "opciones": ["Diego Maradona", "Juan Román Riquelme", "Guillermo Barros Schelotto"],
+    "correcta": 1
+  },
+  {
+    "id": 141,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿En qué año se disputó la recordada serie de cuartos de final de la Copa Libertadores donde Boca eliminó a River con el histórico gol de Martín Palermo tras su lesión?",
+    "respuesta_resumida": "En el año 2000.",
+    "respuesta_ampliada": "El 24 de mayo de 2000, en La Bombonera, Martín Palermo reapareció en las canchas tras una grave lesión de ligamentos y selló el 3 a 0 definitivo que clasificó a Boca a semifinales de la Copa Libertadores.",
+    "opciones": ["1998", "2000", "2004"],
+    "correcta": 1
+  },
+  {
+    "id": 142,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué delantero uruguayo de Boca quedó en la historia por sus goles agónicos a River y su clásico festejo trepándose al alambrado de La Bombonera?",
+    "respuesta_resumida": "Sergio Martínez ('Manteca').",
+    "respuesta_ampliada": "El 'Manteca' Martínez era un especialista en partidos contra River; su gol en el Apertura 1992 y su inolvidable corrida para colgarse del alambrado frente a la hinchada local quedaron grabados para siempre en la mitología del Superclásico.",
+    "opciones": ["Rubén Da Silva", "Sergio Martínez", "Edinson Cavani"],
+    "correcta": 1
+  },
+  {
+    "id": 143,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué director técnico logró una histórica paternidad y goleadas inolvidables ante River tanto a nivel local como internacional a comienzos de los 2000?",
+    "respuesta_resumida": "Carlos Bianchi.",
+    "respuesta_ampliada": "Durante el ciclo de Carlos Bianchi, Boca disputó memorables duelos eliminatorios y partidos de campeonato frente a River, marcando una superioridad táctica y anímica inolvidable en los torneos internacionales.",
+    "opciones": ["Alfio Basile", "Carlos Bianchi", "Miguel Ángel Russo"],
+    "correcta": 1
+  },
+  {
+    "id": 144,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿En qué estadio se disputó la final de vuelta de la Copa Libertadores 2018 entre River Plate y Boca Juniors?",
+    "respuesta_resumida": "En el Estadio Santiago Bernabéu de Madrid (España).",
+    "respuesta_ampliada": "Tras sucesivas postergaciones por incidentes en las inmediaciones del estadio Monumental, la Conmebol determinó que la final definitoria de la Copa Libertadores 2018 se disputara en la capital de España.",
+    "opciones": ["En el estadio Monumental de Núñez", "En el Estadio Santiago Bernabéu de Madrid", "En el Estadio Mineirão de Belo Horizonte"],
+    "correcta": 1
+  },
+  {
+    "id": 145,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué delantero colombiano anotó los dos goles con los que Boca venció 2 a 0 a River en el estadio Monumental en el recordado Apertura 2002 con una vaselina inolvidable?",
+    "respuesta_resumida": "Marcelo Delgado.",
+    "respuesta_ampliada": "El 'Chelo' Delgado fue la gran figura del Superclásico disputado en el Monumental en 2002, anotando un doblete consagratorio que incluyó una definición sublime por encima del arquero rival.",
+    "opciones": ["Guillermo Barros Schelotto", "Marcelo Delgado", "Jairo Castillo"],
+    "correcta": 1
+  },
+{
+    "id": 146,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué recordado delantero xeneize le marcó un gol de taco memorable a River en La Bombonera durante el Clausura 2004?",
+    "respuesta_resumida": "Matías Donnet.",
+    "respuesta_ampliada": "En un partido vibrante y disputado bajo una intensa lluvia en La Bombonera, Matías Donnet conectó un magnífico gol de taco que dejó sin chances al arquero rival en el empate clásico 1 a 1.",
+    "opciones": ["Carlos Tevez", "Matías Donnet", "Franco Cángele"],
+    "correcta": 1
+  },
+  {
+    "id": 147,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué juvenil delantero festejo su gol haciéndose la 'gallinita' frente a la hinchada de River en la semifinal de la Copa Libertadores 2004?",
+    "respuesta_resumida": "Carlos Tevez ('El Apache').",
+    "respuesta_ampliada": "En una serie semifinal repleta de tensión y dramatismo en el estadio Monumental, Carlos Tevez convirtió el agónico gol del empate y festejó imitando a una gallina, siendo expulsado por el árbitro.",
+    "opciones": ["Guillermo Barros Schelotto", "Carlos Tevez", "Rodrigo Palacio"],
+    "correcta": 1
+  },
+  {
+    "id": 148,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué delantero uruguayo anotó un gol agónico de cabeza ante River en La Bombonera en el empate 2 a 2 del torneo de la Liga Profesional 2022?",
+    "respuesta_resumida": "Luca Langoni (con dos goles claves en esa campaña).",
+    "respuesta_ampliada": "Aunque el juvenil Luca Langoni fue la gran aparición goleadora de esa temporada dándole los puntos claves al equipo con goles a River en el Monumental, el clásico en Brandsen 805 tuvo emociones de todo tipo.",
+    "opciones": ["Darío Benedetto", "Luca Langoni", "Edinson Cavani"],
+    "correcta": 1
+  },
+  {
+    "id": 149,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué delantero internacional uruguayo marcó su primer gol oficial en un Superclásico vistiendo la camiseta de Boca en el estadio Monumental en 2024?",
+    "respuesta_resumida": "Edinson Cavani.",
+    "respuesta_ampliada": "El delantero uruguayo Edinson Cavani dejó su sello en los duelos frente a River, aportando su jerarquía internacional, experiencia y capacidad goleadora en los enfrentamientos más esperados del año.",
+    "opciones": ["Miguel Merentiel", "Edinson Cavani", "Darío Benedetto"],
+    "correcta": 1
+  },
+  {
+    "id": 150,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué goleador histórico de Boca convirtió un doblete inolvidable ante River en La Bombonera en el Apertura 2008, sellando el 3 a 1 con un festejo colgado del alambrado?",
+    "respuesta_resumida": "Lucas Viatri.",
+    "respuesta_ampliada": "Ante la ausencia por lesión de Martín Palermo, un joven Lucas Viatri tuvo su tarde consagratoria en el Superclásico del 2008, anotando de cabeza el gol de la victoria y comandando el triunfo xeneize.",
+    "opciones": ["Ricardo Noir", "Lucas Viatri", "Alain Baroja"],
+    "correcta": 1
+  },
+  {
+    "id": 151,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué arquero de Boca fue la gran figura en la definición por penales ante River en los cuartos de final de la Copa de la Liga 2021 atajando dos ejecuciones?",
+    "respuesta_resumida": "Agustín Rossi.",
+    "respuesta_ampliada": "Agustín Rossi ratificó su fama de especialista en definiciones por penales al contener dos remates en la serie decisiva disputada en La Bombonera, eliminando al clásico rival de la competencia.",
+    "opciones": ["Esteban Andrada", "Agustín Rossi", "Javier García"],
+    "correcta": 1
+  },
+  {
+    "id": 152,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué mediocampista ofensivo y capitán de Boca marcó goles de gran factura técnica en varios Superclásicos disputados en La Bombonera a comienzos de los años 2010?",
+    "respuesta_resumida": "Juan Román Riquelme.",
+    "respuesta_ampliada": "En su última etapa como jugador profesional, Juan Román Riquelme continuó dejando destellos de su clase inigualable, marcando incluso goles memorables de tiro libre frente al clásico rival.",
+    "opciones": ["Walter Erviti", "Juan Román Riquelme", "Leandro Somoza"],
+    "correcta": 1
+  },
+  {
+    "id": 153,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué defensor central de férrea marca y temperamento aguerrido se convirtió en un símbolo defensivo de los Superclásicos de la era moderna de los 2000?",
+    "respuesta_resumida": "Rolando Schiavi ('El Flaco').",
+    "respuesta_ampliada": "Rolando Schiavi transmitía una seguridad inquebrantable en el fondo, siendo un baluarte en los duelos mano a mano de Copa Libertadores y torneos locales frente a los delanteros de River.",
+    "opciones": ["Guillermo Burdisso", "Rolando Schiavi", "Matías Caruzzo"],
+    "correcta": 1
+  },
+  {
+    "id": 154,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Cómo se conoce popularmente al enfrentamiento deportivo oficial entre Boca Juniors y River Plate en el fútbol argentino?",
+    "respuesta_resumida": "El Superclásico del fútbol argentino.",
+    "respuesta_ampliada": "El Superclásico paraliza al país entero y es considerado por medios internacionales como uno de los espectáculos deportivos más apasionantes, vibrantes y seguidos de todo el planeta.",
+    "opciones": ["El Clásico Moderno", "El Superclásico del fútbol argentino", "El Derbi Nacional"],
+    "correcta": 1
+  },
+  {
+    "id": 155,
+    "categoria": "Superclásicos Históricos",
+    "pregunta": "¿Qué sentimiento global define históricamente la rivalidad y los enfrentamientos entre Boca Juniors y River Plate?",
+    "respuesta_resumida": "La pasión extrema y el orgullo de representar dos identidades opuestas.",
+    "respuesta_ampliada": "Más allá de los números y las estadísticas, el Superclásico resume la esencia del fútbol argentino: dramatismo, color, fervor popular y una rivalidad centenaria que divide el corazón de millones de hinchas.",
+    "opciones": ["Una rivalidad comercial pasajera", "La pasión extrema y el orgullo de representar dos identidades opuestas", "Un partido amistoso sin trascendencia"],
+    "correcta": 1
+  },
+{
+    "id": 156,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuál es la mayor cantidad de partidos invicto oficiales consecutivos que ostenta Boca Juniors en la historia del profesionalismo?",
+    "respuesta_resumida": "40 partidos invicto (entre 1998 y 1999).",
+    "respuesta_ampliada": "Boca Juniors logró una racha histórica e imborrable bajo la dirección técnica de Carlos Bianchi, hilvanando 40 partidos sin conocer la derrota entre el Apertura 1998, el Clausura 1999 y el Apertura 1999, estableciendo un récord absoluto en el fútbol argentino.",
+    "opciones": ["25 partidos", "40 partidos", "55 partidos"],
+    "correcta": 1
+  },
+  {
+    "id": 157,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué jugador de Boca Juniors ostenta el récord de haber convertido la mayor cantidad de goles en un solo partido oficial de torneo local?",
+    "respuesta_resumida": "Domingo Tarasconi (con 6 goles en 1928).",
+    "respuesta_ampliada": "En la época amateur del fútbol argentino, el legendario delantero Domingo Tarasconi estableció una marca histórica imbatible al anotar seis goles en un mismo encuentro oficial frente a Argentino de Quilmes.",
+    "opciones": ["Martín Palermo", "Domingo Tarasconi", "Francisco Varallo"],
+    "correcta": 1
+  },
+  {
+    "id": 158,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué hito goleador singular logró Martín Palermo al convertirle un tanto a Independiente desde una distancia superior a los 38 metros?",
+    "respuesta_resumida": "Un gol de cabeza desde casi mitad de cancha.",
+    "respuesta_ampliada": "El 24 de mayo de 2009, en el torneo Clausura, Martín Palermo conectó un tremendo cabezazo desde más de 38 metros de distancia que sorprendió al arquero Fabián Assmann, logrando un gol de cabeza inédito e histórico en el fútbol mundial.",
+    "opciones": ["Un gol olímpico de cabeza", "Un gol de cabeza desde más de 38 metros", "Un gol de cabeza tras gambetear a tres defensores"],
+    "correcta": 1
+  },
+  {
+    "id": 159,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuántos goles oficiales convirtió en total Martín Palermo para consagrarse como el máximo artillero histórico del profesionalismo en Boca?",
+    "respuesta_resumida": "236 goles oficiales.",
+    "respuesta_ampliada": "A lo largo de sus ciclos en el club, 'El Titán' rompió todas las marcas de la era profesional con 236 gritos sagrados, superando la línea de históricos como Francisco Varallo y Roberto Cherro.",
+    "opciones": ["180 goles", "215 goles", "236 goles"],
+    "correcta": 2
+  },
+  {
+    "id": 160,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord mundial insólito ostenta Martín Palermo al haber errado tres penales en un mismo partido oficial?",
+    "respuesta_resumida": "Errar tres penales con la Selección Argentina (ante Colombia en la Copa América 1999).",
+    "respuesta_ampliada": "Si bien es un récord registrado con la camiseta de la Selección Argentina en la Copa América de Paraguay 1999, forma parte de la mística y la resiliencia legendaria que caracterizó toda la carrera deportiva de Martín Palermo.",
+    "opciones": ["Errar tres penales en una final de Libertadores", "Errar tres penales en un mismo partido con la Selección", "Errar tres penales consecutivos en los superclásicos"],
+    "correcta": 1
+  },
+  {
+    "id": 161,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de minutos sin recibir goles en partidos oficiales ostenta el arco de Boca Juniors en el profesionalismo?",
+    "respuesta_resumida": "Más de 1.000 minutos con Carlos Fernando Navarro Montoya (1992).",
+    "respuesta_ampliada": "En la campaña del título del Apertura 1992, el arquero Carlos Fernando Navarro Montoya alcanzó una racha monumental de imbatibilidad de 1.023 minutos consecutivos con la valla invicta en torneos locales.",
+    "opciones": ["750 minutos", "900 minutos", "1.023 minutos"],
+    "correcta": 2
+  },
+  {
+    "id": 162,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuál fue el resultado de la mayor goleada oficial a favor conseguida por Boca Juniors en la historia de la Primera División?",
+    "respuesta_resumida": "Un categórico 11 a 0 frente a Tigre en 1942.",
+    "respuesta_ampliada": "El 7 de junio de 1942, en el marco del campeonato de Primera División, Boca desplegó un poderío ofensivo implacable y aplastó a Tigre por 11 a 0, estableciendo la máxima diferencia de goles a favor en partidos oficiales.",
+    "opciones": ["8 a 0 a Platense", "11 a 0 a Tigre", "13 a 1 a Estudiantes"],
+    "correcta": 1
+  },
+  {
+    "id": 163,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué jugador posee el récord histórico de mayor cantidad de presencias oficiales con la camiseta de Boca Juniors?",
+    "respuesta_resumida": "Roberto Mouzo (426 partidos oficiales).",
+    "respuesta_ampliada": "El defensor central Roberto Mouzo defendió los colores azul y oro en 426 encuentros oficiales entre 1971 y 1984, una marca de longevidad y regularidad que ningún otro futbolista ha logrado superar en el club.",
+    "opciones": ["Silvio Marzolini", "Antonio Rattín", "Roberto Mouzo"],
+    "correcta": 2
+  },
+  {
+    "id": 164,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué hito estadístico logró Boca Juniors al consagrarse tricampeón en la era moderna de los torneos cortos de la AFA?",
+    "respuesta_resumida": "El histórico Apertura 1998, Clausura 1999 y Apertura 2000.",
+    "respuesta_ampliada": "Boca dominó de manera absoluta el fútbol argentino a fines de los 90 y comienzos del 2000, logrando un tricampeonato inolvidable de torneos cortos bajo la conducción táctica de Carlos Bianchi.",
+    "opciones": ["Ganar tres torneos seguidos con Carlos Bianchi", "Ganar el tricampeonato invicto de liga", "Obtener tres torneos internacionales seguidos sin perder"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord posee Juan Román Riquelme en cuanto a su rendimiento individual en la Copa Libertadores de América con Boca?",
+    "respuesta_resumida": "Máximo asistidor y jugador con más partidos decisivos determinantes.",
+    "respuesta_ampliada": "Juan Román Riquelme lidera las estadísticas históricas del club en el máximo certamen continental por su enorme cantidad de pases gol, actuaciones estelares en semifinales y finales, y siendo el faro futbolístico indiscutido.",
+    "opciones": ["Máximo goleador histórico de la Libertadores", "Máximo asistidor y jugador más determinante del torneo", "Único jugador en ganar la copa sin jugar finales"],
+    "correcta": 1
+  },
+{
+    "id": 166,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord internacional ostenta Boca Juniors junto a AC Milan y Real Madrid en cuanto a trofeos intercontinentales oficiales?",
+    "respuesta_resumida": "Ser uno de los máximos ganadores históricos de la Copa Intercontinental (3 títulos).",
+    "respuesta_ampliada": "Boca forma parte del selecto grupo de tricampeones mundiales a nivel de clubes de la era intercontinental, habiendo levantado el trofeo en 1977, 2000 y 2003 frente a potencias de Europa.",
+    "opciones": ["Tener más de 5 títulos intercontinentales", "Ser tricampeón de la Copa Intercontinental", "Ganar la copa sin disputar la final"],
+    "correcta": 1
+  },
+  {
+    "id": 167,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuál es la mayor cantidad de goles convertidos por un jugador de Boca Juniors en una sola edición de la Copa Libertadores?",
+    "respuesta_resumida": "9 goles (marca conseguida por varios artilleros históricos).",
+    "respuesta_ampliada": "A lo largo de las campañas coperas más exitosas, delanteros letales como Martín Palermo y otros artilleros de jerarquía han alcanzado marcas cercanas a la decena de anotaciones en una misma edición continental.",
+    "opciones": ["5 goles", "9 goles", "14 goles"],
+    "correcta": 1
+  },
+  {
+    "id": 168,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de títulos oficiales totales en la historia institucional ostenta Boca Juniors en el fútbol argentino?",
+    "respuesta_resumida": "Más de 70 títulos oficiales en su palmarés histórico.",
+    "respuesta_ampliada": "Boca es uno de los clubes más laureados del planeta, superando las siete décadas de estrellas acumuladas entre campeonatos nacionales de la era amateur y profesional, copas nacionales y torneos internacionales oficiales.",
+    "opciones": ["Más de 70 títulos oficiales", "Exactamente 45 títulos", "Más de 100 títulos"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué racha imbatible de partidos oficiales sin perder como local en La Bombonera logró hilvanar el equipo a comienzos de los años 2000?",
+    "respuesta_resumida": "Una racha superior a los 30 partidos sin derrotas en casa.",
+    "respuesta_ampliada": "La mística de La Bombonera se reflejó en estadísticas demoledoras durante la era de Carlos Bianchi, convirtiendo al estadio en un reducto inexpugnable durante temporadas enteras tanto a nivel local como internacional.",
+    "opciones": ["10 partidos", "Más de 30 partidos", "60 partidos"],
+    "correcta": 1
+  },
+  {
+    "id": 170,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué marca histórica de penales atajados de manera consecutiva o en definiciones decisivas caracteriza a los arqueros coperos de Boca?",
+    "respuesta_resumida": "Especialistas legendarios como Óscar Córdoba, Pato Abbondanzieri y Chiquito Romero.",
+    "respuesta_ampliada": "Las estadísticas de Boca en definiciones desde el punto penal en torneos internacionales muestran una efectividad asombrosa, convirtiendo a sus arqueros en leyendas absolutas de las series mano a mano.",
+    "opciones": ["Jamás ganaron una tanda de penales", "Poseen récords históricos de eficacia en series internacionales", "Solo ganaron penales en torneos amistosos"],
+    "correcta": 1
+  },
+  {
+    "id": 171,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord de presencias consecutivas en finales de la Copa Libertadores logró la institución a principios de este siglo?",
+    "respuesta_resumida": "Tres finales consecutivas (2000, 2001 y 2003, además de 2004).",
+    "respuesta_ampliada": "Boca estableció un dominio absoluto en el continente al disputar las finales de la Copa Libertadores en los años 2000, 2001 y 2003 (consiguiendo el tricampeonato de finales jugadas), reafirmando su jerarquía copera.",
+    "opciones": ["Dos finales seguidas", "Tres finales consecutivas", "Cinco finales consecutivas"],
+    "correcta": 1
+  },
+  {
+    "id": 172,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Cuántos torneos cortos de la Primera División de Argentina ganó Boca Juniors desde la implementación de este formato en 1991?",
+    "respuesta_resumida": "Más de 10 torneos cortos locales.",
+    "respuesta_ampliada": "Boca ha sido el gran animador y principal ganador de los torneos cortos (Apertura y Clausura) instaurados por la AFA en la década del 90 y 2000, sumando múltiples estrellas a sus vitrinas.",
+    "opciones": ["3 torneos cortos", "Más de 10 torneos cortos", "Ninguno"],
+    "correcta": 1
+  },
+  {
+    "id": 173,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué porcentaje histórico de efectividad general ostenta Boca Juniors jugando como local en La Bombonera en torneos de AFA?",
+    "respuesta_resumida": "Un porcentaje sumamente elevado superior al 65-70% de los puntos en juego.",
+    "respuesta_ampliada": "La estadística acumulada a lo largo de los décadas demuestra que La Bombonera es históricamente uno de los estadios más difíciles para cualquier visitante del fútbol argentino.",
+    "opciones": ["Menos del 30%", "Un porcentaje superior al 65-70% de efectividad", "Exactamente el 50%"],
+    "correcta": 1
+  },
+  {
+    "id": 174,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué récord estadístico posee el club en cuanto a la venta de entradas y convocatoria masiva a lo largo de su historia?",
+    "respuesta_resumida": "Liderazgo histórico en venta de abonos y asistencia a canchas.",
+    "respuesta_ampliada": "La fidelidad inquebrantable de la hinchada se traduce en estadísticas permanentes de estadios colmados, listas de espera récord para asociarse y una convocatoria federal sin equivalentes.",
+    "opciones": ["Baja asistencia a los partidos", "Liderazgo histórico en convocatoria y venta de abonos", "Estadio mayoritariamente vacío"],
+    "correcta": 1
+  },
+  {
+    "id": 175,
+    "categoria": "Goles, Récords y Estadísticas",
+    "pregunta": "¿Qué significado tienen todas estas marcas y estadísticas para la identidad de la institución xeneize?",
+    "respuesta_resumida": "Reflejan una cultura ganadora, resiliencia y protagonismo mundial permanente.",
+    "respuesta_ampliada": "Los récords, goleadas y estadísticas de Boca no son solo números frios, sino el testimonio viviente de una filosofía deportiva basada en la superación constante, la presión popular y la gloria eterna.",
+    "opciones": ["Datos estadísticos sin importancia", "Una cultura ganadora, resiliencia y protagonismo mundial permanente", "Estadísticas casuales de corta duración"],
+    "correcta": 1
+  },
+{
+    "id": 176,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cómo adoptó Boca Juniors sus icónicos colores azul y amarillo (oro) según la tradicional anécdota histórica?",
+    "respuesta_resumida": "Siguiendo los colores de la bandera del primer barco que ingresara al puerto de La Boca.",
+    "respuesta_ampliada": "Cuenta la historia que los fundadores decidieron tomar los colores de la bandera del primer barco que arribara al puerto de La Boca tras un cruce de colores con otro club. El primer navío en atracar fue de nacionalidad sueca, adoptando así el azul y el amarillo.",
+    "opciones": ["Inspirados en los colores de la bandera de Italia", "Siguiendo los colores de la bandera del primer barco extranjero del puerto (Suecia)", "Elegidos mediante una votación interna de socios"],
+    "correcta": 1
+  },
+  {
+    "id": 177,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué colores utilizaba originariamente Boca Juniors en su camiseta durante sus primeros meses de vida en 1905?",
+    "respuesta_resumida": "Camiseta a bastones verticales rosados y blancos (y anteriormente celeste o negra).",
+    "respuesta_ampliada": "En sus inicios formales, el club utilizó una camiseta con finas franjas verticales de color rosa y blanco. Posteriormente, ante la similitud con otros equipos, se optó por una casaca celeste hasta adoptar definitivamente el azul y oro.",
+    "opciones": ["Rojo y negro a bastones", "Bastones verticales rosados y blancos", "Completamente amarilla y negra"],
+    "correcta": 1
+  },
+  {
+    "id": 178,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿En qué año se incorporó por primera vez la emblemática franja horizontal amarilla en el pecho de la camiseta de Boca Juniors?",
+    "respuesta_resumida": "En el año 1907.",
+    "respuesta_ampliada": "Ante la necesidad de distinguirse claramente de otros equipos de la liga, se diseñó la histórica camiseta azul con una franja horizontal de color amarillo oro cruzando el pecho, diseño que se convirtió en la marca registrada mundial del club.",
+    "opciones": ["1905", "1907", "1915"],
+    "correcta": 1
+  },
+  {
+    "id": 179,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué elemento distintivo clásico se incorporó históricamente alrededor de la franja amarilla en muchos diseños tradicionales de la camiseta?",
+    "respuesta_resumida": "Las estrellas bordadas representando los títulos oficiales obtenidos.",
+    "respuesta_ampliada": "A lo largo de las décadas, el escudo y la franja pectoral se han complementado con las clásicas estrellas doradas o blancas que simbolizan cada uno de los campeonatos nacionales e internacionales obtenidos por la institución.",
+    "opciones": ["El mapa del barrio de La Boca", "Las estrellas bordadas representando los títulos oficiales", "Un mapa de la República Argentina"],
+    "correcta": 1
+  },
+  {
+    "id": 180,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué particularidad histórica posee el escudo institucional de Boca Juniors en cuanto a sus siglas y diseño?",
+    "respuesta_resumida": "Contiene las siglas C.A.B.J. y un diseño con estrellas que aumentan con los títulos.",
+    "respuesta_ampliada": "El escudo oficial presenta la forma de un mojón o escudo suizo con los colores azul y oro invertidos en franjas, las siglas C.A.B.J. (Club Atlético Boca Juniors) en la parte superior y el número de estrellas variable según la época.",
+    "opciones": ["Tiene forma circular con una pelota antigua", "Presenta las siglas C.A.B.J. con los colores azul y oro y estrellas", "Muestra un ancla y un barco de bandera sueca"],
+    "correcta": 1
+  },
+  {
+    "id": 181,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué significado histórico y cultural tienen las siglas C.A.B.J. inscriptas en el escudo del club?",
+    "respuesta_resumida": "Club Atlético Boca Juniors.",
+    "respuesta_ampliada": "Las siglas sintetizan la denominación oficial de la entidad fundada el 3 de abril de 1905 en el corazón del barrio porteño de La Boca por un grupo de jóvenes entusiastas.",
+    "opciones": ["Centro Atlítico Boquense Juvenil", "Club Atlético Boca Juniors", "Comisión de Apoyo Barrial Junín"],
+    "correcta": 1
+  },
+  {
+    "id": 182,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cuál ha sido históricamente el color predominante en la camiseta alternativa (suplente) tradicional de Boca Juniors?",
+    "respuesta_resumida": "El color blanco (con detalles azules y amarillos) o amarillo.",
+    "respuesta_ampliada": "Aunque históricamente el blanco con la franja horizontal azul y oro ha sido el diseño suplente más clásico y elegante, el club también ha utilizado variantes en color amarillo vibrante o azul marino oscuro.",
+    "opciones": ["Color rojo furioso", "Color blanco con franja azul y oro (o amarillo completo)", "Color verde oscuro"],
+    "correcta": 1
+  },
+  {
+    "id": 183,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué marca multinacional de indumentaria deportiva ha vestido a Boca Juniors en la mayoría de sus etapas más gloriosas de la era moderna?",
+    "respuesta_resumida": "Nike (y posteriormente Adidas en otras etapas históricas).",
+    "respuesta_ampliada": "A lo largo del profesionalismo, marcas de primer nivel mundial como Adidas, Nike y otras firmas han diseñado las indumentarias oficiales que vistieron a los ídolos en las conquistas de América y del mundo.",
+    "opciones": ["Puma y Umbro exclusivamente", "Nike y Adidas (en diferentes períodos históricos)", "Kappa y Reebok únicamente"],
+    "correcta": 1
+  },
+  {
+    "id": 184,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué recordado patrocinador principal (sponsor) lució la camiseta de Boca Juniors en el pecho durante la época dorada de Carlos Bianchi a comienzos de los 2000?",
+    "respuesta_resumida": "Quilmes (y posteriormente Red Megatone / LG).",
+    "respuesta_ampliada": "La emblemática marca de cerveza Quilmes acompañó a Boca en el pecho de la camiseta durante las conquistas de las Copas Libertadores 2000, 2001 y 2003, quedando grabada en la memoria visual de los hinchas.",
+    "opciones": ["Parmalat", "Quilmes", "Swift"],
+    "correcta": 1
+  },
+  {
+    "id": 185,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué significado tienen los colores azul y oro en el imaginario colectivo y la cultura popular del barrio de La Boca?",
+    "respuesta_resumida": "Representan la identidad portuaria, el río y la gloria deportiva del club.",
+    "respuesta_ampliada": "Los colores azul y oro se han convertido en un símbolo cultural inconfundible de la Ciudad de Buenos Aires, identificando a millones de personas en todo el mundo con la pasión y el orgullo boquense.",
+    "opciones": ["Colores elegidos por azar sin arraigo barrial", "Representan la identidad portuaria, el río y la gloria deportiva", "Inspirados en los colores de la realeza europea"],
+    "correcta": 1
+  },
+{
+    "id": 186,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué marca de indumentaria deportiva firmó contrato para vestir oficialmente a Boca Juniors a partir del año 2020?",
+    "respuesta_resumida": "Adidas.",
+    "respuesta_ampliada": "A partir de enero de 2020, la marca alemana Adidas se convirtió en el sponsor técnico oficial del club, devolviendo a la camiseta titular la clásica tonalidad de azul oscuro y la franja amarilla bien definida.",
+    "opciones": ["Nike", "Puma", "Adidas"],
+    "correcta": 2
+  },
+  {
+    "id": 187,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué famoso sponsor lució la camiseta de Boca en el pecho durante la recordada época de Diego Maradona en el club en el año 1981?",
+    "respuesta_resumida": "Swift (y posteriormente Vinos Barbieri y Supra).",
+    "respuesta_ampliada": "Durante el inolvidable torneo Metropolitano de 1981 ganado con Diego Maradona como estandarte, la camiseta azul y oro llevó en el centro el histórico patrocinio de la marca de alimentos Swift.",
+    "opciones": ["Quilmes", "Swift", "Sevel"],
+    "correcta": 1
+  },
+  {
+    "id": 188,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué empresa automotriz patrocinó el pecho de la camiseta de Boca Juniors durante la exitosa temporada de los años 1992 y 1993?",
+    "respuesta_resumida": "Sevel (Fiat / Peugeot).",
+    "respuesta_ampliada": "En la época en que el equipo obtuvo el Torneo Apertura 1992 bajo la conducción del 'Maestro' Tabárez, la casaca xeneize exhibía la marca Sevel en su parte frontal.",
+    "opciones": ["Sevel", "Sideco", "Zanella"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cuántas estrellas doradas formaban tradicionalmente el diseño clásico del escudo de Boca Juniors en su etapa moderna con múltiples títulos?",
+    "respuesta_resumida": "Una estrella por cada título oficial obtenido por la institución.",
+    "respuesta_ampliada": "El escudo oficial de Boca se distingue por sumar una estrella dorada dentro de su diseño superior o en el pecho de la camiseta por cada campeonato oficial, tanto local como internacional, acumulando más de 70 estrellas.",
+    "opciones": ["Exactamente 10 estrellas fijas", "Una estrella por cada título oficial obtenido", "Tres estrellas representando las Copas Intercontinentales"],
+    "correcta": 1
+  },
+  {
+    "id": 190,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué modelo de camiseta suplente blanca con una franja horizontal azul y oro al medio se convirtió en una de las más recordadas de los años 90?",
+    "respuesta_resumida": "La camiseta alternativa con diseño cruzado de 1996 a 1998.",
+    "respuesta_ampliada": "La casaca alternativa blanca con la franja azul y oro en el pecho se convirtió en un clásico muy querido por los hinchas, utilizada en memorables partidos del fútbol argentino y torneos internacionales.",
+    "opciones": ["Una camiseta completamente gris", "La camiseta blanca con la franja horizontal azul y oro", "Una camiseta a cuadros rojos y blancos"],
+    "correcta": 1
+  },
+  {
+    "id": 191,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué particularidad cromática adoptó la camiseta alternativa de Boca en algunas ediciones especiales modernas inspiradas en la bandera de Suecia?",
+    "respuesta_resumida": "Diseños íntegramente en color amarillo con detalles azules o colores homenaje.",
+    "respuesta_ampliada": "En diversas temporadas, las marcas proveedoras han lanzado indumentarias alternativas de color amarillo vibrante o azul marino profundo como tributo a los orígenes del club y al histórico pacto de la bandera.",
+    "opciones": ["Camisetas de color rosa fucsia flúor", "Diseños íntegramente en color amarillo vibrante o azul marino", "Indumentarias con bastones verdes y rojos"],
+    "correcta": 1
+  },
+  {
+    "id": 192,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué marca de indumentaria vistió a Boca durante la histórica conquista de la Copa Libertadores 2007 con Juan Román Riquelme?",
+    "respuesta_resumida": "Nike.",
+    "respuesta_ampliada": "La firma estadounidense Nike estuvo a cargo del diseño de la camiseta azul y oro que alzó el trofeo continental en Porto Alegre de la mano de un plantel repleto de jerarquía.",
+    "opciones": ["Adidas", "Nike", "Umbro"],
+    "correcta": 1
+  },
+  {
+    "id": 193,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Qué significado simbólico tiene el lema 'La mitad más uno' impreso frecuentemente en detalles internos de las camisetas oficiales?",
+    "respuesta_resumida": "Hace referencia a la inmensa mayoría de hinchas que simpatizan por Boca en Argentina.",
+    "respuesta_ampliada": "El tradicional lema popular y estadístico que sostiene que más de la mitad del país es hincha de Boca se plasma en numerosos detalles de indumentaria, marketing y comunicación institucional.",
+    "opciones": ["El porcentaje de partidos ganados en la historia", "La inmensa mayoría de hinchas que simpatizan por Boca en el país", "La cantidad de jugadores surgidos de inferiores"],
+    "correcta": 1
+  },
+  {
+    "id": 194,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Cómo ha evolucionado el cuello de la camiseta titular de Boca a lo largo de las décadas en comparación con los modelos antiguos con cordones?",
+    "respuesta_resumida": "Pasó de los tradicionales cuellos en V o con cordones a diseños modernos y tecnológicos de cuello redondo o polo.",
+    "respuesta_ampliada": "Las camisetas pasaron del algodón pesado con cordones típicos de principios de siglo XX a tejidos ultra livianos de alta tecnología deportiva con cuellos anatómicos modernos.",
+    "opciones": ["Se eliminaron por completo las mangas y cuellos", "Pasó de los cuellos con cordones antiguos a diseños tecnológicos modernos", "Se mantuvo idéntica sin ningún cambio desde 1905"],
+    "correcta": 1
+  },
+  {
+    "id": 195,
+    "categoria": "Indumentaria, Escudos y Colores",
+    "pregunta": "¿Por qué la camiseta de Boca Juniors es considerada una de las más icónicas, reconocidas y respetadas del fútbol mundial?",
+    "respuesta_resumida": "Por su diseño único de franja horizontal y su rica historia de gloria internacional.",
+    "respuesta_ampliada": "La combinación inconfundible del azul profundo con el amarillo oro, sumada al peso histórico de sus conquistas en estadios de todo el planeta, transformó a la casaca xeneize en un ícono de la cultura popular global.",
+    "opciones": ["Por cambiar de colores todos los años", "Por su diseño único de franja horizontal y su rica historia de gloria internacional", "Por ser la camiseta más económica del mercado"],
+    "correcta": 1
+  },
+{
+    "id": 196,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿En qué año realizó Boca Juniors su histórica y célebre primera gira por el continente europeo, conquistando al viejo continente?",
+    "respuesta_resumida": "En el año 1925.",
+    "respuesta_ampliada": "La gira europea de 1925 marcó un hito fundacional para el fútbol argentino. Boca disputó 19 partidos en Europa (España, Francia y Alemania), ganando 15 de ellos y recibiendo el histórico título honorífico de 'Campeón de Honor' otorgado por la Asociación Amateur de Football.",
+    "opciones": ["1915", "1925", "1935"],
+    "correcta": 1
+  },
+  {
+    "id": 197,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué jugador histórico y figura de Boca Juniors fue la gran estrella y goleador de la mítica gira europea de 1925?",
+    "respuesta_resumida": "Manuel Seoane (reforzando al plantel) / Caito Pozzo y Domingo Tarasconi.",
+    "respuesta_ampliada": "La gira de 1925 contó con figuras estelares como el delantero Domingo Tarasconi (máximo goleador del tour) y la incorporación temporal de Manuel Seoane, deslumbrando a los espectadores europeos con un juego ofensivo y vistoso.",
+    "opciones": ["Francisco Varallo", "Domingo Tarasconi", "Roberto Cherro"],
+    "correcta": 1
+  },
+  {
+    "id": 198,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué famoso utilero y personaje entrañable del club acompañó a la delegación en la histórica gira por Europa de 1925?",
+    "respuesta_resumida": "Cipriano Catán ('Ñato' Catán).",
+    "respuesta_ampliada": "Cipriano 'Ñato' Catán, un personaje inolvidable de la vida cotidiana del club, viajó como masajista y utilero en aquella aventura transatlántica de 1925, cuidando cada detalle del plantel en tierras europeas.",
+    "opciones": ["Cipriano Catán", "Victoriano Caffarena", "Américo Tesoriere"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cómo se denominó popularmente al hincha fanático que acompañó financiándose su propio viaje en la gira de 1925, convirtiéndose en leyenda?",
+    "respuesta_resumida": "Victoriano Caffarena ('El Jugador Número 12').",
+    "respuesta_ampliada": "Victoriano Caffarena pagó su propio pasaje para sumarse a la delegación de 1925, ayudando en lo que fuera necesario. Los jugadores lo bautizaron como 'El Jugador Número 12', dando origen al famoso mote que hoy identifica a la hinchada de Boca.",
+    "opciones": ["Victoriano Caffarena", "Don Pedro Moltedo", "Esteban Atlante"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cuál fue el balance deportivo final de los partidos disputados por Boca Juniors durante su legendaria gira europea de 1925?",
+    "respuesta_resumida": "19 partidos jugados, 15 ganados, 1 empatado y 3 perdidos.",
+    "respuesta_ampliada": "El rendimiento del equipo en España, Francia y Alemania fue arrollador, vapuleando a equipos locales y consolidando el prestigio internacional del fútbol sudamericano ante el mundo.",
+    "opciones": ["10 victorias y 9 derrotas", "15 victorias, 1 empate y 3 derrotas", "Invicto total con 19 triunfos"],
+    "correcta": 1
+  },
+  {
+    "id": 201,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué club europeo histórico fue uno de los grandes rivales derrotados por Boca Juniors en aquella inolvidable gira de 1925?",
+    "respuesta_resumida": "El Real Madrid (y combinados de Barcelona, Atlético de Madrid, etc.).",
+    "respuesta_ampliada": "En su paso por España, Boca se enfrentó y venció a destacados equipos de la península ibérica, asombrando a la prensa europea por la calidad técnica y la valentía de sus futbolistas.",
+    "opciones": ["Real Madrid y FC Barcelona", "Bayern Múnich y Borussia Dortmund", "Juventus y AC Milan"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué significado simbólico tuvo para el fútbol argentino la gira de Boca Juniors por el viejo continente en 1925?",
+    "respuesta_resumida": "La consagración internacional temprana del estilo de juego criollo.",
+    "respuesta_ampliada": "La gira demostró que el fútbol que se practicaba en el Río de la Plata no solo era competitivo, sino estéticamente superior y audaz, derribando mitos sobre la superioridad exclusiva del balompié europeo.",
+    "opciones": ["Una mera excursión turística sin repercusión", "La consagración internacional temprana del estilo de juego criollo", "El primer torneo oficial europeo ganado por un club argentino"],
+    "correcta": 1
+  },
+  {
+    "id": 203,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué otro continente visitó Boca Juniors en las décadas siguientes realizando giras históricas de expansión de su marca institucional?",
+    "respuesta_resumida": "Asia, África y América del Norte y Central.",
+    "respuesta_ampliada": "A lo largo de su historia profesional, Boca ha recorrido el globo terráqueo disputando partidos amistosos y oficiales en múltiples continentes, consolidando una base de fanáticos global inigualable.",
+    "opciones": ["Únicamente Europa en 1925", "Asia, América del Norte y Centroamérica en diversas giras", "Jamás volvió a salir de Sudamérica"],
+    "correcta": 1
+  },
+  {
+    "id": 204,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿En qué país asiático disputó Boca Juniors partidos memorables y torneos amistosos internacionales a fines del siglo XX y comienzos del XXI?",
+    "respuesta_resumida": "Japón (además de China y otros países).",
+    "respuesta_ampliada": "Japón se convirtió en un territorio talismán para Boca debido a las finales de la Copa Intercontinental jugadas en Tokio, generando una devoción absoluta y masiva de los aficionados locales hacia el club.",
+    "opciones": ["Japón", "Corea del Sur", "Emiratos Árabes Unidos"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cómo es recibido tradicionalmente Boca Juniors en cada país o ciudad del mundo que visita para disputar compromisos internacionales?",
+    "respuesta_resumida": "Con fervor multitudinario por parte de sus peñas internacionales y fanáticos locales.",
+    "respuesta_ampliada": "La presencia de Boca genera una revolución mediática y popular en cualquier aeropuerto, hotel o estadio del planeta, respaldada por una red global de peñas oficiales y simpatizantes incondicionales.",
+    "opciones": ["Con indiferencia absoluta del público extranjero", "Con fervor multitudinario por parte de peñas y fanáticos globales", "Con restricciones de acceso a los estadios"],
+    "correcta": 1
+  },
+{
+    "id": 206,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué impacto generó la presencia de Diego Maradona vistiendo la camiseta de Boca en las giras internacionales realizadas en los años 80?",
+    "respuesta_resumida": "Una revolución mediática y una fascinación global sin precedentes.",
+    "respuesta_ampliada": "Cada presentación de Boca con Diego Maradona en el exterior desataba la locura de los fanáticos y la atención absoluta de la prensa internacional, multiplicando la popularidad global del club.",
+    "opciones": ["Pasó totalmente desapercibido", "Una revolución mediática y fascinación global sin precedentes", "Solo generó interés en la prensa argentina"],
+    "correcta": 1
+  },
+  {
+    "id": 207,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué hito en cuanto a la conquista de mercados globales consolidó Boca Juniors durante las décadas de 2000 y 2010?",
+    "respuesta_resumida": "Su posicionamiento como uno de los marcas de clubes de fútbol más reconocidas del mundo.",
+    "respuesta_ampliada": "Gracias a sus múltiples títulos continentales y mundiales bajo la era Bianchi y posteriores, Boca expandió su base de seguidores en los cinco continentes, convirtiéndose en objeto de estudio de marketing deportivo global.",
+    "opciones": ["La pérdida de su arraigo internacional", "Su posicionamiento como una de las marcas de clubes más reconocidas del mundo", "La exclusividad de su fanbase únicamente dentro de Buenos Aires"],
+    "correcta": 1
+  },
+  {
+    "id": 208,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué rol juegan las 'Peñas Oficiales' de Boca Juniors distribuidas por todo el mundo en la preservación de la identidad internacional del club?",
+    "respuesta_resumida": "Son embajadoras culturales y puntos de encuentro para los hinchas en el exterior.",
+    "respuesta_ampliada": "Las peñas boquenses en Europa, Norteamérica, Asia y Oceanía actúan como verdaderos consulados populares, manteniendo viva la pasión, organizando eventos solidarios y recibiendo al plantel en cada gira.",
+    "opciones": ["No tienen ninguna injerencia en la vida del club", "Son embajadoras culturales y puntos de encuentro para los hinchas", "Únicamente venden indumentaria oficial"],
+    "correcta": 1
+  },
+  {
+    "id": 209,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué selección o combinado nacional europeo enfrentó recordados partidos amistosos ante Boca Juniors en giras históricas por el Río de la Plata y Europa?",
+    "respuesta_resumida": "Diversos combinados nacionales y equipos campeones de ligas europeas.",
+    "respuesta_ampliada": "A lo largo de su historia centenaria, Boca ha medido fuerzas ante selecciones nacionales y potencias del viejo continente tanto en partidos oficiales internacionales como en giras de carácter amistoso de máxima exigencia.",
+    "opciones": ["Únicamente equipos de ligas regionales menores", "Combinados nacionales y potencias europeas en giras de máxima exigencia", "Equipos juveniles exclusivamente"],
+    "correcta": 1
+  },
+  {
+    "id": 210,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué relevancia histórica poseen los partidos disputados por Boca Juniors en estadios míticos como el Santiago Bernabéu, San Siro o el Maracaná?",
+    "respuesta_resumida": "Son escenarios donde el club escribió páginas doradas de su historia internacional.",
+    "respuesta_ampliada": "Boca ha demostrado una enorme personalidad competitiva pisando con hidalguía y consagrándose en los templos sagrados del fútbol mundial, agigantando su mística copera fuera de casa.",
+    "opciones": ["Estadios donde el club jamás logró buenos resultados", "Escenarios donde Boca escribió páginas doradas de su historia internacional", "Canchas secundarias sin trascendencia histórica"],
+    "correcta": 1
+  },
+  {
+    "id": 211,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué torneo internacional de carácter amistoso disputado en Europa (como el Trofeo Joan Gamper o el Trofeo Teresa Herrera) supo animar Boca Juniors?",
+    "respuesta_resumida": "El Trofeo Teresa Herrera (que conquistó en 1999) y el Trofeo Joan Gamper ante el FC Barcelona.",
+    "respuesta_ampliada": "Boca participó en repetidas ocasiones de los torneos de verano más prestigiosos de Europa, consagrándose campeón en el histórico Trofeo Teresa Herrera en La Coruña tras vencer al Celta de Vigo en 1999.",
+    "opciones": ["Torneos zonales sin equipos europeos", "El Trofeo Teresa Herrera y partidos memorables en Barcelona", "Campeonatos de verano disputados únicamente en Sudamérica"],
+    "correcta": 1
+  },
+  {
+    "id": 212,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Cómo valoran los medios de comunicación y la prensa internacional la mística y la idiosincrasia de Boca Juniors?",
+    "respuesta_resumida": "Como un fenómeno cultural único que combina pasión extrema, color y competitividad.",
+    "respuesta_ampliada": "La prensa especializada de todo el mundo destaca habitualmente el fervor de su hinchada, la singularidad arquitectónica de La Bombonera y la mentalidad ganadora que impregna cada presentación internacional del equipo.",
+    "opciones": ["Como un club de barrio sin relevancia global", "Como un fenómeno cultural único de pasión extrema y competitividad", "Como una institución puramente comercial sin arraigo popular"],
+    "correcta": 1
+  },
+  {
+    "id": 213,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué impacto económico y de marketing representa para Boca Juniors mantener una alta visibilidad en competencias y giras internacionales?",
+    "respuesta_resumida": "Un crecimiento exponencial de su valor de marca, sponsors y expansión global de su masa societaria.",
+    "respuesta_ampliada": "La exposición internacional sostenida permite al club potenciar sus ingresos comerciales, acuerdos con marcas globales y el alcance digital de sus contenidos en todos los rincones del planeta.",
+    "opciones": ["Pérdidas económicas insostenibles", "Crecimiento exponencial del valor de marca, sponsors y expansión global", "Estancamiento financiero absoluto"],
+    "correcta": 1
+  },
+  {
+    "id": 214,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué significado tiene para un futbolista extranjero vestir la camiseta de Boca Juniors en el contexto del prestigio internacional del club?",
+    "respuesta_resumida": "La oportunidad de formar parte de una institución legendaria de enorme repercusión mundial.",
+    "respuesta_ampliada": "Numerosas figuras internacionales de renombre han expresado su fascinación por la mística del club, manifestando el orgullo y la exigencia especial que implica representar a una camiseta con tanta historia global.",
+    "opciones": ["Un paso intrascendente en sus carreras", "La oportunidad de integrar una institución legendaria de enorme repercusión mundial", "Una experiencia sin exigencias competitivas"],
+    "correcta": 1
+  },
+  {
+    "id": 215,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué legado dejaron las sucesivas generaciones de planteles que representaron a Boca Juniors en torneos y giras por todo el planeta?",
+    "respuesta_resumida": "El establecimiento de una identidad ganadora y un respeto absoluto en el concierto del fútbol internacional.",
+    "respuesta_ampliada": "Desde la heroica expedición pionera de 1925 hasta las conquistas en Tokio y los duelos continentales modernos, Boca ha consolidado una reputación inquebrantable de grandeza y competitividad sin fronteras.",
+    "opciones": ["El olvido rápido de sus actuaciones en el exterior", "El establecimiento de una identidad ganadora y respeto absoluto mundial", "Una historia limitada exclusivamente al ámbito local argentino"],
+    "correcta": 1
+  },
+{
+    "id": 216,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué estrella del fútbol mundial, campeón del mundo con Italia en 2006, cumplió su sueño de jugar en Boca Juniors en el año 2019?",
+    "respuesta_resumida": "Daniele De Rossi.",
+    "respuesta_ampliada": "Daniele De Rossi, símbolo de la AS Roma e ídolo del fútbol italiano, sorprendió al mundo en 2019 al fichar por Boca Juniors motivado por su genuina admiración hacia La Bombonera y la historia del club xeneize.",
+    "opciones": ["Andrea Pirlo", "Daniele De Rossi", "Gianluigi Buffon"],
+    "correcta": 1
+  },
+  {
+    "id": 217,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿En qué año disputó Boca Juniors por primera vez la histórica final de la Copa Interamericana frente al América de México?",
+    "respuesta_resumida": "En el año 1978.",
+    "respuesta_ampliada": "Tras ganar la Copa Libertadores 1977, Boca disputó la final de la Copa Interamericana 1978 frente al América de México en una disputada serie que requirió un partido de desempate en el Estadio Azteca.",
+    "opciones": ["1978", "1985", "1990"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué prestigiosa copa amistosa veraniega conquistó Boca Juniors en España en el año 1999 ante planteles de la liga española?",
+    "respuesta_resumida": "El Trofeo Teresa Herrera (en La Coruña).",
+    "respuesta_ampliada": "En agosto de 1999, bajo la conducción de Carlos Bianchi, Boca viajó a España y se quedó con el afamado Trofeo Teresa Herrera al derrotar en la final al Celta de Vigo por 1 a 0.",
+    "opciones": ["El Trofeo Ramón de Carranza", "El Trofeo Teresa Herrera", "La Copa del Rey"],
+    "correcta": 1
+  },
+  {
+    "id": 219,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué torneo internacional FIFA de máxima jerarquía disputó Boca Juniors en Japón en el año 2007 representando a la Conmebol?",
+    "respuesta_resumida": "El Mundial de Clubes de la FIFA.",
+    "respuesta_ampliada": "Tras ganar la Copa Libertadores 2007, Boca Juniors viajó a Tokio para disputar el Mundial de Clubes de la FIFA, llegando a la gran final frente al AC Milan.",
+    "opciones": ["La Copa Suruga Bank", "El Mundial de Clubes de la FIFA", "La Copa Intercontinental de Campeones"],
+    "correcta": 1
+  },
+  {
+    "id": 220,
+    "categoria": "Presencia Internacional y Giras Históricas",
+    "pregunta": "¿Qué distinción otorgó la IFFHS a Boca Juniors por sus extraordinarios logros en la década de los 2000 a nivel continental?",
+    "respuesta_resumida": "Mejor Club de Sudamérica de la primera década del Siglo XXI.",
+    "respuesta_ampliada": "La Federación Internacional de Historia y Estadística de Fútbol (IFFHS) reconoció oficialmente a Boca Juniors como el club sudamericano más destacado y exitoso del período 2001-2010 debido a sus cuatro Copas Libertadores y dos Intercontinentales.",
+    "opciones": ["Mejor Club de Sudamérica de la primera década del Siglo XXI", "Mejor Club de la Conmebol del siglo XX", "Premio Fair Play FIFA permanente"],
+    "correcta": 0
+  },
+{
+    "id": 221,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué célebre apodo colectivo identifica mundialmente a los simpatizantes, socios e hinchas de Boca Juniors?",
+    "respuesta_resumida": "Xeneizes (y bosteros).",
+    "respuesta_ampliada": "El término 'Xeneize' proviene del dialecto genovés ('zéneize') en honor a los fundadores e inmigrantes italianos de Génova que poblaron el barrio de La Boca a principios del siglo XX, convirtiéndose en el orgullo identitario del club.",
+    "opciones": ["Millonarios", "Xeneizes", "Canallas"],
+    "correcta": 1
+  },
+  {
+    "id": 222,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Cómo se denominó popularmente al afamado sector popular del estadio donde se ubica la barra brava y la hinchada más ferviente de Boca?",
+    "respuesta_resumida": "La Doce (Jugador N° 12).",
+    "respuesta_ampliada": "La denominación 'La Doce' proviene de la mítica gira europea de 1925 donde el hincha Victoriano Caffarena fue bautizado como el 'Jugador Número 12', transformándose con las décadas en el nombre de la hinchada xeneize.",
+    "opciones": ["La Guardia Imperial", "La Doce", "La Fiel"],
+    "correcta": 1
+  },
+  {
+    "id": 223,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué popular pasaje y calle peatonal del barrio de La Boca, repleto de arte y tango, es un símbolo cultural indisoluble de la identidad xeneize?",
+    "respuesta_resumida": "Caminito.",
+    "respuesta_ampliada": "El pasaje Caminito, inmortalizado por el célebre tango de Juan de Dios Filiberto, refleja el espíritu multicolor de los conventillos de chapa y madera del barrio, siendo paso obligado para todos los hinchas y turistas que visitan el templo boquense.",
+    "opciones": ["Caminito", "Calle Florida", "Avenida de Mayo"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué famosa frase popular define la mística, la acústica y el temblor que se siente en las tribunas del estadio La Bombonera durante los partidos?",
+    "respuesta_resumida": "'La Bombonera no tiembla, late'.",
+    "respuesta_ampliada": "La particular estructura arquitectónica vertical de La Bombonera y el aliento incesante de la multitud generan una vibración real en las tribunas que dio origen a la inmortal frase 'La Bombonera no tiembla, late'.",
+    "opciones": ["'La Bombonera es inexpugnable'", "'La Bombonera no tiembla, late'", "'La Bombonera es el coliseo del fútbol'"],
+    "correcta": 1
+  },
+  {
+    "id": 225,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué flor tradicional y colorida adorna el escudo y la iconografía del folklore boquense en representaciones populares?",
+    "respuesta_resumida": "La flor del ceibo (o los claveles amarillos y azules).",
+    "respuesta_ampliada": "Los colores azul y amarillo combinados con la flor nacional o claveles adornan históricamente los altares populares, banderas y murales del barrio de La Boca dedicados a la pasión xeneize.",
+    "opciones": ["La rosa roja", "La flor del ceibo (y flores azul y oro)", "El jazmín blanco"],
+    "correcta": 1
+  },
+  {
+    "id": 226,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué reconocido pintor y artista plástico argentino, orgullo de La Boca, plasmó el espíritu boquense en sus obras y donó terrenos al barrio?",
+    "respuesta_resumida": "Benito Quinquela Martín.",
+    "respuesta_ampliada": "Benito Quinquela Martín es el gran maestro del arte boquense. Retrató con colores vibrantes la vida de los portuarios y conventillos de La Boca, siendo un ferviente impulsor de las instituciones sociales y deportivas del barrio.",
+    "opciones": ["Antonio Berni", "Benito Quinquela Martín", "Xul Solar"],
+    "correcta": 1
+  },
+  {
+    "id": 227,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué valor popular define históricamente el estilo de juego preferido por la hinchada de Boca Juniors dentro del campo de juego?",
+    "respuesta_resumida": "La garra, la entrega total, el temperamento y la 'mística xeneize'.",
+    "respuesta_ampliada": "Más allá del buen trato de pelota, el simpatizante de Boca exige históricamente a sus futbolistas la máxima entrega física, trabar con el alma cada pelota y no bajar jamás los brazos ante la adversidad.",
+    "opciones": ["Un juego puramente especulativo y pasivo", "La garra, la entrega total, el temperamento y el huevo", "El toque intrascendente en mitad de cancha"],
+    "correcta": 1
+  },
+  {
+    "id": 228,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué plato gastronómico tradicional argentino es infaltable en las adyacencias de La Bombonera durante las previas de los partidos?",
+    "respuesta_resumida": "El choripán (y la bondiola).",
+    "respuesta_ampliada": "El ritual de la previa en las calles Brandsen, Del Valle Iberlucea y Aristóbulo del Valle incluye los clásicos puestos de choripanes, bondiolas y empanadas que forman parte de la experiencia cultural de ir a ver a Boca.",
+    "opciones": ["La pizza al molde estilo porteño", "El choripán y la bondiola al paso", "Las empanadas salteñas únicamente"],
+    "correcta": 1
+  },
+  {
+    "id": 229,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿En qué día de abril se celebra anualmente el Aniversario de Fundación de Boca Juniors?",
+    "respuesta_resumida": "El 3 de abril.",
+    "respuesta_ampliada": "Boca Juniors fue fundado formalmente el 3 de abril de 1905 en la Plaza Solís por Esteban Baglietto, Alfredo Scarpatti, Santiago Sana y los hermanos Juan y Teodoro Farenga.",
+    "opciones": ["25 de mayo", "3 de abril", "12 de diciembre"],
+    "correcta": 1
+  },
+  {
+    "id": 230,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué fecha del calendario fue instituida mundialmente como el 'Día del Hincha de Boca' en homenaje a 'La Doce'?",
+    "respuesta_resumida": "El 12 de diciembre (12/12).",
+    "respuesta_ampliada": "El 12 de diciembre de cada año (haciendo alusión al número 12) miles de hinchas se congregan en La Bombonera y en distintas plazas del mundo para festejar de forma masiva el 'Día del Hincha de Boca'.",
+    "opciones": ["12 de octubre", "12 de diciembre (12/12)", "25 de diciembre"],
+    "correcta": 1
+  },
+{
+    "id": 231,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué célebre tango y himno popular está estrechamente vinculado al barrio de La Boca y a su puerto pintoresco?",
+    "respuesta_resumida": "El tango 'Caminito' (compuesto por Juan de Dios Filiberto y Gabino Coria Peñaloza).",
+    "respuesta_ampliada": "El clásico tango 'Caminito' evoca el callejón sinuoso y colorido del barrio que dio origen a la identidad estética e inmortalizó universalmente el nombre y espíritu de La Boca.",
+    "opciones": ["La Cumparsita", "Caminito", "Mi Noche Triste"],
+    "correcta": 1
+  },
+  {
+    "id": 232,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué significado cultural tiene el conventillo en la historia de la fundación y el arraigo social del club?",
+    "respuesta_resumida": "El refugio comunitario de los inmigrantes europeos que poblaron el barrio.",
+    "respuesta_ampliada": "Los conventillos de chapa y madera ubicados a orillas del Riachuelo albergaron a las familias de inmigrantes, principalmente genoveses, generando una red de solidaridad vecinal de donde nacieron los fundadores del club.",
+    "opciones": ["Fueron antiguas sedes administrativas del club", "El refugio comunitario de los inmigrantes europeos que poblaron el barrio", "Viviendas exclusivas de los dirigentes fundadores"],
+    "correcta": 1
+  },
+  {
+    "id": 233,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Cómo se denominan comúnmente las históricas canchas auxiliares y predios de entrenamiento donde se forman las divisiones inferiores de Boca?",
+    "respuesta_resumida": "Casa Amarilla.",
+    "respuesta_ampliada": "El complejo de entrenamiento 'Casa Amarilla', ubicado a pocas cuadras de La Bombonera, es el semillero histórico donde entrenan las divisiones juveniles que nutren de talento al primer equipo profesional.",
+    "opciones": ["La Candela", "Casa Amarilla", "El predio de Ezeiza"],
+    "correcta": 1
+  },
+  {
+    "id": 234,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué significado histórico posee el histórico predio de entrenamiento de 'La Candela' ubicado en San Justo?",
+    "respuesta_resumida": "El búnker de concentraciones y entrenamientos del ciclo dorado de Toto Lorenzo en los años 70.",
+    "respuesta_ampliada": "La Candela fue el emblemático refugio de concentración y pretemporada ideado por Juan Carlos Lorenzo a fines de los 70, donde se forjó la disciplina y la mística de los primeros títulos mundiales del club.",
+    "opciones": ["El estadio donde se jugó la final de 1925", "El búnker de concentraciones y entrenamientos del ciclo de Toto Lorenzo", "La sede social original del club en 1905"],
+    "correcta": 1
+  },
+  {
+    "id": 235,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué valor simbólico representa el río Riachuelo en el imaginario cultural y geográfico de los hinchas de Boca?",
+    "respuesta_resumida": "La cuna portuaria, límite natural e identidad obrera del barrio.",
+    "respuesta_ampliada": "El Riachuelo y sus puentes históricos marcan el pulso geográfico y la impronta obrera e inmigrante que dio nacimiento al club en las primeras décadas del siglo XX.",
+    "opciones": ["Una vía de acceso exclusiva para los directivos", "La cuna portuaria, límite natural e identidad obrera del barrio", "Un canal artificial construido por el club"],
+    "correcta": 1
+  },
+  {
+    "id": 236,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué rol cumplen las peñas y filiales de Boca en el interior de Argentina y en el exterior del país?",
+    "respuesta_resumida": "Federalizar la pasión xeneize y realizar acciones solidarias comunitarias.",
+    "respuesta_ampliada": "Las peñas boquenses distribuidas federalmente en cada provincia argentina y en decenas de países multiplican el sentido de pertenencia, organizan viajes a La Bombonera y desarrollan campañas solidarias.",
+    "opciones": ["Únicamente comercializan abonos a los partidos", "Federalizar la pasión xeneize y realizar acciones solidarias comunitarias", "Reemplazan la función de la comisión directiva"],
+    "correcta": 1
+  },
+  {
+    "id": 237,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Cómo se manifiesta habitualmente el folklore futbolero de los hinchas de Boca en las previas de los partidos trascendentales?",
+    "respuesta_resumida": "Con caravanas masivas, cánticos característicos, bombos, banderas y fuegos artificiales.",
+    "respuesta_ampliada": "El ritual de recibimiento al plantel incluye caravanas multitudinarias desde las calles adyacentes, recibimientos con color y pirotecnia, y un aliento ensordecedor que acompaña al equipo desde el calentamiento.",
+    "opciones": ["Guardando silencio respetuoso en las tribunas", "Con caravanas masivas, cánticos, bombos y banderas", "A través de desfiles militares en Brandsen 805"],
+    "correcta": 1
+  },
+  {
+    "id": 238,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué impacto sociocultural tiene el Museo de la Pasión Boquense ubicado en el interior de La Bombonera?",
+    "respuesta_resumida": "Exhibe la rica historia, trofeos y camisetas que atraen a millones de turistas del mundo.",
+    "respuesta_ampliada": "Inaugurado en las entrañas del estadio, el museo permite recorrer interactivamente la historia de gloria del club, siendo uno de los museos deportivos más visitados y premiados de Sudamérica.",
+    "opciones": ["Una exposición temporal exclusiva de arte moderno", "Exhibe la rica historia, trofeos y camisetas para hinchas y turistas", "Un salón de eventos sociales de la comisión directiva"],
+    "correcta": 1
+  },
+  {
+    "id": 239,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué significado tiene la frase popular 'Boca es mi vida' en la psicología y el sentimiento de sus simpatizantes?",
+    "respuesta_resumida": "El reflejo de una pasión incondicional que trasciende los resultados deportivos.",
+    "respuesta_ampliada": "Para millones de hinchas, el club representa un eje emocional central de sus vidas familiares, un espacio de pertenencia social y una alegría inquebrantable más allá de las vicistudes de los partidos.",
+    "opciones": ["Un contrato comercial firmado con el club", "El reflejo de una pasión incondicional que trasciende los resultados deportivos", "Una consigna publicitaria institucional temporal"],
+    "correcta": 1
+  },
+  {
+    "id": 240,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué representa colectivamente la figura del hincha de Boca en la sociología del fútbol argentino?",
+    "respuesta_resumida": "La síntesis de la cultura popular, el mestizaje y la alegría de los barrios.",
+    "respuesta_ampliada": "El hincha xeneize encarna transversalmente a todas las clases sociales de la Argentina, destacándose por su fervor inquebrantable, su humor característico y su orgullo barrial indestructible.",
+    "opciones": ["Un sector social exclusivo y elitista", "La síntesis de la cultura popular, el mestizaje y la alegría de los barrios", "Un grupo cerrado de residentes extranjeros"],
+    "correcta": 1
+  },
+{
+    "id": 241,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué emblemático himno o marcha oficial de Boca Juniors fue compuesta en 1926 por Italo Goyeche y música de Jesús Fernández Blanco?",
+    "respuesta_resumida": "La Marcha Oficial de Boca Juniors ('Boca Juniors, Boca Juniors, gran campeón...').",
+    "respuesta_ampliada": "La marcha oficial del club fue entonada por primera vez a mediados de la década de 1920 y se convirtió en el himno protocolar e institucional que suena en La Bombonera al recibir al equipo.",
+    "opciones": ["La Marcha Oficial de Boca Juniors", "Caminito del Triunfo", "Himno a la Gloria Xeneize"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué figura legendaria del club fue homenajeada en vida con una estatua de bronce en el hall central del club por su liderazgo en la era dorada?",
+    "respuesta_resumida": "Carlos Bianchi, Martín Palermo, Juan Román Riquelme, entre otros ídolos.",
+    "respuesta_ampliada": "El club ha inmortalizado a sus máximos referentes históricos (como Bianchi, Palermo, Riquelme, Guillermo y Maradona) con estatuas de bronce financiadas por los propios hinchas e instaladas en la sede social.",
+    "opciones": ["Únicamente presidentes del club", "Carlos Bianchi, Martín Palermo y Juan Román Riquelme", "Solamente jugadores extranjeros"],
+    "correcta": 1
+  },
+  {
+    "id": 243,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué significado tiene la tradicional consigna 'Boca, Pueblo, Carnaval' en la mística de las tribunas xeneizes?",
+    "respuesta_resumida": "Expresa la alegría popular, la fiesta en los estadios y la identidad multitudinaria.",
+    "respuesta_ampliada": "La frase resume el ambiente festivo, los bombos, las banderas gigantescas y la mística popular que caracteriza las jornadas de fútbol en La Bombonera.",
+    "opciones": ["Un lema comercial de los años 90", "Expresa la alegría popular, la fiesta en los estadios y la identidad multitudinaria", "Una obra teatral escrita en el barrio"],
+    "correcta": 1
+  },
+  {
+    "id": 244,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué personaje icónico y entrañable de La Boca utilizaba un bombo legendario para alentar incesantemente en las tribunas en los años 60 y 70?",
+    "respuesta_resumida": "El 'Tula' o los bombistas históricos del Jugador N° 12.",
+    "respuesta_ampliada": "La tradición del bombo con platillo como corazón rítmico de la hinchada xeneize se transformó en una marca registrada del folklore argentino exportada a todo el planeta.",
+    "opciones": ["Los bombistas históricos de La Doce", "Orquestas de tango contratadas", "Músicos de la marina"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué puente transbordador de hierro, monumento histórico nacional frente a La Boca, es una postal indivisible del entorno del club?",
+    "respuesta_resumida": "El Puente Transbordador Nicolás Avellaneda.",
+    "respuesta_ampliada": "Estructura metálica monumental inaugurada en 1914 que une La Boca con Isla Maciel, siendo uno de los símbolos industriales y visuales más representativos del paisaje barrial xeneize.",
+    "opciones": ["El Puente de la Mujer", "El Puente Transbordador Nicolás Avellaneda", "El Puente Alsina"],
+    "correcta": 1
+  },
+  {
+    "id": 246,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué actitud o rasgo de comportamiento premia de manera inmediata la hinchada de Boca ante un jugador que recupera la pelota trabando con la cabeza o el cuerpo?",
+    "respuesta_resumida": "Una ovación atronadora desde los cuatro costados del estadio.",
+    "respuesta_ampliada": "El aplauso a la entrega física y al sacrificio es una constante cultural en La Bombonera, donde la actitud innegociable se valora tanto como la destreza técnica.",
+    "opciones": ["Silbidos por imprudencia", "Una ovación atronadora reconociendo la entrega", "Indiferencia total del público"],
+    "correcta": 1
+  },
+  {
+    "id": 247,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué vínculo histórico une al deporte del boxeo con las instalaciones y el gimnasio de Boca Juniors en sus épocas doradas?",
+    "respuesta_resumida": "Fue cuna de grandes veladas boxísticas y campeones de peso en el gimnasio del club.",
+    "respuesta_ampliada": "Además del fútbol, Boca Juniors ha sido históricamente una institución polideportiva donde el boxeo, el básquetbol y el voleibol alcanzaron gran prestigio y títulos nacionales.",
+    "opciones": ["Jamás se practicó otro deporte que no fuera fútbol", "Fue cuna de grandes veladas boxísticas y campeones en su gimnasio", "Se practicaba únicamente como actividad escolar"],
+    "correcta": 1
+  },
+  {
+    "id": 248,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿En qué disciplina polideportiva de conjunto ha brillado Boca Juniors a nivel nacional ganando múltiples títulos de la Liga Nacional?",
+    "respuesta_resumida": "El Básquetbol (Boca Básquet).",
+    "respuesta_ampliada": "El equipo de básquetbol de Boca Juniors ha conquistado múltiples campeonatos de Liga Nacional y torneos sudamericanos disputando sus partidos en el emblemático estadio 'Luis Conde' (La Bombonerita).",
+    "opciones": ["Básquetbol", "Rugby", "Hockey sobre hielo"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Qué valor representa la pertenencia al club para la masa societaria que colma las instalaciones y actividades del club diariamente?",
+    "respuesta_resumida": "Una segunda casa social, cultural y deportiva de integración comunitaria.",
+    "respuesta_ampliada": "Boca Juniors cumple una función social decisiva en la zona sur de la Ciudad de Buenos Aires, ofreciendo disciplinas deportivas, culturales e integración comunitaria a miles de socios e hinchas.",
+    "opciones": ["Un mero centro comercial", "Una segunda casa social, cultural y deportiva comunitaria", "Un espacio privado de uso exclusivo"],
+    "correcta": 1
+  },
+  {
+    "id": 250,
+    "categoria": "Cultura, Identidad y Mística Boquense",
+    "pregunta": "¿Cuál es la síntesis de la grandeza que define a Boca Juniors como institución deportiva centenaria en el mundo?",
+    "respuesta_resumida": "Una pasión popular ininterrumpida combinada con una gloriosa historia de campeonatos internacionales.",
+    "respuesta_ampliada": "Desde las raíces humildes de la Plaza Solís en 1905 hasta convertirse en un coloso del fútbol mundial, Boca Juniors encarna la perfecta unión entre el fervor popular inquebrantable y la búsqueda permanente de la gloria deportiva.",
+    "opciones": ["Un club de paso sin arraigo", "Una pasión popular ininterrumpida combinada con gloria internacional", "Una institución dedicada únicamente a torneos locales"],
+    "correcta": 1
+  }
+]

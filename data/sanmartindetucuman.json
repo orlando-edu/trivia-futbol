@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "El 2 de noviembre de 1909.",
+    "respuesta_ampliada": "Fundado en San Miguel de Tucumán (Provincia de Tucumán) por un grupo de jóvenes encabezados por Romelio Castro, tomó su nombre en homenaje al Libertador General José de San Martín.",
+    "opciones": ["2 de noviembre de 1909", "27 de septiembre de 1902", "1 de enero de 1910"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia del Club Atlético San Martín de Tucumán en noviembre de 1909?",
+    "respuesta_resumida": "Romelio Castro.",
+    "respuesta_ampliada": "Romelio Castro presidió la primera comisión directiva reunida el 2 de noviembre de 1909 en San Miguel de Tucumán.",
+    "opciones": ["Romelio Castro", "Natalio Mirkin", "Rubén Moisello"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'El Santo' (y 'Los Cirujas') con el que se identifica a San Martín de Tucumán en el fútbol argentino?",
+    "respuesta_resumida": "«El Santo» deriva directamente de su nombre en honor al General José de San Martín, mientras que «Los Cirujas» nació popularmente en los años 20 por la cercanía de su estadio del barrio Ciudadela al antiguo basural municipal de San Miguel de Tucumán.",
+    "respuesta_ampliada": "Con orgullo popular, los hinchas adoptaron el apodo 'Cirujas' como bandera de identidad obrera y barrial.",
+    "opciones": ["'El Santo' por José de San Martín y 'Los Cirujas' por su identidad barrial en Ciudadela", "Por un equipo inglés de cricket", "Por una película de ciencia ficción"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué colores y diseño tradicional identifican la camiseta titular de San Martín de Tucumán?",
+    "respuesta_resumida": "Camiseta roja y blanca a bastones verticales.",
+    "respuesta_ampliada": "Los bastones verticales rojos y blancos visten al club desde sus primeros años en la Liga Tucumana de Fútbol.",
+    "opciones": ["Camiseta roja y blanca a bastones verticales", "Camiseta celeste y blanca a bastones", "Camiseta azul y amarilla"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró San Martín de Tucumán su histórico estadio en el barrio Ciudadela ('La Ciudadela')?",
+    "respuesta_resumida": "El 24 de marzo de 1932 (Estadio La Ciudadela).",
+    "respuesta_ampliada": "Ubicado en Avenida Pellegrini y Bolívar (barrio Ciudadela, San Miguel de Tucumán), fue inaugurado en un encuentro amistoso internacional frente a Chacarita Juniors.",
+    "opciones": ["24 de marzo de 1932", "2 de noviembre de 1909", "20 de noviembre de 1988"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué prestigioso certamen nacional oficial organizado por el Consejo Federal de la AFA conquistó San Martín de Tucumán en diciembre de 1944?",
+    "respuesta_resumida": "La Copa General de División Pedro Pablo Ramírez (Campeonato de la República 1944, venciendo 3 a 1 a Newell's Old Boys en la final disputada en San Miguel de Tucumán el 3 de marzo de 1945 con goles de Lázaro Lescano, Brandán y Díaz).",
+    "respuesta_ampliada": "Aquel logro histórico consagró a San Martín de Tucumán como el primer club del interior norte del país en ganar una copa nacional oficial de AFA venciendo a un equipo de Primera División.",
+    "opciones": ["Copa General Pedro Pablo Ramírez (Campeonato de la República 1944 venciendo 3-1 a Newell's)", "Copa Libertadores 1944", "Copa Intercontinental 1944"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año debutó San Martín de Tucumán en los Campeonatos Nacionales de Primera División de AFA?",
+    "respuesta_resumida": "En 1968 (disputando 16 ediciones de los antiguos Campeonatos Nacionales entre 1968 y 1985, siendo el club del norte argentino con mayor cantidad de participaciones en dichos torneos).",
+    "respuesta_ampliada": "En el Campeonato Nacional de 1982 alcanzó los cuartos de final tras vencer a rivales históricos del fútbol argentino.",
+    "opciones": ["1968 (disputando 16 ediciones de los Campeonatos Nacionales)", "1931", "2008"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró San Martín de Tucumán el histórico doble ascenso consecutivo desde el Torneo del Interior directamente a la Primera División de AFA?",
+    "respuesta_resumida": "En 1988 (ganó el Torneo del Interior 1987/88 y, sin disputar la Primera B Nacional, ingresó directamente al Torneo Dodecagonal por el segundo ascenso derrotando 5-1 a Chaco For Ever en la final de julio de 1988 para subir a Primera División).",
+    "respuesta_ampliada": "Aquella hazaña inédita de pasar de la tercera categoría directamente a Primera División en una misma temporada es única en el fútbol argentino.",
+    "opciones": ["1988 (ascendió del Torneo del Interior directamente a Primera División)", "1950", "2001"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica goleada oficial logró San Martín de Tucumán frente a Boca Juniors en La Bombonera el 20 de noviembre de 1988?",
+    "respuesta_resumida": "Goleó 6 a 1 a Boca Juniors en La Bombonera por el Campeonato de Primera División 1988/89 (con triplete de Antonio Vidal González y goles de Jorge López, Dante Unali y Walter Villafañe).",
+    "respuesta_ampliada": "Es la mayor goleada visitante sufrida por Boca Juniors en La Bombonera por parte de un club del interior argentino en toda su historia.",
+    "opciones": ["6 a 1 frente a Boca Juniors en La Bombonera el 20 de noviembre de 1988", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó San Martín de Tucumán el campeonato de la Primera B Nacional bajo la dirección técnica de Carlos Roldán?",
+    "respuesta_resumida": "En mayo de 2008 (consagrándose campeón de la Primera B Nacional 2007/08 el 26 de mayo de 2008 tras empatar 2-2 ante Chacarita Juniors en La Ciudadela con goles de Mariano Campodónico y Gustavo Ibáñez).",
+    "respuesta_ampliada": "Con figuras como Gustavo 'El Ratón' Ibáñez, Mariano Campodónico, Germán Caffa, Pablo Cantero y Juan Monge, el Santo celebró el campeonato ante más de 30.000 hinchas.",
+    "opciones": ["Mayo de 2008 (campeón de la Primera B Nacional 2007/08)", "1994", "2015"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha logró San Martín de Tucumán su ascenso a Primera División en 2018 tras golear 5-1 a Sarmiento de Junín en La Ciudadela?",
+    "respuesta_resumida": "El 3 de junio de 2018 (bajo la dirección técnica de Rubén Darío Forestello, goleando 5 a 1 a Sarmiento de Junín en la final de vuelta del Torneo Reducido de la Primera B Nacional con dobletes de Lucas Acevedo y Claudio Bieler y un gol de Gonzalo Rodríguez).",
+    "respuesta_ampliada": "Aquel ascenso ante una Ciudadela desbordante devolvió a San Martín a la máxima categoría.",
+    "opciones": ["3 de junio de 2018 (goleando 5-1 a Sarmiento de Junín en La Ciudadela)", "2 de noviembre de 1909", "10 de diciembre de 2011"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo ídolo moderno y máximo goleador histórico de San Martín de Tucumán en la era contemporánea con más de 90 goles oficiales?",
+    "respuesta_resumida": "Gustavo 'El Ratón' Ibáñez (ídolo máximo de los tres ascensos consecutivos entre 2005 y 2008 desde la Liga Tucumana hasta Primera División, con más de 300 partidos oficiales en el club).",
+    "respuesta_ampliada": "Oriundo de San Pablo (Tucumán), Gustavo Ibáñez es símbolo eterno de fidelidad y gloria santa.",
+    "opciones": ["Gustavo 'El Ratón' Ibáñez", "Antonio Vidal González", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en la historia moderna de San Martín de Tucumán?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán (leyenda histórica de los años 70 y 80 con más de 400 partidos oficiales entre Liga Tucumana y Campeonatos Nacionales) y en el siglo XXI Gustavo 'El Ratón' Ibáñez (más de 310 encuentros oficiales).",
+    "respuesta_ampliada": "Jacinto Roldán y Gustavo Ibáñez representan la máxima identificación histórica con la camiseta roja y blanca.",
+    "opciones": ["Jacinto Roldán y Gustavo 'El Ratón' Ibáñez", "Claudio Bieler", "Antonio Vidal González"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el clásico rival histórico de San Martín de Tucumán en el denominado 'Clásico Tucumano'?",
+    "respuesta_resumida": "El Club Atlético Tucumán.",
+    "respuesta_ampliada": "El Clásico Tucumano entre San Martín y Atlético Tucumán paraliza a toda la provincia desde 1911 y es uno de los derbis provinciales más apasionantes del país.",
+    "opciones": ["Club Atlético Tucumán", "Newell's Old Boys", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón del mundo con la Selección Argentina en México 1986 se formó en las divisiones inferiores de San Martín de Tucumán?",
+    "respuesta_resumida": "En San Martín de Tucumán surgieron grandes figuras de selección nacional como Armando 'El Negro' Quinteros, Juan Carlos 'El Nene' Díaz, Benito Valencia y el arquero mundialista en Suecia 1958 Julio Elías Musimessi / Rogelio Domínguez (y en 1978 jugó en el club el campeón mundial Daniel Valencia / Omar Larrosa), mientras que en el club se formó también el mediocampista internacional Enzo Ruiz y Tino Costa (oriundo de Las Flores, brilló en Europa y jugó en San Martín de Tucumán).",
+    "respuesta_ampliada": "De las divisiones inferiores de La Ciudadela surgieron decenas de futbolistas que nutrieron al fútbol argentino e internacional.",
+    "opciones": ["Grandes referentes tucumanos como Jacinto Roldán, Gustavo Ibáñez y Gonzalo Rodríguez", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social y el Estadio La Ciudadela del Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "En calle Bolívar 1960 / Avenida Pellegrini y Bolívar (barrio Ciudadela, San Miguel de Tucumán, Provincia de Tucumán).",
+    "respuesta_ampliada": "Ubicado en el corazón del tradicional barrio Ciudadela, es el epicentro social y deportivo de la hinchada ciruja.",
+    "opciones": ["Avenida Pellegrini y Bolívar (Barrio Ciudadela, San Miguel de Tucumán)", "Calle 25 de Mayo 1351 (Villa 9 de Julio)", "Avenida Juan B. Justo 9200 (Liniers)"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el moderno complejo polideportivo y centro de entrenamiento de San Martín de Tucumán?",
+    "respuesta_resumida": "Complejo Polideportivo 'Natalio Mirkin' (ubicado en Cebil Redondo, departamento Yerba Buena, Gran San Miguel de Tucumán).",
+    "respuesta_ampliada": "Lleva el nombre de Don Natalio Mirkin, histórico presidente del club en las décadas de 1970 y 1980, y cuenta con canchas reglamentarias, concentración y gimnasio.",
+    "opciones": ["Complejo Polideportivo Natalio Mirkin (Cebil Redondo)", "Complejo José Salmoiraghi", "Estancia Chica"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario dirigente presidió San Martín de Tucumán durante las décadas de 1970 y 1980 impulsando la participación en los Campeonatos Nacionales y el ascenso de 1988?",
+    "respuesta_resumida": "Don Natalio Mirkin.",
+    "respuesta_ampliada": "Natalio Mirkin es el dirigente más emblemático de la historia institucional del club.",
+    "opciones": ["Don Natalio Mirkin", "José Amalfitani", "Julio Grondona"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales conquistó San Martín de Tucumán entre torneos nacionales de AFA y ligas tucumanas?",
+    "respuesta_resumida": "4 títulos nacionales oficiales de AFA (Copa General Pedro Pablo Ramírez 1944, Torneo del Interior 1987/88, Torneo Argentino A 2007/2016 y Primera B Nacional 2007/08) más de 50 títulos oficiales en la Federación Tucumana y Liga Tucumana de Fútbol.",
+    "respuesta_ampliada": "Junto a Atlético Tucumán protagoniza la histórica hegemonía del fútbol tucumano desde principios del siglo XX.",
+    "opciones": ["4 títulos nacionales oficiales de AFA más de 50 títulos provinciales tucumanos", "14 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero correntino fue el héroe goleador del histórico 6-1 frente a Boca Juniors en La Bombonera en noviembre de 1988 anotando tres goles?",
+    "respuesta_resumida": "Antonio Vidal González.",
+    "respuesta_ampliada": "Antonio Vidal González anotó 36 goles oficiales en San Martín de Tucumán siendo ídolo indiscutido del ascenso de 1988 y la temporada 1988/89.",
+    "opciones": ["Antonio Vidal González", "Gustavo Ibáñez", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué director técnico condujo a San Martín de Tucumán en tres ascensos consecutivos entre 2005 y 2008 llevando al club desde la Liga Tucumana hasta la Primera División de AFA?",
+    "respuesta_resumida": "Carlos Alberto Roldán.",
+    "respuesta_ampliada": "Carlos Roldán logró el ascenso del Torneo Argentino B (2005), el ascenso del Torneo Argentino A (2006) y el título de la Primera B Nacional 2007/08.",
+    "opciones": ["Carlos Roldán", "Rubén Darío Forestello", "Nelson Chabay"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué notable campaña realizó San Martín de Tucumán en la Primera Nacional 2024 bajo la conducción de Diego Flores?",
+    "respuesta_resumida": "Ganó la Zona A de la Primera Nacional 2024 sumando 81 puntos en 38 fechas (récord histórico de puntos del club en la categoría) para disputar la final por el primer ascenso frente a Aldosivi en Rosario.",
+    "respuesta_ampliada": "Aquella campaña de 81 puntos movilizó a multitudes históricas en La Ciudadela.",
+    "opciones": ["Ganó su zona con 81 puntos disputando la final por el primer ascenso en Rosario", "Descendió a Primera D", "Salió campeón de la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero centrodelantero campeón de América con Liga de Quito anotó 16 goles en la campaña del ascenso de San Martín de Tucumán en 2018?",
+    "respuesta_resumida": "Claudio Daniel 'El Taca' Bieler (anotó un doblete en la final de vuelta ante Sarmiento de Junín en junio de 2018).",
+    "respuesta_ampliada": "Claudio Bieler fue capitán y goleador del equipo conducido por Rubén Darío Forestello.",
+    "opciones": ["Claudio Bieler", "Gustavo Ibáñez", "Antonio Vidal González"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro deporte federado además del fútbol tiene gran tradición en San Martín de Tucumán?",
+    "respuesta_resumida": "El básquetbol, el vóley, el futsal, el hockey sobre césped, el rugby y el boxeo.",
+    "respuesta_ampliada": "Sus instalaciones de barrio Ciudadela y Cebil Redondo albergan miles de deportistas tucumanos.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey sobre césped y boxeo", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el lugar de San Martín de Tucumán en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: 117 años de pasión popular roja y blanca, vencedor en La Bombonera y orgullo del pueblo ciruja».",
+    "respuesta_ampliada": "Fundado el 2 de noviembre de 1909, San Martín de Tucumán es sinónimo de fervor popular en todo el norte argentino.",
+    "opciones": ["El Santo de La Ciudadela: pasión popular roja y blanca y orgullo del pueblo ciruja", "El Rey de Copas de Avellaneda", "El club más joven de la Patagonia"],
+    "correcta": 0
+  },
+ {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos nacionales oficiales organizados por la AFA (y Consejo Federal) conquistó San Martín de Tucumán en su historia?",
+    "respuesta_resumida": "4 títulos nacionales oficiales (la Copa General de División Pedro Pablo Ramírez / Campeonato de la República 1944, el Torneo del Interior 1987/88, el Torneo Federal A 2016 y el Campeonato de Primera B Nacional 2007/08) más de 50 títulos oficiales en la Federación Tucumana y Liga Tucumana de Fútbol.",
+    "respuesta_ampliada": "A estos títulos oficiales se suman los históricos ascensos a Primera División de 1988, 1992, 2008 y 2018.",
+    "opciones": ["4 títulos nacionales oficiales (Copa República 1944, Torneo del Interior 87/88, Federal A 2016 y B Nacional 07/08)", "14 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó San Martín de Tucumán la Copa General de División Pedro Pablo Ramírez (Campeonato de la República 1944) organizada por la AFA?",
+    "respuesta_resumida": "Tras superar las fases regionales del norte argentino y eliminar a Boca Juniors en semifinales (empatando 0-0 en tiempo reglamentario y ganando en desempate en San Miguel de Tucumán), venció 3 a 1 a Newell's Old Boys en la final disputada en Tucumán el 3 de marzo de 1945 (goles de Lázaro Lescano, Brandán y Díaz).",
+    "respuesta_ampliada": "Fue el primer club del interior norte del país en conquistar una copa nacional oficial de AFA venciendo a los grandes clubes de Primera División.",
+    "opciones": ["Venció 3-1 a Newell's Old Boys en la final de marzo de 1945 tras eliminar a Boca Juniors en semifinales", "Ganó por sorteo en Buenos Aires", "Se consagró en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo protagonizó San Martín de Tucumán la histórica hazaña de ascender directamente desde el Torneo del Interior a Primera División en julio de 1988?",
+    "respuesta_resumida": "Ganó el Torneo del Interior 1987/88 bajo la conducción de Nelson Chabay, accedió directamente al Torneo Dodecagonal de la B Nacional sin haber disputado la temporada regular, eliminó a Quilmes y Huracán y goleó 5-1 a Chaco For Ever en la final (1-0 en Tucumán y 4-1 en Resistencia el 24 de julio de 1988) para subir a Primera División.",
+    "respuesta_ampliada": "Es la única institución en toda la historia del fútbol argentino que ascendió de tercera a primera categoría en una misma temporada.",
+    "opciones": ["Ganó el Torneo del Interior 87/88 y venció 5-1 en la final a Chaco For Ever para subir directo a Primera", "Ascendió por escritorio sin jugar", "Empató todos los partidos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó San Martín de Tucumán el campeonato de la Primera B Nacional 2007/08 bajo la dirección técnica de Carlos Roldán?",
+    "respuesta_resumida": "Lideró el certamen con autoridad y se consagró campeón el 26 de mayo de 2008 en La Ciudadela empatando 2 a 2 frente a Chacarita Juniors (goles de Mariano Campodónico y Gustavo 'El Ratón' Ibáñez) ante más de 30.000 hinchas.",
+    "respuesta_ampliada": "Aquella consagración coronó tres ascensos consecutivos entre 2005 y 2008 desde el Torneo Argentino B hasta Primera División.",
+    "opciones": ["Empató 2-2 ante Chacarita en La Ciudadela con goles de Campodónico e Ibáñez el 26 de mayo de 2008", "Ganó por penales en Córdoba", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo San Martín de Tucumán el ascenso a Primera División en el Torneo Reducido de la Primera B Nacional 2017/18?",
+    "respuesta_resumida": "Dirigido por Rubén Darío Forestello, cayó 1-0 en la ida en Junín ante Sarmiento pero el 3 de junio de 2018 goleó 5 a 1 en una tarde épica en La Ciudadela (dobletes de Lucas Acevedo y Claudio Bieler y un gol de Gonzalo Rodríguez, global 5-2) para regresar a la máxima categoría.",
+    "respuesta_ampliada": "El recibimiento y festejo en barrio Ciudadela aquella tarde es uno de los más multitudinarios en la historia de Tucumán.",
+    "opciones": ["Remontó un 0-1 goleando 5-1 a Sarmiento de Junín en La Ciudadela el 3 de junio de 2018", "Ganó por sorteo", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán en la Primera División del fútbol argentino (torneos de AFA)?",
+    "respuesta_resumida": "6 a 1 frente a Boca Juniors en La Bombonera (el 20 de noviembre de 1988) y 5 a 0 frente a Gimnasia y Esgrima de Jujuy (en el Campeonato Nacional de 1973).",
+    "respuesta_ampliada": "El 6-1 en La Bombonera es la mayor goleada sufrida por Boca Juniors como local frente a un club del interior argentino en toda su historia.",
+    "opciones": ["6 a 1 frente a Boca Juniors en La Bombonera (1988) y 5 a 0 frente a Gimnasia de Jujuy (1973)", "11 a 0 frente a River Plate", "10 a 0 frente a Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero correntino anotó tres goles en el histórico 6-1 de San Martín de Tucumán frente a Boca Juniors en La Bombonera en noviembre de 1988?",
+    "respuesta_resumida": "Antonio Vidal González (acompañado en el marcador por Jorge López, Dante Unali y Walter Villafañe).",
+    "respuesta_ampliada": "Antonio Vidal González es el único futbolista de un club del norte argentino en anotar un hat-trick en La Bombonera en Primera División.",
+    "opciones": ["Antonio Vidal González (3 goles)", "Gustavo Ibáñez", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó San Martín de Tucumán el título del Torneo Federal A en junio de 2016 bajo la conducción de Diego Cagna?",
+    "respuesta_resumida": "Venció en la final a doble partido a Unión Aconquija de Catamarca (ganó 1-0 en La Ciudadela con gol de Ramón Lentini y venció 3-2 como visitante en Catamarca el 26 de junio de 2016 con doblete de Ramón Lentini y gol de Gonzalo Rodríguez, global 4-2).",
+    "respuesta_ampliada": "Ese título le devolvió la plaza en la Primera B Nacional camino al posterior ascenso a Primera División en 2018.",
+    "opciones": ["Venció en ambas finales a Unión Aconquija (global 4-2) con tres goles de Ramón Lentini", "Ascendió por escritorio", "Empató ambos encuentros 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo logró San Martín de Tucumán el ascenso a Primera División en julio de 1992 bajo la dirección técnica de Ángel Tulio Zof?",
+    "respuesta_resumida": "Ganó el Torneo Zonal Noroeste y el Torneo Dodecagonal de la Primera B Nacional 1991/92 venciendo en ambas finales a Almirante Brown (1-0 en La Ciudadela y 1-1 como visitante en Isidro Casanova el 26 de julio de 1992 con gol de Ricardo Solbes).",
+    "respuesta_ampliada": "Aquel equipo dirigido por el maestro rosarino Ángel Tulio Zof reunió figuras inolvidables como Gustavo Onaindia, Jorge López, Juan Carlos Díaz y Ricardo Solbes.",
+    "opciones": ["Venció en la final a Almirante Brown (1-0 en Tucumán y 1-1 como visitante) dirigido por Ángel Tulio Zof", "Ganó por penales en Japón", "Salió campeón por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "6 a 1 como visitante en La Bombonera el 20 de noviembre de 1988 (y 1-0 en La Ciudadela en el Torneo Apertura 1992 con gol de Jorge López).",
+    "respuesta_ampliada": "Además eliminó a Boca Juniors en las semifinales de la Copa de la República 1944 en Tucumán.",
+    "opciones": ["6 a 1 en La Bombonera el 20 de noviembre de 1988", "8 a 0 en 2018", "7 a 0 en 2008"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "1 a 0 en La Ciudadela (en el Torneo Apertura 1992 con gol de Jorge López) y el histórico empate 1-1 en el Estadio Monumental en 1989.",
+    "respuesta_ampliada": "El triunfo 1-0 frente a River Plate en La Ciudadela en septiembre de 1992 desató una fiesta inolvidable.",
+    "opciones": ["1 a 0 en La Ciudadela (en 1992 con gol de Jorge López)", "9 a 0 (en 1970)", "8 a 0 (en 2018)"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 en La Ciudadela (el 26 de octubre de 2008 por el Torneo Apertura 2008, con goles de Patricio Pérez, Gustavo Ibáñez y Nicolás Herrera).",
+    "respuesta_ampliada": "Aquella tarde en La Ciudadela San Martín desplegó un fútbol ofensivo brillante.",
+    "opciones": ["3 a 0 en La Ciudadela (octubre de 2008)", "8 a 0 (en 1988)", "7 a 0 (en 1992)"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "2 a 1 como visitante en el Cilindro de Avellaneda (el 14 de diciembre de 2008 por el Torneo Apertura 2008, con doblete de Gustavo 'El Ratón' Ibáñez) y 1 a 0 en el Campeonato Nacional de 1974.",
+    "respuesta_ampliada": "En aquella temporada 2008/09 San Martín venció también a Racing Club por 2-0 en La Ciudadela.",
+    "opciones": ["2 a 1 en Avellaneda con doblete de Gustavo Ibáñez (2008) y 2 a 0 en Tucumán (2009)", "8 a 0 (en 1968)", "7 a 0 (en 1988)"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 en La Ciudadela (el 21 de septiembre de 2008 por el Torneo Apertura 2008, con goles de Mario Turdó, Ramiro Leone y Patricio Pérez).",
+    "respuesta_ampliada": "Aquel triunfo 3-0 frente al San Lorenzo dirigido por Miguel Ángel Russo es una de las grandes tardes modernas de La Ciudadela.",
+    "opciones": ["3 a 0 en La Ciudadela (septiembre de 2008)", "8 a 0 (en 1975)", "7 a 0 (en 2018)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué destacada actuación alcanzó San Martín de Tucumán en el Campeonato Nacional de 1982?",
+    "respuesta_resumida": "Clasificó segundo en su zona superando a clubes tradicionales de Primera División y alcanzó los cuartos de final del Campeonato Nacional 1982 (cayendo ante Quilmes).",
+    "respuesta_ampliada": "Con figuras como Jacinto Roldán, Benito Valencia y José Humberto Noriega, fue una de sus mejores campañas en los Campeonatos Nacionales.",
+    "opciones": ["Alcanzó los cuartos de final del Campeonato Nacional 1982", "Descendió a Primera D", "No participó en torneos nacionales"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de San Martín de Tucumán en la histórica goleada 6-1 en La Bombonera en 1988?",
+    "respuesta_resumida": "José Luis 'El Loco' Guillén (junto a Juan Carlos Barrionuevo, arqueros emblemáticos del plantel de 1988/89).",
+    "respuesta_ampliada": "José Luis Guillén tuvo intervenciones clave en aquel partido histórico en Buenos Aires.",
+    "opciones": ["José Luis Guillén", "Ubaldo Fillol", "Hugo Gatti"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero centrodelantero experimentado anotó goles decisivos en la conquista de la Primera B Nacional 2007/08 junto a Gustavo 'El Ratón' Ibáñez?",
+    "respuesta_resumida": "Mariano Alejandro Campodónico (autor del primer gol en el partido del título ante Chacarita Juniors en mayo de 2008).",
+    "respuesta_ampliada": "La dupla ofensiva formada por Mariano Campodónico y Gustavo Ibáñez fue determinante para el título de 2008.",
+    "opciones": ["Mariano Campodónico", "Claudio Bieler", "Ramón Lentini"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué notable campaña realizó San Martín de Tucumán en la Primera Nacional 2019/20 bajo la conducción de Sergio Gómez y Favio Orsi?",
+    "respuesta_resumida": "Lideró cómodamente la Zona B con 44 puntos en 21 fechas (apenas dos derrotas en todo el torneo) hasta la interrupción definitiva del campeonato por la pandemia sanitaria en marzo de 2020.",
+    "respuesta_ampliada": "Aquel equipo desplegó un fútbol brillante con Luciano Pons, Gonzalo Rodríguez y Juan Mercier.",
+    "opciones": ["Lideró la Zona B con 44 puntos en 21 fechas hasta la suspensión sanitaria de 2020", "Quedó último sin victorias", "Ganó la Copa Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord histórico de puntos en una fase regular estableció San Martín de Tucumán en la Primera Nacional 2024?",
+    "respuesta_resumida": "Sumó 81 puntos en 38 fechas ganando con enorme ventaja la Zona A (con 24 victorias, 9 empates y 5 derrotas) para clasificar a la final por el primer ascenso.",
+    "respuesta_ampliada": "El arquero Darío Sand estableció además una marca histórica de más de 1.100 minutos consecutivos sin recibir goles.",
+    "opciones": ["81 puntos en 38 fechas y más de 1.100 minutos de valla invicta de Darío Sand", "20 puntos en todo el año", "Descendió a tercera categoría"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord nacional estableció el arquero de San Martín de Tucumán Darío Sand en la temporada 2024?",
+    "respuesta_resumida": "Alcanzó los 1.114 minutos consecutivos con la valla invicta en la Primera Nacional 2024, ubicándose entre los arqueros con mayor racha sin recibir goles de toda la historia del fútbol argentino.",
+    "respuesta_ampliada": "Darío Sand se convirtió en capitán y figura idolatrada por toda La Ciudadela.",
+    "opciones": ["1.114 minutos consecutivos con la valla invicta en 2024", "Anotó 25 goles de tiro libre", "Jugó como delantero centro"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó San Martín de Tucumán su mejor participación en la Copa Argentina?",
+    "respuesta_resumida": "Octavos de final (en la Copa Argentina 2018 tras eliminar a Patronato de Paraná y caer por penales ante Boca Juniors en Formosa, y en la Copa Argentina 2025).",
+    "respuesta_ampliada": "En cada edición de Copa Argentina las hinchadas santas movilizaron multitudes por todo el país.",
+    "opciones": ["Octavos de final", "Campeón en 1969", "Nunca disputó la Copa Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué extremo tucumano formado en el club fue protagonista de los ascensos de 2016 y 2018 anotando goles decisivos en ambas finales?",
+    "respuesta_resumida": "Gonzalo 'Turbo' Rodríguez (formado íntegramente en San Martín de Tucumán, disputó más de 200 partidos oficiales en el club anotando tanto en la final del Federal A 2016 como en el 5-1 ante Sarmiento en 2018).",
+    "respuesta_ampliada": "Gonzalo Rodríguez es uno de los mayores referentes modernos surgidos de la cantera ciruja.",
+    "opciones": ["Gonzalo 'Turbo' Rodríguez", "Gustavo Ibáñez", "Antonio Vidal González"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero centrodelantero argentino anotó 22 goles en San Martín de Tucumán entre 2015 y 2017 siendo goleador del campeón del Federal A 2016?",
+    "respuesta_resumida": "Ramón Darío Lentini (autor de 3 goles en las dos finales ante Unión Aconquija en junio de 2016).",
+    "respuesta_ampliada": "Ramón Lentini fue pieza clave del regreso del club a la Primera B Nacional.",
+    "opciones": ["Ramón Lentini", "Claudio Bieler", "Mariano Campodónico"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué distinción única ostenta San Martín de Tucumán en la historia del fútbol del interior argentino respecto a la Copa de la República de 1944?",
+    "respuesta_resumida": "Fue el primer club indirectamente afiliado a la AFA (del interior norte del país) en conquistar una copa nacional oficial de Primera División (la Copa General Pedro Pablo Ramírez 1944) tras derrotar a Boca Juniors y Newell's Old Boys.",
+    "respuesta_ampliada": "Aquel trofeo histórico se conserva como una de las máximas reliquias en la sede de barrio Ciudadela.",
+    "opciones": ["Primer club indirectamente afiliado del norte argentino en ganar una copa nacional oficial de AFA", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el palmarés y las gestas históricas de San Martín de Tucumán?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: campeón nacional en 1944, protagonista de hazañas históricas y pasión popular inigualable».",
+    "respuesta_ampliada": "Con 117 años de historia, San Martín de Tucumán es emblema del fervor popular del norte argentino.",
+    "opciones": ["El Santo de La Ciudadela: campeón nacional en 1944 y pasión popular inigualable", "Ganador de siete Copas Intercontinentales", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio del Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "Estadio La Ciudadela.",
+    "respuesta_ampliada": "Inaugurado el 24 de marzo de 1932 en el tradicional barrio Ciudadela de San Miguel de Tucumán, su nombre rinde homenaje al histórico emplazamiento militar ('La Ciudadela') donde el General Manuel Belgrano estableció su cuartel tras la Batalla de Tucumán.",
+    "opciones": ["Estadio La Ciudadela", "Estadio Monumental Presidente José Fierro", "Estadio Único Madre de Ciudades"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de San Miguel de Tucumán se encuentra emplazado el Estadio La Ciudadela?",
+    "respuesta_resumida": "En Avenida Pellegrini y calle Bolívar (manzana delimitada por calles Bolívar, Rondeau, Matheu y Avenida Pellegrini, barrio Ciudadela, San Miguel de Tucumán).",
+    "respuesta_ampliada": "Ubicado en el sector suroeste de la capital tucumana, forma parte de la identidad barrial obrera y popular del club.",
+    "opciones": ["Avenida Pellegrini y Bolívar (Barrio Ciudadela, San Miguel de Tucumán)", "Calle 25 de Mayo 1351 (Villa 9 de Julio)", "Avenida Juan B. Justo 9200 (Liniers)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio La Ciudadela y qué rival participó del encuentro inaugural?",
+    "respuesta_resumida": "El 24 de marzo de 1932 frente al Club Atlético Chacarita Juniors (en un encuentro amistoso de gala donde San Martín ganó 1 a 0 ante una multitud histórica).",
+    "respuesta_ampliada": "Desde aquel 24 de marzo de 1932, La Ciudadela se convirtió en la fortaleza inexpugnable del pueblo ciruja.",
+    "opciones": ["24 de marzo de 1932 frente a Chacarita Juniors", "2 de noviembre de 1909 frente a Boca Juniors", "3 de junio de 2018 frente a Sarmiento"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio La Ciudadela?",
+    "respuesta_resumida": "Alrededor de 30.500 espectadores (con tribunas de cemento en los cuatro costados, bandejas superiores y plateas techadas).",
+    "respuesta_ampliada": "Cuando La Ciudadela está colmada genera una de las atmósferas más ensordecedoras y vibrantes de todo el fútbol argentino.",
+    "opciones": ["Alrededor de 30.500 espectadores", "Unos 8.000 espectadores", "Más de 95.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio La Ciudadela?",
+    "respuesta_resumida": "Tribuna Popular Norte (calle Rondeau), Tribuna Popular Sur (calle Matheu), Platea Oficial Oeste (calle Bolívar) y Tribuna Este (Avenida Pellegrini).",
+    "respuesta_ampliada": "La Popular de calle Rondeau es el corazón del aliento incesante de 'La Banda del Camión'.",
+    "opciones": ["Popular Norte (Rondeau), Popular Sur (Matheu), Platea Oeste (Bolívar) y Tribuna Este (Pellegrini)", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento histórico de carácter nacional albergó el Estadio La Ciudadela el 3 de marzo de 1945?",
+    "respuesta_resumida": "La final de la Copa General de División Pedro Pablo Ramírez (Campeonato de la República 1944), donde San Martín de Tucumán venció 3 a 1 a Newell's Old Boys para conquistar el primer título nacional oficial de AFA de un club tucumano.",
+    "respuesta_ampliada": "Previamente en el mismo estadio había eliminado a Boca Juniors en las semifinales del certamen.",
+    "opciones": ["Final de la Copa de la República 1944 venciendo 3-1 a Newell's Old Boys", "Final de la Eurocopa 1960", "Juegos Olímpicos de Invierno"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué histórica goleada oficial vivió el Estadio La Ciudadela el 3 de junio de 2018 en la final por el ascenso a Primera División?",
+    "respuesta_resumida": "San Martín de Tucumán goleó 5 a 1 a Sarmiento de Junín (dobletes de Lucas Acevedo y Claudio Bieler y gol de Gonzalo Rodríguez, remontando el 0-1 de la ida) ante más de 30.000 hinchas para regresar a Primera División.",
+    "respuesta_ampliada": "La fiesta en barrio Ciudadela aquella tarde es recordada como una de las mayores celebraciones deportivas en la historia de Tucumán.",
+    "opciones": ["5 a 1 frente a Sarmiento de Junín el 3 de junio de 2018 para ascender a Primera División", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordada consagración vivió el Estadio La Ciudadela el 26 de mayo de 2008?",
+    "respuesta_resumida": "San Martín de Tucumán empató 2 a 2 frente a Chacarita Juniors (con goles de Mariano Campodónico y Gustavo 'El Ratón' Ibáñez) para consagrarse campeón de la Primera B Nacional 2007/08 y regresar a Primera División tras 15 años.",
+    "respuesta_ampliada": "Aquella vuelta olímpica coronó tres ascensos consecutivos dirigidos por Carlos Roldán.",
+    "opciones": ["Empate 2-2 frente a Chacarita Juniors el 26 de mayo de 2008 para salir campeón de la B Nacional", "Derrota 5-0", "Se suspendió por nieve"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba San Martín de Tucumán sus partidos como local antes de inaugurar el Estadio La Ciudadela en 1932?",
+    "respuesta_resumida": "En el antiguo campo de juego del Parque 9 de Julio y en terrenos cercanos a la zona sur de San Miguel de Tucumán entre 1909 y 1931.",
+    "respuesta_ampliada": "En 1931 el club adquirió los terrenos definitivos de barrio Ciudadela donde inauguró su estadio en marzo de 1932.",
+    "opciones": ["En el Parque 9 de Julio y zona sur de San Miguel de Tucumán", "En Salta", "En Santiago del Estero"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio La Ciudadela?",
+    "respuesta_resumida": "105 metros de largo por 68 metros de ancho.",
+    "respuesta_ampliada": "El terreno de juego de La Ciudadela se caracteriza por su excelente drenaje y proximidad de las tribunas a las líneas laterales.",
+    "opciones": ["105 x 68 metros", "90 x 55 metros", "120 x 80 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela en el Torneo Apertura 2008 frente a San Lorenzo de Almagro?",
+    "respuesta_resumida": "Goleó 3 a 0 a San Lorenzo el 21 de septiembre de 2008 (con goles de Mario Turdó, Ramiro Leone y Patricio Pérez) ante un estadio repleto.",
+    "respuesta_ampliada": "Apenas un mes después volvió a golear 3 a 0 en La Ciudadela frente a Independiente.",
+    "opciones": ["3 a 0 frente a San Lorenzo (septiembre de 2008) y 3 a 0 frente a Independiente (octubre de 2008)", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué histórico triunfo logró San Martín de Tucumán en La Ciudadela frente a River Plate en el Torneo Apertura 1992?",
+    "respuesta_resumida": "Venció 1 a 0 a River Plate en septiembre de 1992 en La Ciudadela con gol de Jorge López (y semanas después derrotó también 1-0 a Boca Juniors en La Ciudadela con gol del mismo delantero).",
+    "respuesta_ampliada": "Vencer consecutivamente a River Plate y Boca Juniors en La Ciudadela en 1992 es uno de los hitos más celebrados por la hinchada santa.",
+    "opciones": ["1 a 0 frente a River Plate y 1 a 0 frente a Boca Juniors en La Ciudadela en 1992", "Perdió ambos por 5 a 0", "Empataron 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de San Martín de Tucumán ('La Banda del Camión')?",
+    "respuesta_resumida": "La Tribuna Popular Norte (cabecera de calle Rondeau).",
+    "respuesta_ampliada": "Desde calle Rondeau se despliegan las banderas gigantes rojas y blancas en cada recibimiento histórico.",
+    "opciones": ["Tribuna Popular Norte (calle Rondeau)", "Platea Oeste Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el Estadio La Ciudadela?",
+    "respuesta_resumida": "Torres de iluminación LED de última generación inauguradas en 2021-2022 que permiten disputar encuentros nocturnos con máxima visibilidad televisiva.",
+    "respuesta_ampliada": "Las noches en La Ciudadela son famosas en todo el fútbol argentino por su colorido y atmósfera.",
+    "opciones": ["Torres de iluminación LED modernas", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué vínculo histórico tiene el terreno donde se levanta el Estadio La Ciudadela con la Guerra de la Independencia Argentina?",
+    "respuesta_resumida": "En los terrenos del actual barrio Ciudadela, el General Manuel Belgrano ordenó construir en 1814 una fortaleza militar ('La Ciudadela') para resguardar al Ejército del Norte tras las victorias de Tucumán y Salta; allí también estuvo alojado el General José de San Martín.",
+    "respuesta_ampliada": "Este hecho histórico une directamente el nombre del estadio con la gesta de San Martín y Belgrano en Tucumán.",
+    "opciones": ["Fue el emplazamiento de la fortaleza militar construida por Manuel Belgrano en 1814 donde residió San Martín", "Fue un puerto marítimo inglés", "Fue una pista de carreras de trineos"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué instalaciones sociales y deportivas funcionan en la Sede Social anexa al Estadio La Ciudadela?",
+    "respuesta_resumida": "El Estadio Cubierto de básquetbol y vóley, gimnasio, oficinas administrativas, museo histórico, tienda oficial y confitería en calle Bolívar.",
+    "respuesta_ampliada": "Es el corazón de la vida institucional de los socios santos.",
+    "opciones": ["Estadio cubierto, gimnasio, museo histórico y sede social en calle Bolívar", "Un aeropuerto internacional", "Una estación de esquí"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela frente a Gimnasia y Esgrima de Jujuy en el Campeonato Nacional de 1973?",
+    "respuesta_resumida": "Goleó 5 a 0 en San Miguel de Tucumán en una exhibición goleadora recordada de los años 70.",
+    "respuesta_ampliada": "En los Campeonatos Nacionales de los años 70 y 80 La Ciudadela fue una aduana durísima para todos los equipos del país.",
+    "opciones": ["5 a 0 frente a Gimnasia y Esgrima de Jujuy (1973)", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord histórico de valla invicta local acompañó al arquero Darío Sand en el Estadio La Ciudadela durante la temporada 2024?",
+    "respuesta_resumida": "Encadenó más de 1.114 minutos sin recibir goles en la Primera Nacional 2024, convirtiendo a La Ciudadela en un muro infranqueable durante todo el certamen.",
+    "respuesta_ampliada": "Aquella marca histórica es una de las mayores rachas de imbatibilidad del fútbol argentino.",
+    "opciones": ["1.114 minutos consecutivos sin recibir goles en 2024", "Recibió 50 goles en cinco partidos", "Jugó sin arquero todo el año"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela frente a Racing Club en el Torneo Clausura 2009?",
+    "respuesta_resumida": "Venció 2 a 0 a Racing Club en La Ciudadela el 14 de junio de 2009 (con goles de Cristian Canío y Marcelo Quinteros).",
+    "respuesta_ampliada": "En aquella temporada 2008/09 San Martín venció a Racing Club tanto en Avellaneda (2-1) como en Tucumán (2-0).",
+    "opciones": ["2 a 0 frente a Racing Club en junio de 2009", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué importante obra de ampliación se realizó en la tribuna de calle Rondeau del Estadio La Ciudadela?",
+    "respuesta_resumida": "La construcción de la bandeja superior de hormigón armado sobre calle Rondeau y la modernización de las plateas de calle Bolívar, elevando el aforo por encima de los 30.000 espectadores.",
+    "respuesta_ampliada": "La ampliación respondió a la enorme demanda de localidades de la hinchada ciruja.",
+    "opciones": ["Construcción de la bandeja superior de calle Rondeau y ampliación de plateas", "Se redujo el estadio a 500 personas", "Se mudó el estadio a otra provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado partido amistoso internacional disputó San Martín de Tucumán en La Ciudadela frente a la Selección Argentina o gigantes europeos en su historia?",
+    "respuesta_resumida": "Recibió en La Ciudadela a grandes equipos sudamericanos como Peñarol de Montevideo, Nacional de Uruguay y seleccionados internacionales en giras históricas por el norte argentino.",
+    "respuesta_ampliada": "La Ciudadela siempre fue escenario de grandes acontecimientos deportivos en Tucumán.",
+    "opciones": ["Recibió a Peñarol, Nacional de Montevideo y selecciones en giras históricas", "Nunca recibió equipos de fuera de Tucumán", "Solo se jugó polo sobre hielo"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso espectáculo musical y cultural albergó el Estadio La Ciudadela en San Miguel de Tucumán?",
+    "respuesta_resumida": "Recitales multitudinarios de grandes artistas argentinos como La Renga, Los Piojos, Divididos y Soda Stereo en sus giras por el norte argentino.",
+    "respuesta_ampliada": "Su capacidad y acústica barrial lo convierten en un escenario emblemático de Tucumán.",
+    "opciones": ["Recitales de Soda Stereo, La Renga, Los Piojos y Divididos", "Solo conciertos de ópera del siglo XVIII", "Nunca se realizaron recitales"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela frente a Vélez Sarsfield en el Campeonato Nacional de 1982?",
+    "respuesta_resumida": "Venció 2 a 1 a Vélez Sarsfield en La Ciudadela en una de las victorias más celebradas de la campaña cuartofinalista de 1982.",
+    "respuesta_ampliada": "En 1982 La Ciudadela impulsó al equipo hasta los cuartos de final nacionales.",
+    "opciones": ["2 a 1 frente a Vélez Sarsfield en el Campeonato Nacional 1982", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué legendario futbolista tucumano tiene un sector o homenaje especial en el Estadio La Ciudadela?",
+    "respuesta_resumida": "Don Natalio Mirkin (histórico presidente), Jacinto Eusebio Roldán y Gustavo 'El Ratón' Ibáñez (héroe de los ascensos de 2005-2008).",
+    "respuesta_ampliada": "Los murales alrededor de Pellegrini, Bolívar y Rondeau retratan a los grandes ídolos del pueblo ciruja.",
+    "opciones": ["Natalio Mirkin, Jacinto Roldán y Gustavo 'El Ratón' Ibáñez", "Lionel Messi", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la mística del Estadio La Ciudadela en San Miguel de Tucumán?",
+    "respuesta_resumida": "«La Ciudadela: la fortaleza roja y blanca del pueblo ciruja desde 1932».",
+    "respuesta_ampliada": "Con más de 94 años de historia, La Ciudadela es símbolo absoluto de pasión popular en Tucumán.",
+    "opciones": ["La Ciudadela: la fortaleza roja y blanca del pueblo ciruja desde 1932", "El Monumental de 25 de Mayo", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico rival histórico de San Martín de Tucumán con el que protagoniza el denominado 'Clásico Tucumano'?",
+    "respuesta_resumida": "El Club Atlético Tucumán.",
+    "respuesta_ampliada": "El Clásico Tucumano entre San Martín y Atlético Tucumán es uno de los derbis provinciales más apasionantes, antiguos y masivos de toda la República Argentina, con enfrentamientos oficiales desde mayo de 1911.",
+    "opciones": ["Club Atlético Tucumán", "Newell's Old Boys", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado de la primera victoria oficial de San Martín de Tucumán sobre Atlético Tucumán en la historia del Clásico Tucumano?",
+    "respuesta_resumida": "Victoria 1 a 0 en 1915 (iniciando una rivalidad centenaria donde ambos clubes lideran ampliamente el palmarés provincial).",
+    "respuesta_ampliada": "A lo largo de más de un siglo ambos clubes protagonizaron finales memorables en la Liga Tucumana, Campeonatos Nacionales, Primera B Nacional, Copa Argentina y Primera División.",
+    "opciones": ["Victoria 1 a 0 en 1915", "Derrota 8 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Atlético Tucumán en el Clásico Tucumano en torneos nacionales de AFA?",
+    "respuesta_resumida": "4 a 1 (en la Primera B Nacional 1995/96 en La Ciudadela) y 3 a 0 (en el Campeonato Nacional de 1978 y en la Primera B Nacional 1991/92 en La Ciudadela).",
+    "respuesta_ampliada": "En la era provincial además goleó 6-1 (1947) y 5-0 (1944) en la Federación Tucumana.",
+    "opciones": ["4 a 1 (en 1995/96) y 3 a 0 (en 1978 y 1991/92) en torneos de AFA", "9 a 0 (en 2010)", "8 a 0 (en 2022)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de San Martín de Tucumán es uno de los máximos goleadores históricos santos en los Clásicos Tucumanos de la era nacional?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán (máximo artillero santo en clásicos de los años 70 y 80), Ricardo Solbes y Gustavo 'El Ratón' Ibáñez (autor de goles decisivos en los clásicos tucumanos de la B Nacional en 2006 y 2011).",
+    "respuesta_ampliada": "Los goles de Gustavo Ibáñez en los clásicos tucumanos son recordados con enorme cariño por la hinchada ciruja.",
+    "opciones": ["Jacinto Roldán, Gustavo 'El Ratón' Ibáñez y Ricardo Solbes", "Lionel Messi", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán frente a Atlético Tucumán en octubre de 2006 en La Ciudadela por la Primera B Nacional?",
+    "respuesta_resumida": "Venció 2 a 1 a Atlético Tucumán en La Ciudadela el 15 de octubre de 2006 (goles de Juan José Morales y Gustavo Ibáñez) en el regreso del clásico tucumano a los torneos nacionales de AFA tras siete años.",
+    "respuesta_ampliada": "Aquella tarde en La Ciudadela paralizó por completo a la provincia de Tucumán.",
+    "opciones": ["2 a 1 en La Ciudadela en octubre de 2006 con goles de Juan José Morales y Gustavo Ibáñez", "Perdió 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otros clubes del norte argentino mantienen fuertes rivalidades regionales con San Martín de Tucumán?",
+    "respuesta_resumida": "Club Atlético Central Córdoba de Santiago del Estero, Club Atlético Gimnasia y Esgrima de Jujuy, Central Norte de Salta y Juventud Antoniana de Salta.",
+    "respuesta_ampliada": "Los duelos frente a Gimnasia de Jujuy y Central Córdoba de Santiago del Estero convocaron históricamente multitudes en La Ciudadela.",
+    "opciones": ["Gimnasia y Esgrima de Jujuy, Central Córdoba (Santiago del Estero) y los clubes salteños", "Lanús y Banfield", "Unión y Colón"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué histórica goleada oficial logró San Martín de Tucumán frente a Boca Juniors en La Bombonera el 20 de noviembre de 1988?",
+    "respuesta_resumida": "Goleó 6 a 1 a Boca Juniors en La Bombonera por el Campeonato de Primera División 1988/89 (con triplete de Antonio Vidal González y tantos de Jorge López, Dante Unali y Walter Villafañe).",
+    "respuesta_ampliada": "Es la mayor derrota sufrida por Boca Juniors en La Bombonera ante un equipo del interior argentino en toda su historia.",
+    "opciones": ["6 a 1 frente a Boca Juniors en La Bombonera el 20 de noviembre de 1988", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán frente a River Plate en La Ciudadela en el Torneo Apertura 1992?",
+    "respuesta_resumida": "Venció 1 a 0 a River Plate en septiembre de 1992 en La Ciudadela con gol de Jorge López (y semanas después derrotó también 1-0 a Boca Juniors en La Ciudadela).",
+    "respuesta_ampliada": "Vencer en un mismo torneo a River Plate y Boca Juniors en La Ciudadela quedó grabado en la historia santa.",
+    "opciones": ["1 a 0 frente a River Plate y 1 a 0 frente a Boca Juniors en La Ciudadela en 1992", "Perdió ambos por 6 a 0", "Empataron 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 en La Ciudadela (el 26 de octubre de 2008 por el Torneo Apertura 2008, con goles de Patricio Pérez, Gustavo Ibáñez y Nicolás Herrera).",
+    "respuesta_ampliada": "En aquella campaña 2008/09 San Martín venció en La Ciudadela a Independiente, Racing Club y San Lorenzo.",
+    "opciones": ["3 a 0 en La Ciudadela (octubre de 2008)", "8 a 0 (en 1988)", "7 a 0 (en 1992)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "2 a 0 en La Ciudadela (en junio de 2009) y 2 a 1 como visitante en el Cilindro de Avellaneda (el 14 de diciembre de 2008 con doblete de Gustavo 'El Ratón' Ibáñez).",
+    "respuesta_ampliada": "Vencer a Racing Club ida y vuelta en la temporada 2008/09 fue un hito histórico para el Santo.",
+    "opciones": ["2 a 0 en La Ciudadela y 2 a 1 en Avellaneda (temporada 2008/09)", "8 a 0 (en 1968)", "7 a 0 (en 1988)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de San Martín de Tucumán sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 en La Ciudadela (el 21 de septiembre de 2008 con goles de Mario Turdó, Ramiro Leone y Patricio Pérez).",
+    "respuesta_ampliada": "Aquel triunfo ante el San Lorenzo puntero de 2008 desató la euforia en todo barrio Ciudadela.",
+    "opciones": ["3 a 0 en La Ciudadela (septiembre de 2008)", "8 a 0 (en 1975)", "7 a 0 (en 2018)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club rosarino fue derrotado 3-1 por San Martín de Tucumán en la final de la Copa de la República 1944 en marzo de 1945?",
+    "respuesta_resumida": "Club Atlético Newell's Old Boys (vencido 3 a 1 en San Miguel de Tucumán el 3 de marzo de 1945 con goles de Lázaro Lescano, Brandán y Díaz).",
+    "respuesta_ampliada": "Anteriormente en semifinales San Martín había eliminado a Boca Juniors.",
+    "opciones": ["Newell's Old Boys (3-1 en Tucumán)", "Rosario Central", "Central Córdoba de Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club chaqueño fue derrotado por San Martín de Tucumán en la final por el ascenso directo a Primera División en julio de 1988?",
+    "respuesta_resumida": "Club Atlético Chaco For Ever (San Martín ganó 1-0 en La Ciudadela y goleó 4-1 como visitante en Resistencia el 24 de julio de 1988, global 5-1, para ascender del Torneo del Interior directamente a Primera División).",
+    "respuesta_ampliada": "Con goles de Antonio Vidal González, Jorge López y Dante Unali, aquella final en Chaco es leyenda pura.",
+    "opciones": ["Chaco For Ever (global 5-1)", "Sarmiento de Resistencia", "Crucero del Norte"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club bonaerense fue derrotado 5-1 en La Ciudadela en la final por el ascenso a Primera División en junio de 2018?",
+    "respuesta_resumida": "Club Atlético Sarmiento de Junín (tras perder 1-0 en Junín, San Martín goleó 5-1 en La Ciudadela el 3 de junio de 2018 con dobletes de Lucas Acevedo y Claudio Bieler y un gol de Gonzalo Rodríguez).",
+    "respuesta_ampliada": "La remontada 5-1 en La Ciudadela es una de las tardes más recordadas de las últimas décadas.",
+    "opciones": ["Sarmiento de Junín (5-1 en La Ciudadela, global 5-2)", "Almirante Brown", "Nueva Chicago"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista tucumano vistió las camisetas de San Martín de Tucumán y Atlético Tucumán en el Clásico Tucumano?",
+    "respuesta_resumida": "Muy pocos futbolistas jugaron en ambos clubes en la era moderna (como César La Paglia o Fabio Escobar), mientras que los máximos ídolos como Gustavo 'El Ratón' Ibáñez, Jacinto Roldán y Gonzalo Rodríguez permanecieron identificados exclusivamente con el Santo.",
+    "respuesta_ampliada": "La rivalidad en San Miguel de Tucumán es sumamente intensa y apasionada.",
+    "opciones": ["Muy pocos futbolistas jugaron en ambos; los ídolos máximos son exclusivos del Santo", "Comparten el mismo plantel titular", "Nunca jugaron entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en el Torneo Dodecagonal de 1988 en Buenos Aires frente a Huracán?",
+    "respuesta_resumida": "En la semifinal del Torneo Dodecagonal de julio de 1988 venció 1 a 0 en La Ciudadela y empató 0 a 0 en Parque Patricios frente a Huracán (eliminando previamente también a Quilmes) para llegar a la final por el ascenso a Primera División.",
+    "respuesta_ampliada": "Superar sucesivamente a Quilmes, Huracán y Chaco For Ever viniendo desde el Torneo del Interior sorprendió a todo el país.",
+    "opciones": ["Eliminó a Quilmes y Huracán antes de vencer a Chaco For Ever en 1988", "Perdió todos los partidos por 5-0", "Ascendió por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club de Isidro Casanova fue derrotado por San Martín de Tucumán en la final por el ascenso a Primera División en julio de 1992?",
+    "respuesta_resumida": "Club Almirante Brown (San Martín ganó 1-0 en La Ciudadela y empató 1-1 como visitante el 26 de julio de 1992 con gol de Ricardo Solbes, global 2-1, dirigido por Ángel Tulio Zof).",
+    "respuesta_ampliada": "Aquella conquista devolvió a San Martín a la Primera División en 1992.",
+    "opciones": ["Almirante Brown (global 2-1)", "Deportivo Morón", "Chacarita Juniors"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en Salta frente a Central Norte o Juventud Antoniana en los recordados clásicos del norte argentino?",
+    "respuesta_resumida": "Conquistó múltiples victorias en Salta tanto en el Torneo Argentino A como en los Campeonatos Nacionales y Torneos del Interior (incluyendo el título del Torneo del Interior 1987/88).",
+    "respuesta_ampliada": "Los enfrentamientos entre tucumanos y salteños convocaron siempre multitudes en el norte argentino.",
+    "opciones": ["Múltiples victorias históricas en los clásicos del norte argentino en Salta y Tucumán", "Nunca jugó fuera de Tucumán", "Perdió siempre por 8-0"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en la Primera B Nacional 2010/11 en el Clásico Tucumano frente a Atlético Tucumán?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante en el Estadio Monumental José Fierro el 5 de marzo de 2011 con gol de Gustavo 'El Ratón' Ibáñez.",
+    "respuesta_ampliada": "Aquel gol de Gustavo Ibáñez en cancha del clásico rival es uno de los más gritados por el pueblo ciruja.",
+    "opciones": ["1 a 0 como visitante en el Monumental José Fierro con gol de Gustavo Ibáñez", "Perdió 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo bonaerense enfrentó San Martín de Tucumán en la final por el primer ascenso de la Primera Nacional 2024 en Rosario?",
+    "respuesta_resumida": "Club Atlético Aldosivi de Mar del Plata (en el Estadio Gigante de Arroyito de Rosario el 3 de noviembre de 2024, tras haber ganado San Martín la Zona A con récord histórico de 81 puntos).",
+    "respuesta_ampliada": "Más de 25.000 hinchas santos viajaron desde Tucumán hasta Rosario para acompañar al equipo.",
+    "opciones": ["Aldosivi de Mar del Plata (en Rosario tras sumar 81 puntos en la Zona A)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club entrerriano fue eliminado por San Martín de Tucumán en la Copa Argentina 2018 antes de enfrentar a Boca Juniors?",
+    "respuesta_resumida": "Club Atlético Patronato de Paraná (victoria 2-1 de San Martín de Tucumán en Morón en julio de 2018 con goles de Claudio Bieler).",
+    "respuesta_ampliada": "En octavos de final cayó ante Boca Juniors en Formosa.",
+    "opciones": ["Patronato de Paraná (2-1 con doblete de Claudio Bieler)", "Gimnasia de Concepción del Uruguay", "Atlético Paraná"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo catamarqueño fue derrotado por San Martín de Tucumán en la final del Torneo Federal A 2016?",
+    "respuesta_resumida": "Club Atlético Unión Aconquija de Catamarca (ganó San Martín 1-0 en La Ciudadela y 3-2 en Catamarca el 26 de junio de 2016, global 4-2).",
+    "respuesta_ampliada": "Ese triunfo marcó el regreso del Santo a la Primera B Nacional.",
+    "opciones": ["Unión Aconquija de Catamarca (global 4-2)", "San Lorenzo de Alem", "Villa Cubas"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club jujeño mantiene una tradicional rivalidad regional del norte argentino con San Martín de Tucumán?",
+    "respuesta_resumida": "Club Atlético Gimnasia y Esgrima de Jujuy (con recordados enfrentamientos en Primera División, Campeonatos Nacionales y Primera Nacional).",
+    "respuesta_ampliada": "San Martín goleó 5-0 a Gimnasia de Jujuy en el Campeonato Nacional de 1973 en La Ciudadela.",
+    "opciones": ["Gimnasia y Esgrima de Jujuy", "Godoy Cruz de Mendoza", "Aldosivi de Mar del Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela frente a Vélez Sarsfield en el Campeonato Nacional de 1982?",
+    "respuesta_resumida": "Venció 2 a 1 a Vélez Sarsfield en La Ciudadela en la campaña donde el Santo alcanzó los cuartos de final del Campeonato Nacional 1982.",
+    "respuesta_ampliada": "La Ciudadela fue una aduana durísima durante toda la época de los Campeonatos Nacionales.",
+    "opciones": ["2 a 1 frente a Vélez Sarsfield en el Nacional 1982", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza el temperamento competitivo de San Martín de Tucumán ante los grandes del fútbol argentino?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: vencedor 6-1 en La Bombonera, campeón ante Newell's y orgullo eterno del pueblo ciruja».",
+    "respuesta_ampliada": "Desde 1909, San Martín de Tucumán deja su huella en cada cancha del país.",
+    "opciones": ["El Santo de La Ciudadela: vencedor 6-1 en La Bombonera y orgullo del pueblo ciruja", "Un club exclusivamente amateur", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno de San Martín de Tucumán, héroe de los tres ascensos consecutivos entre 2005 y 2008 con más de 310 partidos oficiales y más de 90 goles en el club?",
+    "respuesta_resumida": "Gustavo 'El Ratón' Ibáñez.",
+    "respuesta_ampliada": "Oriundo de San Pablo (Tucumán), Gustavo Ibáñez anotó goles decisivos en todos los ascensos (Argentino B, Argentino A y B Nacional 2007/08) y frente a Independiente, Racing Club y Atlético Tucumán.",
+    "opciones": ["Gustavo 'El Ratón' Ibáñez", "Antonio Vidal González", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario futbolista tucumano de los años 70 y 80 es el jugador con mayor cantidad de partidos oficiales disputados en toda la historia de San Martín de Tucumán (con más de 400 presencias)?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán.",
+    "respuesta_ampliada": "Capitán, goleador y referente absoluto de las campañas en los Campeonatos Nacionales y la Liga Tucumana, Jacinto Roldán es considerado el prócer futbolístico máximo de La Ciudadela.",
+    "opciones": ["Jacinto Eusebio Roldán", "Gustavo Ibáñez", "Natalio Mirkin"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero correntino pasó a la eternidad de San Martín de Tucumán el 20 de noviembre de 1988 al anotar tres goles en la histórica goleada 6-1 frente a Boca Juniors en La Bombonera?",
+    "respuesta_resumida": "Antonio Vidal González (autor de 36 goles oficiales en San Martín de Tucumán entre 1988 y 1990).",
+    "respuesta_ampliada": "Antonio Vidal González fue además figura del histórico ascenso directo desde el Torneo del Interior a Primera División en julio de 1988.",
+    "opciones": ["Antonio Vidal González", "Jorge López", "Ricardo Solbes"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero santafesino campeón de la Copa Libertadores con Liga de Quito fue capitán, goleador con 16 tantos y autor de un doblete en la final por el ascenso a Primera División en junio de 2018?",
+    "respuesta_resumida": "Claudio Daniel 'El Taca' Bieler.",
+    "respuesta_ampliada": "Claudio Bieler lideró al equipo dirigido por Rubén Darío Forestello en el regreso a Primera División en 2018.",
+    "opciones": ["Claudio Bieler", "Ramón Lentini", "Mariano Campodónico"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo tucumano formado en las divisiones inferiores del club disputó más de 200 partidos oficiales en San Martín anotando goles en las finales de ascenso de 2016 y 2018?",
+    "respuesta_resumida": "Gonzalo 'Turbo' Rodríguez.",
+    "respuesta_ampliada": "Formado íntegramente en La Ciudadela, Gonzalo Rodríguez es símbolo moderno de pertenencia ciruja.",
+    "opciones": ["Gonzalo 'Turbo' Rodríguez", "Gustavo Ibáñez", "Lucas Acevedo"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero goleador santafesino anotó el gol decisivo en la final de vuelta ante Almirante Brown en julio de 1992 para lograr el ascenso a Primera División bajo la conducción de Ángel Tulio Zof?",
+    "respuesta_resumida": "Ricardo 'El Pollo' Solbes (junto a Jorge López, autor de los goles triunfales ante Boca Juniors y River Plate en La Ciudadela en 1992).",
+    "respuesta_ampliada": "Ricardo Solbes y Jorge López conformaron una delantera inolvidable en el equipo de 1992.",
+    "opciones": ["Ricardo Solbes y Jorge López", "Antonio Vidal González", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central tucumano formado en el club fue capitán y emblema del histórico ascenso de 1988 y de la campaña en Primera División 1988/89?",
+    "respuesta_resumida": "Pedro Pablo 'El Negro' Robles (junto a Dante Unali y Gustavo Onaindia, pilares defensivos de los ascensos de 1988 y 1992).",
+    "respuesta_ampliada": "Pedro Robles representó el temperamento y liderazgo tucumano en aquella generación histórica.",
+    "opciones": ["Pedro Pablo Robles, Dante Unali y Gustavo Onaindia", "Lucas Acevedo", "Juan Monge"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino estableció en 2024 el récord histórico del club con 1.114 minutos consecutivos con la valla invicta en la Primera Nacional?",
+    "respuesta_resumida": "Darío Sand (capitán y figura de la histórica campaña de 81 puntos en 2024).",
+    "respuesta_ampliada": "Darío Sand se ganó un lugar en la historia grande de La Ciudadela con su récord nacional de imbatibilidad.",
+    "opciones": ["Darío Sand", "Germán Caffa", "Ignacio Arce"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de San Martín de Tucumán en el título de la Primera B Nacional 2007/08 bajo la dirección técnica de Carlos Roldán?",
+    "respuesta_resumida": "Germán Pablo Caffa (junto a Marcos Gutiérrez, arquero ídolo en Primera División 2008/09 y el ascenso de 2006).",
+    "respuesta_ampliada": "Germán Caffa y Marcos Gutiérrez fueron referentes bajo los tres palos durante el ciclo dorado de Carlos Roldán.",
+    "opciones": ["Germán Caffa y Marcos Gutiérrez", "José Luis Guillén", "Darío Sand"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club fue el capitán y motor futbolístico de los tres ascensos consecutivos dirigidos por Carlos Roldán entre 2005 y 2008?",
+    "respuesta_resumida": "Pablo Cantero (acompañado por Daniel Hernández y Esteban Gil en el mediocampo).",
+    "respuesta_ampliada": "Pablo Cantero levantó como capitán el trofeo de campeón de la Primera B Nacional en mayo de 2008.",
+    "opciones": ["Pablo Cantero", "Juan Mercier", "Tino Costa"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero anotó 22 goles en San Martín de Tucumán entre 2015 y 2017 siendo la figura goleadora del título del Torneo Federal A 2016?",
+    "respuesta_resumida": "Ramón Darío Lentini (autor de tres goles en las dos finales ante Unión Aconquija en junio de 2016).",
+    "respuesta_ampliada": "Ramón Lentini fue ídolo indiscutido del regreso a la Primera B Nacional.",
+    "opciones": ["Ramón Lentini", "Claudio Bieler", "Mariano Campodónico"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo argentino con brillante trayectoria en Valencia de España, Spartak Moscú y la Selección Argentina jugó en San Martín de Tucumán en dos ciclos (2018-2019 y 2021-2022)?",
+    "respuesta_resumida": "Alberto Facundo 'Tino' Costa.",
+    "respuesta_ampliada": "Tino Costa aportó toda su jerarquía europea y pegada de tiro libre en La Ciudadela.",
+    "opciones": ["Alberto 'Tino' Costa", "Juan Mercier", "Patricio Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central campeón de América con San Lorenzo de Almagro y mundialista jugó en San Martín de Tucumán en la brillante campaña 2019/20?",
+    "respuesta_resumida": "Juan Ignacio 'El Pichi' Mercier (acompañado en ataque por Luciano Pons, goleador de aquel equipo líder de la Primera Nacional 2019/20).",
+    "respuesta_ampliada": "Juan Mercier y Luciano Pons fueron referentes del equipo que lideró cómodamente el torneo hasta marzo de 2020.",
+    "opciones": ["Juan Mercier y Luciano Pons", "Pablo Cantero", "Jacinto Roldán"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central anotó dos goles de cabeza en la inolvidable victoria 5-1 frente a Sarmiento de Junín en junio de 2018 para ascender a Primera División?",
+    "respuesta_resumida": "Lucas Acevedo.",
+    "respuesta_ampliada": "Sus dos cabezazos abrieron el camino de aquella remontada épica en La Ciudadela.",
+    "opciones": ["Lucas Acevedo", "Juan Monge", "Dante Unali"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero defendió el arco de San Martín de Tucumán en el ascenso a Primera División de junio de 2018 y en las campañas 2019-2021?",
+    "respuesta_resumida": "Ignacio Mauricio 'Nacho' Arce.",
+    "respuesta_ampliada": "Ignacio Arce se ganó el cariño de la hinchada ciruja por su personalidad y atajadas decisivas.",
+    "opciones": ["Ignacio Arce", "Darío Sand", "Germán Caffa"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué leyenda goleadora tucumana anotó el primer gol de San Martín de Tucumán en la final de la Copa de la República 1944 venciendo 3-1 a Newell's Old Boys?",
+    "respuesta_resumida": "Lázaro Lescano (junto a Brandán y Díaz, autores de los goles históricos del 3 de marzo de 1945).",
+    "respuesta_ampliada": "Aquella delantera conquistó el primer título nacional oficial de AFA del norte argentino.",
+    "opciones": ["Lázaro Lescano, Brandán y Díaz", "Antonio Vidal González", "Jacinto Roldán"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de Vélez Sarsfield brilló en San Martín de Tucumán en el Torneo Apertura 2008 anotando goles frente a San Lorenzo e Independiente?",
+    "respuesta_resumida": "Patricio Alejandro Pérez (acompañado por Mario Turdó, Ramiro Leone y Enzo Noir).",
+    "respuesta_ampliada": "Patricio Pérez fue el conductor creativo del equipo en Primera División en 2008.",
+    "opciones": ["Patricio Pérez y Mario Turdó", "Tino Costa", "Pablo Cantero"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero tucumano surgido del club fue goleador de San Martín en los años 80 y 90 antes de pasar a Vélez Sarsfield y el fútbol mexicano?",
+    "respuesta_resumida": "José Humberto Noriega y Armando 'El Negro' Quinteros (referentes históricos del fútbol tucumano en los años 70 y 80).",
+    "respuesta_ampliada": "Ambos delanteros representaron con brillo a San Martín en los Campeonatos Nacionales.",
+    "opciones": ["José Humberto Noriega y Armando Quinteros", "Gustavo Ibáñez", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en el club disputó más de 200 partidos oficiales en San Martín entre 2005 y 2012 siendo símbolo de los ascensos de Carlos Roldán?",
+    "respuesta_resumida": "Jorge Serrano / Juan Monge (defensor central referente de los tres ascensos consecutivos 2005-2008) y Bruno Lescano.",
+    "respuesta_ampliada": "Juan Monge fue uno de los baluartes defensivos más queridos de aquella etapa.",
+    "opciones": ["Juan Monge y Bruno Lescano", "Lucas Acevedo", "Dante Unali"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero fue el goleador de San Martín de Tucumán en la histórica campaña de 81 puntos en la Primera Nacional 2024?",
+    "respuesta_resumida": "Junior Arias (delantero uruguayo, goleador del equipo en 2024 con 14 tantos, acompañado por Juan Cuevas y Gonzalo Rodríguez).",
+    "respuesta_ampliada": "Junior Arias aportó goles clave durante toda la temporada 2024 en La Ciudadela.",
+    "opciones": ["Junior Arias y Juan Cuevas", "Claudio Bieler", "Ramón Lentini"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino apodado 'Jota Jota' fue pieza fundamental del ascenso del Torneo Argentino A en 2006 y anotó en el clásico tucumano de octubre de 2006?",
+    "respuesta_resumida": "Juan José Morales.",
+    "respuesta_ampliada": "Juan José Morales formó una dupla ofensiva letal junto a Gustavo 'El Ratón' Ibáñez en 2006.",
+    "opciones": ["Juan José Morales", "Mariano Campodónico", "Luciano Pons"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista tucumano formado en el club fue figura de la campaña de 2018 bajo la dirección de Rubén Darío Forestello?",
+    "respuesta_resumida": "Juan Galeano (mediocampista creativo figura del ascenso 2018) junto a Alejandro Altuna y Matías García.",
+    "respuesta_ampliada": "Juan Galeano fue el eje ofensivo del equipo ascendido en junio de 2018.",
+    "opciones": ["Juan Galeano, Alejandro Altuna y Matías García", "Tino Costa", "Pablo Cantero"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista tucumano apodado 'El Nene' brilló en San Martín de Tucumán en los años 80 y 90 siendo emblema del ascenso de 1992?",
+    "respuesta_resumida": "Juan Carlos 'El Nene' Díaz (condujo el mediocampo tanto en el Campeonato Nacional de 1982 como en el ascenso de 1992).",
+    "respuesta_ampliada": "Juan Carlos Díaz es recordado como uno de los volantes más talentosos de la historia santa.",
+    "opciones": ["Juan Carlos 'El Nene' Díaz", "Jacinto Roldán", "Gustavo Ibáñez"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de San Martín de Tucumán en el ascenso a Primera División en julio de 1992 bajo la dirección de Ángel Tulio Zof?",
+    "respuesta_resumida": "Francisco 'Pancho' Guillén / Gustavo Ferlatti (titular en la final ante Almirante Brown en julio de 1992 y en los triunfos ante Boca Juniors y River Plate en el Apertura 1992).",
+    "respuesta_ampliada": "Gustavo Ferlatti mantuvo su valla invicta en los dos triunfos históricos ante River Plate y Boca Juniors en La Ciudadela en 1992.",
+    "opciones": ["Gustavo Ferlatti", "Germán Caffa", "Darío Sand"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué trío de ídolos sintetiza el corazón futbolístico de San Martín de Tucumán a lo largo de sus épocas doradas?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán (leyenda de los Nacionales), Antonio Vidal González (héroe del 6-1 en La Bombonera) y Gustavo 'El Ratón' Ibáñez (ídolo de los ascensos del siglo XXI).",
+    "respuesta_ampliada": "Cada uno representa la mística popular del pueblo ciruja.",
+    "opciones": ["Jacinto Roldán, Antonio Vidal González y Gustavo 'El Ratón' Ibáñez", "Lionel Messi, Diego Maradona y Mario Kempes", "Pelé, Garrincha y Zico"],
+    "correcta": 0
+  },
+{
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a San Martín de Tucumán entre 2005 y 2009 logrando tres ascensos consecutivos (del Torneo Argentino B al Argentino A, a la Primera B Nacional y campeón de la B Nacional 2007/08 para subir a Primera División)?",
+    "respuesta_resumida": "Carlos Alberto Roldán.",
+    "respuesta_ampliada": "Carlos Roldán es el entrenador más exitoso de la historia moderna de San Martín de Tucumán, llevando al club desde la cuarta categoría hasta la Primera División de AFA y venciendo en la élite a Independiente, Racing Club y San Lorenzo.",
+    "opciones": ["Carlos Roldán", "Rubén Darío Forestello", "Nelson Chabay"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador uruguayo condujo a San Martín de Tucumán en la histórica hazaña de 1988 logrando el doble ascenso consecutivo desde el Torneo del Interior directamente a Primera División y dirigiendo el 6-1 en La Bombonera?",
+    "respuesta_resumida": "Nelson Pedro 'El Tano' Chabay.",
+    "respuesta_ampliada": "Nelson Chabay condujo aquella gesta inédita en el fútbol argentino de pasar de tercera a primera división en la misma temporada.",
+    "opciones": ["Nelson Chabay", "Ángel Tulio Zof", "Carlos Roldán"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué maestro rosarino de la dirección técnica condujo a San Martín de Tucumán al ascenso a Primera División en julio de 1992 venciendo en la final a Almirante Brown?",
+    "respuesta_resumida": "Ángel Tulio 'Don Ángel' Zof.",
+    "respuesta_ampliada": "Tras consagrarse multicampeón con Rosario Central, Ángel Tulio Zof dirigió a San Martín de Tucumán en 1992 logrando el ascenso a Primera División y venciendo tanto a Boca Juniors como a River Plate en La Ciudadela.",
+    "opciones": ["Ángel Tulio Zof", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a San Martín de Tucumán al ascenso a Primera División el 3 de junio de 2018 goleando 5-1 a Sarmiento de Junín en La Ciudadela?",
+    "respuesta_resumida": "Rubén Darío 'El Yagui' Forestello.",
+    "respuesta_ampliada": "Rubén Darío Forestello potenció a Claudio Bieler, Gonzalo Rodríguez, Juan Galeano y Lucas Acevedo para lograr el regreso a Primera División en junio de 2018.",
+    "opciones": ["Rubén Darío Forestello", "Diego Cagna", "Carlos Roldán"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exmediocampista de Boca Juniors y la Selección Argentina dirigió a San Martín de Tucumán en 2016 conquistando el título del Torneo Federal A para regresar a la Primera B Nacional?",
+    "respuesta_resumida": "Diego Sebastián Cagna (dirigió a San Martín de Tucumán entre abril de 2016 y diciembre de 2017).",
+    "respuesta_ampliada": "Diego Cagna conquistó el Torneo Federal A en junio de 2016 venciendo en ambas finales a Unión Aconquija.",
+    "opciones": ["Diego Cagna", "Gabriel Heinze", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador tucumano dirigió a San Martín de Tucumán en la conquista de la Copa General de División Pedro Pablo Ramírez (Campeonato de la República 1944) en marzo de 1945?",
+    "respuesta_resumida": "Roberto Santillán / Ricardo Martín (condujo al equipo campeón que derrotó a Boca Juniors en semifinales y 3-1 a Newell's Old Boys en la final disputada en San Miguel de Tucumán).",
+    "respuesta_ampliada": "Aquella dirección técnica quedó grabada como la del primer título nacional oficial de AFA de un club tucumano.",
+    "opciones": ["Ricardo Martín y comisión técnica tucumana de 1944/45", "Carlos Bianchi", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué dupla técnica dirigió a San Martín de Tucumán en la brillante campaña de la Primera Nacional 2019/20 cuando el equipo lideró cómodamente el torneo hasta marzo de 2020?",
+    "respuesta_resumida": "Sergio Gómez y Favio Orsi (dirigieron entre julio de 2019 y abril de 2021 sumando 44 puntos en 21 fechas).",
+    "respuesta_ampliada": "La dupla Gómez-Orsi desplegó uno de los mejores funcionamientos colectivos de la historia reciente del Santo.",
+    "opciones": ["Sergio Gómez y Favio Orsi", "Guillermo y Gustavo Barros Schelotto", "Mariano Messera y Leandro Martini"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en la Primera Nacional 2024 logrando el récord histórico de 81 puntos en 38 fechas para disputar la final por el ascenso?",
+    "respuesta_resumida": "Diego Flores (dirigió a San Martín de Tucumán en 2024 alcanzando la marca récord de puntos en fase regular).",
+    "respuesta_ampliada": "Bajo su conducción el arquero Darío Sand estableció el récord de 1.114 minutos consecutivos sin recibir goles.",
+    "opciones": ["Diego Flores", "Ricardo Zielinski", "Lucas Pusineri"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en la Primera Nacional 2021-2022 peleando los primeros puestos del campeonato?",
+    "respuesta_resumida": "Pablo De Muner (dirigió entre 2021 y 2022 realizando dos grandes campañas en la Primera Nacional).",
+    "respuesta_ampliada": "Pablo De Muner consolidó una base muy competitiva en La Ciudadela.",
+    "opciones": ["Pablo De Muner", "Néstor Gorosito", "Gustavo Alfaro"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Carlos Roldán en los tres ascensos consecutivos entre 2005 y 2008?",
+    "respuesta_resumida": "Profesor Sergio Saavedra (junto a Floreal García como ayudante de campo).",
+    "respuesta_ampliada": "El cuerpo técnico encabezado por Carlos Roldán devolvió al Santo desde la Liga Tucumana hasta Primera División en tres años.",
+    "opciones": ["Profesor Sergio Saavedra y Floreal García", "Profesor Julio Santella", "Profesor Luis María Bonini"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdelantero campeón con River Plate y la Selección Argentina dirigió a San Martín de Tucumán en los años 90 en la Primera B Nacional?",
+    "respuesta_resumida": "Alberto 'El Beto' Pascutti y Jorge Ginarte (quien dirigió al equipo en la temporada 1995/96 logrando el recordado triunfo 4-1 en el Clásico Tucumano).",
+    "respuesta_ampliada": "Jorge Ginarte dejó un gran recuerdo por aquella goleada clásica de 1995.",
+    "opciones": ["Jorge Ginarte y Alberto Pascutti", "Alex Ferguson", "Pep Guardiola"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a San Martín de Tucumán en el Campeonato Nacional de 1982 alcanzando los cuartos de final del certamen?",
+    "respuesta_resumida": "Roberto Rogel / Segundo 'El Negro' Corbalán (referente histórico del fútbol tucumano que dirigió en múltiples etapas al Santo).",
+    "respuesta_ampliada": "Segundo Corbalán es uno de los entrenadores tucumanos más emblemáticos de la historia del club.",
+    "opciones": ["Segundo Corbalán y Roberto Rogel", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a San Martín de Tucumán en 2018-2019 en Primera División sucediendo a Rubén Darío Forestello?",
+    "respuesta_resumida": "Walter Coyette (dirigió en la Superliga 2018/19) seguido por Ricardo Caruso Lombardi en el tramo final de 2019.",
+    "respuesta_ampliada": "Ambos dirigieron al equipo en aquella temporada en la máxima categoría.",
+    "opciones": ["Walter Coyette y Ricardo Caruso Lombardi", "Marcelo Bielsa", "Jorge Sampaoli"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Rubén Darío Forestello en el ascenso a Primera División de junio de 2018?",
+    "respuesta_resumida": "Profesor Leandro Ardengui (junto a Marcelo Franchini como ayudante de campo).",
+    "respuesta_ampliada": "La preparación física fue determinante para la remontada 5-1 frente a Sarmiento de Junín en junio de 2018.",
+    "opciones": ["Profesor Leandro Ardengui y Marcelo Franchini", "Profesor Néstor Bonillo", "Profesor Alfonso Meoni"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en el Campeonato Nacional de 1968 en su debut histórico en los torneos nacionales de AFA?",
+    "respuesta_resumida": "Miguel Antonio Juárez / Segundo Corbalán.",
+    "respuesta_ampliada": "Condujeron el estreno del club en la élite nacional en septiembre de 1968.",
+    "opciones": ["Segundo Corbalán y Miguel Antonio Juárez", "José Mourinho", "Carlo Ancelotti"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador asumió la dirección técnica de San Martín de Tucumán en 2025 conduciendo al equipo en la Primera Nacional?",
+    "respuesta_resumida": "Ariel Martos (entrenador surgido del club que asumió la conducción técnica del primer equipo en 2025).",
+    "respuesta_ampliada": "Ariel Martos conocía profundamente la estructura juvenil y profesional de La Ciudadela.",
+    "opciones": ["Ariel Martos", "Carlos Bianchi", "Ramón Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor mundialista con la Selección Argentina dirigió a San Martín de Tucumán en la Primera B Nacional en la década de 2000?",
+    "respuesta_resumida": "Oscar Ruggeri (dirigió a San Lorenzo e Independiente, y en San Martín de Tucumán dirigieron referentes como Pedro Monzón —subcampeón mundial en Italia 1990, técnico del Santo en 2012— y Carlos Ramacciotti).",
+    "respuesta_ampliada": "Pedro Monzón aportó su temperamento mundialista al banco de La Ciudadela en 2012.",
+    "opciones": ["Pedro Monzón y Carlos Ramacciotti", "Daniel Passarella", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en el Campeonato de Primera División 1989/90 en la etapa posterior a Nelson Chabay?",
+    "respuesta_resumida": "Miguel Ignomiriello / Vicente Cayetano Rodríguez (ayudante de campo campeón mundial de César Luis Menotti en 1978, dirigió a San Martín en Primera División).",
+    "respuesta_ampliada": "Vicente Cayetano Rodríguez dejó un grato recuerdo futbolístico en Tucumán.",
+    "opciones": ["Vicente Cayetano Rodríguez y Miguel Ignomiriello", "Arrigo Sacchi", "Fabio Capello"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en la Primera B Nacional en 2009-2010 tras la salida de Carlos Roldán?",
+    "respuesta_resumida": "Francisco 'Pancho' Ferraro (técnico campeón mundial Sub-20 en 2005 con Lionel Messi, dirigió a San Martín de Tucumán en la Primera B Nacional 2009/10).",
+    "respuesta_ampliada": "Francisco Ferraro dirigió al Santo en La Ciudadela aportando su vasta experiencia formativa.",
+    "opciones": ["Francisco Ferraro", "José Pekerman", "Hugo Tocalli"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club y leyenda de La Ciudadela dirigió interinamente al plantel profesional en múltiples oportunidades?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán y Floreal García (referentes históricos del club siempre dispuestos a colaborar en La Ciudadela).",
+    "respuesta_ampliada": "Su sentido de pertenencia es ejemplar para las nuevas generaciones.",
+    "opciones": ["Jacinto Roldán y Floreal García", "Gustavo Ibáñez", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en 2023 en la Primera Nacional logrando clasificarse al Torneo Reducido por el ascenso?",
+    "respuesta_resumida": "Iván Delfino (seguido por Pablo Frontini en el tramo final de 2023).",
+    "respuesta_ampliada": "Ambos condujeron al equipo en el certamen de 2023.",
+    "opciones": ["Iván Delfino y Pablo Frontini", "Marcelo Gallardo", "Gabriel Milito"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en la Primera B Nacional 1998/99 cuando el equipo peleó el ascenso hasta el Torneo Reducido?",
+    "respuesta_resumida": "Salvador Ragussa y Osvaldo Piazza / Carlos Biasutto.",
+    "respuesta_ampliada": "San Martín mantuvo siempre un gran protagonismo en los torneos de ascenso de los años 90.",
+    "opciones": ["Salvador Ragussa y Carlos Biasutto", "Vicente del Bosque", "Carlo Ancelotti"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Diego Flores en la campaña récord de 81 puntos en 2024?",
+    "respuesta_resumida": "Cuerpo técnico encabezado por Diego Flores (exintegrante del cuerpo técnico de Marcelo Bielsa en Europa).",
+    "respuesta_ampliada": "La intensidad física y solidez defensiva marcaron aquella temporada histórica.",
+    "opciones": ["Cuerpo técnico encabezado por Diego Flores", "Profesor Julio Santella", "Profesor Fernando Signorini"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a San Martín de Tucumán en los Campeonatos Nacionales de mediados de los años 70 venciendo en La Ciudadela a grandes clubes porteños?",
+    "respuesta_resumida": "Segundo Corbalán y Juan Carlos 'El Nene' Díaz / Roberto Rogel.",
+    "respuesta_ampliada": "Mantuvieron el invicto de La Ciudadela frente a numerosos visitantes de Primera División.",
+    "opciones": ["Segundo Corbalán y Roberto Rogel", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué cuatro entrenadores simbolizan las grandes conquistas y ascensos nacionales de San Martín de Tucumán?",
+    "respuesta_resumida": "Nelson Chabay (ascenso histórico de 1988), Ángel Tulio Zof (ascenso de 1992), Carlos Roldán (tres ascensos consecutivos 2005-2008) y Rubén Darío Forestello (ascenso de 2018).",
+    "respuesta_ampliada": "Cada uno condujo una vuelta olímpica inolvidable en La Ciudadela.",
+    "opciones": ["Nelson Chabay, Ángel Tulio Zof, Carlos Roldán y Rubén Darío Forestello", "Alex Ferguson, Pep Guardiola, José Mourinho y Jürgen Klopp", "Arrigo Sacchi, Fabio Capello, Marcello Lippi y Carlo Ancelotti"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la situación histórica de San Martín de Tucumán respecto a los torneos internacionales oficiales organizados por la CONMEBOL?",
+    "respuesta_resumida": "Aún no ha debutado oficialmente en competiciones internacionales de CONMEBOL (Copa Libertadores o Copa Sudamericana), aunque ha protagonizado memorables giras y encuentros amistosos internacionales en La Ciudadela frente a campeones de América y del Mundo como Peñarol y Nacional de Uruguay.",
+    "respuesta_ampliada": "Su mayor hito nacional fue conquistar la Copa General Pedro Pablo Ramírez (Campeonato de la República 1944) antes de la creación de los torneos continentales de clubes de CONMEBOL en 1960.",
+    "opciones": ["Aún no disputó torneos oficiales de CONMEBOL, destacando sus giras y amistosos internacionales en La Ciudadela", "Ganó 5 Copas Libertadores", "Disputó la final de la UEFA Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué temporada estuvo San Martín de Tucumán más cerca de clasificar a un torneo internacional oficial de CONMEBOL en el siglo XXI?",
+    "respuesta_resumida": "En la temporada 2008/09 en Primera División (donde venció a Independiente, Racing Club ida y vuelta y San Lorenzo en La Ciudadela, quedando muy cerca de la zona de clasificación a la Copa Sudamericana) y en la Superliga 2018/19.",
+    "respuesta_ampliada": "También alcanzó los octavos de final de la Copa Argentina 2018 y 2025.",
+    "opciones": ["Temporadas 2008/09 y 2018/19 en Primera División", "Temporada 1931/32", "Temporada 1960/61"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué prestigiosos clubes campeones de América y del Mundo visitaron el Estadio La Ciudadela en encuentros amistosos internacionales?",
+    "respuesta_resumida": "Club Atlético Peñarol de Montevideo y Club Nacional de Football de Uruguay (además de equipos paraguayos, bolivianos y chilenos en giras históricas por el norte argentino).",
+    "respuesta_ampliada": "Los encuentros ante Peñarol y Nacional en La Ciudadela convocaron multitudes en San Miguel de Tucumán.",
+    "opciones": ["Peñarol y Nacional de Montevideo (junto a equipos de Paraguay, Bolivia y Chile)", "Real Madrid y Bayern Múnich", "Manchester United y Liverpool"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué encuentro internacional oficial disputó la Selección Argentina de Fútbol en el Estadio La Ciudadela de San Martín de Tucumán?",
+    "respuesta_resumida": "La Selección Argentina disputó encuentros preparatorios y amistosos internacionales en San Miguel de Tucumán (incluyendo el paso de selecciones juveniles y mayores en giras por el interior del país).",
+    "respuesta_ampliada": "El césped de La Ciudadela recibió a grandes figuras internacionales a lo largo de más de nueve décadas.",
+    "opciones": ["Giras y partidos preparatorios de selecciones nacionales en San Miguel de Tucumán", "La final de la Copa Mundial de la FIFA 1978", "La final de la Eurocopa 1984"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué ídolo goleador de San Martín de Tucumán conquistó la Copa Libertadores de América y la Recopa Sudamericana antes de ascender con el Santo en 2018?",
+    "respuesta_resumida": "Claudio Daniel 'El Taca' Bieler (campeón de la Copa Libertadores 2008 y Recopa Sudamericana 2009 con Liga Deportiva Universitaria de Quito antes de ser goleador y capitán del ascenso de San Martín de Tucumán en 2018).",
+    "respuesta_ampliada": "Claudio Bieler aportó toda su experiencia internacional en la delantera santa.",
+    "opciones": ["Claudio Bieler", "Antonio Vidal González", "Gustavo Ibáñez"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista central campeón de la Copa Libertadores 2014 con San Lorenzo de Almagro y subcampeón del Mundial de Clubes ante el Real Madrid vistió la camiseta de San Martín de Tucumán?",
+    "respuesta_resumida": "Juan Ignacio 'El Pichi' Mercier (jugó en San Martín de Tucumán en la temporada 2019/20 siendo figura y capitán).",
+    "respuesta_ampliada": "Juan Mercier aportó su jerarquía de campeón de América en La Ciudadela.",
+    "opciones": ["Juan Ignacio Mercier", "Enzo Pérez", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero centrodelantero consolidado en San Martín de Tucumán en la temporada 2019/20 brilló luego en la Copa Libertadores de América con Independiente Medellín y Universidad de Chile?",
+    "respuesta_resumida": "Luciano Daniel Pons (goleador de San Martín de Tucumán en la Primera Nacional 2019/20 antes de jugar en Banfield y disputar la Copa Libertadores en Colombia y Chile).",
+    "respuesta_ampliada": "Luciano Pons dejó un grato recuerdo goleador en La Ciudadela.",
+    "opciones": ["Luciano Pons", "Ramón Lentini", "Mariano Campodónico"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista zurdo argentino con amplia trayectoria en la UEFA Champions League y la Europa League (Valencia de España y Spartak de Moscú) jugó en San Martín de Tucumán?",
+    "respuesta_resumida": "Alberto Facundo 'Tino' Costa (disputó dos ciclos en San Martín de Tucumán: 2018-2019 y 2021-2022).",
+    "respuesta_ampliada": "Tino Costa enfrentó en Champions League a clubes como Real Madrid, Barcelona, Chelsea y Bayern Múnich antes de vestir la camiseta roja y blanca del Santo.",
+    "opciones": ["Alberto 'Tino' Costa", "Ángel Di María", "Javier Pastore"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué defensor lateral derecho argentino campeón de la Copa Sudamericana 2013 con Lanús y experimentado en torneos internacionales jugó en San Martín de Tucumán?",
+    "respuesta_resumida": "Carlos Araujo / Maxi Velázquez / Rodrigo Moreira y Emiliano Purita (lateral formado en San Lorenzo, figura en San Martín de Tucumán antes de emigrar al fútbol europeo).",
+    "respuesta_ampliada": "Emiliano Purita dio el salto al fútbol europeo (Dnipro de Ucrania y Grecia) tras brillar en La Ciudadela.",
+    "opciones": ["Emiliano Purita", "Javier Zanetti", "Pablo Zabaleta"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué entrenador uruguayo campeón de América como jugador con Nacional de Montevideo dirigió a San Martín de Tucumán en el histórico ascenso de 1988?",
+    "respuesta_resumida": "Nelson Pedro 'El Tano' Chabay (defensor internacional uruguayo de Racing Club y Nacional, técnico de la hazaña de 1988 y del 6-1 en La Bombonera).",
+    "respuesta_ampliada": "Nelson Chabay llevó toda la mística rioplatense al vestuario de La Ciudadela.",
+    "opciones": ["Nelson Chabay", "Oscar Tabárez", "Gregorio Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué otro entrenador mundialista con la Selección Argentina (subcampeón mundial en Italia 1990) dirigió a San Martín de Tucumán?",
+    "respuesta_resumida": "Pedro Damián Monzón (autor de un gol en el Mundial de Italia 1990 y multicampeón de América y del Mundo con Independiente en 1984, dirigió a San Martín de Tucumán en 2012).",
+    "respuesta_ampliada": "Pedro Monzón aportó su experiencia internacional en la dirección técnica santa.",
+    "opciones": ["Pedro Monzón", "Carlos Bilardo", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero uruguayo con experiencia en Primera División de Uruguay y el fútbol mexicano fue el goleador de San Martín de Tucumán en la histórica campaña de 81 puntos en 2024?",
+    "respuesta_resumida": "Junior Gabriel Arias (anotó 14 goles en la Primera Nacional 2024).",
+    "respuesta_ampliada": "Junior Arias lideró el ataque santo en una de las campañas más exitosas del siglo XXI.",
+    "opciones": ["Junior Arias", "Luis Suárez", "Edinson Cavani"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista colombiano con trayectoria internacional jugó en San Martín de Tucumán en la década de 2010/2020?",
+    "respuesta_resumida": "Jairo Palomino / Yeimar Gómez Andrade / Álvaro Brun (mediocampista uruguayo capitán y referente en La Ciudadela en 2021) y Juan Cuevas (mediocampista ofensivo con larga trayectoria en la Primera División de México antes de brillar en San Martín en 2024).",
+    "respuesta_ampliada": "Los futbolistas uruguayos y con experiencia internacional siempre aportaron jerarquía en La Ciudadela.",
+    "opciones": ["Álvaro Brun y Juan Cuevas", "James Rodríguez", "Radamel Falcao"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero argentino formado en San Martín de Tucumán y consolidado en el club brilló luego en el fútbol ecuatoriano y Primera División argentina?",
+    "respuesta_resumida": "Ignacio Mauricio 'Nacho' Arce (arquero del ascenso de 2018) y Germán Caffa (arquero campeón de la B Nacional 2007/08 con trayectoria en Paraguay y Chile).",
+    "respuesta_ampliada": "Germán Caffa e Ignacio Arce dejaron una marca muy querida en el arco santo.",
+    "opciones": ["Ignacio Arce y Germán Caffa", "Emiliano Martínez", "Sergio Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán frente a un equipo campeón de la Copa Libertadores en Primera División de AFA?",
+    "respuesta_resumida": "Venció 6 a 1 a Boca Juniors en La Bombonera en 1988, 1 a 0 a River Plate en La Ciudadela en 1992, 3 a 0 a Independiente en 2008, 2 a 1 a Racing Club en Avellaneda en 2008 y 3 a 0 a San Lorenzo en 2008 (derrotando oficialmente a los cinco grandes del fútbol argentino).",
+    "respuesta_ampliada": "Haber derrotado oficialmente a Boca, River, Independiente, Racing y San Lorenzo confirma su jerarquía ante los campeones de América.",
+    "opciones": ["Venció oficialmente a los cinco grandes campeones de América (Boca, River, Independiente, Racing y San Lorenzo)", "Nunca enfrentó a ningún equipo grande", "Perdió todos los partidos por 8-0"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino surgido de Vélez Sarsfield y campeón internacional jugó en San Martín de Tucumán en el Torneo Apertura 2008?",
+    "respuesta_resumida": "Patricio Alejandro Pérez y Mario Héctor Turdó (delantero con trayectoria en Celta de Vigo, Stade Rennais y Las Palmas de Europa antes de jugar en San Martín de Tucumán en 2008/09).",
+    "respuesta_ampliada": "Mario Turdó anotó goles importantes como el del triunfo 3-0 ante San Lorenzo en septiembre de 2008.",
+    "opciones": ["Mario Turdó y Patricio Pérez", "Hernán Crespo", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué mediocampista paraguayo con trayectoria internacional jugó en San Martín de Tucumán en la Primera División 2008/09?",
+    "respuesta_resumida": "Jorge Daniel Núñez (mediocampista internacional de la Selección Nacional de Paraguay, jugó en San Martín de Tucumán en la temporada 2008/09).",
+    "respuesta_ampliada": "Jorge Núñez disputó el Mundial de Alemania 2006 con Paraguay antes de vestir la camiseta santa.",
+    "opciones": ["Jorge Daniel Núñez (mundialista con Paraguay en 2006)", "Roque Santa Cruz", "Carlos Gamarra"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué defensor chileno con trayectoria en la Selección Nacional de Chile jugó en San Martín de Tucumán en el Clausura 2009?",
+    "respuesta_resumida": "Cristián Eduardo Canío (delantero y volante ofensivo chileno internacional con La Roja, jugó en San Martín de Tucumán en 2009 anotando goles clave como ante Racing Club).",
+    "respuesta_ampliada": "Cristián Canío dejó un gran recuerdo por su entrega y goles en La Ciudadela.",
+    "opciones": ["Cristián Canío", "Arturo Vidal", "Alexis Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué torneo internacional de verano o amistoso internacional en Sudamérica disputó San Martín de Tucumán en los años 90 y 2020?",
+    "respuesta_resumida": "Disputó encuentros internacionales preparatorios en Uruguay y Chile frente a clubes de Primera División de ambos países (como Peñarol, Defensor Sporting y Everton de Viña del Mar).",
+    "respuesta_ampliada": "Las giras de pretemporada en Uruguay y Chile llevaron los colores rojos y blancos fuera del país.",
+    "opciones": ["Giras internacionales en Uruguay y Chile ante Peñarol, Defensor Sporting y clubes chilenos", "Torneo de verano en Islandia", "Copa de Campeones de Oceanía"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué vínculo internacional tiene el nombre del Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "Homenajea al General José de San Martín, Libertador de Argentina, Chile y Perú, cuya figura trasciende fronteras en toda América del Sur.",
+    "respuesta_ampliada": "Es una de las instituciones deportivas más emblemáticas que llevan el nombre del Padre de la Patria.",
+    "opciones": ["Homenajea al Libertador General José de San Martín", "Toma su nombre de un rey inglés", "Fue fundado por navegantes vikingos"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué campeonato oficial otorga directamente la clasificación a la Copa Libertadores de América al que San Martín de Tucumán estuvo a un partido de acceder en 2018?",
+    "respuesta_resumida": "La Copa Argentina (en la Copa Argentina 2018 San Martín alcanzó los octavos de final cayendo ante Boca Juniors) y la Primera División de AFA.",
+    "respuesta_ampliada": "El gran anhelo internacional de la hinchada ciruja es ver a San Martín disputar la Copa Libertadores o Copa Sudamericana en La Ciudadela.",
+    "opciones": ["La Copa Argentina y la Primera División de AFA", "La Eurocopa", "La Liga de Campeones de Asia"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero formado en San Martín de Tucumán jugó en la Primera División de Italia y en Europa tras destacarse en La Ciudadela?",
+    "respuesta_resumida": "Ricardo Solbes (delantero tucumano héroe del ascenso de 1992, quien tras brillar en San Martín fue transferido al fútbol europeo jugando en Francia y España y en la Selección Argentina juvenil).",
+    "respuesta_ampliada": "Ricardo Solbes es uno de los delanteros tucumanos más recordados de la década de 1990.",
+    "opciones": ["Ricardo Solbes", "Gabriel Batistuta", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué guardameta argentino formado en River Plate y con paso por la Copa Libertadores jugó en San Martín de Tucumán en la temporada 2018/19?",
+    "respuesta_resumida": "Jorge Carranza (experimentado arquero argentino con pasos por Chile y Primera División, defendió el arco santo en 2018/19 junto a Ignacio Arce).",
+    "respuesta_ampliada": "Jorge Carranza aportó toda su experiencia en la máxima categoría.",
+    "opciones": ["Jorge Carranza e Ignacio Arce", "Franco Armani", "Marcelo Barovero"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero extremo colombiano con experiencia internacional jugó en San Martín de Tucumán en 2019?",
+    "respuesta_resumida": "Carlos Andrés Mosquera / Fabián Espíndola (delantero argentino multicampeón en la MLS estadounidense y Liga MX, jugó en San Martín de Tucumán en 2018/19).",
+    "respuesta_ampliada": "Fabián Espíndola aportó su experiencia internacional en la Superliga 2018/19.",
+    "opciones": ["Fabián Espíndola", "Radamel Falcao", "Teófilo Gutiérrez"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase sintetiza la proyección y el sueño continental de San Martín de Tucumán?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: gigante popular del norte argentino con mística para conquistar América».",
+    "respuesta_ampliada": "Su convocatoria masiva y su historia centenaria respaldan su ambición deportiva.",
+    "opciones": ["El Santo de La Ciudadela: gigante popular del norte argentino con mística para conquistar América", "Una franquicia deportiva extranjera", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de San Martín de Tucumán y de sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Santo» y «Los Cirujas».",
+    "respuesta_ampliada": "El apodo 'El Santo' proviene del homenaje al Libertador General José de San Martín, mientras que 'Los Cirujas' nació popularmente en los años 20 por la cercanía de su estadio del barrio Ciudadela al antiguo vaciadero municipal, convirtiéndose en un símbolo de orgullo obrero y popular.",
+    "opciones": ["El Santo y Los Cirujas", "El Decano y Gigantes del Norte", "El Taladro"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "«La Banda del Camión» (y «La Brava» / el pueblo ciruja).",
+    "respuesta_ampliada": "Ocupa tradicionalmente la Tribuna Popular Norte (cabecera de calle Rondeau) del Estadio La Ciudadela y protagonizó algunas de las movilizaciones terrestres más masivas de la historia del fútbol argentino.",
+    "opciones": ["La Banda del Camión (y La Brava)", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la convocatoria y el fervor popular de San Martín de Tucumán en todo el norte argentino?",
+    "respuesta_resumida": "«San Martín es pueblo, carnaval y pasión roja y blanca».",
+    "respuesta_ampliada": "Su convocatoria llena los 30.500 lugares del Estadio La Ciudadela en todas las categorías del fútbol argentino.",
+    "opciones": ["San Martín es pueblo, carnaval y pasión roja y blanca", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocidas personalidades de la cultura, la música y el deporte tucumano son hinchas fanáticos de San Martín de Tucumán?",
+    "respuesta_resumida": "La legendaria cantante tucumana Mercedes Sosa ('La Negra', máximo ícono del folclore argentino, nacida en San Miguel de Tucumán e hincha simpatizante del pueblo ciruja), el músico tucumano Chivo Valladares y referentes del folclore y la cumbia norteña tucumana como Gladys 'La Bomba Tucumana' (reconocida hincha fanática de San Martín de Tucumán).",
+    "respuesta_ampliada": "Gladys 'La Bomba Tucumana' llevó los colores rojo y blanco de San Martín a los escenarios musicales de todo el país.",
+    "opciones": ["Gladys 'La Bomba Tucumana' y referentes del folclore y la cultura tucumana", "Frank Sinatra", "Al Pacino"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa canción popular y marcha oficial identifica institucionalmente a San Martín de Tucumán?",
+    "respuesta_resumida": "La Marcha Oficial del Club Atlético San Martín («Adelante San Martín, campeón del norte argentino...») junto a los clásicos temas de cancha adaptados por el pueblo ciruja.",
+    "respuesta_ampliada": "El himno oficial acompaña las celebraciones de aniversario y actos en barrio Ciudadela.",
+    "opciones": ["La Marcha Oficial del Club Atlético San Martín", "La Marcha Turca de Mozart", "El Himno de la UEFA Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosos puntos de San Miguel de Tucumán son el epicentro tradicional de los festejos de los hinchas de San Martín de Tucumán?",
+    "respuesta_resumida": "La Plaza Independencia (frente a la Casa de Gobierno en San Miguel de Tucumán) y la esquina de Avenida Pellegrini y Bolívar frente al Estadio La Ciudadela.",
+    "respuesta_ampliada": "En julio de 1988, julio de 1992, mayo de 2008 y junio de 2018, multitudes rojas y blancas colmaron la Plaza Independencia y barrio Ciudadela.",
+    "opciones": ["Plaza Independencia de San Miguel de Tucumán y Avenida Pellegrini y Bolívar", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de San Martín de Tucumán?",
+    "respuesta_resumida": "El 2 de noviembre.",
+    "respuesta_ampliada": "Cada 1 de noviembre por la noche los hinchas realizan la tradicional Vigilia Ciruja en barrio Ciudadela esperando la medianoche del 2 de noviembre con fuegos artificiales y banderas.",
+    "opciones": ["2 de noviembre (Vigilia Ciruja)", "24 de marzo", "3 de junio"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de San Martín de Tucumán como el 'Día del Hincha Ciruja'?",
+    "respuesta_resumida": "El 20 de noviembre (en conmemoración de la histórica goleada 6-1 frente a Boca Juniors en La Bombonera el 20 de noviembre de 1988) junto al 24 de julio (ascenso histórico directo a Primera División en 1988).",
+    "respuesta_ampliada": "El 20 de noviembre es una fecha de celebración eterna en toda la provincia de Tucumán.",
+    "opciones": ["20 de noviembre (goleada 6-1 a Boca Juniors en La Bombonera en 1988)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente San Martín de Tucumán?",
+    "respuesta_resumida": "Camiseta blanca con detalles rojos (o camiseta negra/azul oscuro con bastones o vivos rojos y blancos).",
+    "respuesta_ampliada": "Su camiseta titular a bastones verticales rojos y blancos es inconfundible desde principios del siglo XX.",
+    "opciones": ["Camiseta blanca con detalles rojos o camiseta oscura con vivos rojos y blancos", "Camiseta verde y amarilla a cuadros", "Camiseta naranja fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Atlético San Martín de Tucumán?",
+    "respuesta_resumida": "Un escudo clásico a bastones verticales rojos y blancos con las iniciales entrelazadas 'C.A.S.M.' en el centro y coronado por estrellas doradas que representan sus conquistas oficiales (incluyendo la Copa General Pedro Pablo Ramírez 1944).",
+    "respuesta_ampliada": "Los bastones rojos y blancos simbolizan la identidad del pueblo santo desde 1909.",
+    "opciones": ["Escudo a bastones verticales rojos y blancos con siglas C.A.S.M. y estrellas doradas", "Un círculo celeste con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en San Martín de Tucumán con el ídolo moderno Gustavo 'El Ratón' Ibáñez?",
+    "respuesta_resumida": "El número 7 (dorsal histórico con el que protagonizó los tres ascensos consecutivos entre 2005 y 2008 y anotó más de 90 goles oficiales).",
+    "respuesta_ampliada": "La camiseta número 7 de 'El Ratón' Ibáñez es venerada por toda La Ciudadela.",
+    "opciones": ["El número 7", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó Antonio Vidal González el 20 de noviembre de 1988 cuando anotó tres goles en el 6-1 frente a Boca Juniors en La Bombonera?",
+    "respuesta_resumida": "El número 11 (junto a Jorge López con el número 9).",
+    "respuesta_ampliada": "Esa tarde Antonio Vidal González escribió una página inmortal del fútbol tucumano.",
+    "opciones": ["El número 11", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de San Martín de Tucumán suena en cada partido en el Estadio La Ciudadela?",
+    "respuesta_resumida": "«Santo, mi buen amigo, esta campaña volveremos a estar contigo...» / «Vamo' los Santos, vamo' a ganar, que La Ciudadela es un carnaval...».",
+    "respuesta_ampliada": "El recibimiento en La Ciudadela con papelitos, humo rojo y blanco y percusión es famoso en todo el país.",
+    "opciones": ["Santo, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte federado además del fútbol tiene gran protagonismo en San Martín de Tucumán?",
+    "respuesta_resumida": "El básquetbol (con participación en torneos nacionales y títulos tucumanos), el vóley, el futsal, el hockey sobre césped y el boxeo.",
+    "respuesta_ampliada": "Su complejo polideportivo en Cebil Redondo y su estadio cubierto en Ciudadela nuclean miles de deportistas.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey sobre césped y boxeo", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a San Martín de Tucumán?",
+    "respuesta_resumida": "El Ciruja / El Santo (personaje popular con camiseta roja y blanca a bastones).",
+    "respuesta_ampliada": "Representa la alegría popular y humilde de barrio Ciudadela.",
+    "opciones": ["El Ciruja / El Santo", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee San Martín de Tucumán en la provincia de Tucumán?",
+    "respuesta_resumida": "Más de 25.000 socios activos al día impulsados por sus masivas campañas en Primera Nacional y Primera División.",
+    "respuesta_ampliada": "En 2024 agotó prácticamente la totalidad de los abonos del Estadio La Ciudadela durante todo el año.",
+    "opciones": ["Más de 25.000 socios activos", "Unos 1.200 socios", "Más de 350.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué histórica caravana protagonizaron los hinchas de San Martín de Tucumán en noviembre de 2024 hacia Rosario?",
+    "respuesta_resumida": "Más de 25.000 hinchas cirujas recorrieron más de 950 kilómetros desde Tucumán hasta el Estadio Gigante de Arroyito de Rosario el 3 de noviembre de 2024 para acompañar al equipo en la final por el ascenso de la Primera Nacional ante Aldosivi.",
+    "respuesta_ampliada": "También protagonizaron movilizaciones históricas a Resistencia en 1988, Isidro Casanova en 1992 y Formosa en 2018.",
+    "opciones": ["Más de 25.000 hinchas viajaron 950 km hasta Rosario para la final de la Primera Nacional 2024", "Viajaron en submarino", "Nadie asistió al partido"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso ritual gastronómico tucumano acompaña cada previa de partido en las inmediaciones del Estadio La Ciudadela?",
+    "respuesta_resumida": "Los tradicionales puestos de sándwiches de milanesa tucumanos, empanadas tucumanas y choripanes sobre Avenida Pellegrini, Bolívar y Rondeau.",
+    "respuesta_ampliada": "La previa en barrio Ciudadela es una fiesta popular tucumana antes de cada encuentro.",
+    "opciones": ["Sándwiches de milanesa tucumanos y empanadas tucumanas en Avenida Pellegrini y Bolívar", "Sushi de salmón noruego exclusivamente", "Fondue suiza"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué documental y libros históricos retrataron la hazaña de 1988 y el inolvidable 6-1 en La Bombonera?",
+    "respuesta_resumida": "«1988: La Hazaña del Siglo» y «El Día que el Santo Pintó La Bombonera de Rojo y Blanco» (obras históricas que recogen los testimonios de Nelson Chabay, Antonio Vidal González, Jorge López y Pedro Robles).",
+    "respuesta_ampliada": "Aquellas dos gestas de 1988 son orgullo eterno de todo el pueblo ciruja.",
+    "opciones": ["1988: La Hazaña del Siglo (crónicas sobre el doble ascenso y el 6-1 en La Bombonera)", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple el Complejo Polideportivo Natalio Mirkin en Cebil Redondo para la comunidad tucumana?",
+    "respuesta_resumida": "Reúne las divisiones inferiores de AFA, fútbol infantil, disciplinas amateurs y actividades recreativas para miles de jóvenes tucumanos en Yerba Buena.",
+    "respuesta_ampliada": "Es el corazón de la formación juvenil del Santo.",
+    "opciones": ["Centro de formación juvenil y deportiva en Cebil Redondo (Yerba Buena)", "Una estación ferroviaria abandonada", "Un puerto marítimo"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado recibimiento protagonizó la hinchada de San Martín de Tucumán el 3 de junio de 2018 en La Ciudadela?",
+    "respuesta_resumida": "Más de 30.000 hinchas colmaron cada centímetro del Estadio La Ciudadela con bengalas rojas y blancas, papelitos y telones gigantes impulsando la remontada 5-1 frente a Sarmiento de Junín para ascender a Primera División.",
+    "respuesta_ampliada": "Aquel recibimiento recorrió los noticieros deportivos de toda Sudamérica.",
+    "opciones": ["Más de 30.000 hinchas colmaron La Ciudadela en la remontada 5-1 ante Sarmiento de Junín", "Jugaron a puertas cerradas", "Asistieron solo 100 personas"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de San Martín de Tucumán para destacar su identidad obrera y popular?",
+    "respuesta_resumida": "«Orgullosos de ser Cirujas: el club más popular de Tucumán y del norte argentino».",
+    "respuesta_ampliada": "Transformaron un apodo nacido en los años 20 en un emblema de orgullo inquebrantable.",
+    "opciones": ["Orgullosos de ser Cirujas: pasión popular de Tucumán y del norte argentino", "Somos hinchas de un equipo escocés", "Solo alentamos en Europa"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué localidad tucumana es la tierra natal del ídolo moderno Gustavo 'El Ratón' Ibáñez?",
+    "respuesta_resumida": "San Pablo (localidad del departamento Lules, Gran San Miguel de Tucumán).",
+    "respuesta_ampliada": "Gustavo Ibáñez es ídolo absoluto tanto en San Pablo como en barrio Ciudadela.",
+    "opciones": ["San Pablo (Tucumán)", "Villa Carlos Paz (Córdoba)", "San Rafael (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué detalle especial luce sobre el escudo oficial de San Martín de Tucumán?",
+    "respuesta_resumida": "Las estrellas doradas que conmemoran sus conquistas nacionales oficiales (incluyendo la Copa General Pedro Pablo Ramírez 1944, el Torneo del Interior 1987/88, el Federal A 2016 y la Primera B Nacional 2007/08).",
+    "respuesta_ampliada": "Simbolizan sus títulos oficiales en el fútbol argentino.",
+    "opciones": ["Estrellas doradas por sus conquistas nacionales oficiales (incluida la Copa República 1944)", "Un escudo verde sin letras", "Un dibujo de un pingüino"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de San Martín de Tucumán desde 1909?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: 117 años de carnaval rojo y blanco, mística popular y orgullo del pueblo ciruja».",
+    "respuesta_ampliada": "Desde aquel 2 de noviembre de 1909 hasta hoy, San Martín de Tucumán late con fuerza en todo el norte argentino.",
+    "opciones": ["El Santo de La Ciudadela: carnaval rojo y blanco, mística popular y orgullo ciruja", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió la histórica tarde del 20 de noviembre de 1988 en La Bombonera entre Boca Juniors y San Martín de Tucumán?",
+    "respuesta_resumida": "Recién ascendido desde el Torneo del Interior, San Martín de Tucumán visitó La Bombonera por el Campeonato de Primera División 1988/89; Boca Juniors abrió el marcador a los 11 minutos con gol de Jorge Comas, pero el Santo desplegó un festival ofensivo inolvidable y goleó 6 a 1 con tres goles de Antonio Vidal González y tantos de Jorge López, Dante Unali y Walter Villafañe.",
+    "respuesta_ampliada": "Es la mayor goleada visitante sufrida por Boca Juniors en La Bombonera ante un equipo del interior argentino en toda su historia.",
+    "opciones": ["Remontó el 0-1 inicial para golear 6-1 a Boca Juniors en La Bombonera con triplete de Antonio Vidal González", "Boca Juniors ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hazaña inédita en toda la historia del fútbol argentino protagonizó San Martín de Tucumán en la temporada 1987/88?",
+    "respuesta_resumida": "Comenzó la temporada jugando en la tercera categoría del fútbol argentino (el Torneo del Interior), se consagró campeón regional, accedió directamente al Torneo Dodecagonal de la Primera B Nacional sin haber jugado la temporada regular y derrotó sucesivamente a Quilmes, Huracán y Chaco For Ever (5-1 en la final) para ascender directamente a Primera División en un mismo año calendario.",
+    "respuesta_ampliada": "Ningún otro club argentino pasó de tercera a primera categoría en una sola temporada.",
+    "opciones": ["Ascendió directamente desde la tercera categoría (Torneo del Interior) a Primera División en la misma temporada", "Ascendió por sorteo sin jugar partidos", "Descendió tres categorías en un mes"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó el popular apodo «Los Cirujas» con el que se identifica orgullosamente a los hinchas de San Martín de Tucumán?",
+    "respuesta_resumida": "En la década de 1920, junto a los terrenos del barrio Ciudadela donde el club tenía su cancha funcionaba el antiguo vaciadero municipal de San Miguel de Tucumán; los rivales intentaron burlarse llamando 'cirujas' a los trabajadores del barrio, pero los hinchas santos adoptaron el apodo con orgullo obrero y popular como su bandera eterna.",
+    "respuesta_ampliada": "Hoy 'Cirujas' es uno de los apodos más emblemáticos y populares de todo el fútbol argentino.",
+    "opciones": ["Por la cercanía de su estadio de barrio Ciudadela al antiguo vaciadero municipal en los años 20, adoptado con orgullo popular", "Por el apellido de un delantero escocés", "Por un equipo de médicos cirujanos"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 3 de junio de 2018 en el Estadio La Ciudadela en la final de vuelta del Torneo Reducido entre San Martín de Tucumán y Sarmiento de Junín?",
+    "respuesta_resumida": "San Martín había perdido 1-0 en la ida en Junín y necesitaba ganar por dos goles para ascender; en apenas dos minutos del primer tiempo Lucas Acevedo anotó dos goles de cabeza, Gonzalo Rodríguez marcó el tercero, Claudio Bieler anotó dos goles más (uno de ellos con una definición magistral) y el Santo goleó 5 a 1 desatando el delirio de más de 30.000 hinchas.",
+    "respuesta_ampliada": "Aquella remontada 5-1 es una de las tardes más emocionantes en la historia moderna de La Ciudadela.",
+    "opciones": ["Remontó un 0-1 goleando 5-1 a Sarmiento de Junín ante más de 30.000 hinchas para ascender a Primera División", "Sarmiento ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la semifinal de la Copa General Pedro Pablo Ramírez (Campeonato de la República 1944) entre San Martín de Tucumán y Boca Juniors?",
+    "respuesta_resumida": "En San Miguel de Tucumán, San Martín resistió el poderío del Boca Juniors campeón vigente de Primera División empatando 0 a 0 en el partido principal y eliminándolo en el desempate para clasificar a la final, donde luego derrotó 3-1 a Newell's Old Boys el 3 de marzo de 1945.",
+    "respuesta_ampliada": "Aquella gesta consagró al Santo como el primer club del interior norte en conquistar una copa oficial de AFA.",
+    "opciones": ["Eliminó a Boca Juniors en semifinales y venció 3-1 a Newell's Old Boys en la final de 1945", "Boca Juniors ganó 8-0", "El torneo quedó cancelado"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord nacional estableció el arquero de San Martín de Tucumán Darío Sand entre mayo y agosto de 2024?",
+    "respuesta_resumida": "Mantuvo su arco invicto durante 1.114 minutos consecutivos (más de 12 partidos enteros sin recibir goles) en la Primera Nacional 2024, ingresando en el podio histórico de arqueros con mayor racha de imbatibilidad en todo el fútbol argentino.",
+    "respuesta_ampliada": "Cada partido en La Ciudadela se vivía con ovación cerrada para el capitán Darío Sand.",
+    "opciones": ["1.114 minutos consecutivos con la valla invicta en la Primera Nacional 2024", "Anotó 20 goles de tiro libre", "Jugó como delantero centro"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo doble logró San Martín de Tucumán en La Ciudadela en el Torneo Apertura 1992 bajo la dirección técnica de Ángel Tulio Zof?",
+    "respuesta_resumida": "Con apenas semanas de diferencia en el mismo campeonato, San Martín venció en La Ciudadela tanto a River Plate (1-0 el 6 de septiembre de 1992 con gol de Jorge López) como a Boca Juniors (1-0 el 11 de octubre de 1992 también con gol de Jorge López).",
+    "respuesta_ampliada": "Jorge López quedó grabado en la historia santa como el verdugo de los dos gigantes porteños en un mismo torneo.",
+    "opciones": ["Venció 1-0 tanto a River Plate como a Boca Juniors en La Ciudadela en el Apertura 1992 con goles de Jorge López", "Perdió ambos por 5-0", "Empataron ambos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curiosa racha de ascensos consecutivos protagonizó San Martín de Tucumán entre 2005 y 2008 bajo la conducción de Carlos Roldán?",
+    "respuesta_resumida": "En 2005 militaba en la Liga Tucumana y el Torneo Argentino B; en tres años consecutivos ascendió al Torneo Argentino A (2005), ascendió a la Primera B Nacional (2006) y se consagró campeón de la Primera B Nacional (mayo de 2008) para llegar a Primera División.",
+    "respuesta_ampliada": "Gustavo 'El Ratón' Ibáñez y Pablo Cantero fueron protagonistas de toda esa escalada histórica.",
+    "opciones": ["Logró tres ascensos consecutivos desde la Liga Tucumana hasta Primera División entre 2005 y 2008", "Descendió tres veces seguidas", "Ascendió por invitación"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 14 de diciembre de 2008 en el Cilindro de Avellaneda entre Racing Club y San Martín de Tucumán?",
+    "respuesta_resumida": "En la última fecha del Torneo Apertura 2008, Gustavo 'El Ratón' Ibáñez anotó dos golazos en Avellaneda para darle a San Martín de Tucumán un triunfo histórico 2 a 1 como visitante frente a Racing Club.",
+    "respuesta_ampliada": "En aquella temporada 2008/09 San Martín venció a Racing Club tanto en Avellaneda como en Tucumán.",
+    "opciones": ["Ganó 2-1 en Avellaneda ante Racing Club con doblete de Gustavo 'El Ratón' Ibáñez", "Racing Club ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 26 de mayo de 2008 en La Ciudadela en el partido decisivo entre San Martín de Tucumán y Chacarita Juniors?",
+    "respuesta_resumida": "Ante más de 30.000 hinchas cirujas, San Martín empató 2 a 2 frente a Chacarita Juniors con goles de Mariano Campodónico y Gustavo 'El Ratón' Ibáñez para consagrarse campeón de la Primera B Nacional 2007/08 y regresar a Primera División tras 15 años.",
+    "respuesta_ampliada": "La vuelta olímpica en barrio Ciudadela desató un carnaval interminable en toda la capital tucumana.",
+    "opciones": ["Empató 2-2 frente a Chacarita Juniors con goles de Campodónico e Ibáñez para salir campeón de la B Nacional", "Chacarita ganó 5-0", "Se suspendió por niebla"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Antonio Vidal González sobre la tarde del 6-1 ante Boca Juniors en La Bombonera en noviembre de 1988?",
+    "respuesta_resumida": "Cuando Boca abrió el marcador a los 11 minutos muchos pensaron en una goleada local, pero Antonio Vidal González anotó el empate de inmediato, luego marcó el 2-1 y completó su triplete en el segundo tiempo mientras la hinchada visitante de San Martín cantaba en la tercera bandeja de La Bombonera.",
+    "respuesta_ampliada": "La camiseta que utilizó Antonio Vidal González aquella tarde es una reliquia histórica del fútbol tucumano.",
+    "opciones": ["Anotó tres goles en La Bombonera remontando el gol inicial de Boca Juniors para ganar 6-1", "Erró tres penales", "Jugó como arquero"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 24 de julio de 1988 en Resistencia (Chaco) en la final de vuelta por el ascenso entre Chaco For Ever y San Martín de Tucumán?",
+    "respuesta_resumida": "Tras ganar 1-0 en Tucumán, San Martín goleó 4 a 1 como visitante a Chaco For Ever en Resistencia (goles de Antonio Vidal González, Jorge López, Dante Unali y Walter Villafañe, global 5-1) para concretar el histórico doble ascenso directo a Primera División.",
+    "respuesta_ampliada": "Miles de hinchas tucumanos acompañaron aquella epopeya en territorio chaqueño.",
+    "opciones": ["Goleó 4-1 como visitante a Chaco For Ever (global 5-1) para subir directamente a Primera División", "Chaco For Ever ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en La Ciudadela en septiembre y octubre de 2008 frente a dos clubes grandes porteños?",
+    "respuesta_resumida": "Con un mes de diferencia goleó por idéntico marcador de 3 a 0 tanto a San Lorenzo de Almagro (el 21 de septiembre de 2008) como a Independiente (el 26 de octubre de 2008) en un Estadio La Ciudadela colmado.",
+    "respuesta_ampliada": "La Ciudadela se convirtió en una fortaleza temida por todos los visitantes en Primera División.",
+    "opciones": ["Goleó 3-0 tanto a San Lorenzo como a Independiente en La Ciudadela en 2008", "Perdió ambos por 5-0", "Empataron ambos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió el 5 de marzo de 2011 en el Estadio Monumental José Fierro en el Clásico Tucumano?",
+    "respuesta_resumida": "En condición de visitante por la Primera B Nacional, Gustavo 'El Ratón' Ibáñez anotó el gol del triunfo 1 a 0 de San Martín de Tucumán frente a Atlético Tucumán, desatando el festejo del pueblo ciruja.",
+    "respuesta_ampliada": "Ese gol consolidó aún más la condición de ídolo eterno de Gustavo Ibáñez.",
+    "opciones": ["Ganó 1-0 como visitante en el clásico tucumano con gol de Gustavo 'El Ratón' Ibáñez", "Perdió 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué relación histórica tiene el terreno de La Ciudadela con el General Manuel Belgrano y el General José de San Martín?",
+    "respuesta_resumida": "En 1814 el General Manuel Belgrano mandó edificar en esos terrenos del suroeste tucumano la fortaleza militar 'La Ciudadela' para el Ejército del Norte, lugar donde también asumió el mando y residió el General José de San Martín.",
+    "respuesta_ampliada": "Por eso el club fundado en honor al General San Martín inauguró allí su estadio en 1932 bautizándolo 'La Ciudadela'.",
+    "opciones": ["Fue el fuerte militar construido por Belgrano en 1814 donde residió el General San Martín", "Fue un castillo medieval europeo", "Fue una estación de trenes en la Patagonia"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 26 de junio de 2016 en Catamarca en la final de vuelta del Torneo Federal A entre Unión Aconquija y San Martín de Tucumán?",
+    "respuesta_resumida": "Tras ganar 1-0 en Tucumán, San Martín venció 3 a 2 como visitante en Catamarca (con doblete de Ramón Lentini y gol de Gonzalo Rodríguez, global 4-2) bajo la dirección de Diego Cagna para regresar a la Primera B Nacional.",
+    "respuesta_ampliada": "Más de 6.000 hinchas cirujas viajaron a Catamarca para celebrar aquel ascenso.",
+    "opciones": ["Venció 3-2 como visitante en Catamarca (global 4-2) con doblete de Ramón Lentini", "Perdió 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó Claudio 'El Taca' Bieler en la final de vuelta ante Sarmiento de Junín el 3 de junio de 2018 en La Ciudadela?",
+    "respuesta_resumida": "Anotó dos goles en la goleada 5-1, destacando el quinto tanto con un remate exquisito por encima del arquero que hizo estallar a más de 30.000 personas en La Ciudadela.",
+    "respuesta_ampliada": "Claudio Bieler fue el máximo artillero de aquella campaña de ascenso con 16 goles.",
+    "opciones": ["Anotó un doblete en el 5-1 ante Sarmiento, cerrando la goleada con un golazo por encima del arquero", "Erró tres penales", "Jugó como defensor central"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado partido disputó San Martín de Tucumán en la Copa Argentina 2018 frente a Boca Juniors en Formosa?",
+    "respuesta_resumida": "En los octavos de final de la Copa Argentina 2018 ante más de 15.000 hinchas tucumanos que viajaron a Formosa, San Martín compitió de igual a igual frente a Boca Juniors (cayendo por 2-0 en el tramo final tras haber eliminado previamente a Patronato de Paraná).",
+    "respuesta_ampliada": "La movilización de hinchas santos hacia Formosa fue multitudinaria.",
+    "opciones": ["Disputó los octavos de final de la Copa Argentina 2018 ante Boca Juniors acompañado por 15.000 hinchas en Formosa", "Ganó la Copa Libertadores", "No jugó la Copa Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso récord de convocatoria registró San Martín de Tucumán en la Primera Nacional 2024?",
+    "respuesta_resumida": "Disputó todos sus partidos de local en un Estadio La Ciudadela colmado con cerca de 30.000 espectadores por fecha y movilizó más de 25.000 hinchas en trenes, micros y autos particulares hacia Rosario para la final de noviembre de 2024.",
+    "respuesta_ampliada": "Su poder de convocatoria es uno de los más importantes de todo el interior del país.",
+    "opciones": ["Llenó La Ciudadela con 30.000 hinchas por partido y llevó más de 25.000 a Rosario en 2024", "Jugó siempre a puertas cerradas", "Tuvo 50 espectadores por partido"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 26 de julio de 1992 en Isidro Casanova en la final por el ascenso entre Almirante Brown y San Martín de Tucumán?",
+    "respuesta_resumida": "Tras ganar 1-0 en La Ciudadela, San Martín visitó a Almirante Brown bajo la conducción de Ángel Tulio Zof y empató 1-1 con un gol inolvidable de Ricardo 'El Pollo' Solbes que selló el regreso a Primera División.",
+    "respuesta_ampliada": "Aquel equipo de 1992 logró meses después vencer a Boca Juniors y River Plate en La Ciudadela.",
+    "opciones": ["Empató 1-1 como visitante ante Almirante Brown con gol de Ricardo Solbes para ascender a Primera", "Almirante Brown ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el maestro Ángel Tulio Zof de su paso por San Martín de Tucumán en 1992?",
+    "respuesta_resumida": "Ángel Tulio Zof destacó siempre la pasión incomparable del público en La Ciudadela, señalando que el aliento en barrio Ciudadela era uno de los más impresionantes que había vivido en toda su carrera como entrenador.",
+    "respuesta_ampliada": "El cariño mutuo entre Don Ángel Zof y la hinchada ciruja perduró para siempre.",
+    "opciones": ["Destacó la pasión incomparable de La Ciudadela como una de las más impresionantes de su carrera", "Nunca dirigió en Tucumán", "Dirigió solo un partido amistoso"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró San Martín de Tucumán en la Primera B Nacional 1995/96 en el Clásico Tucumano?",
+    "respuesta_resumida": "Goleó 4 a 1 a Atlético Tucumán en un Estadio La Ciudadela colmado bajo la dirección técnica de Jorge Ginarte.",
+    "respuesta_ampliada": "Es la mayor goleada oficial de San Martín en el Clásico Tucumano en torneos nacionales de AFA.",
+    "opciones": ["Goleada 4-1 frente a Atlético Tucumán en La Ciudadela en 1995", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario histórico mantiene San Martín de Tucumán con las escuelas y comedores del barrio Ciudadela?",
+    "respuesta_resumida": "A través de su área social y las agrupaciones de hinchas cirujas realiza campañas solidarias permanentes, apoyo escolar y asistencia comunitaria en barrio Ciudadela y San Miguel de Tucumán.",
+    "respuesta_ampliada": "El lazo entre el club y su barrio de origen es indisoluble desde 1909.",
+    "opciones": ["Campañas solidarias permanentes y apoyo comunitario en barrio Ciudadela", "Cerró sus puertas a la comunidad", "Se mudó fuera de Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord único de pertenencia ostenta Jacinto Eusebio Roldán en la historia de San Martín de Tucumán?",
+    "respuesta_resumida": "Disputó más de 400 partidos oficiales entre Liga Tucumana y Campeonatos Nacionales defendiendo exclusivamente la camiseta roja y blanca durante más de quince años, siendo capitán y goleador histórico.",
+    "respuesta_ampliada": "Jacinto Roldán es sinónimo absoluto de amor por los colores del Santo.",
+    "opciones": ["Más de 400 partidos oficiales defendiendo exclusivamente la camiseta roja y blanca", "Jugó solo un partido en 1920", "Nunca jugó en La Ciudadela"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza la epopeya popular de San Martín de Tucumán en el fútbol argentino?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: del doble ascenso imposible y el 6-1 en La Bombonera al carnaval eterno del pueblo ciruja».",
+    "respuesta_ampliada": "Una historia única de fervor popular y hazañas inolvidables.",
+    "opciones": ["El Santo de La Ciudadela: doble ascenso imposible, 6-1 en La Bombonera y carnaval ciruja", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero tucumano formado en las divisiones inferiores de San Martín de Tucumán fue héroe del ascenso a Primera División en 1992 y jugó luego en el fútbol europeo y en la Selección Argentina juvenil?",
+    "respuesta_resumida": "Ricardo 'El Pollo' Solbes (surgido de las divisiones inferiores de La Ciudadela, anotó el gol decisivo ante Almirante Brown en julio de 1992 antes de emigrar al fútbol europeo).",
+    "respuesta_ampliada": "Ricardo Solbes es uno de los talentos ofensivos más recordados surgidos de la cantera santa.",
+    "opciones": ["Ricardo Solbes", "Gabriel Batistuta", "Hernán Crespo"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué extremo tucumano formado íntegramente en las divisiones inferiores de San Martín de Tucumán disputó más de 200 partidos oficiales en el club logrando los ascensos de 2016 y 2018?",
+    "respuesta_resumida": "Gonzalo 'Turbo' Rodríguez.",
+    "respuesta_ampliada": "Formado en el Complejo Polideportivo Natalio Mirkin, Gonzalo Rodríguez es referente moderno surgido de la cantera ciruja.",
+    "opciones": ["Gonzalo 'Turbo' Rodríguez", "Gustavo Ibáñez", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista zurdo argentino con brillante carrera en Valencia de España, Spartak Moscú y la Selección Argentina vistió la camiseta de San Martín de Tucumán en dos ciclos (2018-2019 y 2021-2022)?",
+    "respuesta_resumida": "Alberto Facundo 'Tino' Costa.",
+    "respuesta_ampliada": "Tino Costa aportó su experiencia en la Selección Mayor Argentina y en la UEFA Champions League defendiendo los colores de San Martín.",
+    "opciones": ["Alberto 'Tino' Costa", "Ángel Di María", "Javier Pastore"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista paraguayo mundialista con la Selección Nacional de Paraguay en Alemania 2006 jugó en San Martín de Tucumán en la Primera División 2008/09?",
+    "respuesta_resumida": "Jorge Daniel Núñez.",
+    "respuesta_ampliada": "Jorge Núñez disputó el Mundial de Alemania 2006 con Paraguay antes de vestir la camiseta roja y blanca en La Ciudadela.",
+    "opciones": ["Jorge Daniel Núñez", "Roque Santa Cruz", "Carlos Gamarra"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero y volante ofensivo chileno internacional con la Selección Nacional de Chile jugó en San Martín de Tucumán en 2009 anotando goles decisivos en Primera División?",
+    "respuesta_resumida": "Cristián Eduardo Canío.",
+    "respuesta_ampliada": "Cristián Canío fue convocado a la Selección Chilena tras su destacada trayectoria en Sudamérica y dejó un grato recuerdo en Tucumán.",
+    "opciones": ["Cristián Canío", "Arturo Vidal", "Alexis Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero tucumano formado en San Martín de Tucumán fue figura del equipo en los años 80 antes de pasar a Vélez Sarsfield, el fútbol mexicano y ser convocado a la Selección Argentina?",
+    "respuesta_resumida": "José Humberto Noriega (junto a Armando 'El Negro' Quinteros, referente histórico formado en La Ciudadela).",
+    "respuesta_ampliada": "José Humberto Noriega representó con brillo el semillero tucumano en Primera División.",
+    "opciones": ["José Humberto Noriega y Armando Quinteros", "Luis Miguel Rodríguez", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central campeón de América con San Lorenzo de Almagro y mundialista jugó en San Martín de Tucumán en la temporada 2019/20?",
+    "respuesta_resumida": "Juan Ignacio 'El Pichi' Mercier.",
+    "respuesta_ampliada": "Juan Mercier fue capitán y referente del equipo que lideró cómodamente la Primera Nacional 2019/20.",
+    "opciones": ["Juan Ignacio Mercier", "Fernando Gago", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué lateral derecho formado en San Lorenzo y consolidado en San Martín de Tucumán entre 2018 y 2020 dio el salto al fútbol europeo (Dnipro de Ucrania y Primera División de Grecia)?",
+    "respuesta_resumida": "Emiliano Purita (junto a Matías García, extremo formado en Gimnasia y consolidado en San Martín antes de jugar en Primera División de México).",
+    "respuesta_ampliada": "Emiliano Purita y Matías García fueron pilares del ascenso a Primera División de junio de 2018.",
+    "opciones": ["Emiliano Purita y Matías García", "Javier Zanetti", "Pablo Zabaleta"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo colombiano con experiencia internacional jugó en San Martín de Tucumán en la temporada 2018/19?",
+    "respuesta_resumida": "Fabián Espíndola (argentino multicampeón internacional en la MLS) y Yeimar Gómez Andrade / Álvaro Brun (uruguayo capitán en 2021).",
+    "respuesta_ampliada": "Aportaron experiencia internacional en el plantel santo.",
+    "opciones": ["Fabián Espíndola y Álvaro Brun", "Radamel Falcao", "James Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven mediocampista tucumano formado en las divisiones inferiores de San Martín de Tucumán debutó en Primera en los años 2020 destacándose en el Complejo Natalio Mirkin?",
+    "respuesta_resumida": "Ulises Vera (mediocampista formado íntegramente en San Martín de Tucumán, referente juvenil en la Primera Nacional 2024) y Nicolás Moreno (delantero formado en el club).",
+    "respuesta_ampliada": "El semillero del Complejo Natalio Mirkin nutre constantemente al plantel profesional.",
+    "opciones": ["Ulises Vera y Nicolás Moreno", "Alejandro Garnacho", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario arquero mundialista con la Selección Argentina en Suecia 1958 jugó en el fútbol tucumano enfrentando y compartiendo cancha con las glorias de San Martín?",
+    "respuesta_resumida": "Julio Elías Musimessi (y en el banco de San Martín dirigió el arquero mundialista en Chile 1962 Rogelio Domínguez / Vicente Cayetano Rodríguez, ayudante campeón mundial en Argentina 1978).",
+    "respuesta_ampliada": "Grandes figuras mundialistas pasaron por la historia técnica y deportiva del Santo.",
+    "opciones": ["Vicente Cayetano Rodríguez y Pedro Monzón", "Ubaldo Fillol", "Emiliano Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador campeón mundial Sub-20 con la Selección Argentina en Países Bajos 2005 (con Lionel Messi como figura) dirigió a San Martín de Tucumán en la Primera B Nacional 2009/10?",
+    "respuesta_resumida": "Francisco 'Pancho' Ferraro.",
+    "respuesta_ampliada": "Francisco Ferraro dirigió al Santo en La Ciudadela aportando toda su experiencia en selecciones nacionales.",
+    "opciones": ["Francisco Ferraro", "José Pekerman", "Lionel Scaloni"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor subcampeón mundial con la Selección Argentina en Italia 1990 dirigió a San Martín de Tucumán en 2012?",
+    "respuesta_resumida": "Pedro Damián Monzón.",
+    "respuesta_ampliada": "Pedro Monzón condujo al equipo santo en 2012 con su característico temperamento ganador.",
+    "opciones": ["Pedro Monzón", "Oscar Ruggeri", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de San Martín de Tucumán fue capitán y emblema de los tres ascensos consecutivos entre 2005 y 2008?",
+    "respuesta_resumida": "Pablo Cantero.",
+    "respuesta_ampliada": "Pablo Cantero lideró dentro de la cancha la escalada histórica desde la Liga Tucumana hasta Primera División.",
+    "opciones": ["Pablo Cantero", "Jacinto Roldán", "Gustavo Ibáñez"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué leyenda tucumana formada en el club disputó más de 400 partidos oficiales en San Martín de Tucumán siendo referente de los Campeonatos Nacionales de los años 70 y 80?",
+    "respuesta_resumida": "Jacinto Eusebio Roldán.",
+    "respuesta_ampliada": "Jacinto Roldán es el símbolo máximo de fidelidad futbolística surgido de La Ciudadela.",
+    "opciones": ["Jacinto Eusebio Roldán", "Antonio Vidal González", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero con paso por la Selección Nacional de Ecuador jugó y fue goleador histórico del ascenso de San Martín de Tucumán en junio de 2018?",
+    "respuesta_resumida": "Claudio Daniel 'El Taca' Bieler (nacionalizado ecuatoriano e internacional con la Selección de Ecuador tras ganar la Copa Libertadores con Liga de Quito, anotó 16 goles en el ascenso de San Martín en 2018).",
+    "respuesta_ampliada": "Claudio Bieler dejó una huella imborrable en La Ciudadela.",
+    "opciones": ["Claudio Bieler", "Enner Valencia", "Antonio Valencia"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en las divisiones inferiores de San Martín de Tucumán fue capitán del histórico ascenso de 1988 y del 6-1 en La Bombonera?",
+    "respuesta_resumida": "Pedro Pablo 'El Negro' Robles.",
+    "respuesta_ampliada": "Pedro Robles representó el orgullo de la cantera tucumana en la mayor hazaña moderna del club.",
+    "opciones": ["Pedro Pablo Robles", "Lucas Acevedo", "Juan Monge"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero argentino formado en el fútbol del interior se convirtió en récord nacional de valla invicta (1.114 minutos) defendiendo el arco de San Martín de Tucumán en 2024?",
+    "respuesta_resumida": "Darío Sand.",
+    "respuesta_ampliada": "Darío Sand es capitán y figura moderna de La Ciudadela.",
+    "opciones": ["Darío Sand", "Germán Caffa", "Ignacio Arce"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista tucumano apodado 'El Nene' brilló en San Martín de Tucumán en los años 80 y 90 siendo emblema del ascenso de 1992?",
+    "respuesta_resumida": "Juan Carlos 'El Nene' Díaz.",
+    "respuesta_ampliada": "Juan Carlos Díaz es recordado como uno de los volantes más talentosos de la historia del club.",
+    "opciones": ["Juan Carlos 'El Nene' Díaz", "Jacinto Roldán", "Gustavo Ibáñez"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué máximo ídolo moderno de San Martín de Tucumán (más de 310 partidos y más de 90 goles oficiales) surgió de la localidad tucumana de San Pablo?",
+    "respuesta_resumida": "Gustavo 'El Ratón' Ibáñez.",
+    "respuesta_ampliada": "Gustavo Ibáñez es sinónimo eterno de los ascensos y triunfos clásicos del siglo XXI.",
+    "opciones": ["Gustavo 'El Ratón' Ibáñez", "Antonio Vidal González", "Claudio Bieler"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero consolidado en San Martín de Tucumán en 2019/20 brilló luego en la Copa Libertadores y en Primera División de Argentina, Colombia y Chile?",
+    "respuesta_resumida": "Luciano Daniel Pons.",
+    "respuesta_ampliada": "Luciano Pons alcanzó su explosión goleadora en La Ciudadela bajo la conducción de Gómez y Orsi.",
+    "opciones": ["Luciano Pons", "Ramón Lentini", "Mariano Campodónico"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de San Martín de Tucumán?",
+    "respuesta_resumida": "En el Complejo Polideportivo 'Natalio Mirkin' (ubicado en Cebil Redondo, departamento Yerba Buena, Gran San Miguel de Tucumán).",
+    "respuesta_ampliada": "Allí entrenan el plantel profesional y todas las divisiones juveniles del Santo.",
+    "opciones": ["Complejo Polideportivo Natalio Mirkin (Cebil Redondo, Yerba Buena)", "Complejo José Salmoiraghi", "Estancia Chica (La Plata)"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo uruguayo y mediocampista ofensivo fueron figuras de la histórica campaña de 81 puntos en la Primera Nacional 2024?",
+    "respuesta_resumida": "Junior Arias (goleador del equipo en 2024) y Juan Cuevas.",
+    "respuesta_ampliada": "Lideraron el ataque de uno de los equipos más ganadores en fase regular de la historia de la categoría.",
+    "opciones": ["Junior Arias y Juan Cuevas", "Luis Suárez y Edinson Cavani", "Diego Forlán y Sebastián Abreu"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero correntino quedó grabado en la memoria nacional por anotar tres goles en el 6-1 frente a Boca Juniors en La Bombonera en noviembre de 1988?",
+    "respuesta_resumida": "Antonio Vidal González.",
+    "respuesta_ampliada": "Su hat-trick en La Bombonera es una de las mayores actuaciones individuales en la historia de los clubes del interior argentino.",
+    "opciones": ["Antonio Vidal González", "Gabriel Batistuta", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar del Club Atlético San Martín de Tucumán en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Santo de La Ciudadela: 117 años de pasión popular roja y blanca, vencedor en La Bombonera y orgullo eterno del pueblo ciruja».",
+    "respuesta_ampliada": "Desde aquel 2 de noviembre de 1909 hasta hoy, San Martín de Tucumán representa el alma popular del norte argentino.",
+    "opciones": ["El Santo de La Ciudadela: pasión popular roja y blanca, vencedor en La Bombonera y orgullo ciruja", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]

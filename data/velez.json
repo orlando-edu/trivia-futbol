@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Vélez Sarsfield?",
+    "respuesta_resumida": "El 1 de enero de 1910.",
+    "respuesta_ampliada": "Fundado en el barrio porteño de Floresta (y radicado luego definitivamente en Liniers), nació el 1 de enero de 1910 bajo la denominación inicial de 'Club Atlético Argentinos de Vélez Sarsfield', tomando su nombre de la antigua estación ferroviaria 'Vélez Sarsfield' (actual estación Floresta) del Ferrocarril Oeste.",
+    "opciones": ["1 de enero de 1910", "25 de mayo de 1901", "15 de agosto de 1904"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Vélez Sarsfield en enero de 1910?",
+    "respuesta_resumida": "Luis Barredo.",
+    "respuesta_ampliada": "Junto a jóvenes fundadores como Nicolás Marín Moreno, Martín Portillo y Julio Guglielmone, Luis Barredo presidió la primera comisión directiva reunida tras refugiarse de una tormenta de verano en el túnel de la estación Vélez Sarsfield.",
+    "opciones": ["Luis Barredo", "José Amalfitani", "Carlos Bianchi"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'El Fortín' con el que se identifica a Vélez Sarsfield en el fútbol argentino?",
+    "respuesta_resumida": "Fue acuñado en 1932 por el diario porteño 'Crítica', que calificó a su antigua cancha de Villa Luro como 'El Fortín' debido a su invulnerabilidad como local (donde mantuvo un invicto de más de dos años frente a todos los clubes grandes).",
+    "respuesta_ampliada": "Desde 1932 el apodo 'El Fortín' y 'Fortineros' quedó grabado como sello eterno del club de Liniers.",
+    "opciones": ["Acuñado por el diario Crítica en 1932 por su invulnerabilidad como local en Villa Luro", "Porque fue construido sobre una fortaleza militar española del siglo XVI", "Por el apellido de un delantero uruguayo"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo surgió el icónico diseño de la camiseta titular de Vélez Sarsfield (blanca con una 'V' azul francia en el pecho)?",
+    "respuesta_resumida": "Fue adoptado definitivamente en 1933 cuando un comerciante ofreció al club un lote de camisetas blancas con una 'V' azul en el pecho (confeccionadas originalmente para un equipo de rugby), reemplazando las camisetas tricolores (verde, rojo y blanco) usadas en homenaje a la colectividad italiana en los años 10 y 20.",
+    "respuesta_ampliada": "La 'V' azulada en el pecho se convirtió en uno de los diseños más icónicos y reconocibles del fútbol mundial.",
+    "opciones": ["Adoptada en 1933 tras usar previamente camisetas tricolores (verde, rojo y blanco)", "Por regalo de un club escocés en 1880", "Porque era el uniforme de la Marina Real"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario dirigente presidió Vélez Sarsfield durante casi tres décadas (entre 1923-1925 y 1941-1969), reconstruyendo el club tras el descenso de 1940 y edificando el estadio que lleva su nombre?",
+    "respuesta_resumida": "Don José 'Pepe' Amalfitani.",
+    "respuesta_ampliada": "Considerado el máximo dirigente modelo de la historia del fútbol argentino (en cuyo honor el Día del Dirigente Deportivo en Argentina se celebra el 14 de mayo, fecha de su fallecimiento en 1969), Don Pepe Amalfitani hipotecó sus bienes personales para salvar a Vélez y levantar el Estadio José Amalfitani.",
+    "opciones": ["Don José Amalfitani", "Antonio Vespucio Liberti", "Alberto J. Armando"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Vélez Sarsfield su monumental estadio de cemento en el barrio porteño de Liniers?",
+    "respuesta_resumida": "El 22 de abril de 1951 (Estadio José Amalfitani).",
+    "respuesta_ampliada": "Ubicado en Avenida Juan B. Justo 9200 (Liniers), fue sede de la Copa Mundial de la FIFA Argentina 1978, de Los Pumas y escenario de las máximas glorias del Fortín.",
+    "opciones": ["22 de abril de 1951", "1 de enero de 1910", "1 de diciembre de 1994"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año ascendió Vélez Sarsfield por primera vez a la Primera División del fútbol argentino?",
+    "respuesta_resumida": "En 1919 (consagrándose subcampeón de Primera División en su debut oficial en la máxima categoría en 1919 y siendo en 1931 uno de los 18 clubes fundadores del profesionalismo).",
+    "respuesta_ampliada": "En 1943 regresó rápidamente a Primera División tras ganar el campeonato de Segunda División y permaneció ininterrumpidamente en la máxima categoría hasta hoy.",
+    "opciones": ["1919", "1951", "1968"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál fue el primer campeonato oficial de Primera División conquistado por Vélez Sarsfield en su historia?",
+    "respuesta_resumida": "El Campeonato Nacional de 1968 (venciendo 4-2 a Racing Club en el triangular final disputado en diciembre de 1968 bajo la dirección técnica de Manuel Giúdice).",
+    "respuesta_ampliada": "Con figuras como Carlos Bianchi, Daniel Willington, José Solórzano, Omar Wehbe y Miguel Ángel Marín, Vélez se convirtió en el primer club fuera de los cinco grandes en ganar un campeonato de liga en el profesionalismo.",
+    "opciones": ["Campeonato Nacional 1968", "Torneo Clausura 1993", "Copa Libertadores 1994"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha conquistó Vélez Sarsfield la Copa Libertadores de América por primera vez en su historia?",
+    "respuesta_resumida": "El 31 de agosto de 1994 (venciendo por penales 5-3 al São Paulo FC bicampeón vigente en el Estadio Morumbí de Brasil bajo la dirección técnica de Carlos Bianchi).",
+    "respuesta_ampliada": "Tras ganar 1-0 en Liniers con gol de Omar Asad y caer 1-0 en Brasil, José Luis Chilavert atajó el penal decisivo a Palhinha y Roberto Pompei convirtió el penal de la gloria.",
+    "opciones": ["31 de agosto de 1994 (Copa Libertadores 1994)", "1 de diciembre de 1994 (Copa Intercontinental)", "29 de diciembre de 1968"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica conquista mundial obtuvo Vélez Sarsfield el 1 de diciembre de 1994 en el Estadio Nacional de Tokio (Japón)?",
+    "respuesta_resumida": "La Copa Intercontinental 1994, venciendo 2 a 0 al poderoso AC Milan de Fabio Capello, Franco Baresi y Paolo Maldini (con goles de Roberto Trotta de penal y Omar 'El Turco' Asad).",
+    "respuesta_ampliada": "Dirigido por Carlos Bianchi y con José Luis Chilavert como figura en el arco, Vélez se consagró campeón del mundo de clubes en Tokio.",
+    "opciones": ["Copa Intercontinental 1994 venciendo 2-0 al AC Milan en Tokio", "Copa Intercontinental 1986 ante Steaua Bucarest", "Mundial de Clubes 2000 ante Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Vélez Sarsfield en toda la era profesional con 206 goles oficiales?",
+    "respuesta_resumida": "Carlos Bianchi ('El Virrey', autor de 206 goles oficiales en 324 partidos en dos ciclos: 1967-1973 y 1980-1984).",
+    "respuesta_ampliada": "Máximo ídolo tanto como goleador como director técnico campeón de América y del Mundo, Carlos Bianchi tiene una estatua de bronce en el estadio del club.",
+    "opciones": ["Carlos Bianchi (206 goles oficiales)", "José Luis Chilavert (48 goles)", "Lucas Pratto (50 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Vélez Sarsfield con 457 presencias?",
+    "respuesta_resumida": "Fabián Alberto 'Poroto' Cubero (457 partidos oficiales entre 1996 y 2019, seguido por Pedro Larraquy con 455 presencias).",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Liniers, Fabián Cubero conquistó 7 títulos oficiales con el Fortín y es símbolo eterno de fidelidad.",
+    "opciones": ["Fabián Cubero (457 partidos)", "Pedro Larraquy (455 partidos)", "José Luis Chilavert (347 partidos)"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de máxima categoría (nacionales e internacionales) conquistó Vélez Sarsfield en toda su historia?",
+    "respuesta_resumida": "17 títulos oficiales de máxima categoría (12 títulos nacionales oficiales de AFA —11 ligas de Primera División y 1 Supercopa Argentina— y 5 copas internacionales oficiales de CONMEBOL/FIFA: Copa Libertadores 1994, Copa Intercontinental 1994, Copa Interamericana 1996, Supercopa Sudamericana 1996 y Recopa Sudamericana 1997).",
+    "respuesta_ampliada": "Ese palmarés sitúa a Vélez Sarsfield como el sexto club más ganador de la historia del fútbol argentino.",
+    "opciones": ["17 títulos oficiales de máxima categoría (12 nacionales y 5 internacionales)", "2 títulos en toda su historia", "35 títulos nacionales"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el moderno predio de entrenamiento y formación juvenil de Vélez Sarsfield ubicado en Parque Leloir (Ituzaingó)?",
+    "respuesta_resumida": "Villa Olímpica 'Raúl Héctor Gámez' (ubicada en Parque Leloir, partido de Ituzaingó, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Inaugurada en 1998 con instalaciones de élite hotelera, médica y deportiva, la Villa Olímpica es modelo en toda Sudamérica.",
+    "opciones": ["Villa Olímpica 'Raúl Héctor Gámez' (Parque Leloir)", "Estancia Chica", "Predio Casasol"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón del mundo con la Selección Argentina en Qatar 2022 y bicampeón de América (2021 y 2024) se formó íntegramente en las divisiones inferiores de Vélez Sarsfield?",
+    "respuesta_resumida": "Nicolás Hernán Gonzalo Otamendi y Thiago Ezequiel Almada (ambos surgidos íntegramente de la cantera de Vélez Sarsfield y campeones mundiales en Qatar 2022).",
+    "respuesta_ampliada": "Tanto Nicolás Otamendi (campeón del Clausura 2009 con Vélez) como Thiago Almada (debutante en Liniers en 2018) llevaron el sello de la Fábrica de Liniers a la gloria mundial.",
+    "opciones": ["Nicolás Otamendi y Thiago Almada", "Enzo Fernández y Julián Álvarez", "Alexis Mac Allister y Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro campeón del mundo con la Selección Argentina en México 1986 se formó íntegramente en Vélez Sarsfield?",
+    "respuesta_resumida": "Diego Simeone (surgido de Vélez Sarsfield, debutó en 1987 y fue bicampeón de América 1991-1993) y José Luis 'Tata' Brown / Nery Pumpido (jugaron en el club), mientras que en el Mundial de 1978 se formó en Vélez el lateral derecho campeón del mundo Jorge Mario Olguín y en 1986 el defensor formado en Liniers José Luis Cuciuffo.",
+    "respuesta_ampliada": "José Luis Cuciuffo (campeón mundial 1986) y Jorge Olguín (campeón mundial 1978) surgieron o se consolidaron en Vélez Sarsfield.",
+    "opciones": ["José Luis Cuciuffo y Jorge Olguín (junto a Diego Simeone en la cantera)", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el clásico rival barrial histórico de Vélez Sarsfield en el denominado 'Clásico del Oeste'?",
+    "respuesta_resumida": "El Club Ferro Carril Oeste (de Caballito).",
+    "respuesta_ampliada": "Durante las décadas de 1970, 1980 y 1990, Vélez Sarsfield y Ferro Carril Oeste protagonizaron uno de los clásicos más tradicionales y convocantes de la Ciudad de Buenos Aires.",
+    "opciones": ["Club Ferro Carril Oeste", "Newell's Old Boys", "Lanús"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué institución educativa propia funciona dentro del complejo polideportivo de Vélez Sarsfield en Liniers?",
+    "respuesta_resumida": "El Instituto Dr. Dalmacio Vélez Sarsfield (que abarca Jardín de Infantes, Escuela Primaria, Secundaria y nivel Terciario/Universitario dentro del predio del club en Liniers).",
+    "respuesta_ampliada": "Vélez Sarsfield fue pionero en Argentina en integrar educación formal completa dentro de un club deportivo.",
+    "opciones": ["Instituto Dr. Dalmacio Vélez Sarsfield", "Colegio Nacional de Buenos Aires", "Universidad Nacional de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeonato oficial de Primera División conquistó Vélez Sarsfield en diciembre de 2024 bajo la dirección técnica de Gustavo Quinteros?",
+    "respuesta_resumida": "La Liga Profesional de Fútbol 2024 (consagrándose campeón el 15 de diciembre de 2024 venciendo 2-0 a Huracán en el Estadio José Amalfitani con goles de Claudio Aquino y Damián Fernández).",
+    "respuesta_ampliada": "Con un plantel joven repleto de futbolistas formados en la Villa Olímpica (Thiago Fernández, Valentín Gómez, Christian Ordóñez, Francisco Pizzini, Braian Romero y Claudio Aquino), Vélez sumó su undécimo título liguero.",
+    "opciones": ["Liga Profesional de Fútbol 2024 (venciendo 2-0 a Huracán en Liniers)", "Copa Libertadores 2024", "Copa Sudamericana 2024"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario arquero paraguayo goleador fue el emblema y capitán de la era dorada internacional de Vélez Sarsfield en los años 90?",
+    "respuesta_resumida": "José Luis Félix Chilavert (anotó 48 goles oficiales con la camiseta de Vélez Sarsfield entre tiros libres y penales, y conquistó 9 títulos oficiales con el club).",
+    "respuesta_ampliada": "Elegido tres veces Mejor Arquero del Mundo por la IFFHS jugando en Vélez Sarsfield, José Luis Chilavert revolucionó el puesto bajo los tres palos.",
+    "opciones": ["José Luis Chilavert", "Ubaldo Fillol", "Hugo Gatti"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón de la Copa Sudamericana 1996 y Recopa Sudamericana 1997 dirigió a Vélez Sarsfield tras la salida de Carlos Bianchi?",
+    "respuesta_resumida": "Osvaldo Piazza (quien conquistó la Supercopa Sudamericana 1996 de manera invicta, la Recopa Sudamericana 1997 en Kobe frente a River Plate y el Torneo Clausura 1996).",
+    "respuesta_ampliada": "Osvaldo Piazza prolongó la cosecha dorada internacional y nacional de Vélez en 1996 y 1997.",
+    "opciones": ["Osvaldo Piazza", "Marcelo Bielsa", "Ricardo Gareca"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué director técnico condujo a Vélez Sarsfield entre 2009 y 2013 conquistando cuatro títulos oficiales de Primera División (Clausura 2009, Clausura 2011, Inicial 2012 y Campeonato 2012/13)?",
+    "respuesta_resumida": "Ricardo Alberto 'El Tigre' Gareca.",
+    "respuesta_ampliada": "Con un fútbol ofensivo inolvidable liderado por Maxi Moralez, Juan Manuel Martínez, Santiago Silva, Nicolás Otamendi, Augusto Fernández, Lucas Pratto y Mauro Zárate, Ricardo Gareca marcó otra era dorada en Liniers.",
+    "opciones": ["Ricardo Gareca", "Carlos Bianchi", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro prestigioso entrenador mundial conquistó el Torneo Clausura 1998 con Vélez Sarsfield?",
+    "respuesta_resumida": "Marcelo Alberto Bielsa.",
+    "respuesta_ampliada": "Bajo la conducción de Marcelo Bielsa en 1998, Vélez ganó el Clausura 1998 desplegando una intensidad y juego ofensivo admirados en todo el continente.",
+    "opciones": ["Marcelo Bielsa", "Jorge Sampaoli", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro deporte federado de élite además del fútbol tiene una historia gloriosa en Vélez Sarsfield?",
+    "respuesta_resumida": "El vóley femenino y masculino ('Las Fortineras' y los caballeros, múltiples campeones metropolitanos, nacionales y sudamericanos) y el básquetbol.",
+    "respuesta_ampliada": "El polideportivo de Liniers es una de las estructuras deportivas y sociales más completas de América Latina.",
+    "opciones": ["Vóley masculino y femenino (múltiples campeones nacionales y sudamericanos) y básquetbol", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el lugar de Vélez Sarsfield en la historia del fútbol argentino y mundial?",
+    "respuesta_resumida": "«El Primer Campeón: campeón de América y del Mundo en Tokio, institución modelo y escuela de fútbol en Liniers».",
+    "respuesta_ampliada": "Con 116 años de historia desde aquel 1 de enero de 1910, Vélez Sarsfield es orgullo del fútbol argentino.",
+    "opciones": ["El Primer Campeón: campeón de América y del Mundo en Tokio e institución modelo", "El club más joven de la Patagonia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuáles son los 11 campeonatos oficiales de Primera División (ligas de AFA) conquistados por Vélez Sarsfield en su historia?",
+    "respuesta_resumida": "Campeonato Nacional 1968, Torneo Clausura 1993, Torneo Apertura 1995, Torneo Clausura 1996, Torneo Clausura 1998, Torneo Clausura 2005, Torneo Clausura 2009, Torneo Clausura 2011, Torneo Inicial 2012, Campeonato de Primera División 2012/13 y Liga Profesional 2024.",
+    "respuesta_ampliada": "A estas 11 ligas de Primera División se suman la Supercopa Argentina 2013 (ganada en enero de 2014 ante Arsenal) y 5 títulos internacionales oficiales (Copa Libertadores 1994, Copa Intercontinental 1994, Copa Interamericana 1996, Supercopa Sudamericana 1996 y Recopa Sudamericana 1997).",
+    "opciones": ["Nacional 1968, Clausura 93, Apertura 95, Clausura 96, Clausura 98, Clausura 05, Clausura 09, Clausura 11, Inicial 12, Campeonato 12/13 y Liga Profesional 2024", "1 solo campeonato en 1910", "35 ligas de Primera División"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield el Campeonato Nacional de 1968, el primer título de Primera División de su historia?",
+    "respuesta_resumida": "Empató el primer puesto con River Plate y Racing Club, disputó un triangular final en el Estadio Gasómetro y el 29 de diciembre de 1968 venció 4-2 a Racing Club (goles de José Solórzano y triplete de Omar Wehbe) consagrándose campeón por diferencia de gol.",
+    "respuesta_ampliada": "Bajo la conducción de Manuel Giúdice, Vélez se convirtió en el primer club fuera de los cinco grandes en conquistar un torneo de Primera División en el profesionalismo.",
+    "opciones": ["Venció 4-2 a Racing Club en el triangular final con triplete de Omar Wehbe", "Ganó por penales en Córdoba", "Salió campeón por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield el Torneo Clausura 1993 bajo la dirección técnica de Carlos Bianchi?",
+    "respuesta_resumida": "Se consagró campeón el 8 de junio de 1993 tras empatar 1-1 como visitante frente a Estudiantes de La Plata en 1 y 57 con aquel recordado gol de penal de José Luis Chilavert.",
+    "respuesta_ampliada": "Ese título cortó una sequía de 25 años sin vueltas olímpicas y clasificó a Vélez a la Copa Libertadores 1994 que terminaría conquistando.",
+    "opciones": ["Empató 1-1 ante Estudiantes en La Plata con gol de penal de José Luis Chilavert", "Goleó 5-0 a Boca Juniors en La Bombonera", "Ganó por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield el bicampeonato de Primera División ganando el Torneo Apertura 1995 y el Torneo Clausura 1996?",
+    "respuesta_resumida": "Ganó el Apertura 1995 venciendo 3-0 como visitante a Independiente en Avellaneda (goles de Roberto Trotta, Patricio Camps y José Basualdo) bajo la conducción de Carlos Bianchi, y en agosto de 1996 conquistó el Clausura 1996 tras empatar 0-0 con Independiente en Liniers bajo la dirección de Osvaldo Piazza.",
+    "respuesta_ampliada": "En ese bicampeonato 1995/96 José Luis Chilavert anotó además su mítico gol de tiro libre desde mitad de cancha frente a River Plate.",
+    "opciones": ["Venció 3-0 a Independiente en Avellaneda (Apertura 95) y empató 0-0 en Liniers (Clausura 96)", "Ganó ambos torneos por escritorio", "Se definió por penales en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Vélez Sarsfield el Torneo Clausura 2005 bajo la conducción de Miguel Ángel Russo?",
+    "respuesta_resumida": "Sumó 39 puntos en 19 fechas y se consagró campeón el 26 de junio de 2005 venciendo 3-0 a Estudiantes de La Plata en el Estadio José Amalfitani con goles de Fabián Cubero, Rolando Zárate y Lucas Castromán.",
+    "respuesta_ampliada": "Con figuras como Gastón Sessa, Fabricio Fuentes, Leandro Somoza, Jonás Gutiérrez, Leandro Gracián, Rolando Zárate y Lucas Castromán, el Fortín celebró su sexto título local.",
+    "opciones": ["Venció 3-0 a Estudiantes en Liniers con goles de Cubero, Rolando Zárate y Castromán", "Ganó por penales en Rosario", "Empató 0-0 en Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo se definió la recordada 'Final' del Torneo Clausura 2009 entre Vélez Sarsfield y Huracán en Liniers?",
+    "respuesta_resumida": "El 5 de julio de 2009 ambos llegaron a la última fecha peleando el título en el Estadio José Amalfitani; bajo una tormenta histórica y tras haber atajado Gastón Monzón un penal a Rodrigo López, Maximiliano Moralez anotó el gol decisivo a los 83 minutos para darle el triunfo 1-0 y el campeonato al equipo de Ricardo Gareca.",
+    "respuesta_ampliada": "Aquel encuentro del 5 de julio de 2009 es una de las definiciones más dramáticas de toda la historia del fútbol argentino.",
+    "opciones": ["Triunfo 1-0 en Liniers ante Huracán con gol de Maximiliano Moralez a los 83 minutos", "Goleada 5-0", "Definición por penales"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield la Superfinal del Campeonato de Primera División 2012/13 frente a Newell's Old Boys en Mendoza?",
+    "respuesta_resumida": "En la final entre los campeones de la temporada disputada el 29 de junio de 2013 en el Estadio Malvinas Argentinas de Mendoza, Vélez venció 1 a 0 al Newell's de Gerardo Martino con gol de Lucas Pratto y un penal atajado por Sebastián Sosa a Ignacio Scocco.",
+    "respuesta_ampliada": "Con ese triunfo el ciclo de Ricardo Gareca alcanzó su cuarto título oficial en Vélez Sarsfield.",
+    "opciones": ["Venció 1-0 a Newell's en Mendoza con gol de Lucas Pratto y penal atajado por Sebastián Sosa", "Ganó 4-0 en Rosario", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield la Supercopa Argentina 2013 en enero de 2014?",
+    "respuesta_resumida": "Venció 1 a 0 a Arsenal de Sarandí (campeón de la Copa Argentina) el 31 de enero de 2014 en el Estadio Juan Gilberto Funes de San Luis con gol de Héctor Canteros.",
+    "respuesta_ampliada": "Fue el duodécimo título nacional oficial de AFA en la historia del club.",
+    "opciones": ["Venció 1-0 a Arsenal en San Luis con gol de Héctor Canteros", "Ganó por penales ante Boca Juniors", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield la Liga Profesional de Fútbol 2024 bajo la dirección técnica de Gustavo Quinteros?",
+    "respuesta_resumida": "Lideró gran parte del certamen desplegando un fútbol ofensivo brillante y el 15 de diciembre de 2024 venció 2 a 0 a Huracán en un Estadio José Amalfitani colmado (goles de Claudio Aquino y Damián Fernández) para dar una nueva vuelta olímpica.",
+    "respuesta_ampliada": "Aquella conquista cerró un año extraordinario en el que Vélez también disputó las finales de la Copa de la Liga y la Copa Argentina.",
+    "opciones": ["Venció 2-0 a Huracán en Liniers en la última fecha con goles de Claudio Aquino y Damián Fernández", "Ganó por sorteo", "Se consagró en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield en la Primera División del fútbol argentino (era profesional de AFA)?",
+    "respuesta_resumida": "11 a 0 frente a Huracán de Ingeniero White (en el Campeonato Nacional de 1967 en Liniers, con cinco goles de Juan Carlos Carone) y 8 a 0 frente a Independiente (en el Campeonato de Primera División de 1945).",
+    "respuesta_ampliada": "El 8-0 sobre Independiente en 1945 sigue siendo la mayor derrota sufrida por el Rojo en toda su historia profesional.",
+    "opciones": ["11 a 0 frente a Huracán de Ingeniero White (1967) y 8 a 0 frente a Independiente (1945)", "9 a 0 frente a Boca Juniors", "7 a 0 frente a Real Madrid"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántas veces se consagró Carlos Bianchi máximo goleador de un campeonato de Primera División vistiendo la camiseta de Vélez Sarsfield?",
+    "respuesta_resumida": "En 3 oportunidades (Campeonato Nacional 1970 con 18 goles, Campeonato Metropolitano 1971 con 36 goles y Campeonato Nacional 1981 con 15 goles).",
+    "respuesta_ampliada": "Sus 36 goles en el Metropolitano 1971 representan una de las marcas goleadoras individuales más altas de toda la era profesional argentina.",
+    "opciones": ["3 veces (Nacional 1970, Metropolitano 1971 con 36 goles y Nacional 1981)", "1 sola vez", "10 veces"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué otros delanteros de Vélez Sarsfield se consagraron máximos goleadores de torneos de Primera División de AFA?",
+    "respuesta_resumida": "Salvador Laporta (1932), Agustín Cosso (1935), Juan José Ferraro (1948), Norberto Conde (1954), Juan Carlos Carone (1965), Omar Wehbe (Nacional 1968), Esteban González (1990/91), José Oscar Flores (Clausura 1995), Rolando Zárate (Clausura 2004), Mauro Zárate (Apertura 2006), Santiago Silva (Apertura 2010) y Facundo Ferreyra (Inicial 2012).",
+    "respuesta_ampliada": "Con más de 15 campeones de goleo individuales, Vélez es uno de los clubes con mayor tradición de artilleros del fútbol argentino.",
+    "opciones": ["Más de 15 goleadores de torneo incluyendo a Carlos Bianchi, José Flores, Mauro Zárate y Santiago Silva", "Ningún goleador en toda su historia", "Solo arqueros goleadores"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó Vélez Sarsfield su mejor participación histórica en la Copa Argentina?",
+    "respuesta_resumida": "Subcampeón en la Copa Argentina 2024 (tras eliminar a Boca Juniors en un inolvidable 4-3 en semifinales en Córdoba y caer 1-0 frente a Central Córdoba en la final disputada en Santa Fe).",
+    "respuesta_ampliada": "Aquella semifinal frente a Boca Juniors el 27 de noviembre de 2024 en Córdoba, ganada 4-3 con doblete agónico de Agustín Bouzat en los minutos 85 y 90, quedó en la historia.",
+    "opciones": ["Subcampeón en la Copa Argentina 2024 tras eliminar 4-3 a Boca Juniors en semifinales", "Campeón en 1968", "Nunca disputó la Copa Argentina"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "6 a 1 (en el Campeonato de Primera División de 1944 en Liniers) y 5 a 1 (en el Torneo Clausura 1996 en Liniers, en una exhibición inolvidable del equipo campeón de Carlos Bianchi).",
+    "respuesta_ampliada": "En el 5-1 del Clausura 1996 en Liniers anotaron Patricio Camps x2, José Luis Chilavert x2 y Fernando Pandolfi.",
+    "opciones": ["6 a 1 (en 1944) y 5 a 1 (en 1996)", "9 a 0 (en 2012)", "8 a 0 (en 2024)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1946 en Liniers) y 4 a 0 (en el Torneo Clausura 2000 en Liniers).",
+    "respuesta_ampliada": "Además Vélez derrotó 2-0 a River Plate en la final de la Recopa Sudamericana 1997 en Kobe (Japón).",
+    "opciones": ["5 a 0 (en 1946) y 4 a 0 (en 2000)", "8 a 0 (en 1994)", "7 a 1 (en 2011)"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "8 a 0 el 28 de octubre de 1945 en Liniers (con cuatro goles de Isaac Scliar y triplete de Juan José Ferraro).",
+    "respuesta_ampliada": "Es la mayor derrota sufrida por Independiente en toda la historia del profesionalismo argentino.",
+    "opciones": ["8 a 0 en Liniers en octubre de 1945", "6 a 0 en 1998", "7 a 0 en 2024"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "6 a 2 (en el Campeonato de Primera División de 1957) y 5 a 0 (en el Campeonato de Primera División de 1966).",
+    "respuesta_ampliada": "Además venció 4-2 a Racing en el partido decisivo del Campeonato Nacional 1968.",
+    "opciones": ["6 a 2 (en 1957) y 5 a 0 (en 1966)", "8 a 0 (en 2009)", "7 a 0 (en 1994)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1946 en Liniers) y 4 a 0 (en el Torneo Apertura 2000 en el Nuevo Gasómetro).",
+    "respuesta_ampliada": "En el 4-0 de visitante ante San Lorenzo en 2000 brilló Darío Husaín con un doblete.",
+    "opciones": ["5 a 0 (en 1946) y 4 a 0 en el Nuevo Gasómetro (en 2000)", "8 a 0 (en 1993)", "7 a 0 (en 2013)"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero uruguayo defendió el arco de Vélez Sarsfield en las conquistas del Torneo Inicial 2012, Superfinal 2012/13 y Supercopa Argentina 2013?",
+    "respuesta_resumida": "Sebastián Sosa (atajó un penal clave a Ignacio Scocco en la Superfinal ante Newell's en Mendoza).",
+    "respuesta_ampliada": "Sebastián Sosa fue figura determinante en los títulos finales del ciclo de Ricardo Gareca.",
+    "opciones": ["Sebastián Sosa", "José Luis Chilavert", "Marcelo Barovero"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero argentino formado en River Plate defendió el arco de Vélez Sarsfield en los títulos del Clausura 2009 y Clausura 2011?",
+    "respuesta_resumida": "Marcelo Alberto 'Trapito' Barovero (junto a Germán Montoya, titular en la final del Clausura 2009 ante Huracán).",
+    "respuesta_ampliada": "Germán Montoya y Marcelo Barovero garantizaron seguridad total bajo los tres palos durante el ciclo de Gareca.",
+    "opciones": ["Germán Montoya y Marcelo Barovero", "Ubaldo Fillol", "Hugo Gatti"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero centrodelantero uruguayo anotó 11 goles en el Torneo Apertura 2010 y fue figura del campeón del Torneo Clausura 2011 con Vélez Sarsfield?",
+    "respuesta_resumida": "Santiago Martín 'El Tanque' Silva (acompañado en ataque por Juan Manuel 'El Burrito' Martínez y Maximiliano Moralez).",
+    "respuesta_ampliada": "El tridente ofensivo formado por Moralez, Juan Manuel Martínez y Santiago Silva desplegó uno de los mejores juegos colectivos del fútbol argentino en 2011.",
+    "opciones": ["Santiago Silva, Juan Manuel Martínez y Maximiliano Moralez", "Carlos Bianchi", "Lucas Pratto"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino formado en Boca Juniors brilló en Vélez Sarsfield entre 2012 y 2014 anotando 43 goles oficiales y ganando tres títulos?",
+    "respuesta_resumida": "Lucas Damián Pratto (regresó luego a Vélez en 2021-2023 alcanzando las semifinales de la Copa Libertadores 2022).",
+    "respuesta_ampliada": "Lucas Pratto es uno de los delanteros más queridos y efectivos de la historia reciente del Fortín.",
+    "opciones": ["Lucas Pratto", "Facundo Ferreyra", "Mauro Zárate"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista ofensivo formado en el club fue la gran figura creativa de los títulos del Clausura 2009 y Clausura 2011?",
+    "respuesta_resumida": "Maximiliano Nicolás 'Frasquito' Moralez (autor del gol del campeonato ante Huracán en 2009).",
+    "respuesta_ampliada": "Maximiliano Moralez disputó más de 100 partidos oficiales en Vélez Sarsfield antes de triunfar en Italia y Estados Unidos.",
+    "opciones": ["Maximiliano Moralez", "Thiago Almada", "Claudio Aquino"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord internacional único ostenta Vélez Sarsfield entre los clubes argentinos campeones del mundo?",
+    "respuesta_resumida": "Es el único club de la Ciudad de Buenos Aires fuera de Boca Juniors y River Plate que conquistó la Copa Intercontinental en Tokio (venciendo 2-0 al AC Milan en 1994) y ganó las cinco copas internacionales oficiales de CONMEBOL/FIFA de su época.",
+    "respuesta_ampliada": "Su vitrina internacional de los años 90 es una de las más completas de todo el continente.",
+    "opciones": ["Campeón Intercontinental en Tokio ante AC Milan (1994) y ganador de 5 copas internacionales", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el palmarés histórico de Vélez Sarsfield en el fútbol argentino y mundial?",
+    "respuesta_resumida": "«17 títulos oficiales de máxima categoría: campeón de América, campeón del Mundo en Tokio y potencia permanente».",
+    "respuesta_ampliada": "Con títulos oficiales en cada una de las últimas cuatro décadas (1990, 2000, 2010 y 2020), Vélez es sinónimo de excelencia deportiva.",
+    "opciones": ["17 títulos oficiales: campeón de América, campeón del Mundo en Tokio y potencia permanente", "Ganador de un solo torneo regional", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+ {
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio del Club Atlético Vélez Sarsfield?",
+    "respuesta_resumida": "Estadio José Amalfitani (conocido popularmente como 'El Fortín').",
+    "respuesta_ampliada": "Inaugurado el 22 de abril de 1951 en el barrio porteño de Liniers, homenajea a Don José 'Pepe' Amalfitani, histórico presidente del club que impulsó personalmente su construcción en hormigón armado.",
+    "opciones": ["Estadio José Amalfitani ('El Fortín')", "Estadio Tomás Adolfo Ducó", "Estadio Diego Armando Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de la Ciudad Autónoma de Buenos Aires se encuentra emplazado el Estadio José Amalfitani?",
+    "respuesta_resumida": "En Avenida Juan B. Justo 9200 (intersección con calles Álvarez Jonte, Reservistas Argentinos y Barragán, barrio de Liniers, CABA).",
+    "respuesta_ampliada": "Ubicado junto a la Autopista Perito Moreno y la estación Liniers del Ferrocarril Sarmiento, forma parte de un complejo polideportivo y educativo modelo de más de 18 hectáreas.",
+    "opciones": ["Avenida Juan B. Justo 9200 (Liniers, CABA)", "Avenida Amancio Alcorta 2570 (Parque Patricios)", "Gavilán 2151 (La Paternal)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio José Amalfitani y qué rival participó del encuentro inaugural?",
+    "respuesta_resumida": "El 22 de abril de 1951 frente al Club Atlético Huracán (en un encuentro oficial del Campeonato de Primera División donde Vélez Sarsfield ganó 2 a 0 con doblete de Raúl Nápoli).",
+    "respuesta_ampliada": "La construcción en cemento en los terrenos anegadizos del Arroyo Maldonado fue una proeza de ingeniería liderada por Don José Amalfitani.",
+    "opciones": ["22 de abril de 1951 frente a Huracán (triunfo 2-0)", "1 de enero de 1910 frente a Boca Juniors", "1 de diciembre de 1994 frente al AC Milan"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio José Amalfitani?",
+    "respuesta_resumida": "Alrededor de 49.540 espectadores (siendo uno de los estadios de mayor capacidad, visibilidad y comodidad de la Ciudad de Buenos Aires).",
+    "respuesta_ampliada": "Su diseño de bandejas amplias y excelente visual desde todos los ángulos lo convierte en sede habitual de finales nacionales, recitales internacionales y partidos de Los Pumas.",
+    "opciones": ["Alrededor de 49.540 espectadores", "Unos 12.000 espectadores", "Más de 110.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio José Amalfitani?",
+    "respuesta_resumida": "Popular Local Oeste (cabecera de calle Barragán), Popular Visitante Este (cabecera de Reservistas Argentinos), Platea Norte (Avenida Juan B. Justo, remodelada para el Mundial 1978) y Platea Sur (calle Álvarez Jonte).",
+    "respuesta_ampliada": "Debajo de las plateas funcionan el museo histórico, gimnasios, vestuarios de élite y la administración central.",
+    "opciones": ["Popular Oeste, Popular Este, Platea Norte y Platea Sur", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento deportivo mundialista albergó el Estadio José Amalfitani en junio de 1978?",
+    "respuesta_resumida": "La Copa Mundial de la FIFA Argentina 1978 (albergando tres encuentros oficiales del Grupo C: Austria-España, Austria-Suecia y España-Suecia).",
+    "respuesta_ampliada": "Para el Mundial de 1978 se construyó íntegramente la monumental Platea Norte sobre Avenida Juan B. Justo con cabinas de transmisión y modernos accesos.",
+    "opciones": ["Copa Mundial de la FIFA Argentina 1978", "Juegos Olímpicos de 1968", "Final de la Champions League 1985"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué monumento conmemorativo inaugurado en diciembre de 2015 recibe a los hinchas en el acceso del Estadio José Amalfitani?",
+    "respuesta_resumida": "La estatua de bronce en tamaño real de Carlos Bianchi ('El Virrey'), máximo goleador histórico del club (206 goles) y director técnico campeón de América y del Mundo (acompañada también por la estatua de José Luis Chilavert y el busto de Don José Amalfitani).",
+    "respuesta_ampliada": "Los tres próceres representan los pilares dirigenciales y deportivos de la institución.",
+    "opciones": ["Estatuas de Carlos Bianchi, José Luis Chilavert y busto de José Amalfitani", "Una estatua de Cristóbal Colón", "Una réplica de la Torre Eiffel"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Vélez Sarsfield sus partidos como local entre 1924 y 1941, estadio que fue bautizado originalmente como 'El Fortín' en 1932?",
+    "respuesta_resumida": "En la histórica cancha de calle Basualdo y Schmidl, en el barrio porteño de Villa Luro.",
+    "respuesta_ampliada": "Allí Vélez mantuvo un invicto de 24 partidos consecutivos sin perder como local entre 1931 y 1933, dando origen al eterno apodo de 'El Fortín'.",
+    "opciones": ["En calle Basualdo y Schmidl (Villa Luro)", "En la ciudad de Córdoba", "En Rosario"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio José Amalfitani?",
+    "respuesta_resumida": "105 metros de largo por 70 metros de ancho.",
+    "respuesta_ampliada": "El césped híbrido/natural del Estadio José Amalfitani es considerado año tras año uno de los mejores terrenos de juego de toda Sudamérica.",
+    "opciones": ["105 x 70 metros", "90 x 50 metros", "125 x 85 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado gol desde mitad de cancha anotó José Luis Chilavert en el Estadio José Amalfitani el 22 de marzo de 1996?",
+    "respuesta_resumida": "Anotó un golazo histórico de tiro libre desde detrás de la mitad de cancha (a más de 60 metros) por encima del arquero Germán Burgos en el triunfo 3-2 de Vélez Sarsfield frente a River Plate.",
+    "respuesta_ampliada": "Aquel gol dio la vuelta al mundo y quedó inmortalizado como uno de los tantos más espectaculares de la historia del fútbol.",
+    "opciones": ["Gol de tiro libre desde detrás de mitad de cancha ante River Plate (Germán Burgos)", "Un gol olímpico en Córdoba", "Un gol de rabona en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dramática definición de campeonato se vivió en el Estadio José Amalfitani bajo una tormenta histórica el 5 de julio de 2009?",
+    "respuesta_resumida": "La última fecha del Torneo Clausura 2009 entre Vélez Sarsfield y Huracán, donde Maximiliano Moralez anotó el gol del triunfo 1-0 a los 83 minutos para darle el campeonato al equipo de Ricardo Gareca.",
+    "respuesta_ampliada": "Es una de las tardes más recordadas en toda la historia del estadio de Liniers.",
+    "opciones": ["Triunfo 1-0 ante Huracán con gol de Maximiliano Moralez para ganar el Clausura 2009", "Derrota 5-0", "El partido se suspendió definitivamente"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro seleccionado nacional argentino utiliza habitualmente el Estadio José Amalfitani como su casa principal en Buenos Aires?",
+    "respuesta_resumida": "Los Pumas (la Selección Argentina de Rugby, que disputó allí test matches históricos frente a los All Blacks de Nueva Zelanda, Sudáfrica, Australia, Inglaterra y Francia).",
+    "respuesta_ampliada": "Su visibilidad perfecta y excelente estado del césped lo convierten en el escenario preferido del rugby internacional en Argentina.",
+    "opciones": ["Los Pumas (Selección Argentina de Rugby)", "La Selección de Hockey sobre Hielo", "El equipo de Copa Davis"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué gigantes de la música internacional brindaron conciertos históricos en el Estadio José Amalfitani?",
+    "respuesta_resumida": "Queen (en 1981 con Freddie Mercury y Diego Maradona subiendo al escenario), Iron Maiden, Metallica, Nirvana, Bob Dylan, Peter Gabriel, Whitney Houston, Shakira y Luis Miguel.",
+    "respuesta_ampliada": "El concierto de Queen el 28 de febrero de 1981 en Liniers quedó grabado en la historia cultural argentina.",
+    "opciones": ["Queen (1981), Iron Maiden, Metallica, Nirvana y Bob Dylan", "Solo conciertos de ópera del siglo XVIII", "Nunca se realizaron recitales"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de Vélez Sarsfield ('La Pandilla de Liniers')?",
+    "respuesta_resumida": "La Popular Local Oeste (cabecera de calle Barragán).",
+    "respuesta_ampliada": "Desde la cabecera Oeste se despliegan los telones blancos con la 'V' azulada en cada encuentro.",
+    "opciones": ["Popular Local Oeste (cabecera Barragán)", "Platea Norte Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el Estadio José Amalfitani?",
+    "respuesta_resumida": "Torres de iluminación LED de última generación renovadas integralmente para cumplir con los más altos estándares de CONMEBOL y FIFA.",
+    "respuesta_ampliada": "La iluminación nocturna resalta la arquitectura blanca y azul del estadio sobre Avenida Juan B. Justo.",
+    "opciones": ["Torres de iluminación LED homologadas por CONMEBOL y FIFA", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué museo histórico funciona dentro del Estadio José Amalfitani?",
+    "respuesta_resumida": "El Museo Histórico del Club Atlético Vélez Sarsfield (inaugurado en 2010 en el centenario del club debajo de la Platea Norte, exhibiendo la Copa Intercontinental 1994, la Copa Libertadores 1994 y reliquias desde 1910).",
+    "respuesta_ampliada": "El museo permite recorrer cronológicamente los 17 títulos oficiales de máxima categoría del Fortín.",
+    "opciones": ["Museo Histórico del Club Atlético Vélez Sarsfield", "Museo Granate", "Galería Monumental"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo internacional logró Vélez Sarsfield en Liniers en agosto de 1994 en el partido de ida de la final de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 1 a 0 al São Paulo FC bicampeón de América y del Mundo el 24 de agosto de 1994 en el Estadio José Amalfitani con gol de Omar 'El Turco' Asad.",
+    "respuesta_ampliada": "Una semana después Vélez levantaría la Copa Libertadores en el Estadio Morumbí de Brasil.",
+    "opciones": ["1 a 0 ante São Paulo FC con gol de Omar Asad", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué otro título internacional oficial ganó Vélez Sarsfield en el Estadio José Amalfitani en febrero de 1996?",
+    "respuesta_resumida": "La Copa Interamericana 1996, venciendo 2 a 0 al Club Sport Cartaginés de Costa Rica el 24 de febrero de 1996 en Liniers con doblete de José Oscar 'Turu' Flores.",
+    "respuesta_ampliada": "Aquella noche el Fortín celebró un nuevo título internacional ante su gente en Liniers.",
+    "opciones": ["Copa Interamericana 1996 ante Cartaginés de Costa Rica (2-0)", "Copa Sudamericana 2011", "Copa Conmebol 1992"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué título internacional oficial ganó invicto Vélez Sarsfield en el Estadio José Amalfitani en diciembre de 1996?",
+    "respuesta_resumida": "La Supercopa Sudamericana 1996, venciendo 2 a 0 al Cruzeiro de Brasil en la final de vuelta disputada el 4 de diciembre de 1996 en Liniers (goles de José Luis Chilavert de penal y Gelson en contra, global 3-0 tras haber ganado 1-0 en Belo Horizonte).",
+    "respuesta_ampliada": "Dirigido por Osvaldo Piazza, Vélez conquistó la Supercopa Sudamericana de manera invicta.",
+    "opciones": ["Supercopa Sudamericana 1996 frente a Cruzeiro de Brasil (2-0 en Liniers)", "Copa Libertadores 1996", "Copa Intercontinental 1996"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield en el Estadio José Amalfitani el 15 de diciembre de 2024 para consagrarse campeón de la Liga Profesional?",
+    "respuesta_resumida": "Venció 2 a 0 a Huracán ante un estadio colmado (con goles de Claudio Aquino y Damián Fernández) para conquistar el undécimo título liguero de Primera División de su historia.",
+    "respuesta_ampliada": "La fiesta en Liniers reunió a más de 49.000 hinchas fortineros.",
+    "opciones": ["2 a 0 frente a Huracán en diciembre de 2024 para ganar la Liga Profesional", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué complejo polideportivo y natatorio funciona anexo al Estadio José Amalfitani en Liniers?",
+    "respuesta_resumida": "El Polideportivo 'José Ramón Feijóo' y el Complejo Acuático con piletas olímpicas climatizadas, estadios cubiertos de vóley y básquetbol, canchas de tenis, patín y el Instituto educativo.",
+    "respuesta_ampliada": "Es uno de los clubes sociales y deportivos con mayor infraestructura urbana de toda Argentina.",
+    "opciones": ["Polideportivo José Ramón Feijóo y Complejo Acuático", "Un aeropuerto internacional", "Una pista de esquí alpino"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué récord de asistencia internacional registró el Estadio José Amalfitani en los cuartos de final de la Copa Libertadores 2022 frente a Talleres de Córdoba?",
+    "respuesta_resumida": "Más de 48.000 espectadores colmaron el Estadio José Amalfitani el 3 de agosto de 2022 en el triunfo 3 a 2 de Vélez sobre Talleres (con doblete de Lucas Janson y gol agónico de Julián Fernández a los 90 minutos).",
+    "respuesta_ampliada": "En aquella edición 2022 Vélez alcanzó las semifinales de la Copa Libertadores.",
+    "opciones": ["Más de 48.000 espectadores en el triunfo 3-2 ante Talleres en Libertadores 2022", "Unos 2.000 espectadores", "Se jugó a puertas cerradas"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué detalle especial tuvo la inauguración de las obras de cimentación del Estadio José Amalfitani en los años 40?",
+    "respuesta_resumida": "Don José Amalfitani dirigió personalmente el relleno hidráulico del terreno pantanoso junto al Arroyo Maldonado y la colocación de los pilotes de hormigón armado, inaugurando el estadio sin deudas institucionales.",
+    "respuesta_ampliada": "Su gestión austera y visionaria es estudiada como ejemplo en el deporte argentino.",
+    "opciones": ["José Amalfitani dirigió personalmente el relleno del terreno e inauguró el estadio sin deudas", "Fue construido en 48 horas por robots", "Fue comprado ya terminado en Inglaterra"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield en el Estadio José Amalfitani frente a Boca Juniors en el Torneo Clausura 1996?",
+    "respuesta_resumida": "Goleó 5 a 1 a Boca Juniors el 16 de junio de 1996 (con dobletes de Patricio Camps y José Luis Chilavert y un gol de Fernando Pandolfi) encaminando el bicampeonato.",
+    "respuesta_ampliada": "Aquella tarde en Liniers quedó grabada en la memoria de todos los hinchas fortineros.",
+    "opciones": ["5 a 1 frente a Boca Juniors con dobletes de Camps y Chilavert", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la mística del Estadio José Amalfitani en Liniers?",
+    "respuesta_resumida": "«El Fortín de Liniers: templo mundialista, cuna de vueltas olímpicas y orgullo eterno de Don Pepe Amalfitani».",
+    "respuesta_ampliada": "Con 75 años de historia en hormigón armado, es uno de los estadios más emblemáticos de Sudamérica.",
+    "opciones": ["El Fortín de Liniers: templo mundialista y orgullo eterno de Don Pepe Amalfitani", "La Bombonera de La Boca", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico rival barrial histórico de Vélez Sarsfield en el denominado 'Clásico del Oeste'?",
+    "respuesta_resumida": "El Club Ferro Carril Oeste (de Caballito).",
+    "respuesta_ampliada": "El duelo entre Vélez Sarsfield (Liniers) y Ferro Carril Oeste (Caballito) protagonizó grandes capítulos del fútbol porteño especialmente en las décadas de 1970, 1980 y 1990 sobre la traza del Ferrocarril Sarmiento.",
+    "opciones": ["Club Ferro Carril Oeste", "Newell's Old Boys", "Lanús"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Ferro Carril Oeste en el Clásico del Oeste en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1945 y en el Torneo Clausura 1997 en el Estadio José Amalfitani).",
+    "respuesta_ampliada": "En el historial general del profesionalismo en Primera División Vélez Sarsfield mantiene una amplia ventaja sobre Ferro Carril Oeste.",
+    "opciones": ["5 a 0 (en 1945 y 1997)", "8 a 0 (en 2010)", "7 a 1 (en 2020)"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club porteño protagonizó junto a Vélez Sarsfield dos recordadas definiciones de campeonato de Primera División en la última fecha en el Estadio José Amalfitani (Clausura 2009 y Liga Profesional 2024)?",
+    "respuesta_resumida": "El Club Atlético Huracán (en ambas ocasiones Vélez Sarsfield venció a Huracán en Liniers en la última fecha —1-0 en julio de 2009 y 2-0 en diciembre de 2024— para consagrarse campeón).",
+    "respuesta_ampliada": "La coincidencia de ambas definiciones en Liniers en 2009 y 2024 generó una fuerte rivalidad contemporánea entre ambos clubes porteños.",
+    "opciones": ["Club Atlético Huracán (definiciones de Clausura 2009 y Liga Profesional 2024)", "Gimnasia de Jujuy", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club vecino de Mataderos mantiene una intensa rivalidad barrial en la zona oeste de la Ciudad de Buenos Aires con Vélez Sarsfield?",
+    "respuesta_resumida": "El Club Atlético Nueva Chicago (separados por apenas unos kilómetros en el oeste porteño, con recordados enfrentamientos en Primera División).",
+    "respuesta_ampliada": "El duelo entre Liniers y Mataderos tiene un fuerte componente geográfico barrial en el oeste de la Capital Federal.",
+    "opciones": ["Club Atlético Nueva Chicago", "Talleres de Córdoba", "Atlético Tucumán"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "6 a 1 (en el Campeonato de Primera División de 1944) y 5 a 1 (en el Torneo Clausura 1996 en Liniers).",
+    "respuesta_ampliada": "En la semifinal de la Copa Argentina 2024 en Córdoba Vélez además eliminó a Boca Juniors ganando 4-3 en un partido épico.",
+    "opciones": ["6 a 1 (en 1944) y 5 a 1 (en 1996)", "9 a 0 (en 2012)", "8 a 0 (en 2024)"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1946 en Liniers) y 4 a 0 (en el Torneo Clausura 2000 en Liniers).",
+    "respuesta_ampliada": "Además Vélez derrotó 2-0 a River Plate en la final de la Recopa Sudamericana 1997 en Kobe (Japón) y lo eliminó en los octavos de final de la Copa Libertadores 2022.",
+    "opciones": ["5 a 0 (en 1946) y 4 a 0 (en 2000)", "8 a 0 (en 1994)", "7 a 1 (en 2011)"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo eliminó Vélez Sarsfield a River Plate en los octavos de final de la Copa Libertadores 2022?",
+    "respuesta_resumida": "Venció 1 a 0 en el Estadio José Amalfitani el 29 de junio de 2022 (con gol de penal de Lucas Janson) y empató 0 a 0 en el Estadio Monumental el 6 de julio de 2022 (global 1-0) para avanzar a cuartos de final.",
+    "respuesta_ampliada": "Bajo la conducción de Alexander Medina, Vélez superó con autoridad al River Plate de Marcelo Gallardo en aquella serie copera.",
+    "opciones": ["1-0 en Liniers con gol de Lucas Janson y 0-0 en el Monumental (global 1-0)", "Ganó por penales en Asunción", "Goleó 5-0 en ambos encuentros"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "8 a 0 el 28 de octubre de 1945 en Liniers (la mayor derrota sufrida por Independiente en toda su historia profesional).",
+    "respuesta_ampliada": "Además en Avellaneda Vélez conquistó el Torneo Apertura 1995 venciendo 3-0 a Independiente.",
+    "opciones": ["8 a 0 en Liniers en octubre de 1945", "6 a 0 en 1998", "7 a 0 en 2024"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "6 a 2 (en el Campeonato de Primera División de 1957) y 5 a 0 (en el Campeonato de Primera División de 1966).",
+    "respuesta_ampliada": "En diciembre de 1968 Vélez venció además 4-2 a Racing Club en el desempate final para conquistar su primer campeonato nacional.",
+    "opciones": ["6 a 2 (en 1957) y 5 a 0 (en 1966)", "8 a 0 (en 2009)", "7 a 0 (en 1994)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "5 a 0 (en el Campeonato de Primera División de 1946) y 4 a 0 como visitante en el Nuevo Gasómetro (en el Torneo Apertura 2000).",
+    "respuesta_ampliada": "Los enfrentamientos entre Vélez Sarsfield y San Lorenzo tienen una gran rivalidad metropolitana en la Ciudad de Buenos Aires.",
+    "opciones": ["5 a 0 (en 1946) y 4 a 0 en el Nuevo Gasómetro (en 2000)", "8 a 0 (en 1993)", "7 a 0 (en 2013)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante brasileño fue derrotado por Vélez Sarsfield en la final de la Copa Libertadores de América de 1994?",
+    "respuesta_resumida": "São Paulo FC (bicampeón vigente de América y del Mundo dirigido por Telê Santana; Vélez ganó 1-0 en Liniers, cayó 1-0 en São Paulo y ganó 5-3 por penales en el Estadio Morumbí el 31 de agosto de 1994).",
+    "respuesta_ampliada": "Con José Luis Chilavert atajando el penal decisivo a Palhinha, Vélez conquistó América en el Morumbí.",
+    "opciones": ["São Paulo FC (5-3 por penales en el Estadio Morumbí)", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante europeo fue derrotado 2-0 por Vélez Sarsfield en Tokio el 1 de diciembre de 1994 en la final de la Copa Intercontinental?",
+    "respuesta_resumida": "AC Milan de Italia (campeón de la UEFA Champions League tras golear 4-0 al Barcelona, vencido 2-0 por Vélez en Tokio con goles de Roberto Trotta de penal y Omar 'El Turco' Asad).",
+    "respuesta_ampliada": "Es una de las victorias más resonantes de un club argentino en la historia de las finales mundiales.",
+    "opciones": ["AC Milan de Italia (2-0 en Tokio)", "Real Madrid", "Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club brasileño fue derrotado por Vélez Sarsfield en la final de la Supercopa Sudamericana 1996?",
+    "respuesta_resumida": "Cruzeiro Esporte Clube de Belo Horizonte (Vélez ganó 1-0 en Brasil con gol de José Luis Chilavert de penal y 2-0 en Liniers el 4 de diciembre de 1996, global 3-0).",
+    "respuesta_ampliada": "Vélez conquistó de manera invicta la Supercopa Sudamericana 1996.",
+    "opciones": ["Cruzeiro de Brasil (global 3-0)", "Grêmio", "Internacional"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club argentino fue derrotado 2-0 por Vélez Sarsfield en Kobe (Japón) en abril de 1997 para conquistar la Recopa Sudamericana?",
+    "respuesta_resumida": "River Plate (campeón de la Copa Libertadores 1996, vencido 2-0 por Vélez Sarsfield el 13 de abril de 1997 en Kobe con goles de José Luis Chilavert de penal y Patricio Camps).",
+    "respuesta_ampliada": "Con esa conquista en Japón, Vélez sumó su quinto título internacional oficial.",
+    "opciones": ["River Plate (2-0 en Kobe, Japón)", "Boca Juniors", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista argentino vistió las camisetas de Vélez Sarsfield y Ferro Carril Oeste en el Clásico del Oeste?",
+    "respuesta_resumida": "Oscar Román Acosta (brilló en ambos clubes en los años 80 y 90) y José Luis Villarreal, aunque la mayoría de los ídolos máximos como Carlos Bianchi, José Luis Chilavert y Fabián Cubero permanecieron identificados exclusivamente con el Fortín.",
+    "respuesta_ampliada": "La identidad fortinera en Liniers es sumamente marcada.",
+    "opciones": ["Algunos futbolistas puntuales como Oscar Acosta, mientras los ídolos máximos son exclusivos de Vélez", "Comparten el mismo plantel titular", "Nunca jugaron entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield frente a Boca Juniors el 27 de noviembre de 2024 en Córdoba por las semifinales de la Copa Argentina?",
+    "respuesta_resumida": "Ganaba 2-0, Boca Juniors lo dio vuelta 3-2 con diez jugadores, y en los últimos cinco minutos el delantero Agustín Bouzat anotó dos goles agónicos (a los 85 y 90 minutos) para darle a Vélez un triunfo épico 4 a 3.",
+    "respuesta_ampliada": "Aquel 4-3 en el Estadio Mario Alberto Kempes es uno de los partidos más emocionantes de la historia moderna del club.",
+    "opciones": ["4 a 3 frente a Boca Juniors con doblete agónico de Agustín Bouzat en los minutos 85 y 90", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Vélez Sarsfield es el máximo goleador histórico fortinero en el Clásico del Oeste frente a Ferro Carril Oeste?",
+    "respuesta_resumida": "Carlos Bianchi (anotó 9 goles oficiales frente a Ferro Carril Oeste).",
+    "respuesta_ampliada": "Carlos Bianchi fue el máximo artillero en prácticamente todos los duelos metropolitanos de los años 70 y 80.",
+    "opciones": ["Carlos Bianchi (9 goles)", "José Luis Chilavert (12 goles)", "Lucas Pratto (8 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo uruguayo eliminó a Vélez Sarsfield en las semifinales de la Copa Libertadores 2011 en una serie dramática?",
+    "respuesta_resumida": "Club Atlético Peñarol de Montevideo (ganó Peñarol 1-0 en Montevideo y Vélez ganó 2-1 en Liniers el 2 de junio de 2011 errando un penal en el cierre que le habría dado el pase a la final por diferencia de gol).",
+    "respuesta_ampliada": "Aquel equipo dirigido por Ricardo Gareca desplegó uno de los mejores juegos ofensivos de aquella Copa Libertadores.",
+    "opciones": ["Peñarol de Montevideo (por gol de visitante tras global 2-2)", "Nacional", "Defensor Sporting"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño eliminó a Vélez Sarsfield en las semifinales de la Copa Libertadores 2022?",
+    "respuesta_resumida": "Clube de Regatas do Flamengo (campeón de aquella edición, tras haber eliminado Vélez previamente a River Plate en octavos y a Talleres de Córdoba en cuartos de final).",
+    "respuesta_ampliada": "La campaña hasta semifinales de la Copa Libertadores 2022 llenó el Estadio José Amalfitani en todas las instancias.",
+    "opciones": ["Flamengo de Brasil", "Palmeiras", "Atlético Mineiro"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield frente a Santos FC de Brasil en los cuartos de final de la Copa Libertadores 2012?",
+    "respuesta_resumida": "Venció 1 a 0 al Santos de Neymar Jr. en Liniers el 17 de mayo de 2012 con gol de Mauro Óbolo (cayendo luego por penales en Vila Belmiro tras empatar 1-1 en el global).",
+    "respuesta_ampliada": "Vélez neutralizó al Santos campeón vigente de América en ambos encuentros.",
+    "opciones": ["1 a 0 ante el Santos de Neymar Jr. en Liniers con gol de Mauro Óbolo", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado gol anotó José Luis Chilavert frente a Boca Juniors en el Torneo Clausura 1996 en Liniers?",
+    "respuesta_resumida": "Anotó un doblete (un tiro libre al ángulo y un penal) en la histórica goleada 5 a 1 de Vélez Sarsfield sobre Boca Juniors el 16 de junio de 1996.",
+    "respuesta_ampliada": "Chilavert anotó varios goles memorables frente a Boca Juniors y River Plate a lo largo de los años 90.",
+    "opciones": ["Doblete de tiro libre y penal en la goleada 5-1 frente a Boca Juniors", "Un gol en contra desde mitad de cancha", "No pateó nunca tiros libres"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino eliminó a Vélez Sarsfield en la final de la Copa de la Liga Profesional 2024 en Santiago del Estero?",
+    "respuesta_resumida": "Estudiantes de La Plata (empataron 1 a 1 el 5 de mayo de 2024 en Santiago del Estero con gol de Alejo Sarco para Vélez y Estudiantes ganó por penales).",
+    "respuesta_ampliada": "Meses después, en diciembre de 2024, Vélez se tomaría revancha deportiva consagrándose campeón de la Liga Profesional 2024.",
+    "opciones": ["Estudiantes de La Plata (por penales tras empatar 1-1)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué récord estableció Vélez Sarsfield en la Supercopa Sudamericana 1996 frente a los gigantes brasileños?",
+    "respuesta_resumida": "Eliminó sucesivamente a Grêmio de Porto Alegre, Santos FC y derrotó en ambos partidos de la final al Cruzeiro de Belo Horizonte (1-0 en Brasil y 2-0 en Liniers) para consagrarse campeón invicto.",
+    "respuesta_ampliada": "Vélez demostró una supremacía total frente a los campeones brasileños en la década de 1990.",
+    "opciones": ["Campeón invicto eliminando a Grêmio, Santos y venciendo en ambas finales a Cruzeiro", "Perdió todos los partidos por 5-0", "Jugó solo contra equipos de Oceanía"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero argentino formado en el club anotó el gol decisivo en la Superfinal 2012/13 ante Newell's Old Boys en Mendoza?",
+    "respuesta_resumida": "Lucas Damián Pratto (a los 8 minutos del primer tiempo tras una gran jugada colectiva).",
+    "respuesta_ampliada": "Con ese gol Vélez venció al Newell's campeón de Gerardo Martino en Mendoza.",
+    "opciones": ["Lucas Pratto", "Carlos Bianchi", "Mauro Zárate"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza la jerarquía competitiva de Vélez Sarsfield ante los gigantes del fútbol mundial?",
+    "respuesta_resumida": "«El Fortín de Liniers: vencedor del AC Milan en Tokio, del São Paulo en el Morumbí y protagonista eterno».",
+    "respuesta_ampliada": "Desde su fundación en 1910, Vélez compite de igual a igual en todos los escenarios del mundo.",
+    "opciones": ["El Fortín de Liniers: vencedor del AC Milan en Tokio y del São Paulo en el Morumbí", "Un club exclusivamente amateur", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo y máximo goleador histórico de Vélez Sarsfield en toda la era profesional con 206 goles oficiales?",
+    "respuesta_resumida": "Carlos Bianchi ('El Virrey', autor de 206 goles oficiales en 324 partidos en dos ciclos: 1967-1973 y 1980-1984).",
+    "respuesta_ampliada": "Tras consagrarse tres veces máximo goleador de Primera División como delantero fortinero, regresó en 1993 como director técnico para conquistar la Copa Libertadores 1994, la Copa Intercontinental 1994 en Tokio y tres ligas nacionales.",
+    "opciones": ["Carlos Bianchi ('El Virrey')", "José Luis Chilavert", "Fabián Cubero"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario arquero paraguayo anotó 48 goles oficiales con la camiseta de Vélez Sarsfield y conquistó 9 títulos oficiales con el club en los años 90?",
+    "respuesta_resumida": "José Luis Félix Chilavert.",
+    "respuesta_ampliada": "Elegido tres veces Mejor Arquero del Mundo por la IFFHS jugando para Vélez Sarsfield, José Luis Chilavert disputó 347 partidos oficiales en Liniers, atajó el penal decisivo en la final de la Copa Libertadores 1994 y marcó un gol histórico desde mitad de cancha ante River Plate.",
+    "opciones": ["José Luis Chilavert", "Ubaldo Fillol", "Hugo Gatti"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Vélez Sarsfield con 457 presencias?",
+    "respuesta_resumida": "Fabián Alberto 'Poroto' Cubero (457 partidos oficiales entre 1996 y 2019).",
+    "respuesta_ampliada": "Formado en las divisiones inferiores del club, Fabián Cubero conquistó 7 títulos oficiales de Primera División con Vélez y tiene su busto homenaje en el estadio.",
+    "opciones": ["Fabián Cubero", "Pedro Larraquy", "Carlos Bianchi"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista central surgido del club es el segundo futbolista con más partidos oficiales en la historia de Vélez con 455 presencias y autor de 82 goles?",
+    "respuesta_resumida": "Pedro Andrés Larraquy (455 partidos oficiales entre 1975 y 1987).",
+    "respuesta_ampliada": "Pedro Larraquy es el segundo máximo artillero histórico del club detrás de Carlos Bianchi y símbolo eterno de los años 70 y 80.",
+    "opciones": ["Pedro Larraquy", "Christian Bassedas", "Marcelo Gómez"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche cordobés apodado 'El Daniel' fue el cerebro futbolístico del primer equipo campeón de Vélez Sarsfield en el Campeonato Nacional de 1968?",
+    "respuesta_resumida": "Daniel Alberto Willington.",
+    "respuesta_ampliada": "Considerado por muchos especialistas como el futbolista más talentoso que pisó el Estadio José Amalfitani en los años 60, Daniel Willington brilló en Vélez entre 1962 y 1971 (y en 1978).",
+    "opciones": ["Daniel Willington", "Ricardo Bochini", "Norberto Alonso"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero delantero centrodelantero formado en el club anotó el gol del triunfo en la final de ida de la Copa Libertadores 1994 ante São Paulo y el segundo gol en la final de la Copa Intercontinental 1994 ante AC Milan en Tokio?",
+    "respuesta_resumida": "Omar Andrés 'El Turco' Asad.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores de Liniers, Omar Asad fue elegido mejor jugador de la final de la Copa Intercontinental 1994 en Tokio.",
+    "opciones": ["Omar 'El Turco' Asad", "José Oscar Flores", "Patricio Camps"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en las divisiones inferiores de Vélez fue figura de la era dorada de los años 90, goleador del Clausura 1995 y autor de los dos goles de la Copa Interamericana 1996?",
+    "respuesta_resumida": "José Oscar 'El Turu' Flores (anotó 53 goles oficiales en Vélez antes de triunfar en el Deportivo La Coruña de España).",
+    "respuesta_ampliada": "José Oscar Flores formó una delantera letal junto a Omar Asad y Patricio Camps.",
+    "opciones": ["José Oscar 'El Turu' Flores", "Lucas Pratto", "Mauro Zárate"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo formado en Vélez ganó todos los títulos dorados de los años 90 (9 títulos oficiales con el club) y luego fue mánager campeón del ciclo de Ricardo Gareca?",
+    "respuesta_resumida": "Christian Gustavo Bassedas.",
+    "respuesta_ampliada": "Christian Bassedas conquistó 9 títulos como jugador (incluida la Copa Libertadores y la Intercontinental) y 4 títulos más como mánager deportivo entre 2009 y 2013.",
+    "opciones": ["Christian Bassedas", "Marcelo Gómez", "José Basualdo"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán fue pieza clave de la defensa campeona de América y del Mundo en 1994, anotando el primer gol en Tokio frente al AC Milan?",
+    "respuesta_resumida": "Roberto Luis Trotta (acompañado en la zaga por Víctor Hugo Sotomayor, Héctor Almandoz, Mauricio Pellegrino y Raúl Cardozo).",
+    "respuesta_ampliada": "Roberto Trotta fue el capitán que levantó las copas internacionales de 1994 y 1996.",
+    "opciones": ["Roberto Trotta y Víctor Hugo Sotomayor", "Nicolás Otamendi", "Sebastián Domínguez"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero apodado 'El Turco' anotó un triplete decisivo en la victoria 4-2 frente a Racing Club en el desempate final del Campeonato Nacional de 1968?",
+    "respuesta_resumida": "Omar 'El Turco' Wehbe (máximo goleador del Campeonato Nacional 1968 con 16 tantos).",
+    "respuesta_ampliada": "Omar Wehbe fue el artillero implacable del primer equipo campeón de la historia de Vélez.",
+    "opciones": ["Omar Wehbe", "Carlos Bianchi", "Juan Carlos Carone"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero colombiano de selección nacional defendió el arco de Vélez Sarsfield en el título del Campeonato Nacional de 1968 antes de ser ídolo histórico de Cruz Azul de México?",
+    "respuesta_resumida": "Miguel Ángel 'El Superman' Marín (disputó más de 130 partidos oficiales en Vélez entre 1964 y 1971).",
+    "respuesta_ampliada": "Miguel Ángel Marín es considerado uno de los mejores arqueros extranjeros de toda la historia del fútbol argentino.",
+    "opciones": ["Miguel Ángel Marín", "Faryd Mondragón", "Oscar Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Vélez Sarsfield anotó 68 goles oficiales en el club entre 1994 y 2001 ganando 8 títulos oficiales con el Fortín?",
+    "respuesta_resumida": "Patricio Alejandro Camps.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores de Liniers, Patricio Camps fue figura clave del bicampeonato 1995/96 y de los títulos internacionales de 1996 y 1997.",
+    "opciones": ["Patricio Camps", "Fernando Pandolfi", "Martín Posse"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido del club apodado 'El Negro' fue el eje de equilibrio del mediocampo campeón de América y del Mundo en 1994 ganando 9 títulos con Vélez?",
+    "respuesta_resumida": "Marcelo Adrián 'El Negro' Gómez (acompañado por José Horacio Basualdo y Claudio Husaín).",
+    "respuesta_ampliada": "Marcelo Gómez disputó más de 250 partidos oficiales con la camiseta de Vélez Sarsfield.",
+    "opciones": ["Marcelo Gómez, José Basualdo y Claudio Husaín", "Leandro Somoza", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero extremo izquierdo apodado 'Pichino' fue goleador del Campeonato de Primera División de 1965 con 19 tantos e ídolo de los años 60 en Liniers?",
+    "respuesta_resumida": "Juan Carlos 'Pichino' Carone (anotó 76 goles oficiales en Vélez Sarsfield entre 1964 y 1969, incluidos cinco goles en el 11-0 ante Huracán de Ingeniero White).",
+    "respuesta_ampliada": "Juan Carlos Carone es el tercer máximo goleador histórico de Vélez en el profesionalismo.",
+    "opciones": ["Juan Carlos Carone", "Norberto Conde", "Juan José Ferraro"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero formado en el club fue goleador del Torneo Apertura 2006 con 12 tantos antes de triunfar en la Premier League inglesa y la Lazio de Italia?",
+    "respuesta_resumida": "Mauro Matías Zárate (junto a su hermano mayor Rolando Zárate, campeón y goleador del Clausura 2004 con 13 goles).",
+    "respuesta_ampliada": "La familia Zárate (Sergio, Ariel, Rolando y Mauro) dejó una marca histórica en las divisiones inferiores y primera división de Liniers.",
+    "opciones": ["Mauro Zárate y Rolando Zárate", "Lucas Pratto", "Santiago Silva"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central formado en Newell's Old Boys y consolidado en Vélez Sarsfield ganó cuatro títulos oficiales con el club bajo la dirección de Ricardo Gareca?",
+    "respuesta_resumida": "Sebastián Enrique Domínguez (formó una dupla central histórica junto al joven surgido del club Nicolás Otamendi y luego junto a Fernando Tobio).",
+    "respuesta_ampliada": "Sebastián Domínguez disputó más de 240 partidos oficiales en Vélez entre 2009 y 2014 siendo referente defensivo absoluto.",
+    "opciones": ["Sebastián Domínguez", "Roberto Trotta", "Fabricio Fuentes"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en el club ganó tres títulos oficiales con Vélez entre 2009 y 2013 antes de jugar en Italia y la Selección Argentina?",
+    "respuesta_resumida": "Emiliano Ramiro Papa (disputó más de 260 partidos oficiales con la camiseta de Vélez Sarsfield).",
+    "respuesta_ampliada": "Emiliano Papa fue titular indiscutido durante todo el ciclo campeón de Ricardo Gareca.",
+    "opciones": ["Emiliano Papa", "Raúl Cardozo", "Nicolás Tagliafico"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero extremo surgido de las divisiones inferiores de Vélez fue figura de los títulos de 2009, 2011 y 2012 antes de jugar en Corinthians y la Selección Argentina?",
+    "respuesta_resumida": "Juan Manuel 'El Burrito' Martínez.",
+    "respuesta_ampliada": "Formado en la Villa Olímpica, Juan Manuel Martínez encantó a Liniers con sus gambetas y goles decisivos.",
+    "opciones": ["Juan Manuel 'El Burrito' Martínez", "Maximiliano Moralez", "Lucas Janson"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso mediocampista ofensivo formado en Racing Club brilló en Vélez Sarsfield entre 2009 y 2011 anotando el gol del campeonato ante Huracán en julio de 2009?",
+    "respuesta_resumida": "Maximiliano Nicolás 'Frasquito' Moralez.",
+    "respuesta_ampliada": "Maximiliano Moralez fue el conductor ofensivo del Vélez campeón del Clausura 2009 y Clausura 2011.",
+    "opciones": ["Maximiliano Moralez", "Claudio Aquino", "Thiago Almada"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero anotó 43 goles oficiales en Vélez Sarsfield entre 2012 y 2014 ganando tres títulos (Inicial 2012, Superfinal 2012/13 y Supercopa Argentina 2013)?",
+    "respuesta_resumida": "Lucas Damián Pratto.",
+    "respuesta_ampliada": "Lucas Pratto fue figura indiscutida de los títulos de 2012-2013 y regresó para liderar al equipo hasta las semifinales de la Copa Libertadores 2022.",
+    "opciones": ["Lucas Pratto", "Santiago Silva", "Braian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué enganche argentino con camiseta número 22 fue la gran figura creativa y goleadora del Vélez campeón de la Liga Profesional 2024?",
+    "respuesta_resumida": "Claudio Ezequiel Aquino (anotó 12 goles y repartió 10 asistencias en 2024, incluido el primer gol en la victoria 2-0 ante Huracán en la última fecha).",
+    "respuesta_ampliada": "Claudio Aquino fue elegido mejor jugador del fútbol argentino en 2024.",
+    "opciones": ["Claudio Aquino", "Thiago Almada", "Maximiliano Moralez"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central formado en las divisiones inferiores de Vélez ganó el Clausura 2005 y fue capitán y campeón en 2011 tras brillar en Europa y la Selección Argentina?",
+    "respuesta_resumida": "Leandro Daniel Somoza (junto a Augusto Fernández, figura del Clausura 2011 y subcampeón mundial en Brasil 2014).",
+    "respuesta_ampliada": "La escuela de mediocampistas de Vélez produjo figuras de enorme jerarquía internacional.",
+    "opciones": ["Leandro Somoza y Augusto Fernández", "Fernando Redondo", "Esteban Cambiasso"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista extremo formado en Vélez ganó el Clausura 2005 y disputó el Mundial de Sudáfrica 2010 con la Selección Argentina tras brillar en el Newcastle inglés?",
+    "respuesta_resumida": "Jonás Manuel 'El Galgo' Gutiérrez.",
+    "respuesta_ampliada": "Formado en Liniers, Jonás Gutiérrez disputó más de 100 partidos oficiales con Vélez antes de emigrar a España e Inglaterra.",
+    "opciones": ["Jonás Gutiérrez", "Lucas Castromán", "Ricky Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero formado en Vélez Sarsfield anotó el tercer gol en la consagración del Clausura 2005 antes de brillar en la Lazio de Italia y Racing Club?",
+    "respuesta_resumida": "Lucas Martín Castromán.",
+    "respuesta_ampliada": "Surgido de las inferiores fortineras, Lucas Castromán anotó goles decisivos tanto en su primera etapa (1998-2001) como en el título de 2005.",
+    "opciones": ["Lucas Castromán", "Patricio Camps", "Fernando Pandolfi"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué leyenda del fútbol argentino de los años 50 anotó 110 goles oficiales en Vélez Sarsfield siendo el segundo máximo goleador histórico del club en Primera División?",
+    "respuesta_resumida": "Norberto 'El Beto' Conde (110 goles oficiales entre 1952 y 1959, máximo goleador del Campeonato de Primera División 1954 con 19 tantos).",
+    "respuesta_ampliada": "Norberto Conde lideró la tabla histórica de goleadores de Vélez hasta ser superado por Carlos Bianchi.",
+    "opciones": ["Norberto Conde", "Juan José Ferraro", "Omar Wehbe"],
+    "correcta": 0
+  },
+ {
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Vélez Sarsfield en su etapa más gloriosa entre 1993 y 1996 conquistando la Copa Libertadores 1994, la Copa Intercontinental 1994 en Tokio, la Copa Interamericana 1996 y tres torneos de Primera División (Clausura 1993, Apertura 1995 y Clausura 1996)?",
+    "respuesta_resumida": "Carlos Bianchi ('El Virrey').",
+    "respuesta_ampliada": "Máximo goleador histórico del club como jugador (206 goles) y técnico más laureado de la institución (6 títulos oficiales), Carlos Bianchi transformó para siempre la dimensión internacional de Vélez Sarsfield.",
+    "opciones": ["Carlos Bianchi", "Ricardo Gareca", "Osvaldo Piazza"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Vélez Sarsfield entre 2009 y 2013 conquistando cuatro títulos oficiales de Primera División (Clausura 2009, Clausura 2011, Inicial 2012 y Superfinal 2012/13) y alcanzando las semifinales de la Copa Libertadores 2011?",
+    "respuesta_resumida": "Ricardo Alberto 'El Tigre' Gareca (quien también regresó para un segundo ciclo en 2023).",
+    "respuesta_ampliada": "Con un fútbol ofensivo inolvidable y promoviendo juveniles de la Villa Olímpica, Ricardo Gareca es el segundo entrenador más ganador de la historia del club.",
+    "opciones": ["Ricardo Gareca", "Carlos Bianchi", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón con el club dirigió a Vélez Sarsfield entre 1996 y 1997 conquistando la Supercopa Sudamericana 1996 de manera invicta, la Recopa Sudamericana 1997 en Kobe y completando el Torneo Clausura 1996?",
+    "respuesta_resumida": "Osvaldo Agustín Piazza.",
+    "respuesta_ampliada": "Osvaldo Piazza tomó la posta de Carlos Bianchi en 1996 y mantuvo al Fortín en la cima del fútbol sudamericano.",
+    "opciones": ["Osvaldo Piazza", "Marcelo Bielsa", "Miguel Ángel Russo"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Vélez Sarsfield a conquistar el Campeonato Nacional de 1968, el primer título de Primera División de toda la historia del club?",
+    "respuesta_resumida": "Manuel Giúdice.",
+    "respuesta_ampliada": "Manuel Giúdice potenció a figuras como Daniel Willington, Carlos Bianchi, Omar Wehbe y Miguel Ángel Marín para derrotar 4-2 a Racing Club en el desempate final de diciembre de 1968.",
+    "opciones": ["Manuel Giúdice", "Victorio Spinetto", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué prestigioso entrenador argentino dirigió a Vélez Sarsfield en la temporada 1997/98 conquistando el Torneo Clausura 1998 con 46 puntos?",
+    "respuesta_resumida": "Marcelo Alberto Bielsa.",
+    "respuesta_ampliada": "Bajo la conducción de Marcelo Bielsa, Vélez desplegó un fútbol vertical y arrollador antes de que Bielsa asumiera la dirección técnica de la Selección Argentina.",
+    "opciones": ["Marcelo Bielsa", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Vélez Sarsfield en el Torneo Clausura 2005 conquistando el sexto campeonato de Primera División en la historia del club?",
+    "respuesta_resumida": "Miguel Ángel Russo.",
+    "respuesta_ampliada": "Miguel Ángel Russo consolidó a juveniles de la cantera como Fabián Cubero, Leandro Somoza, Jonás Gutiérrez, Rolando Zárate y Lucas Castromán para dar la vuelta olímpica en junio de 2005.",
+    "opciones": ["Miguel Ángel Russo", "Ricardo Gareca", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador condujo a Vélez Sarsfield a conquistar la Liga Profesional de Fútbol 2024 en diciembre de 2024 tras vencer 2-0 a Huracán en Liniers?",
+    "respuesta_resumida": "Gustavo Domingo Quinteros.",
+    "respuesta_ampliada": "Gustavo Quinteros llevó a Vélez a disputar tres finales nacionales en 2024 y coronó el año conquistando el undécimo título liguero del club el 15 de diciembre de 2024.",
+    "opciones": ["Gustavo Quinteros", "Alexander Medina", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué legendario entrenador dirigió a Vélez Sarsfield durante 14 años consecutivos (entre 1942 y 1956), logrando el ascenso de 1943 y el histórico subcampeonato de Primera División en 1953?",
+    "respuesta_resumida": "Victorio Luis Spinetto.",
+    "respuesta_ampliada": "Victorio Spinetto es el técnico con mayor continuidad ininterrumpida en la historia de Vélez Sarsfield y uno de los grandes formadores del fútbol argentino.",
+    "opciones": ["Victorio Spinetto", "Manuel Giúdice", "Carlos Bianchi"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista de la Selección Argentina dirigió a Vélez Sarsfield entre 2018 y 2020 promoviendo a joyas de la cantera como Thiago Almada, Nicolás Domínguez y Lucas Robertone?",
+    "respuesta_resumida": "Gabriel Iván Heinze.",
+    "respuesta_ampliada": "Durante más de dos años en Liniers, Gabriel Heinze implantó un estilo ofensivo moderno y clasificó al club a las competiciones internacionales.",
+    "opciones": ["Gabriel Heinze", "Mauricio Pellegrino", "Alexander Medina"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador uruguayo dirigió a Vélez Sarsfield en la Copa Libertadores 2022 alcanzando las semifinales del torneo tras eliminar a River Plate y Talleres de Córdoba?",
+    "respuesta_resumida": "Alexander 'El Cacique' Medina.",
+    "respuesta_ampliada": "Bajo su conducción en 2022, Vélez volvió a ubicarse entre los cuatro mejores clubes de América después de once años.",
+    "opciones": ["Alexander Medina", "Diego Aguirre", "Jorge Fossati"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdefensor campeón de América y del Mundo con Vélez en 1994 regresó como director técnico entre 2020 y 2022?",
+    "respuesta_resumida": "Mauricio Andrés Pellegrino.",
+    "respuesta_ampliada": "Mauricio Pellegrino alcanzó las semifinales de la Copa Sudamericana 2020 y clasificó al club a la Copa Libertadores 2021 y 2022.",
+    "opciones": ["Mauricio Pellegrino", "Roberto Trotta", "Omar Asad"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Vélez Sarsfield en enero de 2014 en la conquista de la Supercopa Argentina frente a Arsenal de Sarandí en San Luis?",
+    "respuesta_resumida": "José Oscar 'El Turu' Flores (ídolo campeón como delantero en los años 90, sucedió a Ricardo Gareca en 2014 logrando la Supercopa Argentina en su debut oficial como técnico).",
+    "respuesta_ampliada": "José Oscar Flores sumó así un título como entrenador a su gloriosa trayectoria como goleador del Fortín.",
+    "opciones": ["José Oscar 'El Turu' Flores", "Christian Bassedas", "Fabián Cubero"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Vélez Sarsfield en el Campeonato Metropolitano de 1971 cuando Carlos Bianchi anotó 36 goles y el equipo fue subcampeón en una definición dramática?",
+    "respuesta_resumida": "Alfredo Bermúdez.",
+    "respuesta_ampliada": "Aquel equipo de 1971 desplegó un fútbol ofensivo memorable liderado por Carlos Bianchi y Daniel Willington.",
+    "opciones": ["Alfredo Bermúdez", "Manuel Giúdice", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Vélez Sarsfield en el Torneo Apertura 1992 logrando el subcampeonato inmediatamente antes de la llegada de Carlos Bianchi?",
+    "respuesta_resumida": "Eduardo Luján Manera (campeón de América y del Mundo con Estudiantes como jugador, dirigió a Vélez en 1992 sentando las bases defensivas y competitivas del plantel).",
+    "respuesta_ampliada": "Eduardo Manera consolidó a José Luis Chilavert, Roberto Trotta y Christian Bassedas antes del arribo de Bianchi.",
+    "opciones": ["Eduardo Luján Manera", "Alfio Basile", "Héctor Veira"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico legendario acompañó a Carlos Bianchi en todas las conquistas nacionales, de América y del Mundo en Vélez Sarsfield?",
+    "respuesta_resumida": "Profesor Julio Santella (junto a Carlos Ischia como ayudante de campo).",
+    "respuesta_ampliada": "La dupla Carlos Bianchi - Julio Santella marcó una época dorada tanto en Vélez Sarsfield como posteriormente en Boca Juniors.",
+    "opciones": ["Profesor Julio Santella y Carlos Ischia", "Profesor Luis María Bonini", "Profesor Javier Valdecantos"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Ricardo Gareca en los cuatro títulos oficiales conquistados entre 2009 y 2013?",
+    "respuesta_resumida": "Profesor Néstor Bonillo (junto a Sergio Santín como ayudante de campo).",
+    "respuesta_ampliada": "El cuerpo técnico de Ricardo Gareca mantuvo una continuidad y excelencia ejemplar durante casi cinco años en Liniers.",
+    "opciones": ["Profesor Néstor Bonillo y Sergio Santín", "Profesor Julio Santella", "Profesor Fernando Signorini"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Vélez Sarsfield en la temporada 1984/85 alcanzando la final del Campeonato Nacional de 1985 frente a Argentinos Juniors?",
+    "respuesta_resumida": "Alfio 'El Coco' Basile.",
+    "respuesta_ampliada": "Alfio Basile dirigió a Vélez Sarsfield en 1984-1985 y volvió para un segundo ciclo en 1989-1990 potenciando al joven Diego Simeone.",
+    "opciones": ["Alfio Basile", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Vélez Sarsfield en 1979 cuando el equipo fue subcampeón del Torneo Metropolitano y clasificó por primera vez en su historia a la Copa Libertadores (1980)?",
+    "respuesta_resumida": "Antonio D'Accorso.",
+    "respuesta_ampliada": "En su debut absoluto en la Copa Libertadores de 1980 Vélez alcanzó las semifinales del continente.",
+    "opciones": ["Antonio D'Accorso", "Manuel Giúdice", "Victorio Spinetto"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club y campeón de todo en los años 90 dirigió al primer equipo de Vélez Sarsfield en 2016?",
+    "respuesta_resumida": "Christian Gustavo Bassedas (tras haber sido mánager campeón entre 2009 y 2013, dirigió al primer equipo en 2016).",
+    "respuesta_ampliada": "Christian Bassedas es una de las personalidades más queridas e influyentes de la historia moderna de Liniers.",
+    "opciones": ["Christian Bassedas", "Omar Asad", "José Luis Chilavert"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador campeón mundial Sub-20 como jugador dirigió a Vélez Sarsfield en la temporada 2023/24 salvando al equipo en un momento crítico y sentando las bases del plantel campeón de 2024?",
+    "respuesta_resumida": "Sebastián 'El Gallego' Méndez (dirigió el segundo semestre de 2023 logrando una gran remontada de puntos antes de la llegada de Gustavo Quinteros).",
+    "respuesta_ampliada": "Sebastián Méndez, formado en Vélez y campeón de América y del Mundo con el club en 1994, respondió al llamado del Fortín en 2023.",
+    "opciones": ["Sebastián Méndez", "Gabriel Milito", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico argentino multicampeón con Boca Juniors y Estudiantes asumió la dirección técnica de Vélez Sarsfield en 2025?",
+    "respuesta_resumida": "Sebastián Domínguez (asumió a comienzos de 2025) seguido por Guillermo Barros Schelotto (quien asumió la dirección técnica de Vélez Sarsfield en marzo de 2025).",
+    "respuesta_ampliada": "Guillermo Barros Schelotto tomó la conducción técnica del Fortín en 2025 para disputar la Liga Profesional y la Copa Libertadores.",
+    "opciones": ["Guillermo Barros Schelotto (tras el breve ciclo de Sebastián Domínguez en 2025)", "Carlos Bianchi", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exmediocampista central surgido del club dirigió a Vélez Sarsfield en 2017 tras una destacada labor en las divisiones inferiores?",
+    "respuesta_resumida": "Omar De Felippe (dirigió en 2016-2017) y Marcelo 'El Negro' Gómez (campeón de América y del Mundo con el club en 1994, dirigió interinamente al primer equipo en 2017).",
+    "respuesta_ampliada": "La presencia de exjugadores campeones de 1994 en el área formativa es constante en la Villa Olímpica.",
+    "opciones": ["Omar De Felippe y Marcelo Gómez", "Carlos Bilardo", "Juan Carlos Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Vélez Sarsfield en el Torneo Clausura 2001 alcanzando los cuartos de final de la Copa Libertadores 2001?",
+    "respuesta_resumida": "Oscar Washington Tabárez (el histórico 'Maestro' uruguayo dirigió a Vélez Sarsfield en 2001).",
+    "respuesta_ampliada": "Oscar Tabárez tuvo un paso recordado por el banco fortinero en 2001.",
+    "opciones": ["Oscar Washington Tabárez", "Gregorio Pérez", "Luis Cubilla"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Vélez Sarsfield en 1982 alcanzando las semifinales del Campeonato Nacional?",
+    "respuesta_resumida": "Juan Carlos 'El Toto' Lorenzo (bicampeón de América y campeón del Mundo con Boca Juniors, dirigió a Vélez en 1982).",
+    "respuesta_ampliada": "Juan Carlos Lorenzo condujo un plantel experimentado con Carlos Bianchi y Pedro Larraquy.",
+    "opciones": ["Juan Carlos Lorenzo", "Osvaldo Zubeldía", "José Yudica"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué dos entrenadores encabezan el podio histórico de títulos y gloria en el banco de Vélez Sarsfield?",
+    "respuesta_resumida": "Carlos Bianchi (6 títulos oficiales: Libertadores 1994, Intercontinental 1994, Interamericana 1996 y 3 ligas) y Ricardo Gareca (4 títulos oficiales de Primera División).",
+    "respuesta_ampliada": "Entre ambos sumaron 10 de los 17 títulos oficiales de máxima categoría del club.",
+    "opciones": ["Carlos Bianchi (6 títulos) y Ricardo Gareca (4 títulos)", "Alex Ferguson y Pep Guardiola", "Vicente del Bosque y Carlo Ancelotti"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuántos títulos internacionales oficiales organizados por CONMEBOL y FIFA conquistó Vélez Sarsfield en toda su historia?",
+    "respuesta_resumida": "5 títulos internacionales oficiales (Copa Libertadores 1994, Copa Intercontinental 1994, Copa Interamericana 1996, Supercopa Sudamericana 1996 y Recopa Sudamericana 1997).",
+    "respuesta_ampliada": "Esta brillante cosecha obtenida entre 1994 y 1997 ubica a Vélez Sarsfield entre los clubes argentinos más laureados en el plano internacional.",
+    "opciones": ["5 títulos internacionales oficiales (Libertadores, Intercontinental, Interamericana, Supercopa y Recopa)", "Ningún título internacional", "14 Copas Libertadores"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué fecha y frente a qué rival conquistó Vélez Sarsfield la Copa Libertadores de América de 1994?",
+    "respuesta_resumida": "El 31 de agosto de 1994 frente al São Paulo FC de Brasil (bicampeón vigente de América y del Mundo dirigido por Telê Santana; Vélez ganó 1-0 en Liniers con gol de Omar Asad, perdió 1-0 en São Paulo y ganó 5-3 en la definición por penales en el Estadio Morumbí).",
+    "respuesta_ampliada": "En la tanda de penales en Brasil José Luis Chilavert atajó el disparo a Palhinha y Roberto Pompei convirtió el penal del título.",
+    "opciones": ["31 de agosto de 1994 frente al São Paulo FC en el Estadio Morumbí (5-3 por penales)", "1 de diciembre de 1994 frente al AC Milan", "29 de diciembre de 1968 frente a Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield la Copa Intercontinental de 1994 en Tokio (Japón)?",
+    "respuesta_resumida": "Venció 2 a 0 al poderoso AC Milan de Italia (campeón de Europa dirigido por Fabio Capello) en el Estadio Nacional de Tokio el 1 de diciembre de 1994, con goles de Roberto Trotta de penal a los 50 minutos y Omar 'El Turco' Asad a los 57 minutos.",
+    "respuesta_ampliada": "Dirigido por Carlos Bianchi, Vélez neutralizó a figuras como Franco Baresi, Paolo Maldini, Marcel Desailly, Zvonimir Boban y Dejan Savićević para consagrarse campeón del mundo.",
+    "opciones": ["Venció 2-0 al AC Milan en Tokio con goles de Roberto Trotta y Omar Asad", "Ganó por penales ante Real Madrid", "Empató 0-0 y ganó por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield de manera invicta la Supercopa Sudamericana de 1996?",
+    "respuesta_resumida": "Eliminó sucesivamente a Grêmio de Porto Alegre, Santos FC y derrotó en ambos encuentros de la final al Cruzeiro de Belo Horizonte (1-0 en Brasil con gol de José Luis Chilavert de penal y 2-0 en Liniers el 4 de diciembre de 1996, global 3-0).",
+    "respuesta_ampliada": "Bajo la conducción de Osvaldo Piazza, Vélez se consagró campeón invicto del torneo reservado exclusivamente a los campeones de la Copa Libertadores.",
+    "opciones": ["Campeón invicto venciendo en ambas finales al Cruzeiro de Brasil (global 3-0)", "Ganó por penales en Asunción", "Empató todos los partidos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo obtuvo Vélez Sarsfield la Recopa Sudamericana de 1997 frente a River Plate?",
+    "respuesta_resumida": "En la final disputada el 13 de abril de 1997 en Kobe (Japón), Vélez Sarsfield venció 2 a 0 al River Plate campeón de la Copa Libertadores 1996 con goles de José Luis Chilavert de penal y Patricio Camps (y atajando Chilavert además un penal a Enzo Francescoli).",
+    "respuesta_ampliada": "Con esa conquista en Japón, Vélez sumó su quinto título internacional oficial en menos de tres años.",
+    "opciones": ["Venció 2-0 a River Plate en Kobe (Japón) con goles de Chilavert y Patricio Camps", "Ganó 5-0 en el Estadio Monumental", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo conquistó Vélez Sarsfield la Copa Interamericana de 1996 frente al Club Sport Cartaginés de Costa Rica?",
+    "respuesta_resumida": "Tras empatar 0 a 0 en el partido de ida en Costa Rica, Vélez ganó 2 a 0 en el Estadio José Amalfitani el 24 de febrero de 1996 con doblete de José Oscar 'El Turu' Flores.",
+    "respuesta_ampliada": "Fue el tercer título internacional oficial de la era Carlos Bianchi en Liniers.",
+    "opciones": ["0-0 en Costa Rica y victoria 2-0 en Liniers con doblete de José Oscar Flores", "Ganó por penales en Miami", "Empató ambos encuentros 1-1"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Vélez Sarsfield?",
+    "respuesta_resumida": "En 18 ediciones (1980, 1994, 1995, 1997, 1999, 2001, 2002, 2004, 2006, 2007, 2010, 2011, 2012, 2013, 2014, 2021, 2022 y 2025).",
+    "respuesta_ampliada": "Fue campeón en 1994 y alcanzó las semifinales en 1980, 2011 y 2022.",
+    "opciones": ["18 ediciones (campeón en 1994 y semifinalista en 1980, 2011 y 2022)", "1 sola edición", "40 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Vélez Sarsfield en competiciones internacionales oficiales con 21 goles?",
+    "respuesta_resumida": "Patricio Alejandro Camps (con 21 goles internacionales oficiales en Copa Libertadores, Supercopa, Recopa y Copa Mercosur, seguido por Sebastián Domínguez/Lucas Pratto y José Luis Chilavert con 12 goles internacionales).",
+    "respuesta_ampliada": "Patricio Camps anotó goles decisivos en prácticamente todas las campañas coperas de Vélez entre 1994 y 2000.",
+    "opciones": ["Patricio Camps (21 goles internacionales)", "Carlos Bianchi (35 goles internacionales)", "Fabián Cubero (18 goles internacionales)"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año debutó Vélez Sarsfield en la Copa Libertadores de América y qué instancia alcanzó?",
+    "respuesta_resumida": "Debutó en 1980 (dirigido por Antonio D'Accorso y con Carlos Bianchi como goleador) y alcanzó las semifinales del continente tras eliminar a River Plate, Sporting Cristal y Atlético Chalaco.",
+    "respuesta_ampliada": "En aquella Copa Libertadores 1980 Vélez ganó su grupo invicto tras vencer en un recordado desempate a River Plate.",
+    "opciones": ["En 1980, alcanzando las semifinales de América en su debut", "En 1960, cayendo en primera ronda", "En 2009"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Vélez Sarsfield en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "5 a 0 frente a Deportivo Italia de Venezuela (en la Copa Libertadores 2010 en Liniers) y 5 a 0 frente a Defensor Sporting de Uruguay (en la Copa Libertadores 2012).",
+    "respuesta_ampliada": "También goleó 5-1 a Liga de Quito (2006) y 5-1 a Caracas FC (2011).",
+    "opciones": ["5 a 0 ante Deportivo Italia (2010) y 5 a 0 ante Defensor Sporting (2012)", "9 a 0 ante Real Madrid", "8 a 0 ante Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Vélez Sarsfield y cuál fue su mejor campaña?",
+    "respuesta_resumida": "Participó en 8 ediciones (2003, 2005, 2006, 2009, 2010, 2011, 2013 y 2020), alcanzando las semifinales en dos ocasiones: en 2005 (eliminado por Pumas UNAM) y en 2011 (eliminado por Liga de Quito).",
+    "respuesta_ampliada": "En 2020 alcanzó también las semifinales de la Copa Sudamericana bajo la conducción de Mauricio Pellegrino tras eliminar a Universidad Católica en Santiago de Chile con un gol agónico de Luca Orellano.",
+    "opciones": ["8 ediciones, alcanzando las semifinales en 2005, 2011 y 2020", "Campeón en 2014", "Nunca disputó la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado triunfo internacional logró Vélez Sarsfield en Santiago de Chile en diciembre de 2020 por los cuartos de final de la Copa Sudamericana?",
+    "respuesta_resumida": "Tras haber perdido 2-1 en Liniers ante Universidad Católica, Vélez ganó 3-1 como visitante en Santiago de Chile el 15 de diciembre de 2020 con un golazo desde fuera del área de Juan Martín Lucero en el minuto 94 para clasificar a semifinales.",
+    "respuesta_ampliada": "Aquella remontada agónica en Chile es una de las noches internacionales más celebradas del club en los últimos años.",
+    "opciones": ["3 a 1 ante Universidad Católica en Santiago de Chile con gol en el minuto 94 de Juan Martín Lucero", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable victoria internacional logró Vélez Sarsfield en el Estadio Morumbí de São Paulo en 2012 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 3 a 1 como visitante al São Paulo FC en Brasil y en 2012 también derrotó 1-0 en Liniers al Santos FC de Neymar Jr. en cuartos de final.",
+    "respuesta_ampliada": "A lo largo de su historia Vélez consiguió victorias en los principales estadios de Brasil (Morumbí, Mineirão, Vila Belmiro y Olímpico de Porto Alegre).",
+    "opciones": ["Triunfos históricos ante São Paulo, Cruzeiro, Grêmio y Santos FC", "Nunca ganó un partido en Brasil", "Jugó solo contra equipos amateurs"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo español fue derrotado por Vélez Sarsfield en un recordado amistoso internacional en Liniers o gira europea en los años 90?",
+    "respuesta_resumida": "Vélez derrotó al Atlético de Madrid y al Deportivo La Coruña en giras europeas de mediados de los 90 además de vencer oficialmente al AC Milan en Tokio en 1994.",
+    "respuesta_ampliada": "El prestigio mundial del Vélez de Carlos Bianchi llevó al club a disputar torneos de verano de élite en Europa y Asia.",
+    "opciones": ["Venció al AC Milan en Tokio y a grandes clubes españoles en los años 90", "Nunca jugó contra equipos europeos", "Perdió todos los partidos por 8-0"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Vélez Sarsfield en las 5 conquistas internacionales oficiales entre 1994 y 1997?",
+    "respuesta_resumida": "José Luis Félix Chilavert (titular en todas las finales internacionales: Libertadores 1994, Intercontinental 1994, Interamericana 1996, Supercopa 1996 y Recopa 1997).",
+    "respuesta_ampliada": "Chilavert además convirtió goles en las finales de la Supercopa 1996 y de la Recopa 1997.",
+    "opciones": ["José Luis Chilavert", "Sebastián Sosa", "Marcelo Barovero"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo brasileño eliminó Vélez Sarsfield en los cuartos de final de la Copa Libertadores 1994 camino al título?",
+    "respuesta_resumida": "Minervén de Venezuela en cuartos de final (0-0 en Puerto Ordaz y 2-0 en Liniers) y anteriormente en octavos de final eliminó por penales a Defensor Sporting de Uruguay tras igualar 1-1 en Montevideo y 0-0 en Liniers, y en semifinales eliminó por penales al Junior de Barranquilla de Carlos 'El Pibe' Valderrama.",
+    "respuesta_ampliada": "La semifinal ante el Junior de Barranquilla del 'Pibe' Valderrama e Iván René Valenciano fue una serie dramática definida en Liniers.",
+    "opciones": ["Junior de Barranquilla (semifinales), Minervén (cuartos) y Defensor Sporting (octavos)", "Real Madrid y Barcelona", "Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino anotó goles en los dos partidos de la semifinal de la Copa Libertadores 2011 frente a Peñarol de Montevideo?",
+    "respuesta_resumida": "Fernando Tobio y Santiago 'El Tanque' Silva (anotaron en el triunfo 2-1 en Liniers el 2 de junio de 2011).",
+    "respuesta_ampliada": "Aquel equipo de Ricardo Gareca desplegó un nivel ofensivo extraordinario en toda la Copa Libertadores 2011.",
+    "opciones": ["Fernando Tobio y Santiago Silva", "Carlos Bianchi", "Omar Asad"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino formado en el club anotó el gol decisivo en la serie de octavos de final de la Copa Libertadores 2022 ante River Plate?",
+    "respuesta_resumida": "Lucas Ezequiel Janson (convirtió el penal del triunfo 1-0 en Liniers el 29 de junio de 2022 y anotó también un doblete en cuartos de final ante Talleres).",
+    "respuesta_ampliada": "Lucas Janson es uno de los máximos goleadores de Vélez Sarsfield en la historia de la Copa Libertadores con 10 tantos.",
+    "opciones": ["Lucas Janson", "Lucas Pratto", "Braian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo boliviano compartió grupo con Vélez en la Copa Libertadores 2025 junto a Peñarol de Montevideo y Olimpia de Paraguay?",
+    "respuesta_resumida": "San Antonio Bulo Bulo de Bolivia (junto a Peñarol de Uruguay y Olimpia de Paraguay en la fase de grupos de la Copa Libertadores 2025).",
+    "respuesta_ampliada": "Como campeón de la Liga Profesional 2024, Vélez encabezó el Grupo H de la Copa Libertadores 2025.",
+    "opciones": ["San Antonio Bulo Bulo, Peñarol y Olimpia", "Real Madrid y Juventus", "Liverpool y Arsenal"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción individual recibió Omar 'El Turco' Asad tras la final de la Copa Intercontinental 1994 en Tokio?",
+    "respuesta_resumida": "Fue elegido Mejor Jugador de la Final Intercontinental (ganando el tradicional premio automotriz en Tokio) tras anotar el inolvidable segundo gol eludiendo a Franco Baresi y al arquero Sebastiano Rossi.",
+    "respuesta_ampliada": "Su definición sin ángulo sobre la línea de fondo es uno de los goles más icónicos de la historia del fútbol argentino.",
+    "opciones": ["Elegido Mejor Jugador de la Final Intercontinental 1994 en Tokio", "Expulsado a los 2 minutos", "Atajó tres penales"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo brasileño fue derrotado 2-0 en Belo Horizonte por Vélez Sarsfield en la fase de grupos de la Copa Libertadores 2013?",
+    "respuesta_resumida": "Club Atlético Paranaense en 2014 (en la Libertadores 2014 Vélez ganó su grupo con 15 puntos venciendo como visitante a Universitario en Perú, The Strongest en La Paz —3.640 metros de altura— y Atlético Paranaense en Brasil).",
+    "respuesta_ampliada": "Ganar en la altura de La Paz (2-0 a The Strongest) y en Brasil en la misma fase de grupos fue una marca histórica.",
+    "opciones": ["Venció como visitante en La Paz (Bolivia), Brasil y Perú en Libertadores 2014", "Perdió todos los partidos por 6-0", "No participó en torneos internacionales entre 2000 y 2020"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo ecuatoriano fue goleado 5-1 por Vélez Sarsfield en Liniers en la Copa Libertadores 2006?",
+    "respuesta_resumida": "Liga Deportiva Universitaria de Quito (en la fase de grupos de la Copa Libertadores 2006 donde Vélez ganó invicto su grupo con 16 puntos de 18 posibles).",
+    "respuesta_ampliada": "En aquella edición 2006 Vélez realizó la mejor fase de grupos de su historia con 5 triunfos y 1 empate.",
+    "opciones": ["Liga Deportiva Universitaria de Quito", "Barcelona de Guayaquil", "Emelec"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Vélez Sarsfield en los cuartos de final de la Copa Libertadores 1995 (donde Vélez defendía el título como campeón vigente)?",
+    "respuesta_resumida": "River Plate (empataron 1-1 en el Monumental, 0-0 en Liniers y River ganó 5-3 por penales en abril de 1995).",
+    "respuesta_ampliada": "Vélez cayó invicto en aquella serie de cuartos de final.",
+    "opciones": ["River Plate (por penales)", "Boca Juniors", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué récord internacional único ostenta Vélez Sarsfield respecto a Japón?",
+    "respuesta_resumida": "Disputó dos finales oficiales en Japón (la Copa Intercontinental 1994 en Tokio frente al AC Milan y la Recopa Sudamericana 1997 en Kobe frente a River Plate) y ganó ambas por idéntico marcador de 2 a 0 sin recibir goles.",
+    "respuesta_ampliada": "Japón es tierra sagrada en la historia internacional del Fortín.",
+    "opciones": ["Ganó las dos finales oficiales que disputó en Japón (Tokio 1994 y Kobe 1997) por 2-0", "Perdió cinco finales en Japón", "Nunca viajó a Asia"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase resume la gloria internacional de Vélez Sarsfield en el planeta fútbol?",
+    "respuesta_resumida": "«Campeón de América en el Morumbí, Campeón del Mundo en Tokio y pentacampeón internacional».",
+    "respuesta_ampliada": "La estrella dorada de la Copa Intercontinental 1994 luce orgullosa sobre el escudo del Fortín.",
+    "opciones": ["Campeón de América en el Morumbí, Campeón del Mundo en Tokio y pentacampeón internacional", "Nunca jugó fuera de Buenos Aires", "Disputó la final del Mundial de Cricket"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Vélez Sarsfield y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Fortín» (y «Los Fortineros»).",
+    "respuesta_ampliada": "El apodo 'El Fortín' nació en 1932 en las páginas del diario porteño 'Crítica' debido a la invulnerabilidad de su antiguo estadio de Villa Luro como local, y se convirtió en el símbolo eterno del barrio de Liniers.",
+    "opciones": ["El Fortín y Los Fortineros", "El Taladro y Albiverdes", "Los Sabaleros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético Vélez Sarsfield?",
+    "respuesta_resumida": "«La Pandilla de Liniers» (y el pueblo fortinero).",
+    "respuesta_ampliada": "Con fuerte arraigo en Liniers, Villa Luro, Versalles, Floresta y toda la zona oeste del Gran Buenos Aires, ocupa tradicionalmente la Popular Local Oeste del Estadio José Amalfitani.",
+    "opciones": ["La Pandilla de Liniers", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase institucional identifica el modelo de gestión social, deportiva y educativa de Vélez Sarsfield en Argentina?",
+    "respuesta_resumida": "«El Primer Campeón: un club modelo que forma deportistas, estudiantes y ciudadanos» (honrando el legado de Don José Amalfitani).",
+    "respuesta_ampliada": "El Día del Dirigente Deportivo en la República Argentina se celebra oficialmente cada 14 de mayo en homenaje a Don José Amalfitani.",
+    "opciones": ["Un club modelo que forma deportistas, estudiantes y ciudadanos (legado de José Amalfitani)", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué legendaria banda de rock argentino (pionera del heavy metal y el rock duro nacional, oriunda de Liniers / zona oeste) es símbolo musical de los hinchas de Vélez Sarsfield?",
+    "respuesta_resumida": "Riff / Pappo (Norberto 'Pappo' Napolitano era oriundo de La Paternal/Liniers y tocó en el Amalfitani) y Ricardo Iorio (líder de V8, Hermética y Almafuerte, nacido en Ciudadela / zona oeste y fanático confeso de Vélez Sarsfield, autor de canciones ligadas al oeste porteño y fortinero).",
+    "respuesta_ampliada": "Ricardo Iorio, máximo referente del metal argentino, expresó en numerosas ocasiones su pasión por Vélez Sarsfield.",
+    "opciones": ["Ricardo Iorio (V8, Hermética y Almafuerte) y referentes del rock del oeste", "The Beatles", "Pink Floyd"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosos actores, humoristas y periodistas argentinos son reconocidos hinchas fanáticos de Vélez Sarsfield?",
+    "respuesta_resumida": "Diego Peretti (actor protagonista de 'Los Simuladores' y 'Tiempo de Valientes', socio e hincha fanático de Vélez), el humorista y actor Carlos Balá (ícono eterno de la infancia argentina, socio vitalicio de Vélez), el actor Gabriel 'El Puma' Goity y el periodista Diego Latorre / Sebastián Vignolo (reconocido hincha fortinero).",
+    "respuesta_ampliada": "La figura querida de Carlitos Balá llevando su bandera de Vélez es uno de los símbolos culturales más entrañables del club.",
+    "opciones": ["Carlitos Balá, Diego Peretti, Gabriel 'Puma' Goity y Sebastián Vignolo", "Frank Sinatra", "Al Pacino"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto del barrio porteño de Liniers es el epicentro tradicional de los festejos de los hinchas de Vélez Sarsfield?",
+    "respuesta_resumida": "La intersección de Avenida Juan B. Justo y Avenida Rivadavia (pleno centro de Liniers, a pocas cuadras del Estadio José Amalfitani).",
+    "respuesta_ampliada": "Tanto en 1968 como en los títulos de los años 90, 2005, 2009, 2011, 2012, 2013 y 2024, multitudes fortineras colmaron Juan B. Justo y Rivadavia.",
+    "opciones": ["Avenida Juan B. Justo y Avenida Rivadavia (Liniers)", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de Vélez Sarsfield?",
+    "respuesta_resumida": "El 1 de enero (coincidiendo con el Año Nuevo, motivo por el cual los hinchas celebran cada 31 de diciembre a medianoche el 'Año Nuevo Fortinero').",
+    "respuesta_ampliada": "Cada 1 de enero el club cumple años junto con el inicio del calendario anual.",
+    "opciones": ["1 de enero (Año Nuevo Fortinero)", "22 de abril", "1 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Vélez Sarsfield como el 'Día del Hincha de Vélez'?",
+    "respuesta_resumida": "El 1 de diciembre (en conmemoración de la histórica conquista de la Copa Intercontinental 1994 en Tokio frente al AC Milan el 1 de diciembre de 1994).",
+    "respuesta_ampliada": "Cada 1 de diciembre se realizan festejos y encuentros en el Estadio José Amalfitani recordando la gloria mundial de Tokio.",
+    "opciones": ["1 de diciembre (conquista de la Copa Intercontinental 1994 ante AC Milan)", "25 de mayo", "9 de julio"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Vélez Sarsfield?",
+    "respuesta_resumida": "Camiseta azul francia con una 'V' blanca en el pecho (los colores invertidos respecto a la camiseta titular blanca con 'V' azul) y la histórica camiseta tricolor (verde, rojo y blanco a bastones verticales) en homenaje a sus fundadores italianos de 1910.",
+    "respuesta_ampliada": "La camiseta tricolor es utilizada regularmente como tercera equipación de gala en torneos nacionales e internacionales.",
+    "opciones": ["Azul francia con 'V' blanca y la histórica tricolor (verde, rojo y blanco)", "Camiseta amarilla fluorescente", "Camiseta negra y naranja a lunares"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Atlético Vélez Sarsfield?",
+    "respuesta_resumida": "Un escudo clásico blanco con borde azul francia que exhibe una gran letra 'V' azul en el centro con las iniciales 'C.A.V.S.' entrelazadas y está coronado por 11 estrellas doradas (o la estrella principal de campeón del mundo) que representan sus títulos oficiales.",
+    "respuesta_ampliada": "La 'V' azulada es símbolo inmediato de identidad en todo el continente.",
+    "opciones": ["Escudo blanco con gran 'V' azul en el centro e iniciales C.A.V.S.", "Un círculo rojo con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Vélez Sarsfield con el arquero goleador José Luis Chilavert?",
+    "respuesta_resumida": "El número 1 (con su icónico buzo con la imagen de un bulldog en el pecho, símbolo de su temperamento ganador).",
+    "respuesta_ampliada": "Los buzos de José Luis Chilavert con el bulldog se convirtieron en piezas de culto en todo el planeta fútbol.",
+    "opciones": ["El número 1 (con su icónico buzo del bulldog)", "El número 10", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó el máximo goleador histórico Carlos Bianchi durante su carrera en Vélez Sarsfield?",
+    "respuesta_resumida": "El número 9.",
+    "respuesta_ampliada": "Con la camiseta número 9 anotó 206 goles oficiales en 324 partidos con el Fortín.",
+    "opciones": ["El número 9", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Vélez Sarsfield suena en cada partido en el Estadio José Amalfitani?",
+    "respuesta_resumida": "«Vélez, mi buen amigo, esta campaña volveremos a estar contigo...» / «Dale Vélez, que tenemos que ganar, esta hinchada loca no te deja de alentar...».",
+    "respuesta_ampliada": "El aliento en Liniers acompaña masivamente al equipo en cada torneo.",
+    "opciones": ["Vélez, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de La Boca", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué otro deporte federado además del fútbol tiene una historia gloriosa en Vélez Sarsfield?",
+    "respuesta_resumida": "El vóley masculino y femenino (múltiples campeones metropolitanos, de la Liga Argentina y sudamericanos, cuna de figuras olímpicas como Hugo Conte, Marcos Milinkovic, Sebastián Solé y Julieta Lazcano), el básquetbol, el hockey sobre césped, la natación y el patín artístico.",
+    "respuesta_ampliada": "La cantera polideportiva de Liniers aportó decenas de atletas olímpicos y mundialistas a la República Argentina.",
+    "opciones": ["Vóley (cuna de medallistas olímpicos), básquetbol, hockey y natación", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Vélez Sarsfield?",
+    "respuesta_resumida": "El Fortinero (un personaje histórico con camiseta blanca con la 'V' azulada).",
+    "respuesta_ampliada": "Representa la mística nacida en 1932 en Liniers.",
+    "opciones": ["El Fortinero", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Vélez Sarsfield en su estructura deportiva y social?",
+    "respuesta_resumida": "Más de 65.000 socios activos al día entre sus actividades futbolísticas, polideportivas, recreativas y educativas.",
+    "respuesta_ampliada": "Su gigantesca masa societaria y su instituto educativo lo convierten en una de las instituciones civiles más grandes de Sudamérica.",
+    "opciones": ["Más de 65.000 socios activos", "Unos 1.500 socios", "Más de 400.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Por qué motivo se celebra cada 14 de mayo en la República Argentina el 'Día del Dirigente Deportivo'?",
+    "respuesta_resumida": "En homenaje a Don José 'Pepe' Amalfitani (fallecido el 14 de mayo de 1969 tras presidir Vélez Sarsfield durante casi 30 años con ejemplar honestidad, austeridad y visión social).",
+    "respuesta_ampliada": "Es un reconocimiento oficial unánime de todo el deporte argentino hacia el máximo prócer institucional de Vélez.",
+    "opciones": ["En homenaje a Don José Amalfitani, fallecido el 14 de mayo de 1969", "Por la fundación de la FIFA en Suiza", "Por la inauguración del Estadio Maracaná"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué película documental estrenada en cines argentinos retrató la conquista mundial de Vélez Sarsfield en Tokio 1994?",
+    "respuesta_resumida": "«Vélez, Campeón del Mundo» y «1994: El año en que Vélez conquistó el mundo» (documentales oficiales que recogen los testimonios de Carlos Bianchi, José Luis Chilavert, Omar Asad, Roberto Trotta y Christian Bassedas).",
+    "respuesta_ampliada": "La epopeya de Tokio 1994 es motivo de orgullo eterno para todas las generaciones fortineras.",
+    "opciones": ["Vélez, Campeón del Mundo (documentales sobre Tokio 1994)", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tuvo la colectividad italiana en Buenos Aires con los primeros años de Vélez Sarsfield?",
+    "respuesta_resumida": "Gran parte de sus fundadores y primeros socios eran hijos de inmigrantes italianos radicados en Floresta, Villa Luro y Liniers, razón por la cual entre 1916 y 1932 el club utilizó camiseta tricolor (verde, rojo y blanco) en homenaje a la bandera de Italia.",
+    "respuesta_ampliada": "Hoy esa camiseta tricolor sigue utilizándose como casaca alternativa oficial de gala.",
+    "opciones": ["Hijos de inmigrantes italianos inspiraron la camiseta tricolor (verde, rojo y blanco)", "Fue fundado por navegantes vikingos", "Nació como empresa minera en Alaska"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase de Don José Amalfitani está grabada en las paredes del Estadio José Amalfitani?",
+    "respuesta_resumida": "«Un socio más es un ladrillo más para la grandeza de la institución» / «Un chico más en el club es un chico menos en la calle».",
+    "respuesta_ampliada": "Su filosofía social marcó el crecimiento integral de Vélez Sarsfield.",
+    "opciones": ["Un chico más en el club es un chico menos en la calle", "El fútbol es solo un negocio bursátil", "No queremos socios en el estadio"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso concierto de rock internacional de 1981 en el Estadio José Amalfitani quedó grabado en la historia cultural argentina?",
+    "respuesta_resumida": "Los recitales de Queen en febrero-marzo de 1981 en Liniers, donde Freddie Mercury invitó al escenario a un joven Diego Armando Maradona ante más de 50.000 personas.",
+    "respuesta_ampliada": "Aquel encuentro entre Freddie Mercury y Diego Maradona en el estadio de Vélez es una fotografía icónica del siglo XX.",
+    "opciones": ["Los conciertos de Queen en 1981 con Freddie Mercury y Diego Maradona en el escenario", "Un concierto de Mozart en 1780", "Un festival de música electrónica en la Antártida"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se conoce popularmente a las divisiones inferiores de Vélez Sarsfield por la enorme cantidad de futbolistas vendidos directamente a las mejores ligas de Europa?",
+    "respuesta_resumida": "«La Fábrica» (de la Villa Olímpica de Parque Leloir).",
+    "respuesta_ampliada": "De 'La Fábrica' surgieron campeones mundiales como Nicolás Otamendi y Thiago Almada, además de figuras como Diego Simeone, Mauro Zárate, Nicolás Domínguez, Valentín Gómez y Santiago Castro.",
+    "opciones": ["La Fábrica (Villa Olímpica de Parque Leloir)", "La Masía", "La Cantera del Sur"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple la Villa Olímpica Raúl Héctor Gámez en el desarrollo deportivo de Vélez Sarsfield?",
+    "respuesta_resumida": "Concentra en un predio de 18 hectáreas en Parque Leloir (Ituzaingó) el entrenamiento del plantel profesional, la pensión juvenil, canchas de césped natural y sintético, gimnasio de rehabilitación y centro médico de alta complejidad.",
+    "respuesta_ampliada": "Es considerada una de las mejores instalaciones deportivas de club en América Latina.",
+    "opciones": ["Centro integral de alto rendimiento y formación juvenil en Parque Leloir", "Una estación ferroviaria abandonada", "Un puerto marítimo"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Vélez Sarsfield para destacar su jerarquía frente a los cinco grandes tradicionales?",
+    "respuesta_resumida": "«El Primer Campeón: más títulos y más gloria mundial que muchos grandes».",
+    "respuesta_ampliada": "Su condición de primer campeón profesional fuera de los cinco grandes (1968) y campeón intercontinental en Tokio (1994) respaldan su orgullo.",
+    "opciones": ["El Primer Campeón: gloria mundial en Tokio e institución modelo", "El club más joven de la Patagonia", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de Vélez Sarsfield desde 1910?",
+    "respuesta_resumida": "«El Fortín de Liniers: institución modelo de América, campeón mundial en Tokio y escuela de excelencia».",
+    "respuesta_ampliada": "Con 116 años de vida, Vélez Sarsfield es un emblema del deporte y la cultura argentina.",
+    "opciones": ["El Fortín de Liniers: institución modelo, campeón mundial en Tokio y escuela de excelencia", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 1 de diciembre de 1994 en el Estadio Nacional de Tokio en el segundo gol de Vélez Sarsfield frente al AC Milan en la final de la Copa Intercontinental?",
+    "respuesta_resumida": "El delantero formado en el club Omar 'El Turco' Asad anticipó un pase atrás de Alessandro Costacurta, eludió al legendario capitán italiano Franco Baresi y al arquero Sebastiano Rossi y, casi sin ángulo sobre la línea de fondo, definió de media vuelta al segundo palo para sellar el histórico 2-0 ante el campeón de Europa.",
+    "respuesta_ampliada": "Aquella definición imposible de Omar Asad en Tokio es uno de los goles más recordados de toda la historia del fútbol argentino.",
+    "opciones": ["Omar Asad anticipó a Costacurta, eludió a Franco Baresi y marcó casi sin ángulo sobre la línea de fondo", "El partido se definió por lanzamiento de moneda", "AC Milan ganó 5-0"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gol prodigioso convirtió José Luis Chilavert el 22 de marzo de 1996 en el Estadio José Amalfitani frente a River Plate?",
+    "respuesta_resumida": "A los 67 minutos ejecutó un tiro libre rápido desde detrás de la línea de mitad de cancha (a más de 60 metros del arco) viendo adelantado al arquero Germán Burgos, clavando la pelota por encima del arquero para el triunfo 3-2 de Vélez Sarsfield.",
+    "respuesta_ampliada": "El relator Marcelo Araujo inmortalizó la jugada gritando «¡Chilavert, golazo, golazo!» mientras todo Liniers deliraba.",
+    "opciones": ["Gol de tiro libre desde detrás de mitad de cancha por encima de Germán Burgos", "Un gol olímpico desde el córner derecho", "Un gol de rabona en Tokio"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó la fundación del Club Atlético Vélez Sarsfield el 1 de enero de 1910?",
+    "respuesta_resumida": "Un grupo de jóvenes amigos (entre ellos Nicolás Marín Moreno, Martín Portillo y Julio Guglielmone) se refugió de una intensa tormenta de verano dentro del túnel de la estación ferroviaria 'Vélez Sarsfield' (actual Floresta) del Ferrocarril Oeste, y allí mismo decidieron fundar un club de fútbol bautizándolo con el nombre de la estación.",
+    "respuesta_ampliada": "Aquel encuentro improvisado bajo la lluvia dio origen a una de las instituciones más gloriosas de América.",
+    "opciones": ["Refugiándose de una tormenta en el túnel de la estación ferroviaria Vélez Sarsfield", "Por decreto de la corona británica en Escocia", "En un barco cruzando el océano Atlántico"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto ejemplar realizó Don José 'Pepe' Amalfitani a principios de los años 40 cuando Vélez descendió a Segunda División y estuvo al borde de la quiebra?",
+    "respuesta_resumida": "Asumió la presidencia en 1941, hipotecó su propia vivienda personal para pagar las deudas del club, consiguió los terrenos anegadizos de Liniers y levantó sin deudas el monumental Estadio José Amalfitani inaugurado en 1951.",
+    "respuesta_ampliada": "Por este motivo el 14 de mayo (fecha de su fallecimiento) se celebra oficialmente en Argentina el Día del Dirigente Deportivo.",
+    "opciones": ["Hipotecó su propia casa personal para salvar al club y construyó el estadio sin deudas", "Vendió todos los trofeos para irse a vivir a Europa", "Cerró el club durante veinte años"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio dramático e inolvidable se vivió en Liniers el 5 de julio de 2009 bajo una tormenta torrencial en la última fecha del Torneo Clausura 2009?",
+    "respuesta_resumida": "Vélez y Huracán definían el título mano a mano en el Estadio José Amalfitani bajo granizo y lluvia intensa; el arquero de Huracán Gastón Monzón le atajó un penal a Rodrigo López, hasta que a los 83 minutos Maximiliano Moralez empujó un rebote tras choque con el arquero para marcar el 1-0 que consagró campeón al equipo de Ricardo Gareca.",
+    "respuesta_ampliada": "Aquella final del Clausura 2009 es una de las definiciones más vibrantes de toda la era profesional.",
+    "opciones": ["Triunfo 1-0 ante Huracán bajo tormenta y granizo con gol de Maximiliano Moralez a los 83 minutos", "Huracán ganó 6-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo surgió la icónica camiseta blanca con una 'V' azul francia en el pecho de Vélez Sarsfield en 1933?",
+    "respuesta_resumida": "Tras haber usado camisetas tricolores (verde, rojo y blanco) en homenaje a Italia, en 1933 un comerciante ofreció al club a bajo precio un lote de camisetas blancas con una 'V' azul en el pecho que habían quedado sin retirar de un equipo de rugby; Vélez las adoptó y nacieron sus colores eternos.",
+    "respuesta_ampliada": "Aquella compra casual dio origen a uno de los diseños más distintivos del fútbol mundial.",
+    "opciones": ["Compró a bajo precio un lote de camisetas blancas con 'V' azul destinadas originalmente a un equipo de rugby", "Fueron diseñadas por Leonardo da Vinci", "Se destiñeron en el lavarropas"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 27 de noviembre de 2024 en el Estadio Mario Alberto Kempes de Córdoba en la semifinal de la Copa Argentina entre Vélez Sarsfield y Boca Juniors?",
+    "respuesta_resumida": "Vélez ganaba 2-0, Boca Juniors lo dio vuelta 3-2 jugando con diez futbolistas y parecía clasificarse a la final, pero en los últimos cinco minutos Agustín Bouzat anotó dos goles agónicos (a los 85 y 90 minutos) para darle a Vélez un triunfo épico 4 a 3.",
+    "respuesta_ampliada": "Apenas 18 días después, Vélez coronó su gran año consagrándose campeón de la Liga Profesional 2024.",
+    "opciones": ["Remontó en los últimos cinco minutos con doblete de Agustín Bouzat para ganar 4-3 a Boca Juniors", "Boca Juniors ganó 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato tuvo la tanda de penales de la final de la Copa Libertadores 1994 en el Estadio Morumbí de Brasil entre São Paulo y Vélez Sarsfield?",
+    "respuesta_resumida": "Ante más de 90.000 hinchas brasileños en el Morumbí, José Luis Chilavert atajó el primer penal de la serie al delantero Palhinha, mientras que Trotta, Chilavert, Zandoná, Almandoz y Roberto Pompei convirtieron todos los penales de Vélez para ganar 5-3 y levantar la Copa Libertadores.",
+    "respuesta_ampliada": "La efectividad del 100% en los penales dio a Vélez su primera Copa Libertadores de América.",
+    "opciones": ["Chilavert atajó el primer penal a Palhinha y Vélez convirtió sus 5 disparos en el Morumbí", "Se patearon 40 penales", "São Paulo ganó 5-0"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo al antiguo estadio de Vélez Sarsfield en Villa Luro lo bautizaron «El Fortín» en 1932?",
+    "respuesta_resumida": "Porque entre 1931 y 1933 Vélez mantuvo un invicto de 24 partidos oficiales consecutivos sin perder como local en su cancha de calle Basualdo y Schmidl, por lo que el diario porteño 'Crítica' tituló: «¿Será un fortín la cancha de Vélez?».",
+    "respuesta_ampliada": "El apodo se trasladó luego al monumental Estadio José Amalfitani de Liniers.",
+    "opciones": ["Por un invicto de 24 partidos como local en Villa Luro que llevó al diario Crítica a llamarlo 'El Fortín'", "Porque tenía cañones medievales en los córners", "Por el apellido de un árbitro"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield el 28 de octubre de 1945 frente a Independiente en Liniers?",
+    "respuesta_resumida": "Goleó 8 a 0 al poderoso Independiente de Arsenio Erico (con cuatro goles de Isaac Scliar y triplete de Juan José Ferraro), propinándole al Rojo la peor derrota de toda su historia profesional.",
+    "respuesta_ampliada": "Aquella tarde en Liniers es una de las máximas exhibiciones goleadoras del club.",
+    "opciones": ["Goleada 8-0 frente a Independiente en octubre de 1945", "Derrota 6-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el arquero José Luis Chilavert sobre su histórico gol de penal frente a Estudiantes de La Plata el 8 de junio de 1993?",
+    "respuesta_resumida": "En el partido decisivo del Torneo Clausura 1993 en La Plata el árbitro cobró penal para Vélez y, pese a que inicialmente Carlos Bianchi prefería que pateara otro jugador, Chilavert tomó la pelota y clavó el remate en el ángulo para el 1-1 que consagró campeón a Vélez tras 25 años.",
+    "respuesta_ampliada": "Ese gol abrió la racha goleadora histórica de Chilavert, quien terminaría convirtiendo 48 tantos en Vélez.",
+    "opciones": ["Convirtió el penal decisivo del título del Clausura 1993 en La Plata cortando 25 años de sequía", "Erró tres penales en ese partido", "Jugó como delantero centro todo el torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió en el Campeonato Nacional de 1968 en la última fecha del triangular final entre Vélez Sarsfield y Racing Club?",
+    "respuesta_resumida": "El 29 de diciembre de 1968 en el Gasómetro de Boedo, Vélez venció 4-2 a Racing Club con triplete de Omar Wehbe (el último de penal en el minuto 86) y un gol de José Solórzano tras una mano histórica en la línea de Luis Gallo que no fue sancionada, consagrándose campeón por primera vez en su historia.",
+    "respuesta_ampliada": "Vélez rompió así la hegemonía exclusiva de los cinco grandes en el profesionalismo argentino.",
+    "opciones": ["Venció 4-2 a Racing Club en el desempate final de diciembre de 1968 para ganar su primer título", "Racing ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a cuatro hermanos de apellido Zárate con la historia de Vélez Sarsfield?",
+    "respuesta_resumida": "Los cuatro hermanos Sergio 'El Ratón' Zárate, Ariel 'El Chino' Zárate, Rolando 'El Roly' Zárate y Mauro Zárate se formaron en las divisiones inferiores de Vélez Sarsfield y jugaron todos en la Primera División del club, siendo además Rolando (Clausura 2004) y Mauro (Apertura 2006) máximos goleadores de Primera División con la camiseta fortinera.",
+    "respuesta_ampliada": "Es uno de los linajes familiares más prolíficos de toda la historia del fútbol argentino.",
+    "opciones": ["Los cuatro hermanos (Sergio, Ariel, Rolando y Mauro Zárate) surgieron de Vélez y dos fueron goleadores de Primera", "Cuatro arqueros gemelos atajaron juntos", "Nunca debutó ningún familiar de exjugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 13 de abril de 1997 en Kobe (Japón) en la final de la Recopa Sudamericana entre Vélez Sarsfield y River Plate?",
+    "respuesta_resumida": "José Luis Chilavert abrió el marcador de penal, Patricio Camps anotó el segundo gol tras eludir al arquero y sobre el final Chilavert le atajó un penal al ídolo uruguayo Enzo Francescoli para sellar el triunfo 2-0 en Japón.",
+    "respuesta_ampliada": "Fue la segunda final ganada por Vélez en territorio japonés por 2 a 0.",
+    "opciones": ["Vélez ganó 2-0 con goles de Chilavert y Camps, y Chilavert atajó un penal a Enzo Francescoli", "River Plate ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield el 15 de diciembre de 2020 en Santiago de Chile frente a Universidad Católica por la Copa Sudamericana?",
+    "respuesta_resumida": "Vélez necesitaba ganar por dos goles en Chile tras perder 2-1 en Liniers; empataban 1-1 a falta de 15 minutos hasta que Luca Orellano puso el 2-1 y en el minuto 94 Juan Martín Lucero sacó un derechazo inolvidable desde fuera del área para el 3-1 agónico.",
+    "respuesta_ampliada": "Esa victoria clasificó al equipo de Mauricio Pellegrino a las semifinales de la Copa Sudamericana.",
+    "opciones": ["Ganó 3-1 en Santiago de Chile con gol agónico de Juan Martín Lucero en el minuto 94", "Perdió 5-0", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado partido disputó Vélez Sarsfield en el Campeonato Metropolitano de 1971 cuando Carlos Bianchi anotó 36 goles en el torneo?",
+    "respuesta_resumida": "Vélez lideró todo el campeonato desplegando un fútbol arrollador con Carlos Bianchi (36 goles en 36 partidos) y Daniel Willington, cayendo sorprendentemente 1-0 en la última fecha en Liniers ante Huracán para finalizar subcampeón a un punto de Independiente.",
+    "respuesta_ampliada": "A pesar de no coronarse, los 36 goles de Carlos Bianchi quedaron en la historia grande del fútbol argentino.",
+    "opciones": ["Carlos Bianchi anotó 36 goles en 36 partidos en el Metropolitano 1971", "Bianchi jugó como arquero todo el año", "Salió campeón invicto sin recibir goles"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 15 de diciembre de 2024 en el Estadio José Amalfitani frente a Huracán?",
+    "respuesta_resumida": "Quince años después de la histórica final del Clausura 2009 ante el mismo rival en el mismo estadio, Vélez Sarsfield volvió a derrotar a Huracán en Liniers en la última fecha (2-0 con goles de Claudio Aquino y Damián Fernández) para consagrarse campeón de la Liga Profesional 2024.",
+    "respuesta_ampliada": "La coincidencia histórica desató el delirio de más de 49.000 hinchas fortineros.",
+    "opciones": ["Volvió a vencer a Huracán en Liniers en la última fecha (2-0) quince años después de 2009 para salir campeón", "Huracán ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el arquero colombiano Miguel Ángel 'El Superman' Marín de su etapa en Vélez Sarsfield entre 1964 y 1971?",
+    "respuesta_resumida": "Por sus voladas acrobáticas y reflejos felinos en el título del Campeonato Nacional de 1968, la hinchada de Vélez lo bautizó 'El Superman', apodo con el que luego fue leyenda en México.",
+    "respuesta_ampliada": "Miguel Ángel Marín es considerado uno de los grandes arqueros de la historia fortinera.",
+    "opciones": ["Fue bautizado 'El Superman' en Liniers por sus voladas acrobáticas en el título de 1968", "Nunca atajó un partido oficial", "Jugó como delantero centro"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario realizó Vélez Sarsfield en junio de 1995 en apoyo a su arquero José Luis Chilavert y el fútbol paraguayo?",
+    "respuesta_resumida": "Disputó encuentros benéficos y mantuvo un vínculo hermano con el fútbol paraguayo tras el paso histórico de José Luis Chilavert, quien además fue elegido tres veces Mejor Arquero del Mundo mientras defendía el arco de Liniers.",
+    "respuesta_ampliada": "Chilavert es considerado uno de los mayores ídolos de la historia del club.",
+    "opciones": ["Chilavert fue elegido 3 veces Mejor Arquero del Mundo defendiendo el arco de Vélez", "Chilavert jugó solo un partido amistoso", "Nunca tuvo arqueros extranjeros"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 16 de junio de 1996 en el Estadio José Amalfitani en el partido entre Vélez Sarsfield y Boca Juniors?",
+    "respuesta_resumida": "Vélez goleó 5 a 1 al Boca Juniors de Diego Maradona y Claudio Caniggia con dos goles de Patricio Camps, dos goles de José Luis Chilavert (uno de tiro libre al ángulo y otro de penal) y un gol de Fernando Pandolfi.",
+    "respuesta_ampliada": "Aquella tarde en Liniers quedó grabada entre las mayores exhibiciones de la era Carlos Bianchi.",
+    "opciones": ["Goleada 5-1 frente a Boca Juniors con dobletes de Patricio Camps y José Luis Chilavert", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord estableció Vélez Sarsfield en la fase de grupos de la Copa Libertadores 2014?",
+    "respuesta_resumida": "Ganó su grupo sumando 15 puntos (5 victorias y 1 derrota), convirtiéndose en uno de los pocos equipos argentinos en ganar como visitante en la altura de La Paz (2-0 ante The Strongest a 3.640 metros) y en Brasil (3-1 ante Atlético Paranaense) en una misma edición.",
+    "respuesta_ampliada": "Dirigido por José Oscar 'Turu' Flores, Vélez demostró enorme jerarquía continental.",
+    "opciones": ["Ganó en La Paz (3.640 m) y en Brasil en una misma fase de grupos de Copa Libertadores", "Perdió todos los partidos por 6-0", "No participó en la copa"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Vélez Sarsfield el 29 de junio de 2013 en Mendoza frente a Newell's Old Boys en la Superfinal 2012/13?",
+    "respuesta_resumida": "Con un jugador menos desde los 27 minutos por expulsión de Fabián Cubero, Vélez resistió con enorme carácter el gol inicial de Lucas Pratto y el arquero Sebastián Sosa le atajó un penal a Ignacio Scocco para ganar 1-0 y consagrarse supercampeón.",
+    "respuesta_ampliada": "Fue el broche de oro del exitoso ciclo de Ricardo Gareca.",
+    "opciones": ["Ganó 1-0 con diez jugadores desde los 27 minutos y penal atajado por Sebastián Sosa", "Newell's ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué relación especial existía entre el ídolo popular Carlitos Balá y Vélez Sarsfield?",
+    "respuesta_resumida": "Carlitos Balá fue socio vitalicio e hincha apasionado de Vélez Sarsfield durante toda su vida, asistiendo regularmente a la Platea Norte del Estadio José Amalfitani y recibiendo homenajes oficiales del club.",
+    "respuesta_ampliada": "Su imagen sonriente con la camiseta de la 'V' azulada es símbolo eterno de alegría fortinera.",
+    "opciones": ["Socio vitalicio e hincha apasionado que asistía regularmente al Estadio José Amalfitani", "Jugó como defensor central titular", "Fue presidente de la FIFA"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado gol anotó Lucas Pratto o Julián Fernández en los cuartos de final de la Copa Libertadores 2022 frente a Talleres de Córdoba?",
+    "respuesta_resumida": "El juvenil formado en la Villa Olímpica Julián Fernández anotó de cabeza en el minuto 90 el gol del triunfo 3-2 en Liniers el 3 de agosto de 2022 tras haber empatado Talleres 2-2 minutos antes, y en la vuelta en Córdoba Vélez volvió a ganar 1-0 para avanzar a semifinales.",
+    "respuesta_ampliada": "Más de 48.000 hinchas celebraron aquel triunfo agónico en Liniers.",
+    "opciones": ["Gol agónico de Julián Fernández en el minuto 90 para ganar 3-2 en Liniers", "Talleres ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza la magia histórica de Vélez Sarsfield en el fútbol mundial?",
+    "respuesta_resumida": "«El Fortín de Liniers: de una tormenta de verano en 1910 a conquistar América y el Mundo en Tokio».",
+    "respuesta_ampliada": "Una historia ejemplar de esfuerzo, gestión social y gloria deportiva.",
+    "opciones": ["El Fortín de Liniers: de una tormenta en 1910 a conquistar América y el Mundo en Tokio", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+{
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué dos campeones del mundo con la Selección Argentina en Qatar 2022 y bicampeones de América (2021 y 2024) se formaron íntegramente en las divisiones inferiores de Vélez Sarsfield?",
+    "respuesta_resumida": "Nicolás Hernán Gonzalo Otamendi y Thiago Ezequiel Almada.",
+    "respuesta_ampliada": "Ambos surgieron de 'La Fábrica' en la Villa Olímpica de Parque Leloir, debutaron en Primera División con la camiseta de Vélez Sarsfield y levantaron la Copa del Mundo en Lusail en diciembre de 2022.",
+    "opciones": ["Nicolás Otamendi y Thiago Almada", "Enzo Fernández y Julián Álvarez", "Alexis Mac Allister y Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de Vélez Sarsfield fue campeón mundial con la Selección Argentina en México 1986?",
+    "respuesta_resumida": "José Luis Cuciuffo (formado en Huracán de Córdoba y consolidado en Vélez Sarsfield entre 1982 y 1987 disputando más de 180 partidos oficiales antes de ser campeón mundial en México 1986), junto a Jorge Mario Olguín (campeón mundial en Argentina 1978, formado en las divisiones inferiores de Vélez Sarsfield).",
+    "respuesta_ampliada": "Tanto Jorge Olguín en 1978 como José Luis Cuciuffo en 1986 llevaron el sello fortinero a las consagraciones mundiales argentinas.",
+    "opciones": ["José Luis Cuciuffo (1986) y Jorge Mario Olguín (1978)", "Daniel Passarella", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué emblemático mediocampista central surgido de las divisiones inferiores de Vélez Sarsfield disputó tres Copas del Mundo (1994, 1998 y 2002) y ganó dos Copas América (1991 y 1993) con la Selección Argentina?",
+    "respuesta_resumida": "Diego Pablo 'El Cholo' Simeone.",
+    "respuesta_ampliada": "Formado en las inferiores de Vélez Sarsfield, Diego Simeone debutó en Primera División en Liniers en septiembre de 1987 con apenas 17 años disputando 76 partidos oficiales y marcando 14 goles antes de brillar en Europa y la Selección Mayor.",
+    "opciones": ["Diego Pablo Simeone", "Fernando Redondo", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista formado en Vélez Sarsfield fue subcampeón del mundo en Brasil 2014 con la Selección Argentina tras ganar el Clausura 2011 en Liniers?",
+    "respuesta_resumida": "Augusto Matías Fernández (junto a Ricardo Gabriel 'Ricky' Álvarez, también surgido íntegramente de Vélez Sarsfield y subcampeón mundial en Brasil 2014).",
+    "respuesta_ampliada": "Ricky Álvarez se formó en Liniers y brilló en el título del Clausura 2011 antes de pasar al Inter de Milán y disputar el Mundial de Brasil 2014.",
+    "opciones": ["Ricardo 'Ricky' Álvarez y Augusto Fernández", "Lucas Biglia", "Éver Banega"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central y mediocampista campeón de América y del Mundo con Vélez Sarsfield en 1994 disputó la Copa América y Eliminatorias con la Selección Argentina y fue ayudante de campo de Diego Maradona en el Mundial de Sudáfrica 2010?",
+    "respuesta_resumida": "Héctor Enrique (1986) no, en Vélez fue Mauricio Andrés Pellegrino (formado íntegramente en Vélez Sarsfield, ganó 9 títulos con el club y jugó en el FC Barcelona, Valencia, Liverpool y la Selección Argentina) junto a José Horacio Basualdo (subcampeón mundial en Italia 1990 y campeón de América y del Mundo con Vélez en 1994).",
+    "respuesta_ampliada": "Mauricio Pellegrino es uno de los defensores más prestigiosos surgidos de la cantera de Liniers.",
+    "opciones": ["Mauricio Pellegrino y José Horacio Basualdo", "Roberto Ayala", "Walter Samuel"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en las divisiones inferiores de Vélez Sarsfield debutó en 2016 bajo Gabriel Heinze y jugó en el Bologna de Italia, Nottingham Forest inglés y la Selección Argentina?",
+    "respuesta_resumida": "Nicolás Martín Domínguez (campeón de la Copa América 2021 con la Selección Argentina tras formarse íntegramente en Vélez Sarsfield).",
+    "respuesta_ampliada": "Nicolás Domínguez fue capitán juvenil en Liniers antes de dar el salto a la Serie A italiana y la Premier League.",
+    "opciones": ["Nicolás Domínguez", "Leandro Paredes", "Guido Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista extremo formado en Vélez Sarsfield disputó el Mundial de Sudáfrica 2010 con la Selección Argentina tras ganar el Clausura 2005 en Liniers?",
+    "respuesta_resumida": "Jonás Manuel 'El Galgo' Gutiérrez.",
+    "respuesta_ampliada": "Formado en las inferiores fortineras, Jonás Gutiérrez debutó en 2001 y jugó en Mallorca, Newcastle y la Selección Mayor.",
+    "opciones": ["Jonás Gutiérrez", "Ángel Di María", "Maxi Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero formado en Vélez Sarsfield ganó el Mundial Sub-20 de Canadá 2007 y la medalla de oro olímpica en Pekín 2008 antes de brillar en la Lazio y la Premier League?",
+    "respuesta_resumida": "Mauro Matías Zárate.",
+    "respuesta_ampliada": "Mauro Zárate anotó el gol decisivo en la final del Mundial Sub-20 de Canadá 2007 tras consagrarse goleador del Torneo Apertura 2006 con Vélez.",
+    "opciones": ["Mauro Zárate", "Sergio Agüero", "Gonzalo Higuaín"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de la Villa Olímpica fue figura en el fútbol español (Almería) y convocado a la Selección Argentina?",
+    "respuesta_resumida": "Lucas Gastón Robertone (formado íntegramente en Vélez Sarsfield, debutó en 2016 y disputó más de 70 partidos oficiales antes de emigrar a España).",
+    "respuesta_ampliada": "Lucas Robertone fue uno de los pilares de la generación surgida bajo la conducción de Gabriel Heinze.",
+    "opciones": ["Lucas Robertone", "Giovani Lo Celso", "Manuel Lanzini"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero centrodelantero formado en Vélez Sarsfield fue transferido al Bologna de la Serie A italiana en 2024 y convocado por Lionel Scaloni a la Selección Mayor Argentina?",
+    "respuesta_resumida": "Santiago Thomas Castro (formado íntegramente en la Villa Olímpica, debutó en Primera con Vélez en 2021 y se convirtió en goleador en Italia y jugador de selección).",
+    "respuesta_ampliada": "Santiago Castro representa la continuidad exportadora de 'La Fábrica' hacia el fútbol europeo.",
+    "opciones": ["Santiago Castro", "Lautaro Martínez", "Julián Álvarez"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en las divisiones inferiores de Vélez Sarsfield fue figura de la Selección Argentina Sub-20 y transferido al Manchester City / Girona europeo?",
+    "respuesta_resumida": "Máximo Perrone (mediocampista central formado íntegramente en Vélez Sarsfield, semifinalista de la Copa Libertadores 2022 y transferido directamente al Manchester City de Pep Guardiola antes de ser convocado por Lionel Scaloni a la Selección Mayor).",
+    "respuesta_ampliada": "Máximo Perrone surgió de 'La Fábrica' y dio el salto directo al campeón de Europa.",
+    "opciones": ["Máximo Perrone", "Enzo Fernández", "Alexis Mac Allister"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo surgido de las inferiores de Vélez Sarsfield brilló en la Liga Profesional 2024 y fue convocado por Lionel Scaloni a la Selección Argentina?",
+    "respuesta_resumida": "Thiago Fernández (junto al defensor central formado en la Villa Olímpica Valentín Gómez, capitán juvenil y campeón de la Liga Profesional 2024, y el mediocampista Christian Ordóñez).",
+    "respuesta_ampliada": "Thiago Fernández, Valentín Gómez y Christian Ordóñez lideraron la generación campeona de 2024.",
+    "opciones": ["Thiago Fernández, Valentín Gómez y Christian Ordóñez", "Claudio Echeverri", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero surgido de Vélez Sarsfield fue campeón mundial Sub-20 en Qatar 1995 y goleador en Europa?",
+    "respuesta_resumida": "José Oscar 'El Turu' Flores (formado en Vélez, campeón de América y del Mundo en 1994, campeón de liga en España con Deportivo La Coruña y convocado a la Selección Mayor Argentina) y Martín Posse (formado en Vélez, multicampeón en los 90 y jugador de selección).",
+    "respuesta_ampliada": "La generación formada en Vélez en los años 90 nutrió permanentemente al seleccionado argentino.",
+    "opciones": ["José Oscar Flores y Martín Posse", "Hernán Crespo", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido de Vélez Sarsfield ganó el Clausura 2005 y Clausura 2011 y disputó Eliminatorias con la Selección Argentina?",
+    "respuesta_resumida": "Leandro Daniel Somoza (junto a Héctor 'Tito' Canteros, formado en Vélez, campeón en 2011, 2012, 2013 y 2014 y convocado a la Selección Argentina).",
+    "respuesta_ampliada": "Leandro Somoza y Héctor Canteros fueron referentes de la escuela de mediocampistas de Liniers.",
+    "opciones": ["Leandro Somoza y Héctor Canteros", "Fernando Gago", "Javier Mascherano"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero uruguayo consolidado en Vélez Sarsfield entre 2012 y 2015 disputó el Mundial de Qatar 2022 con la Selección Nacional de Uruguay?",
+    "respuesta_resumida": "Sebastián Sosa (campeón en Vélez en 2012, 2013 y 2014 y arquero mundialista de Uruguay en 2022).",
+    "respuesta_ampliada": "Sebastián Sosa dejó una huella imborrable en Liniers antes de jugar el Mundial de 2022.",
+    "opciones": ["Sebastián Sosa", "Fernando Muslera", "Sergio Rochet"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario arquero paraguayo ídolo histórico de Vélez Sarsfield capitaneó a la Selección Nacional de Paraguay en los Mundiales de Francia 1998 y Corea-Japón 2002?",
+    "respuesta_resumida": "José Luis Félix Chilavert.",
+    "respuesta_ampliada": "Durante su etapa en Vélez Sarsfield, Chilavert fue capitán histórico de Paraguay y elegido tres veces Mejor Arquero del Mundo.",
+    "opciones": ["José Luis Chilavert", "Justo Villar", "Roberto Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero formado en las divisiones inferiores de Vélez Sarsfield brilló en la selección Sub-17 y Sub-20 en el Mundial Sub-17 de Indonesia 2023?",
+    "respuesta_resumida": "Gianluca Prestianni (extremo formado íntegramente en la Villa Olímpica, debutó en Primera con Vélez a los 16 años en 2022 antes de ser transferido al Benfica de Portugal) y Maher Carrizo (goleador formado en Vélez, figura de la Selección Argentina Sub-20 en 2025).",
+    "respuesta_ampliada": "Gianluca Prestianni y Maher Carrizo confirman la proyección inagotable de 'La Fábrica'.",
+    "opciones": ["Gianluca Prestianni y Maher Carrizo", "Alejandro Garnacho", "Nicolás Paz"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero formado en Vélez Sarsfield ganó el Mundial Sub-20 de Argentina 2001 y jugó en el Benfica de Portugal y la Selección Argentina?",
+    "respuesta_resumida": "Mauro Óbolo (brilló en Vélez en 2012) y Sebastián Domínguez / Fabricio Fuentes (defensor central campeón del Clausura 2005 con Vélez y jugador de la Selección Argentina).",
+    "respuesta_ampliada": "Fabricio Fuentes fue pilar defensivo del equipo campeón de 2005.",
+    "opciones": ["Fabricio Fuentes y Mauro Óbolo", "Walter Samuel", "Roberto Ayala"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador histórico de Vélez Sarsfield dirigió también a la Selección Argentina en el Mundial de Corea-Japón 2002 y ganó la medalla de oro olímpica en Atenas 2004?",
+    "respuesta_resumida": "Marcelo Alberto Bielsa (campeón del Clausura 1998 con Vélez Sarsfield).",
+    "respuesta_ampliada": "Tras consagrarse campeón con Vélez en 1998, Marcelo Bielsa asumió directamente la dirección técnica de la Selección Mayor Argentina.",
+    "opciones": ["Marcelo Bielsa", "Carlos Bianchi", "Ricardo Gareca"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué otro entrenador histórico de Vélez Sarsfield clasificó a la Selección Nacional de Perú al Mundial de Rusia 2018 tras 36 años de ausencia y fue subcampeón de la Copa América 2019?",
+    "respuesta_resumida": "Ricardo Alberto 'El Tigre' Gareca (tetracampeón con Vélez Sarsfield entre 2009 y 2013).",
+    "respuesta_ampliada": "Ricardo Gareca trasladó al seleccionado peruano el mismo estilo ofensivo con el que brilló en Liniers.",
+    "opciones": ["Ricardo Gareca", "Gustavo Quinteros", "Osvaldo Piazza"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Vélez Sarsfield brilló en los títulos de 2009 y 2011 y fue convocado a la Selección Argentina antes de triunfar en Italia y Estados Unidos?",
+    "respuesta_resumida": "Maximiliano Nicolás 'Frasquito' Moralez.",
+    "respuesta_ampliada": "Maximiliano Moralez disputó más de 100 partidos oficiales en Vélez Sarsfield siendo ídolo moderno de Liniers.",
+    "opciones": ["Maximiliano Moralez", "Claudio Aquino", "Thiago Almada"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de Vélez Sarsfield?",
+    "respuesta_resumida": "En la Villa Olímpica 'Raúl Héctor Gámez' (Parque Leloir, partido de Ituzaingó, Provincia de Buenos Aires).",
+    "respuesta_ampliada": "Allí se formaron Nicolás Otamendi, Thiago Almada, Diego Simeone, Mauricio Pellegrino, Ricky Álvarez, Nicolás Domínguez, Lucas Robertone, Máximo Perrone, Santiago Castro, Gianluca Prestianni, Valentín Gómez y Thiago Fernández.",
+    "opciones": ["Villa Olímpica 'Raúl Héctor Gámez' (Parque Leloir, Ituzaingó)", "Predio Coquimbito (Mendoza)", "Estancia Chica (La Plata)"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo surgido de las inferiores de Vélez Sarsfield ganó tres títulos oficiales con el club (2009, 2011 y 2012) y fue convocado a la Selección Argentina?",
+    "respuesta_resumida": "Juan Manuel 'El Burrito' Martínez.",
+    "respuesta_ampliada": "Juan Manuel Martínez fue elegido Mejor Futbolista del Fútbol Argentino en 2010 vistiendo la camiseta de Vélez.",
+    "opciones": ["Juan Manuel 'El Burrito' Martínez", "Lucas Janson", "Braian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué goleador histórico de Vélez Sarsfield (206 goles oficiales) jugó en la Selección Argentina antes de ser ídolo máximo del Reims y el Paris Saint-Germain en Francia?",
+    "respuesta_resumida": "Carlos Bianchi (anotó 179 goles en la Primera División de Francia siendo cinco veces goleador de la liga francesa tras surgir y brillar en Vélez Sarsfield).",
+    "respuesta_ampliada": "Carlos Bianchi es uno de los máximos goleadores argentinos de todos los tiempos sumando sus marcas en Liniers y en Francia.",
+    "opciones": ["Carlos Bianchi", "Omar Wehbe", "Juan Carlos Carone"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar de Vélez Sarsfield en la historia del fútbol argentino y mundial?",
+    "respuesta_resumida": "«El Fortín de Liniers: campeón de América y del Mundo en Tokio, institución modelo y fábrica de campeones mundiales».",
+    "respuesta_ampliada": "Desde aquel 1 de enero de 1910 hasta hoy, Vélez Sarsfield es orgullo eterno del fútbol argentino.",
+    "opciones": ["El Fortín de Liniers: campeón de América y del Mundo en Tokio e institución modelo", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]

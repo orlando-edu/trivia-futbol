@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Deportivo Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "El 1 de junio de 1921 (fundado originalmente como Club Sportivo Godoy Cruz y fusionado en 1930 con el Club Deportivo Bodega Antonio Tomba).",
+    "respuesta_ampliada": "Nacido en el departamento de Godoy Cruz (Gran Mendoza), el club adoptó su denominación actual el 25 de abril de 1930 tras unir sus fuerzas con el club de la histórica Bodega Antonio Tomba.",
+    "opciones": ["1 de junio de 1921", "15 de agosto de 1904", "3 de junio de 1887"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'El Tomba' (y 'Bodeguero') con el que se identifica a Godoy Cruz en todo el país?",
+    "respuesta_resumida": "De la histórica Bodega Antonio Tomba (fundada por el inmigrante italiano Antonio Tomba en Godoy Cruz, Mendoza), cuyo club deportivo se fusionó en 1930 con el Club Sportivo Godoy Cruz.",
+    "respuesta_ampliada": "La identidad vitivinícola de Mendoza y de la Bodega Tomba dio origen tanto a su nombre completo como a los apodos 'El Tomba' y 'El Bodeguero'.",
+    "opciones": ["De la histórica Bodega Antonio Tomba fusionada con el club en 1930", "Por el apellido de un arquero escocés", "Por una montaña de la Patagonia"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia de Godoy Cruz en junio de 1921?",
+    "respuesta_resumida": "Romeo Garay.",
+    "respuesta_ampliada": "Romeo Garay encabezó la primera comisión directiva reunida en el Bar Victoria del departamento de Godoy Cruz el 1 de junio de 1921.",
+    "opciones": ["Romeo Garay", "Feliciano Gambarte", "José Mansur"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué colores y diseño tradicional identifican la camiseta titular de Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "Camiseta azul francia y blanca a bastones verticales (adoptados desde su fundación en 1921).",
+    "respuesta_ampliada": "Los bastones verticales azules y blancos son el símbolo inconfundible del Expreso mendocino.",
+    "opciones": ["Camiseta azul francia y blanca a bastones verticales", "Camiseta roja y verde a cuadros", "Camiseta amarilla y negra"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el otro apodo histórico del equipo de Godoy Cruz en Mendoza y en el fútbol argentino?",
+    "respuesta_resumida": "«El Expreso» (nacido en la década de 1930 por la proximidad de su cancha a las vías del Ferrocarril Trasandino y por la velocidad de su juego).",
+    "respuesta_ampliada": "Tanto 'El Tomba', 'El Bodeguero' como 'El Expreso' identifican apasionadamente a la institución mendocina.",
+    "opciones": ["El Expreso", "El Taladro", "El Granate"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Godoy Cruz su estadio propio en el departamento de Godoy Cruz ('La Bodega')?",
+    "respuesta_resumida": "El 3 de octubre de 1959 (Estadio Feliciano Gambarte).",
+    "respuesta_ampliada": "Ubicado en calle Balcarce 477, lleva el nombre de Feliciano Gambarte, expresidente e impulsor fundamental de la construcción del estadio.",
+    "opciones": ["3 de octubre de 1959", "1 de junio de 1921", "16 de mayo de 2006"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año participó Godoy Cruz por primera vez en el Campeonato Nacional de Primera División de AFA?",
+    "respuesta_resumida": "En 1974 (debutando en el Torneo Nacional de 1974 tras conquistar la Liga Mendocina de Fútbol, venciendo 3-1 a Chacarita Juniors en Mendoza en su estreno).",
+    "respuesta_ampliada": "Aquel equipo de 1974 estuvo liderado por grandes figuras mendocinas como Carlos Montagnoli, Oscar Haack y Juan Carlos Pereyra.",
+    "opciones": ["1974 (Torneo Nacional 1974)", "1931", "1994"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año logró Godoy Cruz el ascenso a la Primera B Nacional en la década de 1990 ganando el Torneo del Interior?",
+    "respuesta_resumida": "En 1994 (venciendo en la final a Guaraní Antonio Franco de Misiones bajo la dirección técnica de Alberto Isaías Garro).",
+    "respuesta_ampliada": "Aquel ascenso de 1994 permitió que Godoy Cruz disputara de forma permanente los torneos nacionales de AFA.",
+    "opciones": ["1994 (campeón del Torneo del Interior)", "1981", "2001"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha logró Godoy Cruz el primer ascenso de su historia a la Primera División del fútbol argentino para disputar temporadas completas?",
+    "respuesta_resumida": "El 20 de mayo de 2006 (venciendo 3-1 en tiempo suplementario a Nueva Chicago en la final de la Primera B Nacional en Mendoza bajo la dirección de Juan Manuel Llop).",
+    "respuesta_ampliada": "Con goles de Enzo Pérez, Daniel Giménez y Diego Villar en aquella tarde inolvidable en el Estadio Malvinas Argentinas, el Tomba hizo historia para todo el fútbol mendocino.",
+    "opciones": ["20 de mayo de 2006 (venciendo 3-1 a Nueva Chicago)", "1 de junio de 1921", "22 de junio de 2008"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha logró Godoy Cruz su segundo y definitivo ascenso a Primera División, permaneciendo desde entonces ininterrumpidamente en la élite del fútbol argentino?",
+    "respuesta_resumida": "En junio de 2008 (obteniendo el subcampeonato de la Primera B Nacional 2007/08 bajo la dirección técnica de Daniel Oldrá).",
+    "respuesta_ampliada": "Desde su retorno en 2008, Godoy Cruz se consolidó como el club más regular y protagonista de toda la región de Cuyo en Primera División.",
+    "opciones": ["Junio de 2008 (bajo la dirección de Daniel Oldrá)", "Mayo de 2001", "Diciembre de 2015"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es la mejor ubicación histórica alcanzada por Godoy Cruz en un campeonato de Primera División del fútbol argentino?",
+    "respuesta_resumida": "Subcampeón de la Superliga Argentina 2017/18 (con 56 puntos en 27 fechas, apenas dos puntos detrás del campeón Boca Juniors, bajo la dirección de Diego Dabove y con Santiago 'Morro' García como goleador del torneo).",
+    "respuesta_ampliada": "También alcanzó el tercer puesto en el Torneo Clausura 2010, Clausura 2011, Campeonato 2016 y semifinales de la Copa de la Liga 2023.",
+    "opciones": ["Subcampeón de la Superliga Argentina 2017/18 (con 56 puntos)", "Campeón de la Copa Intercontinental 2018", "Descendió a Primera C"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico de Godoy Cruz en Primera División de AFA con 51 goles oficiales?",
+    "respuesta_resumida": "Santiago Damián 'El Morro' García (51 goles oficiales en Primera División y competiciones internacionales con el Tomba entre 2016 y 2020).",
+    "respuesta_ampliada": "El delantero uruguayo Santiago 'Morro' García se convirtió en el máximo ídolo moderno de la institución y goleador de la Superliga 2017/18 con 17 tantos.",
+    "opciones": ["Santiago 'El Morro' García", "Daniel Giménez", "Rubén Ramírez"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo goleador histórico total de Godoy Cruz contando todas las competencias oficiales desde 1921 (con 117 goles oficiales)?",
+    "respuesta_resumida": "Domingo Rafael 'El Cachorro' Godoy (117 goles oficiales en las décadas de 1940 y 1950, seguido en la era nacional de AFA por Daniel 'El Tanque' Giménez con 61 tantos y Santiago 'Morro' García con 51).",
+    "respuesta_ampliada": "Domingo Godoy lideró las grandes conquistas de la Liga Mendocina de Fútbol de mediados del siglo XX.",
+    "opciones": ["Domingo Rafael Godoy (117 goles totales) y Daniel Giménez (61 en torneos AFA)", "Gabriel Batistuta", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia de Godoy Cruz en torneos de AFA (con más de 315 presencias)?",
+    "respuesta_resumida": "Rafael Iglesias y Sebastián Torrico / Nelson Ibáñez / Alejandro Abaurre / Daniel Oldrá (en Primera División de AFA el récord de presencias corresponde al arquero Nelson Ibáñez con más de 180 partidos en Primera y a Rafael Iglesias en el historial general).",
+    "respuesta_ampliada": "Nelson Ibáñez, Daniel Oldrá y Alejandro Abaurre representan la esencia histórica de pertenencia bodeguera.",
+    "opciones": ["Rafael Iglesias, Alejandro Abaurre y Nelson Ibáñez", "Javier Zanetti", "Lionel Messi"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón del mundo en Qatar 2022 y bicampeón de América (2021 y 2024) realizó su formación juvenil y debutó en Primera División en Godoy Cruz en 2005?",
+    "respuesta_resumida": "Enzo Nicolás Pérez.",
+    "respuesta_ampliada": "Nacido en Maipú (Mendoza), Enzo Pérez debutó en Godoy Cruz en 2005, anotó el primer gol en la histórica final del ascenso de mayo de 2006 ante Nueva Chicago y llevó el orgullo mendocino a los Mundiales de 2014, 2018 y Qatar 2022.",
+    "opciones": ["Enzo Pérez", "Alexis Mac Allister", "Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año participó Godoy Cruz por primera vez en su historia en la Copa Libertadores de América?",
+    "respuesta_resumida": "En 2011 (siendo el primer club de Mendoza y de toda la región de Cuyo en disputar la Copa Libertadores de América, debutando con victoria 2-1 ante Liga de Quito en Mendoza).",
+    "respuesta_ampliada": "Desde su debut en 2011, Godoy Cruz disputó múltiples ediciones de Copa Libertadores (2011, 2012, 2017, 2019 y 2024) alcanzando los octavos de final en 2017 y 2019.",
+    "opciones": ["2011 (primer club de Cuyo en disputar la Copa Libertadores)", "1974", "2006"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el clásico rival regional de Godoy Cruz en el denominado 'Clásico de Cuyo'?",
+    "respuesta_resumida": "El Club Atlético San Martín de San Juan (y en el ámbito provincial mendocino mantiene históricas rivalidades con Independiente Rivadavia, Gimnasia y Esgrima de Mendoza y San Martín de Mendoza).",
+    "respuesta_ampliada": "Los enfrentamientos entre Godoy Cruz (Mendoza) y San Martín (San Juan) protagonizan el derbi interprovincial más intenso de la región de Cuyo.",
+    "opciones": ["San Martín de San Juan (Clásico de Cuyo) e Independiente Rivadavia", "Newell's y Rosario Central", "Lanús y Banfield"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social y el Estadio Feliciano Gambarte de Godoy Cruz?",
+    "respuesta_resumida": "En calle Balcarce 477, departamento de Godoy Cruz (Gran Mendoza, Provincia de Mendoza).",
+    "respuesta_ampliada": "En el predio de calle Balcarce funcionan además el gimnasio cubierto, pileta, disciplinas federadas y oficinas administrativas.",
+    "opciones": ["Calle Balcarce 477 (Godoy Cruz, Mendoza)", "Avenida San Martín 1200 (San Juan)", "Calle 4 n.º 979 (La Plata)"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el moderno predio de alto rendimiento y formación de divisiones inferiores de Godoy Cruz ubicado en Coquimbito (Maipú, Mendoza)?",
+    "respuesta_resumida": "Predio Deportivo Coquimbito (ubicado en Coquimbito, departamento de Maipú, Gran Mendoza).",
+    "respuesta_ampliada": "Con más de 15 hectáreas e infraestructura de primer nivel, es el centro de entrenamiento del plantel profesional y de toda la cantera bodeguera.",
+    "opciones": ["Predio Deportivo Coquimbito (Maipú, Mendoza)", "Estancia Chica", "Predio Casasol"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de la Liga Mendocina de Fútbol conquistó Godoy Cruz antes de su consolidación nacional en AFA?",
+    "respuesta_resumida": "9 títulos oficiales de Primera División de la Liga Mendocina de Fútbol (1944, 1947, 1950, 1951, 1954, 1968, 1989, 1990 y 2012), además de campeonatos de ascenso de AFA (Torneo del Interior 1993/94 y Primera B Nacional 2005/06).",
+    "respuesta_ampliada": "Su dominio provincial en los años 40, 50 y fines de los 80 sentó las bases de su proyección nacional.",
+    "opciones": ["9 títulos oficiales de Primera de la Liga Mendocina más títulos nacionales de ascenso", "Ningún título provincial", "35 títulos de Primera de AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué máximo ídolo como jugador y formador dirigió interinamente y de forma estable al primer equipo de Godoy Cruz en seis ciclos distintos, logrando el ascenso de 2008 y clasificaciones internacionales?",
+    "respuesta_resumida": "Daniel Walter 'El Gato' Oldrá.",
+    "respuesta_ampliada": "Formado en el club, defensor histórico en los años 90, técnico del ascenso de 2008 y conductor de grandes campañas en 2023-2024, Daniel Oldrá es el símbolo máximo de pertenencia institucional del Tomba.",
+    "opciones": ["Daniel Walter 'El Gato' Oldrá", "Diego Armando Maradona", "Carlos Timoteo Griguol"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué delantero mendocino apodado 'El Cachorro' es el máximo goleador histórico del club en torneos de ascenso de AFA con 61 goles oficiales?",
+    "respuesta_resumida": "Alejandro 'El Cachorro' Abaurre (y Daniel 'El Tanque' Giménez; Abaurre anotó 107 goles oficiales sumando Liga Mendocina y torneos de AFA, siendo ídolo absoluto del ascenso de 1994 y los años 90).",
+    "respuesta_ampliada": "Alejandro Abaurre es uno de los mayores referentes históricos surgidos en Mendoza con la camiseta azul y blanca.",
+    "opciones": ["Alejandro 'El Cachorro' Abaurre y Daniel Giménez", "Santiago Silva", "José Sand"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro deporte profesional además del fútbol tiene gran protagonismo nacional en Godoy Cruz?",
+    "respuesta_resumida": "El básquetbol, el futsal, el hockey sobre césped, el balonmano y el vóley.",
+    "respuesta_ampliada": "Godoy Cruz cumple un rol social y deportivo fundamental en el Gran Mendoza con miles de deportistas federados.",
+    "opciones": ["Básquetbol, futsal, hockey sobre césped, balonmano y vóley", "Esquí acuático y surf", "Golf sobre hielo"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué arquero formado en Godoy Cruz fue figura del club y luego ídolo histórico y campeón de la Copa Libertadores 2014 con San Lorenzo de Almagro?",
+    "respuesta_resumida": "Sebastián Alberto 'El Cóndor' Torrico (formado en Godoy Cruz, protagonista del ascenso histórico de 2006 y titular en Primera División en Mendoza).",
+    "respuesta_ampliada": "Sebastián Torrico nació en Luján de Cuyo (Mendoza) y se formó íntegramente en el Tomba.",
+    "opciones": ["Sebastián Torrico", "Nelson Ibáñez", "Rodrigo Rey"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el lugar de Godoy Cruz Antonio Tomba en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Más Grande del Oeste Argentino: primer club de Cuyo en jugar la Copa Libertadores y subcampeón de Primera División».",
+    "respuesta_ampliada": "Con más de 105 años de historia desde aquel 1 de junio de 1921, el Tomba llevó el fútbol mendocino a la élite continental.",
+    "opciones": ["El Más Grande del Oeste Argentino: primer club de Cuyo en jugar Copa Libertadores", "El Rey de Copas de Avellaneda", "El club más antiguo de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales de carácter nacional e internacional conquistó Godoy Cruz Antonio Tomba en torneos organizados por la AFA?",
+    "respuesta_resumida": "2 títulos oficiales de ascenso organizados por AFA (el Torneo del Interior 1993/94 y el Campeonato de Primera B Nacional 2005/06), además de 9 títulos oficiales de Primera División de la Liga Mendocina de Fútbol (1944, 1947, 1950, 1951, 1954, 1968, 1989, 1990 y 2012) y el subcampeonato de Primera División en la Superliga 2017/18.",
+    "respuesta_ampliada": "Su consolidación ininterrumpida en Primera División desde 2008 y sus múltiples participaciones en Copa Libertadores y Copa Sudamericana lo posicionan como el club más exitoso de la región de Cuyo en el siglo XXI.",
+    "opciones": ["2 títulos oficiales de ascenso de AFA (1993/94 y 2005/06) más 9 ligas mendocinas y un subcampeonato de Primera", "12 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Godoy Cruz el campeonato de Primera B Nacional 2005/06 para ascender por primera vez en su historia a la Primera División de AFA?",
+    "respuesta_resumida": "Ganó el Torneo Apertura 2005 de la Primera B Nacional y venció en la final por el primer ascenso a Nueva Chicago el 20 de mayo de 2006 en el Estadio Malvinas Argentinas de Mendoza (tras empatar 1-1 en Mataderos, igualó 1-1 en los 90 minutos y ganó 3-1 en tiempo suplementario con goles de Enzo Pérez, Daniel Giménez y Diego Villar).",
+    "respuesta_ampliada": "Dirigido por Juan Manuel Llop y con Sebastián Torrico en el arco, aquel equipo desató la mayor fiesta futbolística de la historia de Mendoza.",
+    "opciones": ["Venció 3-1 en tiempo suplementario a Nueva Chicago en la final en Mendoza", "Ascendió por sorteo en AFA", "Ganó por penales en Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero de Godoy Cruz se consagró máximo goleador de la Superliga Argentina 2017/18 con 17 tantos llevando al club al subcampeonato nacional?",
+    "respuesta_resumida": "Santiago Damián 'El Morro' García.",
+    "respuesta_ampliada": "Con 17 goles en 26 partidos, Santiago 'Morro' García se convirtió en el primer futbolista de un club de la región de Cuyo en consagrarse máximo goleador de un campeonato de Primera División del fútbol argentino.",
+    "opciones": ["Santiago 'El Morro' García (17 goles)", "Rubén Ramírez (14 goles)", "Daniel Giménez (16 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos puntos sumó Godoy Cruz en la histórica campaña de la Superliga Argentina 2017/18 bajo la dirección de Diego Dabove?",
+    "respuesta_resumida": "56 puntos en 27 fechas (17 victorias, 5 empates y 5 derrotas), finalizando subcampeón nacional a apenas dos puntos de Boca Juniors y logrando nueve triunfos consecutivos en la recta final.",
+    "respuesta_ampliada": "Esa campaña récord clasificó a Godoy Cruz directamente a la Copa Libertadores 2019.",
+    "opciones": ["56 puntos en 27 fechas (subcampeón a 2 puntos de Boca Juniors)", "31 puntos", "90 puntos"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz en la Primera División del fútbol argentino (torneos de AFA)?",
+    "respuesta_resumida": "6 a 1 frente a Arsenal de Sarandí (en el Torneo Clausura 2012 en el Estadio Malvinas Argentinas) y 5 a 0 frente a Tigre (en el Torneo Apertura 2011) y Colón de Santa Fe (en 2018).",
+    "respuesta_ampliada": "En el siglo XXI Godoy Cruz protagonizó grandes exhibiciones goleadoras en Primera División.",
+    "opciones": ["6 a 1 frente a Arsenal (2012) y 5 a 0 frente a Tigre (2011) y Colón (2018)", "9 a 0 frente a Boca Juniors", "8 a 1 frente a River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué extraordinaria campaña realizó Godoy Cruz en el Torneo Clausura 2010 bajo la conducción de Omar 'El Turco' Asad?",
+    "respuesta_resumida": "Finalizó tercero con 37 puntos (la mejor campaña hasta entonces de un club indirectamente afiliado en torneos cortos de Primera División), venciendo como visitante a Boca Juniors (3-2 en La Bombonera) y a River Plate.",
+    "respuesta_ampliada": "Con figuras como Nelson Ibáñez, Leonardo Sigali, Carlos Sánchez, Nicolás Olmedo, Ariel Rojas, David Ramírez y Federico Higuaín, aquel equipo enamoró al país.",
+    "opciones": ["Finalizó 3.º con 37 puntos bajo la dirección de Omar Asad", "Descendió a Primera B", "Salió campeón de la Copa Intercontinental"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino anotó 14 goles en el Torneo Apertura 2011 jugando para Godoy Cruz bajo la dirección de Jorge Da Silva?",
+    "respuesta_resumida": "Rubén 'Tito' Ramírez (máximo goleador del Apertura 2011 con 12 tantos, convirtiéndose en el primer goleador de un torneo corto de Primera División en la historia de Godoy Cruz).",
+    "respuesta_ampliada": "Rubén Ramírez fue pieza fundamental en la clasificación de Godoy Cruz a la Copa Libertadores 2012.",
+    "opciones": ["Rubén 'Tito' Ramírez (goleador del Apertura 2011)", "Santiago 'Morro' García", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿En qué instancia alcanzó Godoy Cruz su mejor participación histórica en la Copa Argentina?",
+    "respuesta_resumida": "Semifinales en la edición 2020 (eliminado por Talleres de Córdoba en San Luis el 1 de diciembre de 2021 tras haber dejado en el camino a Justo José de Urquiza, Boca Unidos, Racing Club y Tigre).",
+    "respuesta_ampliada": "En octavos de final de aquella Copa Argentina 2020 Godoy Cruz eliminó por penales a Racing Club en Córdoba tras empatar 3-3 en un partidazo.",
+    "opciones": ["Semifinales en la Copa Argentina 2020 (disputada en 2021)", "Campeón en 2011", "Subcampeón en 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Godoy Cruz el Torneo del Interior 1993/94 para acceder por primera vez en su historia a la Primera B Nacional?",
+    "respuesta_resumida": "Venció en la final disputada en junio de 1994 a Guaraní Antonio Franco de Posadas (ganando 1-0 en Mendoza con gol de Alejandro Abaurre y empatando 0-0 en Misiones) bajo la conducción de Alberto Isaías Garro.",
+    "respuesta_ampliada": "Con ídolos mendocinos como Alejandro Abaurre, Daniel Oldrá, Rafael Iglesias y Manuel Villalobos, el Tomba dio el gran salto al fútbol nacional.",
+    "opciones": ["Venció a Guaraní Antonio Franco (1-0 en Mendoza y 0-0 en Misiones)", "Ascendió por escritorio", "Ganó por penales en Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz frente a Boca Juniors en La Bombonera en el Torneo Clausura 2011?",
+    "respuesta_resumida": "Goleó 4 a 1 a Boca Juniors en La Bombonera el 13 de febrero de 2011 (con doblete de Rubén Ramírez y goles de Adrián Torres y Carlos Sánchez).",
+    "respuesta_ampliada": "Aquel 4-1 en La Bombonera, sumado al triunfo 3-2 logrado el año anterior en el mismo estadio, consolidó a Godoy Cruz como un rival temible en Buenos Aires.",
+    "opciones": ["4 a 1 frente a Boca Juniors en La Bombonera en febrero de 2011", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz frente a River Plate en el Estadio Monumental en la Superliga 2017/18?",
+    "respuesta_resumida": "Empató 2-2 en el Estadio Monumental tras ir ganando 2-0 en el primer tiempo (goles de Juan Garro y Santiago 'Morro' García) y anteriormente había vencido 2-1 a River en el Estadio Monumental en septiembre de 2011 (con goles de Mariano Donda y Jorge Curbelo).",
+    "respuesta_ampliada": "El triunfo 2-1 en Núñez en 2011 y el 1-0 en el Monumental en 2023 (con gol de Nicolás Fernández) son victorias históricas del Bodeguero.",
+    "opciones": ["Triunfos históricos como visitante ante River Plate en 2011 y 2023", "Nunca jugó contra River Plate", "Perdió todos los partidos por 7-0"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué notable campaña realizó Godoy Cruz en el Campeonato de Primera División 2016 bajo la conducción de Sebastián Méndez?",
+    "respuesta_resumida": "Ganó prácticamente toda su zona sumando 33 puntos en 16 fechas (10 victorias, 3 empates y 3 derrotas), igualando en puntos a San Lorenzo y quedando segundo por diferencia de gol antes de vencer 1-0 a Estudiantes de La Plata en el partido por el tercer puesto.",
+    "respuesta_ampliada": "Con Santiago 'Morro' García, Jaime Ayoví, Guillermo 'Pol' Fernández, Fernando Zuqui y Rodrigo Rey, aquel equipo clasificó a la Copa Libertadores 2017.",
+    "opciones": ["Sumó 33 puntos igualando el primer puesto de su zona y finalizó 3.º", "Descendió a Primera B", "Salió campeón de la Copa Sudamericana"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordada campaña realizó Godoy Cruz en la Copa de la Liga Profesional 2023 bajo la dirección de Daniel Oldrá?",
+    "respuesta_resumida": "Alcanzó las semifinales del torneo nacional (eliminado por penales ante Platense tras haber superado a Banfield en cuartos de final) y lideró ampliamente su zona en la Copa de la Liga 2024.",
+    "respuesta_ampliada": "Ese rendimiento permitió al Tomba clasificar nuevamente a la Copa Libertadores 2024 y Copa Sudamericana 2025.",
+    "opciones": ["Semifinalista de la Copa de la Liga 2023 y líder de zona en 2024", "Quedó último sin puntos", "Salió campeón de la Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Clausura 2010 en Mendoza) y 4 a 1 (en la Copa de la Liga Profesional 2022 en el Estadio Malvinas Argentinas).",
+    "respuesta_ampliada": "Tanto en 2010 como en 2022 el Tomba venció con amplitud al conjunto de Avellaneda.",
+    "opciones": ["4 a 1 (en 2010 y 2022)", "8 a 0 (en 2006)", "7 a 0 (en 1974)"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 2 (en el Torneo Apertura 2011 en Mendoza) y 3 a 0 (en el Campeonato de Primera División 2014 en Avellaneda).",
+    "respuesta_ampliada": "Además eliminó a Racing Club por penales en los octavos de final de la Copa Argentina 2020.",
+    "opciones": ["4 a 2 (en 2011) y 3 a 0 en Avellaneda (en 2014)", "7 a 0 (en 2008)", "6 a 0 (en 2018)"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Apertura 2008 en Mendoza, con goles de Leandro Caruso x2, Jairo Castillo y Martín Aguirre).",
+    "respuesta_ampliada": "Fue una de las primeras grandes goleadas del Tomba tras su retorno definitivo a Primera División en 2008.",
+    "opciones": ["4 a 1 (en 2008 en Mendoza)", "7 a 0 (en 2011)", "6 a 0 (en 2016)"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero ecuatoriano fue goleador y figura de Godoy Cruz entre 2014 y 2016 formando una dupla letal junto a Santiago 'Morro' García?",
+    "respuesta_resumida": "Jaime Javier 'La Yoya' Ayoví (anotó 26 goles oficiales en Godoy Cruz siendo convocado a la Selección de Ecuador).",
+    "respuesta_ampliada": "La dupla formada por Jaime Ayoví y Santiago 'Morro' García es una de las más recordadas de la historia reciente del club.",
+    "opciones": ["Jaime Ayoví", "Enner Valencia", "Antonio Valencia"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista uruguayo brilló en Godoy Cruz entre 2009 y 2011 antes de ser multicampeón de América con River Plate y mundialista con Uruguay?",
+    "respuesta_resumida": "Carlos Andrés 'El Pato' Sánchez.",
+    "respuesta_ampliada": "Carlos Sánchez disputó 50 partidos oficiales y marcó 7 goles en Godoy Cruz siendo pieza clave de las clasificaciones a Copa Libertadores.",
+    "opciones": ["Carlos Sánchez", "Nicolás De La Cruz", "Federico Valverde"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero formado en el club defendió el arco de Godoy Cruz en más de 180 partidos en Primera División y en las primeras Copas Libertadores?",
+    "respuesta_resumida": "Nelson Martín Ibáñez.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores bodegueras, Nelson Ibáñez fue héroe del ascenso de 2008 y capitán en Primera División.",
+    "opciones": ["Nelson Ibáñez", "Sebastián Torrico", "Rodrigo Rey"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de Godoy Cruz en las históricas campañas de 2016, 2017 y 2021 antes de brillar en el fútbol griego e Independiente?",
+    "respuesta_resumida": "Rodrigo Rey (disputó más de 100 partidos oficiales en Godoy Cruz).",
+    "respuesta_ampliada": "Rodrigo Rey fue pilar defensivo del equipo que clasificó a los octavos de final de la Copa Libertadores 2017.",
+    "opciones": ["Rodrigo Rey", "Franco Armani", "Esteban Andrada"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino formado en el club fue goleador de Godoy Cruz en la temporada 2022-2023 antes de pasar a San Lorenzo?",
+    "respuesta_resumida": "Martín Ojeda (mediocampista ofensivo/extremo que anotó 32 goles y repartió 26 asistencias en Godoy Cruz entre 2020 y 2022 antes de ser transferido a la MLS estadounidense) y Ezequiel Bullaude (formado en Godoy Cruz, transferido al Feyenoord de Países Bajos en 2022).",
+    "respuesta_ampliada": "Martín Ojeda y Ezequiel Bullaude lideraron la ofensiva mendocina en el inicio de la década de 2020.",
+    "opciones": ["Martín Ojeda y Ezequiel Bullaude", "Santiago 'Morro' García", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord único en el fútbol mendocino ostenta Godoy Cruz desde 2008 hasta hoy?",
+    "respuesta_resumida": "Es el único club de Mendoza y de toda la región de Cuyo que ha disputado más de 18 temporadas consecutivas en la Primera División de AFA y 5 ediciones de la Copa Libertadores de América.",
+    "respuesta_ampliada": "Su regularidad institucional y deportiva lo convirtió en el embajador futbolístico de Cuyo.",
+    "opciones": ["Más de 18 temporadas consecutivas en Primera División y 5 Copas Libertadores", "Ganó 10 Champions League", "Nunca jugó fuera de Mendoza"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué campeonato provincial oficial ganó Godoy Cruz en 1968 venciendo a Independiente Rivadavia para clasificar al Torneo Regional?",
+    "respuesta_resumida": "El Campeonato de Primera División de la Liga Mendocina de Fútbol de 1968.",
+    "respuesta_ampliada": "Aquel título cortó una sequía de 14 años en la liga local y abrió el camino hacia los torneos nacionales de AFA.",
+    "opciones": ["Liga Mendocina de Fútbol 1968", "Copa Libertadores 1968", "Torneo Metropolitano 1968"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado gol anotó el defensor central Leonardo Sigali en Godoy Cruz durante su exitoso paso entre 2008 y 2014?",
+    "respuesta_resumida": "Leonardo Sigali disputó más de 190 partidos oficiales con el Tomba (siendo el jugador de campo con más presencias en Primera División en la historia del club) y anotó goles clave tanto en liga como en Copa Libertadores.",
+    "respuesta_ampliada": "Leonardo Sigali se consolidó en Godoy Cruz antes de triunfar en Europa y Racing Club.",
+    "opciones": ["Leonardo Sigali (más de 190 partidos oficiales en Primera con el Tomba)", "Daniel Oldrá", "Jorge Curbelo"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el crecimiento deportivo de Godoy Cruz Antonio Tomba en el siglo XXI?",
+    "respuesta_resumida": "«El Expreso Bodeguero: subcampeón de Primera División, bicampeón de goleo nacional y pionero cuyano en América».",
+    "respuesta_ampliada": "De los torneos mendocinos a los octavos de final de la Copa Libertadores, Godoy Cruz transformó la historia del fútbol del oeste argentino.",
+    "opciones": ["El Expreso Bodeguero: subcampeón de Primera y pionero cuyano en América", "Ganador de siete Copas Intercontinentales", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio propio del Club Deportivo Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "Estadio Feliciano Gambarte (conocido popularmente como 'La Bodega').",
+    "respuesta_ampliada": "Inaugurado el 3 de octubre de 1959, homenajea a Don Feliciano Gambarte, histórico presidente e impulsor fundamental de la construcción del estadio propio en el departamento de Godoy Cruz.",
+    "opciones": ["Estadio Feliciano Gambarte ('La Bodega')", "Estadio Bautista Gargantini", "Estadio Malvinas Argentinas"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta del Gran Mendoza se encuentra emplazado el Estadio Feliciano Gambarte?",
+    "respuesta_resumida": "En calle Balcarce 477 (intersección con calles Lencinas y Montecaseros), departamento de Godoy Cruz, Provincia de Mendoza.",
+    "respuesta_ampliada": "Situado en pleno corazón urbano de Godoy Cruz, está rodeado de bodegas tradicionales, escuelas y plazas del barrio.",
+    "opciones": ["Calle Balcarce 477 (Godoy Cruz, Mendoza)", "Parque General San Martín (Ciudad de Mendoza)", "Avenida San Martín 1200 (San Juan)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio Feliciano Gambarte y qué rival participó del encuentro inaugural?",
+    "respuesta_resumida": "El 3 de octubre de 1959 frente a Andes Talleres Sport Club (clásico rival barrial del departamento de Godoy Cruz).",
+    "respuesta_ampliada": "La construcción de 'La Bodega' representó uno de los mayores hitos institucionales del siglo XX para el pueblo tombino.",
+    "opciones": ["3 de octubre de 1959 frente a Andes Talleres", "1 de junio de 1921 frente a Boca Juniors", "20 de mayo de 2006 frente a Nueva Chicago"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué estadio mundialista de Mendoza disputó Godoy Cruz la mayor parte de sus partidos de Primera División y Copa Libertadores entre 2006 y 2024?",
+    "respuesta_resumida": "En el Estadio Malvinas Argentinas (ubicado en el Parque General San Martín de la Ciudad de Mendoza, construido para el Mundial de Argentina 1978, con capacidad para más de 42.000 espectadores).",
+    "respuesta_ampliada": "Mientras se desarrollaban las obras de ampliación y modernización integral del Estadio Feliciano Gambarte, el Malvinas Argentinas albergó memorables noches de Copa Libertadores y Primera División.",
+    "opciones": ["Estadio Malvinas Argentinas (Parque General San Martín)", "Estadio Mario Alberto Kempes", "Estadio San Juan del Bicentenario"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad aproximada del renovado Estadio Feliciano Gambarte tras su histórica reconstrucción y ampliación integral?",
+    "respuesta_resumida": "Alrededor de 21.000 espectadores (con nuevas tribunas de hormigón armado, plateas modernas, palcos, cabinas de prensa y torres de iluminación LED).",
+    "respuesta_ampliada": "El regreso oficial a su casa propia de calle Balcarce fue el gran sueño cumplido de miles de socios e hinchas bodegueros.",
+    "opciones": ["Alrededor de 21.000 espectadores", "Unos 5.000 espectadores", "Más de 85.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio Feliciano Gambarte?",
+    "respuesta_resumida": "Popular Local Norte (cabecera de calle Lencinas), Popular Sur / Visitante (cabecera de calle Montecaseros), Platea Oeste (sobre calle Balcarce) y Tribuna Este (sobre las vías del ferrocarril).",
+    "respuesta_ampliada": "La proximidad con las antiguas vías del Ferrocarril Trasandino dio origen también al histórico apodo de 'El Expreso'.",
+    "opciones": ["Popular Norte, Popular Sur, Platea Oeste (Balcarce) y Tribuna Este", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz en el Estadio Feliciano Gambarte el 23 de abril de 2021 marcando su regreso oficial a 'La Bodega' tras 16 años?",
+    "respuesta_resumida": "Venció 1 a 0 a Arsenal de Sarandí el 23 de abril de 2021 (con gol de Ezequiel Bullaude) en su retorno oficial al Estadio Feliciano Gambarte después de casi 16 años jugando en el Malvinas Argentinas.",
+    "respuesta_ampliada": "Aquel partido impulsó el proyecto definitivo de reconstrucción total del estadio en calle Balcarce.",
+    "opciones": ["1 a 0 frente a Arsenal de Sarandí con gol de Ezequiel Bullaude", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué partido histórico oficial disputó Godoy Cruz en el Estadio Malvinas Argentinas el 20 de mayo de 2006?",
+    "respuesta_resumida": "La final de vuelta de la Primera B Nacional frente a Nueva Chicago, donde venció 3 a 1 en tiempo suplementario (goles de Enzo Pérez, Daniel Giménez y Diego Villar) para ascender por primera vez en su historia a Primera División.",
+    "respuesta_ampliada": "Más de 40.000 hinchas mendocinos colmaron el Estadio Malvinas Argentinas en una jornada inolvidable.",
+    "opciones": ["Final de ascenso ante Nueva Chicago (3-1 en tiempo suplementario)", "Final de la Copa Libertadores 2006", "Final del Mundial Sub-20"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Godoy Cruz sus partidos como local antes de inaugurar el Estadio Feliciano Gambarte en 1959?",
+    "respuesta_resumida": "En la antigua cancha ubicada en calle Castelli y Las Heras (en el departamento de Godoy Cruz, donde jugó desde los años 20 hasta 1959).",
+    "respuesta_ampliada": "En 1959 el club inauguró su estadio definitivo en el predio actual de calle Balcarce 477.",
+    "opciones": ["En calle Castelli y Las Heras (Godoy Cruz)", "En San Rafael", "En San Luis"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Feliciano Gambarte?",
+    "respuesta_resumida": "105 metros de largo por 68 metros de ancho.",
+    "respuesta_ampliada": "El campo de juego fue renovado integralmente con sistema de drenaje y riego automatizado de última generación.",
+    "opciones": ["105 x 68 metros", "90 x 55 metros", "120 x 80 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué histórica noche internacional vivió Mendoza en el Estadio Malvinas Argentinas el 17 de febrero de 2011?",
+    "respuesta_resumida": "El debut absoluto de Godoy Cruz —y de un club de la región de Cuyo— en la Copa Libertadores de América, venciendo 2 a 1 a Liga Deportiva Universitaria de Quito (goles de Carlos Sánchez y Nicolás Sánchez).",
+    "respuesta_ampliada": "Aquella noche marcó un antes y un después para todo el fútbol mendocino.",
+    "opciones": ["Debut de Godoy Cruz en Copa Libertadores venciendo 2-1 a Liga de Quito", "Derrota 6-0 ante Real Madrid", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué notable triunfo internacional logró Godoy Cruz en Mendoza en marzo de 2011 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 3 a 1 como visitante en Uruguay a Peñarol y empató 1-1 con Independiente en Mendoza, además de derrotar 2-0 a Atlético Mineiro / Libertad en ediciones posteriores.",
+    "respuesta_ampliada": "El Estadio Malvinas Argentinas fue escenario de victorias memorables del Tomba frente a clubes campeones de América.",
+    "opciones": ["Triunfos históricos en Copa Libertadores ante clubes campeones de América", "Nunca ganó un partido internacional en Mendoza", "Jugó siempre de local en Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué importante evento internacional de selecciones albergó el Estadio Malvinas Argentinas de Mendoza en 2011 y 2023?",
+    "respuesta_resumida": "La Copa América 2011 y la Copa Mundial Sub-20 de la FIFA Argentina 2023 (además de ser sede del Mundial de 1978).",
+    "respuesta_ampliada": "La infraestructura mundialista de Mendoza permitió a Godoy Cruz albergar encuentros internacionales con plena comodidad mientras reconstruía su casa propia.",
+    "opciones": ["Copa América 2011 y Mundial Sub-20 2023", "Juegos Olímpicos de Invierno 1998", "Final de la Eurocopa 2012"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de Godoy Cruz ('La Banda del Expreso')?",
+    "respuesta_resumida": "La Popular Sur en el Estadio Malvinas Argentinas y la Popular Norte (calle Lencinas) en el Estadio Feliciano Gambarte.",
+    "respuesta_ampliada": "Desde allí se despliegan los telones azules y blancos en cada jornada.",
+    "opciones": ["Popular Sur (Malvinas Argentinas) y Popular Norte (Feliciano Gambarte)", "Platea Oeste Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el renovado Estadio Feliciano Gambarte?",
+    "respuesta_resumida": "Columnas de iluminación LED de última generación diseñadas bajo normativa internacional de CONMEBOL y AFA.",
+    "respuesta_ampliada": "Permite disputar encuentros nocturnos de Primera División y copas internacionales en calle Balcarce.",
+    "opciones": ["Torres de iluminación LED homologadas por CONMEBOL y AFA", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz en Mendoza el 24 de junio de 2012 en el Estadio Malvinas Argentinas frente a Arsenal de Sarandí?",
+    "respuesta_resumida": "Goleó 6 a 1 a Arsenal de Sarandí (con goles de Rubén Ramírez, Facundo Castillón x2, Leandro Caruso, Diego Villar y Jorge Curbelo), logrando su mayor goleada en Primera División.",
+    "respuesta_ampliada": "Aquella tarde en el Parque General San Martín el Tomba desplegó una contundencia inolvidable.",
+    "opciones": ["6 a 1 frente a Arsenal de Sarandí en junio de 2012", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué famoso mural y espacio homenajea al máximo goleador histórico moderno Santiago 'Morro' García en el Estadio Feliciano Gambarte?",
+    "respuesta_resumida": "Los murales artísticos en los muros exteriores e interiores del Estadio Feliciano Gambarte retratando a Santiago 'Morro' García con su dorsal 18, junto a ídolos históricos como Daniel Oldrá, Alejandro Abaurre y Enzo Pérez.",
+    "respuesta_ampliada": "Realizados por artistas e hinchas mendocinos, convierten los muros de calle Balcarce en un homenaje permanente.",
+    "opciones": ["Murales de Santiago 'Morro' García, Daniel Oldrá, Alejandro Abaurre y Enzo Pérez", "Pinturas sobre la antigua Roma", "Murales sobre paisajes polares"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué número de camiseta retiró o homenajeó eternamente Godoy Cruz en honor a Santiago 'El Morro' García?",
+    "respuesta_resumida": "El número 18 (dorsal con el que Santiago 'Morro' García anotó 51 goles oficiales y fue goleador de la Superliga 2017/18).",
+    "respuesta_ampliada": "Cada minuto 18 de los partidos de local la hinchada de Godoy Cruz ovaciona y canta en memoria de Santiago 'Morro' García.",
+    "opciones": ["El número 18", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado Clásico de Cuyo ganó Godoy Cruz en Mendoza frente a San Martín de San Juan en junio de 2018?",
+    "respuesta_resumida": "Victoria 2 a 0 el 12 de mayo de 2018 en el Estadio Malvinas Argentinas (goles de Santiago 'Morro' García y Guillermo 'Pol' Fernández) para asegurar el subcampeonato de la Superliga 2017/18.",
+    "respuesta_ampliada": "Ese triunfo ante el clásico rival cuyano selló la mejor campaña de la historia del club en Primera División.",
+    "opciones": ["2 a 0 frente a San Martín de San Juan para asegurar el subcampeonato 2017/18", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué instalaciones deportivas complementarias funcionan junto al Estadio Feliciano Gambarte en el predio de calle Balcarce?",
+    "respuesta_resumida": "El gimnasio cubierto para básquetbol, futsal y balonmano, canchas auxiliares, pileta de natación, confitería social y tienda oficial del club.",
+    "respuesta_ampliada": "Es el epicentro de la vida social y deportiva del departamento de Godoy Cruz.",
+    "opciones": ["Gimnasio cubierto, pileta, canchas auxiliares y sede social", "Un aeropuerto internacional", "Una estación de esquí"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué movilizaciones masivas realizaron los hinchas de Godoy Cruz durante la década de 2010 y 2020 bajo el lema 'Volver al Gambarte'?",
+    "respuesta_resumida": "Caravanas multitudinarias y jornadas de trabajo voluntario de socios e hinchas restaurando tribunas y pintando el estadio para concretar el regreso definitivo de Primera División al Estadio Feliciano Gambarte.",
+    "respuesta_ampliada": "La participación directa de los hinchas en la recuperación de 'La Bodega' es uno de los ejemplos más emotivos de sentido de pertenencia en el interior del país.",
+    "opciones": ["Movilizaciones y jornadas voluntarias de socios bajo el lema 'Volver al Gambarte'", "Pidieron demoler el estadio para hacer un shopping", "Se mudaron a otra provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz en Mendoza frente a River Plate en julio de 2024 por la Liga Profesional?",
+    "respuesta_resumida": "Victoria 2 a 1 el 24 de julio de 2024 en el Estadio Malvinas Argentinas con doblete de Vicente Poggi (remontando el marcador en cuatro minutos ante un estadio colmado).",
+    "respuesta_ampliada": "Aquella remontada desató el festejo de todo el pueblo bodeguero en Mendoza.",
+    "opciones": ["2 a 1 frente a River Plate con doblete de Vicente Poggi en julio de 2024", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo internacional logró Godoy Cruz en Mendoza en marzo de 2019 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 0 a Universidad de Concepción de Chile en el Estadio Malvinas Argentinas (goles de Ángel González y Gianluca Ferrari) para clasificar nuevamente a los octavos de final de América.",
+    "respuesta_ampliada": "En aquella Copa Libertadores 2019 Godoy Cruz finalizó invicto como local en Mendoza.",
+    "opciones": ["2 a 0 a Universidad de Concepción clasificando a octavos de final de Libertadores 2019", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué vista panorámica icónica rodea al Estadio Malvinas Argentinas donde Godoy Cruz vivió sus grandes noches coperas?",
+    "respuesta_resumida": "La imponente Cordillera de los Andes nevada detrás de las tribunas del Parque General San Martín de Mendoza.",
+    "respuesta_ampliada": "Las imágenes televisivas de Godoy Cruz jugando Copa Libertadores con la Cordillera de los Andes de fondo recorrieron todo el continente.",
+    "opciones": ["La Cordillera de los Andes detrás de las tribunas del Parque General San Martín", "El Océano Atlántico", "La selva amazónica"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la identidad de los estadios donde late el corazón de Godoy Cruz?",
+    "respuesta_resumida": "«La Bodega de calle Balcarce y las noches coperas al pie de la Cordillera de los Andes».",
+    "respuesta_ampliada": "Tanto el Estadio Feliciano Gambarte como el Malvinas Argentinas forman parte inseparable de la gloria tombina.",
+    "opciones": ["La Bodega de calle Balcarce y las noches coperas al pie de los Andes", "La Fortaleza de Arias y Guidi", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+{
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico rival interprovincial de Godoy Cruz con el que protagoniza el denominado 'Clásico de Cuyo'?",
+    "respuesta_resumida": "El Club Atlético San Martín de San Juan.",
+    "respuesta_ampliada": "El duelo entre Godoy Cruz (Mendoza) y San Martín (San Juan) es el clásico regional más convocante e intenso de toda la región de Cuyo, con antecedentes desde los antiguos torneos regionales hasta Primera División.",
+    "opciones": ["Club Atlético San Martín de San Juan", "Newell's Old Boys", "Talleres de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué club vecino del mismo departamento de Godoy Cruz (Mendoza) protagoniza el histórico clásico barrial departamental con el Tomba?",
+    "respuesta_resumida": "Andes Talleres Sport Club (ubicado a pocas cuadras en el departamento de Godoy Cruz, rival en el partido inaugural del Estadio Feliciano Gambarte en 1959).",
+    "respuesta_ampliada": "Los enfrentamientos entre Godoy Cruz y Andes Talleres marcaron las décadas doradas de la Liga Mendocina de Fútbol.",
+    "opciones": ["Andes Talleres Sport Club", "Lanús", "Banfield"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otros clubes históricos de la provincia de Mendoza mantienen fuertes rivalidades provinciales con Godoy Cruz?",
+    "respuesta_resumida": "Club Sportivo Independiente Rivadavia (de la Ciudad de Mendoza), Gimnasia y Esgrima de Mendoza y Atlético Club San Martín de Mendoza.",
+    "respuesta_ampliada": "El ascenso de Independiente Rivadavia a Primera División en 2023 reeditó los duelos mendocinos en la máxima categoría del fútbol argentino.",
+    "opciones": ["Independiente Rivadavia, Gimnasia y Esgrima de Mendoza y San Martín de Mendoza", "Unión y Colón", "Belgrano e Instituto"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre San Martín de San Juan en el Clásico de Cuyo en torneos nacionales de AFA?",
+    "respuesta_resumida": "4 a 1 (en la Primera B Nacional 2001/02 en Mendoza) y 3 a 0 (en el Torneo Apertura 2011 en Mendoza con goles de Rubén Ramírez x2 y Diego Villar).",
+    "respuesta_ampliada": "Tanto en Primera B Nacional como en Primera División, el Clásico de Cuyo siempre despertó enorme expectativa en Mendoza y San Juan.",
+    "opciones": ["4 a 1 (en 2001) y 3 a 0 (en Primera División en 2011)", "8 a 0 (en 1974)", "7 a 1 (en 2018)"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Godoy Cruz es el máximo goleador histórico bodeguero en los Clásicos de Cuyo frente a San Martín de San Juan en torneos de AFA?",
+    "respuesta_resumida": "Daniel 'El Tanque' Giménez y Rubén 'Tito' Ramírez (junto a Santiago 'Morro' García, autor de goles decisivos en el triunfo 2-0 de mayo de 2018).",
+    "respuesta_ampliada": "Daniel Giménez anotó goles inolvidables en los clásicos cuyanos de la década de 2000.",
+    "opciones": ["Daniel 'El Tanque' Giménez, Rubén Ramírez y Santiago 'Morro' García", "Lionel Messi", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 en La Bombonera (el 13 de febrero de 2011 por el Torneo Clausura 2011) y 4 a 0 en el Estadio Malvinas Argentinas de Mendoza (el 22 de junio de 2023 por la Liga Profesional, con goles de Diego Rodríguez de penal, Hernán López Muñoz, Tadeo Allende y Tomás Conechny).",
+    "respuesta_ampliada": "El 4-0 de junio de 2023 en Mendoza es la mayor goleada de Godoy Cruz como local ante Boca Juniors en toda su historia.",
+    "opciones": ["4 a 1 en La Bombonera (2011) y 4 a 0 en Mendoza (2023)", "7 a 0 (en 1974)", "6 a 0 (en 2006)"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz frente a River Plate en el Estadio Monumental en septiembre de 2023 por la Copa de la Liga Profesional?",
+    "respuesta_resumida": "Venció 2 a 0 a River Plate en el Estadio Monumental el 3 de noviembre de 2021 (en la Liga Profesional 2021 venció 2-1 en Mendoza con doblete de Martín Ojeda, y en febrero de 2023 venció 2-1 en el Estadio Monumental el 26 de febrero de 2023 con goles de Gonzalo Abrego y Tomás Conechny remontando el marcador).",
+    "respuesta_ampliada": "Aquella victoria 2-1 en el Estadio Monumental en febrero de 2023 ante el River Plate de Martín Demichelis fue celebrada en toda Mendoza.",
+    "opciones": ["2 a 1 como visitante en el Estadio Monumental en febrero de 2023", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Clausura 2010 y en la Copa de la Liga Profesional 2022 en Mendoza).",
+    "respuesta_ampliada": "En 2010 Godoy Cruz venció 4-1 con goles de César Carranza, Rodrigo Salinas x2 y Federico Higuaín.",
+    "opciones": ["4 a 1 (en 2010 y 2022)", "7 a 0 (en 2008)", "6 a 0 (en 2016)"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz frente a Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "4 a 2 (en el Torneo Apertura 2011 en Mendoza) y 3 a 0 como visitante en el Cilindro de Avellaneda (en el Campeonato de Primera División 2014).",
+    "respuesta_ampliada": "Además eliminó a Racing Club por penales en los octavos de final de la Copa Argentina 2020 en Córdoba tras igualar 3-3.",
+    "opciones": ["4 a 2 (en 2011) y 3 a 0 en Avellaneda (en 2014)", "7 a 0 (en 2018)", "6 a 0 (en 2006)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "4 a 1 (en el Torneo Apertura 2008 en Mendoza, con doblete de Leandro Caruso y goles de Jairo Castillo y Martín Aguirre).",
+    "respuesta_ampliada": "En la campaña subcampeona de la Superliga 2017/18 Godoy Cruz además venció 5-0 como visitante a San Lorenzo no, venció 2-0 en Mendoza con goles de Santiago 'Morro' García.",
+    "opciones": ["4 a 1 (en 2008 en Mendoza)", "7 a 0 (en 2011)", "6 a 0 (en 2016)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo internacional logró Godoy Cruz en Montevideo en marzo de 2011 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 3 a 1 como visitante al Club Atlético Peñarol en el mítico Estadio Centenario de Montevideo el 1 de marzo de 2011 (con goles de Carlos Sánchez, Diego Villar y Rubén Ramírez).",
+    "respuesta_ampliada": "Aquella victoria en el Centenario ante Peñarol (futuro finalista de esa edición) es una de las máximas gestas internacionales del Tomba.",
+    "opciones": ["3 a 1 ante Peñarol en el Estadio Centenario de Montevideo", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo brasileño fue derrotado 2-0 como visitante por Godoy Cruz en Belo Horizonte en abril de 2017 por la Copa Libertadores?",
+    "respuesta_resumida": "Club Sport Boys Warnes en Bolivia (3-1) y en Brasil empató 1-1 ante Atlético Mineiro en Mendoza y venció 2-0 a Libertad en Paraguay (el 11 de abril de 2017 en Asunción con doblete de Ángel González).",
+    "respuesta_ampliada": "En la Copa Libertadores 2017 Godoy Cruz clasificó por primera vez en su historia a los octavos de final de América.",
+    "opciones": ["Venció 2-0 a Libertad en Paraguay y 3-1 a Sport Boys en Bolivia en Libertadores 2017", "Perdió todos los partidos por 6-0", "Jugó la final en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante brasileño eliminó a Godoy Cruz en los octavos de final de la Copa Libertadores 2017 (y luego se consagró campeón de América)?",
+    "respuesta_resumida": "Grêmio Foot-Ball Porto Alegrense (ganó Grêmio 1-0 en Mendoza y 2-1 en Porto Alegre en agosto de 2017).",
+    "respuesta_ampliada": "En el partido de vuelta en Porto Alegre Javier Correa abrió el marcador poniendo en aprietos al futuro campeón de América.",
+    "opciones": ["Grêmio de Porto Alegre (futuro campeón de América 2017)", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otro gigante brasileño eliminó a Godoy Cruz en los octavos de final de la Copa Libertadores 2019 tras un empate 2-2 en Mendoza?",
+    "respuesta_resumida": "Sociedade Esportiva Palmeiras (empataron 2-2 en el Estadio Malvinas Argentinas con doblete de Santiago 'Morro' García tras ir ganando Godoy Cruz 2-0, y Palmeiras ganó 4-0 en São Paulo).",
+    "respuesta_ampliada": "El doblete de Santiago 'Morro' García en Mendoza ante Palmeiras es muy recordado por los hinchas bodegueros.",
+    "opciones": ["Palmeiras de Brasil (empate 2-2 en Mendoza con doblete de Morro García)", "Santos FC", "São Paulo FC"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista mendocino vistió las camisetas de Godoy Cruz e Independiente Rivadavia siendo protagonista en Mendoza?",
+    "respuesta_resumida": "Alejandro 'El Cachorro' Abaurre y Franco Di Santo / Sebastián Torrico (en los años 2000), aunque los ídolos máximos como Daniel Oldrá y Santiago 'Morro' García permanecieron identificados exclusivamente con el Tomba.",
+    "respuesta_ampliada": "La identidad bodeguera en el departamento de Godoy Cruz es muy marcada.",
+    "opciones": ["Algunos futbolistas mendocinos como Alejandro Abaurre en distintas etapas", "Comparten el mismo plantel titular", "Nunca jugaron entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cómo terminó el duelo entre Godoy Cruz e Independiente Rivadavia disputado en mayo de 2024 en Primera División?",
+    "respuesta_resumida": "Empate 0 a 0 el 18 de mayo de 2024 en el Estadio Bautista Gargantini en el primer cruce entre ambos en Primera División de AFA tras el ascenso de la Lepra.",
+    "respuesta_ampliada": "Paralizó a toda la provincia de Mendoza.",
+    "opciones": ["Empate 0 a 0 en mayo de 2024 en el primer cruce en Primera División", "Victoria 7 a 0", "Se suspendió por nieve"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo chileno fue derrotado 2-0 por Godoy Cruz en Mendoza en la Copa Libertadores 2019 para clasificar a octavos de final?",
+    "respuesta_resumida": "Club Deportivo Universidad de Concepción de Chile (2-0 el 9 de mayo de 2019 con goles de Ángel González y Gianluca Ferrari).",
+    "respuesta_ampliada": "Con esa victoria el Tomba avanzó invicto como local a los octavos de final de América.",
+    "opciones": ["Universidad de Concepción de Chile", "Colo-Colo", "Universidad Católica"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz frente a Estudiantes de La Plata en el Estadio Ciudad de La Plata en el Torneo Clausura 2011?",
+    "respuesta_resumida": "Venció 1 a 0 como visitante el 16 de abril de 2011 con gol de Rubén 'Tito' Ramírez ante el Estudiantes campeón vigente.",
+    "respuesta_ampliada": "En aquella campaña del Clausura 2011 Godoy Cruz finalizó tercero con 34 puntos.",
+    "opciones": ["1 a 0 como visitante en La Plata con gol de Rubén Ramírez", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz en el Campeonato Nacional de 1974 frente a Chacarita Juniors en su debut histórico en Primera División?",
+    "respuesta_resumida": "Venció 3 a 1 a Chacarita Juniors en Mendoza en julio de 1974 (con goles de Carlos Montagnoli y Oscar Haack x2).",
+    "respuesta_ampliada": "Aquel debut en el Torneo Nacional de 1974 demostró la competitividad histórica del fútbol mendocino.",
+    "opciones": ["3 a 1 frente a Chacarita Juniors en julio de 1974", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo peruano fue eliminado por Godoy Cruz en el Estadio Malvinas Argentinas en la Copa Sudamericana 2011?",
+    "respuesta_resumida": "Club Atlético Lanús en primera fase (eliminó a Lanús por goles de visitante tras empatar 2-2 en Mendoza y 0-0 en Lanús) y cayó en octavos de final ante Universitario de Deportes de Perú por penales tras dos empates 1-1.",
+    "respuesta_ampliada": "La clasificación ante Lanús en 2011 representó la primera serie internacional ganada por Godoy Cruz en su historia.",
+    "opciones": ["Eliminó a Lanús en primera fase y cayó por penales ante Universitario de Perú", "Goleó 6-0 a Real Madrid", "Jugó la final en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero uruguayo anotó un recordado doblete en el triunfo 2-1 de Godoy Cruz ante River Plate en el Estadio Malvinas Argentinas en 2018/2021?",
+    "respuesta_resumida": "Martín Ojeda (anotó los dos goles en el triunfo 2-1 sobre River Plate el 7 de agosto de 2021 en Mendoza).",
+    "respuesta_ampliada": "Martín Ojeda fue una de las grandes figuras ofensivas del Tomba entre 2020 y 2022.",
+    "opciones": ["Martín Ojeda (doblete en el triunfo 2-1 de agosto de 2021)", "Santiago Silva", "Luis Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino eliminó a Godoy Cruz en la fase previa de la Copa Libertadores 2024?",
+    "respuesta_resumida": "Colo-Colo de Chile (ganó Colo-Colo 1-0 en Mendoza y empataron 0-0 en Santiago de Chile en febrero de 2024 en la segunda fase previa de la Copa Libertadores).",
+    "respuesta_ampliada": "Godoy Cruz había clasificado a esa edición tras ser uno de los mejores equipos de la tabla anual 2023.",
+    "opciones": ["Colo-Colo de Chile", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero argentino anotó dos goles en el histórico 4-0 de Godoy Cruz sobre Boca Juniors en junio de 2023?",
+    "respuesta_resumida": "Diego Rodríguez (de penal), Hernán López Muñoz, Tadeo Allende y Tomás Conechny (uno cada uno en la goleada 4-0 el 22 de junio de 2023 en Mendoza).",
+    "respuesta_ampliada": "Fue una noche inolvidable para todo el público bodeguero en el Estadio Malvinas Argentinas.",
+    "opciones": ["Diego Rodríguez, Hernán López Muñoz, Tadeo Allende y Tomás Conechny", "Santiago 'Morro' García", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo cordobés eliminó a Godoy Cruz en las semifinales de la Copa Argentina 2020 (disputada en diciembre de 2021)?",
+    "respuesta_resumida": "Talleres de Córdoba (1-0 el 1 de diciembre de 2021 en el Estadio Juan Gilberto Funes de San Luis).",
+    "respuesta_ampliada": "Aquella campaña igualó la mejor actuación de un club mendocino en la Copa Argentina.",
+    "opciones": ["Talleres de Córdoba", "Belgrano", "Instituto"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza el orgullo de Godoy Cruz frente a los clubes tradicionales del fútbol argentino?",
+    "respuesta_resumida": "«El Expreso del Oeste: el equipo mendocino que conquista La Bombonera, el Monumental y el Centenario».",
+    "respuesta_ampliada": "Con personalidad ofensiva en cualquier cancha, Godoy Cruz rompió el centralismo porteño.",
+    "opciones": ["El Expreso del Oeste: conquista La Bombonera, el Monumental y el Centenario", "Un club exclusivamente amateur", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+ {
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno y máximo goleador histórico de Godoy Cruz en Primera División de AFA con 51 goles oficiales?",
+    "respuesta_resumida": "Santiago Damián 'El Morro' García (51 goles oficiales en 119 partidos entre 2016 y 2020).",
+    "respuesta_ampliada": "El delantero uruguayo se consagró máximo goleador de la Superliga Argentina 2017/18 con 17 tantos llevando al Tomba al subcampeonato nacional, y su dorsal número 18 quedó inmortalizado como homenaje eterno en el club.",
+    "opciones": ["Santiago 'El Morro' García", "Rubén Ramírez", "Daniel Giménez"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué máximo ídolo institucional mendocino fue defensor emblema del ascenso de 1994, coordinador histórico de inferiores y director técnico en seis ciclos distintos del primer equipo?",
+    "respuesta_resumida": "Daniel Walter 'El Gato' Oldrá.",
+    "respuesta_ampliada": "Daniel Oldrá logró el ascenso a Primera División como entrenador en 2008 y condujo al equipo a las semifinales de la Copa de la Liga 2023 y a la Copa Libertadores 2024, simbolizando el sentido de pertenencia bodeguero.",
+    "opciones": ["Daniel 'El Gato' Oldrá", "Diego Dabove", "Omar Asad"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero mendocino apodado 'El Cachorro' es el máximo goleador histórico del club en torneos nacionales de AFA sumando más de 105 goles oficiales contando Liga Mendocina y ascenso?",
+    "respuesta_resumida": "Alejandro Darío 'El Cachorro' Abaurre (figura histórica del ascenso de 1994 y de toda la década de 1990 en el Estadio Feliciano Gambarte).",
+    "respuesta_ampliada": "Alejandro Abaurre es considerado el máximo ídolo futbolístico surgido de la cantera mendocina del club en el siglo XX.",
+    "opciones": ["Alejandro 'El Cachorro' Abaurre", "Domingo Godoy", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué campeón del mundo en Qatar 2022 y bicampeón de América (2021 y 2024) se formó en Godoy Cruz y anotó el primer gol en la histórica final del ascenso a Primera División en mayo de 2006?",
+    "respuesta_resumida": "Enzo Nicolás Pérez.",
+    "respuesta_ampliada": "Oriundo de Maipú (Mendoza), Enzo Pérez debutó en Godoy Cruz en 2005 antes de ser multicampeón en Estudiantes, Benfica, River Plate y la Selección Argentina.",
+    "opciones": ["Enzo Nicolás Pérez", "Alexis Mac Allister", "Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero apodado 'El Tanque' anotó 61 goles oficiales en Godoy Cruz entre 2001 y 2006, incluido un gol clave en la final del primer ascenso ante Nueva Chicago?",
+    "respuesta_resumida": "Daniel 'El Tanque' Giménez (máximo goleador histórico de Godoy Cruz en torneos de AFA).",
+    "respuesta_ampliada": "Daniel Giménez fue el gran referente ofensivo de las campañas de Primera B Nacional de los años 2000.",
+    "opciones": ["Daniel 'El Tanque' Giménez", "Rubén Ramírez", "Jaime Ayoví"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero formado en las divisiones inferiores de Godoy Cruz defendió el arco del club en más de 180 partidos oficiales siendo héroe del ascenso de 2008 y de las primeras Copas Libertadores?",
+    "respuesta_resumida": "Nelson Martín Ibáñez.",
+    "respuesta_ampliada": "Formado íntegramente en el Tomba, Nelson Ibáñez es el arquero con mayor cantidad de presencias oficiales en Primera División en la historia del club.",
+    "opciones": ["Nelson Ibáñez", "Sebastián Torrico", "Rodrigo Rey"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué otro arquero formado en Godoy Cruz fue titular en el primer ascenso a Primera División en mayo de 2006 antes de convertirse en leyenda de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Sebastián Alberto 'El Cóndor' Torrico.",
+    "respuesta_ampliada": "Sebastián Torrico disputó más de 115 partidos oficiales en Godoy Cruz entre 2001 y 2013.",
+    "opciones": ["Sebastián Torrico", "Nelson Ibáñez", "Diego Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central disputó más de 190 partidos oficiales con Godoy Cruz entre 2008 y 2014 siendo el futbolista de campo con más presencias en Primera División en la historia del club?",
+    "respuesta_resumida": "Leonardo Germán Sigali.",
+    "respuesta_ampliada": "Leonardo Sigali fue capitán y baluarte defensivo de todas las grandes campañas de Godoy Cruz en Primera División y Copa Libertadores entre 2008 y 2014.",
+    "opciones": ["Leonardo Sigali", "Jorge Curbelo", "Diego Viera"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero santafesino apodado 'Tito' fue el primer futbolista de Godoy Cruz en consagrarse máximo goleador de un torneo corto de Primera División (Apertura 2011 con 12 goles)?",
+    "respuesta_resumida": "Rubén Darío 'Tito' Ramírez (anotó 28 goles oficiales en Godoy Cruz entre 2011 y 2012, incluido un doblete en el 4-1 ante Boca Juniors en La Bombonera).",
+    "respuesta_ampliada": "Rubén Ramírez formó una delantera inolvidable junto a Leandro Caruso y Álvaro Navarro.",
+    "opciones": ["Rubén 'Tito' Ramírez", "Santiago 'Morro' García", "Jaime Ayoví"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué talentoso enganche argentino apodado 'El Mago' fue el cerebro futbolístico del equipo que finalizó tercero en el Clausura 2010 y disputó la primera Copa Libertadores de 2011?",
+    "respuesta_resumida": "David Arturo 'El Mago' Ramírez.",
+    "respuesta_ampliada": "David Ramírez aportó visión de juego, asistencias y goles decisivos en dos ciclos en Mendoza.",
+    "opciones": ["David 'El Mago' Ramírez", "Diego Villar", "Martín Ojeda"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista marplatense apodado 'El Pipa' fue figura clave del primer ascenso de 2006 (anotando el tercer gol en la final ante Nueva Chicago) y de la clasificación a la Copa Libertadores 2011?",
+    "respuesta_resumida": "Diego Nicolás Villar (disputó más de 130 partidos oficiales en Godoy Cruz en dos ciclos).",
+    "respuesta_ampliada": "Diego Villar se destacó por su despliegue incansable y llegada al gol desde el mediocampo.",
+    "opciones": ["Diego Villar", "Nicolás Olmedo", "Ariel Rojas"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central mendocino formado en el club disputó más de 210 partidos oficiales en Godoy Cruz entre 2004 y 2013 siendo capitán y símbolo de garra en Primera División?",
+    "respuesta_resumida": "Nicolás Andrés Olmedo.",
+    "respuesta_ampliada": "Nacido en Godoy Cruz y formado íntegramente en la cantera bodeguera, Nicolás Olmedo conquistó el ascenso de 2006 y jugó las Copas Libertadores de 2011 y 2012.",
+    "opciones": ["Nicolás Olmedo", "Enzo Pérez", "Gonzalo Abrego"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo brilló en Godoy Cruz entre 2008 y 2012 disputando más de 140 partidos oficiales antes de ser multicampeón de América con River Plate?",
+    "respuesta_resumida": "Ariel Mauricio 'El Chino' Rojas.",
+    "respuesta_ampliada": "Ariel Rojas fue pieza fundamental del mediocampo dirigido por Omar Asad y Jorge Da Silva en Mendoza.",
+    "opciones": ["Ariel Rojas", "Fernando Zuqui", "Guillermo 'Pol' Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista uruguayo brilló en Godoy Cruz entre 2009 y 2011 antes de ganar la Copa Libertadores con River Plate y jugar los Mundiales de 2014 y 2018 con Uruguay?",
+    "respuesta_resumida": "Carlos Andrés 'El Pato' Sánchez.",
+    "respuesta_ampliada": "Carlos Sánchez anotó el primer gol de la historia de Godoy Cruz en Copa Libertadores el 17 de febrero de 2011 ante Liga de Quito.",
+    "opciones": ["Carlos Sánchez", "Nicolás De La Cruz", "Vicente Poggi"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino hermano de Gonzalo Higuaín fue figura goleadora de Godoy Cruz en el Torneo Clausura 2010 con 11 tantos?",
+    "respuesta_resumida": "Federico Fernando 'El Pipa' Higuaín.",
+    "respuesta_ampliada": "Federico Higuaín brilló en Mendoza en la temporada 2009/10 antes de convertirse en ídolo histórico de Columbus Crew en Estados Unidos.",
+    "opciones": ["Federico Higuaín", "Gonzalo Higuaín", "Rubén Ramírez"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero ecuatoriano anotó 26 goles oficiales en Godoy Cruz entre 2014 y 2016 formando una delantera inolvidable junto a Santiago 'Morro' García?",
+    "respuesta_resumida": "Jaime Javier 'La Yoya' Ayoví.",
+    "respuesta_ampliada": "Jaime Ayoví representó a la Selección Nacional de Ecuador durante su exitosa etapa en Mendoza.",
+    "opciones": ["Jaime Ayoví", "Enner Valencia", "Jairo Castillo"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista mendocino formado en el club fue capitán del equipo en la gran campaña de 2016 y jugó luego en Boca Juniors y Estudiantes de La Plata?",
+    "respuesta_resumida": "Fernando Rubén Zuqui (formado en el Predio Coquimbito, disputó más de 90 partidos en Godoy Cruz) junto a Guillermo 'Pol' Fernández (figura y capitán del subcampeonato 2017/18).",
+    "respuesta_ampliada": "Fernando Zuqui y Guillermo 'Pol' Fernández conformaron un mediocampo de enorme jerarquía en Mendoza.",
+    "opciones": ["Fernando Zuqui y Guillermo 'Pol' Fernández", "Nicolás Olmedo", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo y extremo argentino anotó 32 goles y repartió 26 asistencias en Godoy Cruz entre 2020 y 2022 siendo elegido mejor jugador del fútbol argentino en estadísticas ofensivas?",
+    "respuesta_resumida": "Martín Ojeda.",
+    "respuesta_ampliada": "Martín Ojeda brilló tanto en la Liga Profesional como en la Copa Argentina 2020 antes de emigrar al Orlando City de Estados Unidos.",
+    "opciones": ["Martín Ojeda", "Ezequiel Bullaude", "Tadeo Allende"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo formado íntegramente en Godoy Cruz anotó 18 goles en el club y fue transferido al Feyenoord de Países Bajos en 2022?",
+    "respuesta_resumida": "Ezequiel Eduardo Bullaude (oriundo de Maipú, Mendoza, autor del gol del triunfo en el regreso al Estadio Feliciano Gambarte en abril de 2021).",
+    "respuesta_ampliada": "Ezequiel Bullaude es uno de los mayores talentos surgidos de Coquimbito en la década de 2020.",
+    "opciones": ["Ezequiel Bullaude", "Hernán López Muñoz", "Gonzalo Abrego"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué sobrino nieto de Diego Armando Maradona brilló con la camiseta número 10 de Godoy Cruz entre 2023 y 2024 encantando al público mendocino con su zurda?",
+    "respuesta_resumida": "Hernán López Muñoz.",
+    "respuesta_ampliada": "Hernán López Muñoz fue figura clave de las grandes campañas de 2023-2024 bajo la dirección de Daniel Oldrá antes de pasar a la MLS.",
+    "opciones": ["Hernán López Muñoz", "Diego Maradona Jr.", "Benjamín Agüero"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero extremo cordobés brilló en Godoy Cruz en 2022-2023 antes de ser transferido al Celta de Vigo de España y al Inter Miami?",
+    "respuesta_resumida": "Tadeo Allende (junto al extremo patagónico Tomás Conechny, transferido al Deportivo Alavés de España).",
+    "respuesta_ampliada": "Tadeo Allende y Tomás Conechny protagonizaron las victorias ante Boca Juniors y River Plate en 2023.",
+    "opciones": ["Tadeo Allende y Tomás Conechny", "Santiago 'Morro' García", "Rubén Ramírez"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero colombiano apodado 'El Tigre' brilló en Godoy Cruz en el Torneo Apertura 2008 y Clausura 2010 anotando goles decisivos tras el ascenso?",
+    "respuesta_resumida": "Jairo Fernando Castillo.",
+    "respuesta_ampliada": "El goleador colombiano dejó un recuerdo muy querido en Mendoza por su potencia y goles ante los grandes.",
+    "opciones": ["Jairo Castillo", "Radamel Falcao", "Teófilo Gutiérrez"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero mendocino surgido del club fue figura del subcampeonato de la Superliga 2017/18 acompañando en ataque a Santiago 'Morro' García?",
+    "respuesta_resumida": "Juan Fernando Garro (formado en Godoy Cruz y oriundo de Tunuyán, Mendoza, disputó más de 150 partidos oficiales en el Tomba).",
+    "respuesta_ampliada": "Juan Garro anotó goles clave en la campaña subcampeona de 2017/18 antes de pasar a Huracán.",
+    "opciones": ["Juan Garro", "Jaime Ayoví", "Alejandro Abaurre"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral derecho formado en el club fue símbolo y capitán de Godoy Cruz en los títulos de la Liga Mendocina de 1989 y 1990 y el ascenso de 1994?",
+    "respuesta_resumida": "Rafael Iglesias y Manuel Villalobos (referentes históricos de la generación mendocina de los años 90 junto a Daniel Oldrá y Alejandro Abaurre).",
+    "respuesta_ampliada": "Aquella generación mendocina sentó las bases del crecimiento nacional de la institución.",
+    "opciones": ["Rafael Iglesias y Manuel Villalobos", "Leonardo Sigali", "Fabrizio Angileri"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué lateral izquierdo formado en las divisiones inferiores de Godoy Cruz fue figura del subcampeonato 2017/18 antes de ganar títulos en River Plate y jugar en el Getafe de España?",
+    "respuesta_resumida": "Fabrizio Germán Angileri.",
+    "respuesta_ampliada": "Surgido del Predio Coquimbito y oriundo de Junín (Mendoza), Fabrizio Angileri disputó más de 110 partidos oficiales en Godoy Cruz.",
+    "opciones": ["Fabrizio Angileri", "Nicolás Tagliafico", "Marcos Acuña"],
+    "correcta": 0
+  },
+ {
+    "id": 126,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué máximo ídolo institucional mendocino dirigió al primer equipo de Godoy Cruz en seis ciclos distintos, logrando el ascenso definitivo a Primera División en 2008 y las semifinales de la Copa de la Liga 2023?",
+    "respuesta_resumida": "Daniel Walter 'El Gato' Oldrá.",
+    "respuesta_ampliada": "Formado en el club y coordinador histórico de las divisiones inferiores, Daniel Oldrá asumió siempre que la institución lo necesitó, devolviendo al Tomba a Primera División en junio de 2008 y clasificándolo a las Copas Libertadores de 2024 y Sudamericana 2025.",
+    "opciones": ["Daniel 'El Gato' Oldrá", "Diego Dabove", "Omar Asad"],
+    "correcta": 0
+  },
+  {
+    "id": 127,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué director técnico condujo a Godoy Cruz al primer ascenso de su historia a la Primera División de AFA en mayo de 2006 tras vencer en la final a Nueva Chicago?",
+    "respuesta_resumida": "Juan Manuel 'El Chocho' Llop.",
+    "respuesta_ampliada": "Bajo la conducción de Juan Manuel Llop, Godoy Cruz ganó el Apertura 2005 de la B Nacional y derrotó 3-1 en tiempo suplementario a Nueva Chicago en Mendoza el 20 de mayo de 2006.",
+    "opciones": ["Juan Manuel Llop", "Alberto Isaías Garro", "Daniel Oldrá"],
+    "correcta": 0
+  },
+  {
+    "id": 128,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en la histórica campaña de la Superliga Argentina 2017/18 logrando el subcampeonato nacional con 56 puntos?",
+    "respuesta_resumida": "Diego Omar Dabove.",
+    "respuesta_ampliada": "Diego Dabove debutó como entrenador principal en Primera División en Godoy Cruz en 2018, logrando una racha de nueve victorias seguidas en el cierre del torneo y clasificando al club a la Copa Libertadores 2019.",
+    "opciones": ["Diego Dabove", "Sebastián Méndez", "Gabriel Heinze"],
+    "correcta": 0
+  },
+  {
+    "id": 129,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exdelantero campeón del mundo con Vélez Sarsfield dirigió a Godoy Cruz en 2010 llevando al equipo al tercer puesto del Clausura y a la primera clasificación histórica a la Copa Libertadores?",
+    "respuesta_resumida": "Omar Andrés 'El Turco' Asad.",
+    "respuesta_ampliada": "Con Omar Asad en el banco en 2010, Godoy Cruz sumó 37 puntos en el Clausura 2010, venció a Boca Juniors en La Bombonera y clasificó por primera vez en la historia de Cuyo a la Copa Libertadores.",
+    "opciones": ["Omar 'El Turco' Asad", "Jorge Da Silva", "Nery Pumpido"],
+    "correcta": 0
+  },
+  {
+    "id": 130,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en el Campeonato de Primera División 2016 cuando el equipo lideró su zona sumando 33 puntos y finalizó tercero en el certamen?",
+    "respuesta_resumida": "Sebastián Ariel 'El Gallego' Méndez (quien también regresó en 2021 alcanzando los cuartos de final de la Copa Argentina).",
+    "respuesta_ampliada": "Bajo la dirección de Sebastián Méndez en 2016 brilló la dupla ofensiva integrada por Santiago 'Morro' García y Jaime Ayoví.",
+    "opciones": ["Sebastián Méndez", "Martín Palermo", "Lucas Bernardi"],
+    "correcta": 0
+  },
+  {
+    "id": 131,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador uruguayo dirigió a Godoy Cruz en 2011 en su histórica primera participación en la Copa Libertadores de América (donde venció a Liga de Quito y a Peñarol en Montevideo)?",
+    "respuesta_resumida": "Jorge Orosmán 'Polilla' Da Silva.",
+    "respuesta_ampliada": "Jorge Da Silva condujo al Tomba tanto en la Copa Libertadores 2011 como en el Torneo Apertura 2011, logrando además el histórico triunfo 4-1 ante Boca Juniors en La Bombonera.",
+    "opciones": ["Jorge 'Polilla' Da Silva", "Diego Aguirre", "Gregorio Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 132,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador mendocino condujo a Godoy Cruz a conquistar el Torneo del Interior 1993/94 logrando el primer ascenso histórico a la Primera B Nacional?",
+    "respuesta_resumida": "Alberto Isaías Garro.",
+    "respuesta_ampliada": "Con un plantel repleto de figuras mendocinas como Alejandro Abaurre, Daniel Oldrá y Rafael Iglesias, Alberto Garro inscribió su nombre en la historia grande del club en junio de 1994.",
+    "opciones": ["Alberto Isaías Garro", "Juan Manuel Llop", "Carlos Montagnoli"],
+    "correcta": 0
+  },
+  {
+    "id": 133,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué máximo goleador histórico de Boca Juniors dirigió a Godoy Cruz entre 2012 y 2013 iniciando su carrera como entrenador en Primera División?",
+    "respuesta_resumida": "Martín Palermo (acompañado por Roberto Abbondanzieri y Rolando Schiavi en su cuerpo técnico).",
+    "respuesta_ampliada": "Martín Palermo realizó una sólida campaña en Mendoza en la temporada 2012/13 consolidando la permanencia del equipo en Primera División.",
+    "opciones": ["Martín Palermo", "Guillermo Barros Schelotto", "Carlos Tevez"],
+    "correcta": 0
+  },
+  {
+    "id": 134,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido de Newell's Old Boys dirigió a Godoy Cruz en 2017 clasificando al equipo por primera vez en su historia a los octavos de final de la Copa Libertadores?",
+    "respuesta_resumida": "Lucas Ademar Bernardi (en 2017 condujo al equipo en la fase de grupos de la Copa Libertadores logrando triunfos históricos en Paraguay y Bolivia para avanzar a octavos de final).",
+    "respuesta_ampliada": "Lucas Bernardi tuvo dos etapas como entrenador en Mendoza (2017 y 2019).",
+    "opciones": ["Lucas Bernardi", "Gabriel Heinze", "Gerardo Martino"],
+    "correcta": 0
+  },
+  {
+    "id": 135,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Godoy Cruz en el Torneo Apertura 2008 y Clausura 2009 consolidando el regreso definitivo del club a Primera División?",
+    "respuesta_resumida": "Diego Martín Cocca (dirigió a Godoy Cruz entre 2008 y 2009 logrando triunfos recordados ante Boca Juniors y San Lorenzo en Mendoza).",
+    "respuesta_ampliada": "Diego Cocca implantó un estilo ofensivo y dinámico que sentó las bases de las campañas posteriores.",
+    "opciones": ["Diego Cocca", "Ricardo Zielinski", "Julio César Falcioni"],
+    "correcta": 0
+  },
+  {
+    "id": 136,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué arquero campeón mundial en México 1986 dirigió a Godoy Cruz en 2012 en la Copa Libertadores y en el Torneo Clausura 2012?",
+    "respuesta_resumida": "Nery Alberto Pumpido.",
+    "respuesta_ampliada": "Nery Pumpido condujo al Tomba en la Copa Libertadores 2012 y en el recordado triunfo 6-1 ante Arsenal de Sarandí.",
+    "opciones": ["Nery Pumpido", "Ubaldo Fillol", "Ricardo La Volpe"],
+    "correcta": 0
+  },
+  {
+    "id": 137,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué dupla técnica dirigió a Godoy Cruz en la temporada 2022 realizando una gran campaña que permitió al equipo pelear los primeros puestos y alejarse del descenso?",
+    "respuesta_resumida": "Favio Orsi y Sergio Gómez.",
+    "respuesta_ampliada": "La dupla Orsi-Gómez potenció a Martín Ojeda, Ezequiel Bullaude y Tadeo Allende en la Liga Profesional 2022.",
+    "opciones": ["Favio Orsi y Sergio Gómez", "Guillermo y Gustavo Barros Schelotto", "Roberto Sensini y Mauricio Pellegrino"],
+    "correcta": 0
+  },
+  {
+    "id": 138,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en 2020 alcanzando las semifinales de la Copa Argentina (disputadas en 2021)?",
+    "respuesta_resumida": "Diego Flores (entrenador cordobés exayudante de Marcelo Bielsa, debutó como DT principal en Godoy Cruz en 2021 llevando al equipo hasta las semifinales de la Copa Argentina).",
+    "respuesta_ampliada": "Bajo su conducción Godoy Cruz venció 2-1 a River Plate en Mendoza y eliminó por penales a Racing Club en Copa Argentina.",
+    "opciones": ["Diego Flores", "Marcelo Bielsa", "Eduardo Berizzo"],
+    "correcta": 0
+  },
+  {
+    "id": 139,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador argentino dirigió a Godoy Cruz en 2014 impulsando el crecimiento goleador de Jaime Ayoví y Rubén Ramírez?",
+    "respuesta_resumida": "Carlos Mayor y Gabriel Heinze (quien dirigió al Tomba en 2015 dando sus primeros pasos como entrenador en Primera División).",
+    "respuesta_ampliada": "Varios entrenadores jóvenes iniciaron o consolidaron sus carreras en Primera División en el banco bodeguero.",
+    "opciones": ["Gabriel Heinze y Carlos Mayor", "Carlos Bianchi", "César Luis Menotti"],
+    "correcta": 0
+  },
+  {
+    "id": 140,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Godoy Cruz en su histórico debut en el Campeonato Nacional de Primera División de 1974?",
+    "respuesta_resumida": "Pastore / Orlando Garro (junto a los históricos entrenadores mendocinos que conquistaron la Liga Mendocina de 1974).",
+    "respuesta_ampliada": "Aquel equipo de 1974 derrotó 3-1 a Chacarita Juniors en Mendoza en su primer encuentro en Primera División de AFA.",
+    "opciones": ["Orlando Garro", "José Yudica", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 141,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club asumió la dirección técnica de Godoy Cruz tras la salida de Daniel Oldrá a fines de 2024?",
+    "respuesta_resumida": "Ernesto Pedernera (exfutbolista mendocino y entrenador de la Reserva del club, asumió a fines de 2024 antes de la llegada de Esteban Solari en 2025).",
+    "respuesta_ampliada": "Ernesto Pedernera venía realizando una destacada labor formativa en las divisiones juveniles bodegueras.",
+    "opciones": ["Ernesto Pedernera y Esteban Solari", "Ramón Díaz", "Alfio Basile"],
+    "correcta": 0
+  },
+  {
+    "id": 142,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Juan Manuel Llop en la conquista del ascenso a Primera División en mayo de 2006?",
+    "respuesta_resumida": "Profesor Jorge Gabrich / Jorge Pidal (junto a Jorge Gabrich como ayudante de campo).",
+    "respuesta_ampliada": "La preparación física fue determinante para imponerse en tiempo suplementario en la final ante Nueva Chicago.",
+    "opciones": ["Cuerpo técnico encabezado por Juan Manuel Llop y Jorge Gabrich", "Profesor Javier Valdecantos", "Profesor Luis María Bonini"],
+    "correcta": 0
+  },
+  {
+    "id": 143,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Godoy Cruz en la temporada 2001/02 de la Primera B Nacional realizando una de las mejores campañas previas al ascenso?",
+    "respuesta_resumida": "Luis Manuel Blanco (con figuras como Alejandro Abaurre, Daniel Giménez y Mariano Torresi).",
+    "respuesta_ampliada": "Luis Manuel Blanco consolidó al Tomba como protagonista habitual de la Primera B Nacional.",
+    "opciones": ["Luis Manuel Blanco", "Carlos Timoteo Griguol", "Marcelo Gallardo"],
+    "correcta": 0
+  },
+  {
+    "id": 144,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en la temporada 2006/07 durante su primera experiencia en la Primera División de AFA?",
+    "respuesta_resumida": "Juan Manuel Llop (condujo al equipo durante toda la temporada 2006/07 logrando triunfos recordados ante Racing Club y San Lorenzo).",
+    "respuesta_ampliada": "Esa experiencia inicial permitió sentar las bases para el regreso definitivo en 2008.",
+    "opciones": ["Juan Manuel Llop", "Omar Asad", "Diego Dabove"],
+    "correcta": 0
+  },
+  {
+    "id": 145,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en la Copa Libertadores 2019 alcanzando los octavos de final frente a Palmeiras?",
+    "respuesta_resumida": "Lucas Bernardi (tras la fase de grupos iniciada por Marcelo Gómez).",
+    "respuesta_ampliada": "Godoy Cruz finalizó invicto como local en Mendoza en aquella edición de la Copa Libertadores.",
+    "opciones": ["Lucas Bernardi y Marcelo Gómez", "Diego Dabove", "Daniel Oldrá"],
+    "correcta": 0
+  },
+  {
+    "id": 146,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué técnico dirigió a Godoy Cruz en la Liga Mendocina de 1989 y 1990 logrando el bicampeonato provincial que impulsó la proyección nacional del club?",
+    "respuesta_resumida": "Luis Santamaría / Alberto Isaías Garro.",
+    "respuesta_ampliada": "El bicampeonato de 1989-1990 fue el trampolín directo hacia el ascenso al Nacional B de 1994.",
+    "opciones": ["Luis Santamaría y Alberto Isaías Garro", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 147,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué preparador físico acompañó a Diego Dabove en el subcampeonato de la Superliga 2017/18?",
+    "respuesta_resumida": "Profesor Agustín Buscaglia (junto a Walter Ribonetto y Ever Demaldé como ayudantes de campo).",
+    "respuesta_ampliada": "La intensidad física y presión alta fueron el sello distintivo del subcampeón de 2018.",
+    "opciones": ["Profesor Agustín Buscaglia y Walter Ribonetto", "Profesor Fernando Signorini", "Profesor Alfonso Meoni"],
+    "correcta": 0
+  },
+  {
+    "id": 148,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué exfutbolista surgido del club fue ayudante de campo de Daniel Oldrá durante sus exitosos ciclos en Primera División?",
+    "respuesta_resumida": "Nelson Ibáñez y Nicolás Olmedo (dos de los máximos referentes históricos surgidos de las inferiores bodegueras).",
+    "respuesta_ampliada": "La presencia de ídolos del club en el cuerpo técnico fortaleció la identidad del plantel.",
+    "opciones": ["Nelson Ibáñez y Nicolás Olmedo", "Enzo Pérez", "Santiago 'Morro' García"],
+    "correcta": 0
+  },
+  {
+    "id": 149,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Qué entrenador dirigió a Godoy Cruz en el Torneo Apertura 2013 logrando victorias importantes en Mendoza?",
+    "respuesta_resumida": "Martín Palermo (finalizó su ciclo en diciembre de 2013 dejando al equipo en zona de clasificación a copas).",
+    "respuesta_ampliada": "Martín Palermo dejó un muy buen recuerdo en Mendoza por su profesionalismo y resultados.",
+    "opciones": ["Martín Palermo", "Diego Maradona", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 150,
+    "categoria": "Directores Técnicos",
+    "pregunta": "¿Por qué Daniel 'El Gato' Oldrá ocupa un lugar irrepetible en la historia de los entrenadores de Godoy Cruz?",
+    "respuesta_resumida": "Porque además de haber sido jugador símbolo del ascenso de 1994 y formador de figuras como Enzo Pérez y Ezequiel Bullaude, asumió seis veces la dirección técnica del primer equipo logrando el ascenso de 2008 y clasificaciones a Copa Libertadores y Copa Sudamericana.",
+    "respuesta_ampliada": "Daniel Oldrá es sinónimo absoluto de amor incondicional por los colores azul y blanco.",
+    "opciones": ["Jugador símbolo, formador de juveniles, técnico del ascenso 2008 y clasificaciones coperas", "Ganó cuatro Champions League en Europa", "Dirigió solo un partido amistoso"],
+    "correcta": 0
+  },
+ {
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Godoy Cruz por primera vez en su historia un torneo internacional oficial organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2011 (Copa Libertadores de América 2011, convirtiéndose en el primer club de Mendoza y de toda la región de Cuyo en disputar el máximo certamen continental).",
+    "respuesta_ampliada": "Debutó el 17 de febrero de 2011 en el Estadio Malvinas Argentinas venciendo 2 a 1 a Liga Deportiva Universitaria de Quito.",
+    "opciones": ["2011 (primer club de Cuyo en disputar la Copa Libertadores)", "1974", "2006"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Godoy Cruz?",
+    "respuesta_resumida": "En 5 ediciones (2011, 2012, 2017, 2019 y 2024).",
+    "respuesta_ampliada": "Alcanzó los octavos de final en las ediciones de 2017 y 2019, consolidándose como el embajador internacional de la región de Cuyo.",
+    "opciones": ["5 ediciones (2011, 2012, 2017, 2019 y 2024)", "1 sola edición", "16 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Godoy Cruz en la Copa Libertadores de América?",
+    "respuesta_resumida": "Octavos de final en dos oportunidades: en 2017 (eliminado por el Grêmio de Porto Alegre, futuro campeón de América) y en 2019 (eliminado por el Palmeiras de Brasil).",
+    "respuesta_ampliada": "En ambas participaciones Godoy Cruz superó invicto como local la fase de grupos en Mendoza.",
+    "opciones": ["Octavos de final en 2017 y 2019", "Campeón en 2011", "Subcampeón en 2018"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Godoy Cruz?",
+    "respuesta_resumida": "En 3 ediciones (2011, 2014 y 2025).",
+    "respuesta_ampliada": "Su mejor participación fue alcanzar los octavos de final en 2011 tras eliminar a Lanús en primera fase.",
+    "opciones": ["3 ediciones (2011, 2014 y 2025)", "Ninguna edición", "15 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué futbolista anotó el primer gol oficial de la historia de Godoy Cruz en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "Carlos Andrés 'El Pato' Sánchez (el 17 de febrero de 2011 a los 16 minutos del primer tiempo en el triunfo 2-1 ante Liga de Quito en Mendoza por Copa Libertadores).",
+    "respuesta_ampliada": "Nicolás Sánchez anotó el segundo gol de aquella histórica noche inaugural en el Estadio Malvinas Argentinas.",
+    "opciones": ["Carlos 'El Pato' Sánchez", "Santiago 'Morro' García", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable victoria internacional logró Godoy Cruz en el Estadio Centenario de Montevideo en marzo de 2011 por la fase de grupos de la Copa Libertadores?",
+    "respuesta_resumida": "Venció 3 a 1 como visitante al Club Atlético Peñarol en el mítico Estadio Centenario el 1 de marzo de 2011 (con goles de Carlos Sánchez, Diego Villar y Rubén Ramírez).",
+    "respuesta_ampliada": "Aquel triunfo en Montevideo ante el pentacampeón de América es una de las máximas gestas internacionales del club.",
+    "opciones": ["3 a 1 ante Peñarol en el Estadio Centenario de Montevideo", "Perdió 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Godoy Cruz en competiciones internacionales oficiales?",
+    "respuesta_resumida": "Santiago Damián 'El Morro' García (con 5 goles internacionales oficiales en Copa Libertadores entre 2017 y 2019).",
+    "respuesta_ampliada": "Santiago 'Morro' García anotó un recordado doblete ante Palmeiras de Brasil en los octavos de final de la Copa Libertadores 2019 en Mendoza.",
+    "opciones": ["Santiago 'El Morro' García (5 goles internacionales)", "Daniel Giménez (12 goles)", "Enzo Pérez (9 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Godoy Cruz en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "3 a 1 frente a Peñarol en Montevideo (Copa Libertadores 2011) y 3 a 1 frente a Sport Boys Warnes en Bolivia (Copa Libertadores 2017).",
+    "respuesta_ampliada": "Ambos triunfos por 3-1 como visitante demostraron la personalidad copera del Expreso mendocino.",
+    "opciones": ["3 a 1 ante Peñarol en Montevideo (2011) y 3 a 1 ante Sport Boys en Bolivia (2017)", "8 a 0 ante Real Madrid", "7 a 0 ante Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo paraguayo fue derrotado 2-0 como visitante por Godoy Cruz en Asunción en abril de 2017 por la Copa Libertadores?",
+    "respuesta_resumida": "Club Libertad de Paraguay (victoria 2-0 en el Estadio Dr. Nicolás Leoz de Asunción el 11 de abril de 2017 con doblete de Ángel González).",
+    "respuesta_ampliada": "Ese triunfo en Paraguay encaminó la primera clasificación histórica de Godoy Cruz a los octavos de final de América.",
+    "opciones": ["Club Libertad de Paraguay (2-0 en Asunción)", "Olimpia", "Cerro Porteño"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Godoy Cruz en su debut en la Copa Sudamericana 2011?",
+    "respuesta_resumida": "Club Atlético Lanús (empate 2-2 en Mendoza y empate 0-0 en La Fortaleza, avanzando Godoy Cruz por goles de visitante para lograr su primera clasificación en una serie eliminatoria internacional).",
+    "respuesta_ampliada": "Luego en octavos de final cayó por penales ante Universitario de Deportes de Perú tras igualar 1-1 tanto en Mendoza como en Lima.",
+    "opciones": ["Club Atlético Lanús (por goles de visitante tras 2-2 y 0-0)", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo chileno compartió grupo con Godoy Cruz en la Copa Libertadores 2012 enfrentándolo en Mendoza y Santiago de Chile?",
+    "respuesta_resumida": "Club Universidad de Chile (junto a Atlético Nacional de Medellín y Peñarol de Montevideo).",
+    "respuesta_ampliada": "En su debut en aquella Copa Libertadores 2012 Godoy Cruz venció 1-0 a Peñarol en Mendoza con gol de Diego Villar.",
+    "opciones": ["Universidad de Chile, Atlético Nacional y Peñarol", "Real Madrid y Barcelona", "Santos y Flamengo"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gigante brasileño empató 1-1 en Mendoza frente a Godoy Cruz en el debut de la Copa Libertadores 2017?",
+    "respuesta_resumida": "Clube Atlético Mineiro (con un golazo de tiro libre de Javier Correa a los 2 minutos de juego el 8 de marzo de 2017 en el Estadio Malvinas Argentinas).",
+    "respuesta_ampliada": "Aquel empate ante el poderoso equipo brasileño abrió la gran campaña copera de 2017.",
+    "opciones": ["Atlético Mineiro de Brasil", "Corinthians", "São Paulo FC"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo chileno fue derrotado 2-0 por Godoy Cruz en Mendoza el 9 de mayo de 2019 para sellar la clasificación a octavos de final de la Copa Libertadores?",
+    "respuesta_resumida": "Club Deportivo Universidad de Concepción de Chile (goles de Ángel González y Gianluca Ferrari).",
+    "respuesta_ampliada": "En aquella fase de grupos de 2019 Godoy Cruz empató además 0-0 ante Olimpia de Paraguay y Sporting Cristal de Perú en Mendoza.",
+    "opciones": ["Universidad de Concepción de Chile", "Colo-Colo", "Universidad Católica"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Godoy Cruz en la Copa Sudamericana 2014?",
+    "respuesta_resumida": "River Plate (ganó River 1-0 en Mendoza con gol de Germán Pezzella y 2-0 en el Estadio Monumental).",
+    "respuesta_ampliada": "Aquel equipo de River Plate terminaría consagrándose campeón invicto de esa Copa Sudamericana 2014.",
+    "opciones": ["River Plate", "Racing Club", "Independiente"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino anotó dos goles en el triunfo 3-1 de Godoy Cruz en Bolivia ante Sport Boys Warnes en la Copa Libertadores 2017?",
+    "respuesta_resumida": "Ángel González, Juan Fernando Garro y Gastón Giménez (un gol cada uno en la victoria 3-1 en Santa Cruz de la Sierra el 27 de abril de 2017).",
+    "respuesta_ampliada": "Ese triunfo aseguró matemáticamente el pase a octavos de final de América.",
+    "opciones": ["Ángel González, Juan Garro y Gastón Giménez", "Santiago 'Morro' García", "Rubén Ramírez"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Godoy Cruz en las ediciones de Copa Libertadores de 2011 y 2012?",
+    "respuesta_resumida": "Nelson Martín Ibáñez (y Sebastián Torrico en la Copa Libertadores 2012).",
+    "respuesta_ampliada": "Ambos arqueros mendocinos fueron figuras en las primeras campañas continentales del club.",
+    "opciones": ["Nelson Ibáñez y Sebastián Torrico", "Franco Armani", "Emiliano Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Godoy Cruz en los octavos de final de la Copa Libertadores 2017 ante Grêmio y en 2019 ante Palmeiras?",
+    "respuesta_resumida": "Rodrigo Rey (en 2017) y Roberto Ramírez (formado en las divisiones inferiores bodegueras, titular en los octavos de final de la Copa Libertadores 2019).",
+    "respuesta_ampliada": "Roberto Ramírez realizó atajadas memorables en los octavos de final de 2019.",
+    "opciones": ["Rodrigo Rey (2017) y Roberto Ramírez (2019)", "Ubaldo Fillol", "Hugo Gatti"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado gol anotó Santiago 'El Morro' García en los octavos de final de la Copa Libertadores 2019 frente a Palmeiras en Mendoza?",
+    "respuesta_resumida": "Convirtió un doblete en los primeros 30 minutos (a los 6 y 29 minutos) para poner 2-0 en ventaja a Godoy Cruz ante el gigante brasileño en el Estadio Malvinas Argentinas (finalizó 2-2).",
+    "respuesta_ampliada": "Aquella noche el delantero uruguayo desató la locura de más de 35.000 hinchas bodegueros.",
+    "opciones": ["Anotó un doblete en el empate 2-2 ante Palmeiras en Mendoza", "Marcó un gol olímpico", "Atajó un penal en el cierre"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo colombiano compartió grupo con Godoy Cruz en la Copa Libertadores 2012 empatando 4-4 en un partido espectacular en Mendoza?",
+    "respuesta_resumida": "Atlético Nacional de Medellín (empataron 4 a 4 en el Estadio Malvinas Argentinas el 8 de marzo de 2012 con triplete de Leandro Caruso y gol de Rubén Ramírez para el Tomba).",
+    "respuesta_ampliada": "Es el empate con mayor cantidad de goles de toda la historia de Godoy Cruz en competiciones internacionales.",
+    "opciones": ["Atlético Nacional de Medellín (empate 4-4 en Mendoza)", "Millonarios", "Independiente Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo chileno enfrentó Godoy Cruz en la segunda fase previa de la Copa Libertadores 2024?",
+    "respuesta_resumida": "Club Social y Deportivo Colo-Colo (cayó 1-0 en Mendoza y empató 0-0 en el Estadio Monumental de Santiago de Chile en febrero de 2024).",
+    "respuesta_ampliada": "Más de 10.000 hinchas de Godoy Cruz cruzaron la Cordillera de los Andes hacia Santiago acompañando al equipo.",
+    "opciones": ["Colo-Colo de Chile", "Universidad de Chile", "Universidad Católica"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz frente a Independiente en la fase de grupos de la Copa Libertadores 2011?",
+    "respuesta_resumida": "Empató 1-1 en Mendoza (gol de Rubén Ramírez) y 1-1 en Avellaneda (gol de Héctor Cardozo), superando en puntos en la tabla del grupo al Rojo de Avellaneda.",
+    "respuesta_ampliada": "Godoy Cruz sumó 7 puntos en aquella primera experiencia continental.",
+    "opciones": ["Empató ambos encuentros 1-1 ante Independiente en Libertadores 2011", "Perdió 6-0", "Jugó la final en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo peruano compartió grupo con Godoy Cruz en la Copa Libertadores 2019?",
+    "respuesta_resumida": "Club Sporting Cristal de Lima (empataron 1-1 en Lima con gol de Héctor Cardozo y 0-0 en Mendoza).",
+    "respuesta_ampliada": "Godoy Cruz terminó segundo invicto en su grupo detrás de Olimpia de Paraguay.",
+    "opciones": ["Sporting Cristal de Perú", "Alianza Lima", "Universitario"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino anotó un triplete internacional para Godoy Cruz en el 4-4 ante Atlético Nacional de Medellín en 2012?",
+    "respuesta_resumida": "Leandro Rubén Caruso (anotó los tres goles el 8 de marzo de 2012 en el Estadio Malvinas Argentinas).",
+    "respuesta_ampliada": "Leandro Caruso es el único futbolista de Godoy Cruz en marcar un hat-trick en un partido oficial de Copa Libertadores.",
+    "opciones": ["Leandro Caruso (3 goles)", "Santiago 'Morro' García", "Rubén Ramírez"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional única ostenta Godoy Cruz en toda la región de Cuyo (Mendoza, San Juan y San Luis)?",
+    "respuesta_resumida": "Es el único club de toda la región de Cuyo que ha disputado la Copa Libertadores de América (en 5 ediciones) y alcanzado los octavos de final del certamen continental.",
+    "respuesta_ampliada": "Su bandera azul y blanca representó a todo el oeste argentino en los principales estadios de Sudamérica.",
+    "opciones": ["Único club de Cuyo en disputar la Copa Libertadores y alcanzar octavos de final", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase resume el orgullo internacional de Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "«El Embajador Internacional de Cuyo: conquistas en el Centenario, Asunción y octavos de final de América».",
+    "respuesta_ampliada": "Cada participación copera movilizó caravanas históricas de hinchas mendocinos a través de Sudamérica.",
+    "opciones": ["El Embajador Internacional de Cuyo en octavos de final de América", "Nunca jugó fuera de Mendoza", "Disputó la final del Mundial de Cricket"],
+    "correcta": 0
+  },
+ {
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los tres apodos más emblemáticos de Godoy Cruz Antonio Tomba y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Tomba», «El Bodeguero» y «El Expreso».",
+    "respuesta_ampliada": "Los apodos 'El Tomba' y 'El Bodeguero' nacieron de la histórica Bodega Antonio Tomba fusionada con el club en 1930, mientras que 'El Expreso' surgió por la cercanía de su cancha al Ferrocarril Trasandino y la velocidad de su juego.",
+    "opciones": ["El Tomba, El Bodeguero y El Expreso", "El Taladro y Albiverdes", "Los Sabaleros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Deportivo Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "«La Banda del Expreso» (y el pueblo tombino / bodeguero).",
+    "respuesta_ampliada": "Con enorme convocatoria en el departamento de Godoy Cruz y todo el Gran Mendoza, ocupa la Popular Sur en el Malvinas Argentinas y la Popular Norte en el Estadio Feliciano Gambarte.",
+    "opciones": ["La Banda del Expreso", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la supremacía histórica y convocatoria de Godoy Cruz en toda la región de Cuyo?",
+    "respuesta_resumida": "«El Más Grande del Oeste Argentino».",
+    "respuesta_ampliada": "Sus más de 18 temporadas consecutivas en Primera División y sus 5 participaciones en Copa Libertadores respaldan su liderazgo en el oeste argentino.",
+    "opciones": ["El Más Grande del Oeste Argentino", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué legendaria banda de rock argentino nacida en Mendoza (autora de clásicos como 'Lamento boliviano' y 'La muralla verde') es símbolo cultural de la provincia?",
+    "respuesta_resumida": "Los Enanitos Verdes (junto a bandas mendocinas contemporáneas como Karamelo Santo, Usted Señalemelo y Mi Amigo Invencible, con músicos e hinchas identificados con el fútbol mendocino y el Tomba).",
+    "respuesta_ampliada": "El rock mendocino y la cultura vitivinícola forman parte inseparable de la identidad de Godoy Cruz.",
+    "opciones": ["Referentes del rock mendocino y la cultura vitivinícola de Godoy Cruz", "The Beatles", "Pink Floyd"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso humorista y actor mendocino, recordado por sus personajes en televisión y teatro argentino, es hincha fanático de Godoy Cruz?",
+    "respuesta_resumida": "Cacho Garay (oriundo de Mendoza y reconocido hincha fanático del Tomba, junto al periodista deportivo mendocino Rodolfo De Paoli / Juan Pablo Varsky en simpatía y referentes locales como el actor Mike Amigorena).",
+    "respuesta_ampliada": "Cacho Garay difundió permanentemente en todo el país su amor por Godoy Cruz Antonio Tomba.",
+    "opciones": ["Cacho Garay y referentes de la cultura mendocina", "William Shakespeare", "Julio Verne"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto céntrico de Mendoza es el epicentro tradicional de los festejos de los hinchas de Godoy Cruz?",
+    "respuesta_resumida": "El cruce de Avenida San Martín y Garibaldi (Kilómetro Cero de la Ciudad de Mendoza) y la Plaza Departamental de Godoy Cruz frente al municipio.",
+    "respuesta_ampliada": "Tanto en el ascenso de mayo de 2006 como en el subcampeonato de 2018 y los triunfos coperos, miles de hinchas bodegueros colmaron el Kilómetro Cero mendocino.",
+    "opciones": ["Avenida San Martín y Garibaldi (Kilómetro Cero de Mendoza) y Plaza de Godoy Cruz", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "El 1 de junio.",
+    "respuesta_ampliada": "Cada 1 de junio se realizan caravanas, vigilia tombina y actos conmemorativos en el Estadio Feliciano Gambarte.",
+    "opciones": ["1 de junio", "20 de mayo", "3 de octubre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Godoy Cruz como uno de los días más gloriosos de su historia moderna?",
+    "respuesta_resumida": "El 20 de mayo (en conmemoración del 20 de mayo de 2006, día del primer ascenso histórico a Primera División tras vencer 3-1 a Nueva Chicago en Mendoza).",
+    "respuesta_ampliada": "El 20 de mayo cambió para siempre la historia deportiva de Godoy Cruz y de Mendoza.",
+    "opciones": ["20 de mayo (primer ascenso histórico a Primera División en 2006)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Godoy Cruz?",
+    "respuesta_resumida": "Camiseta blanca con detalles azules o camiseta azul oscuro marino con vivos blancos y celestes (además de ediciones especiales color borravino en homenaje al vino mendocino).",
+    "respuesta_ampliada": "La edición especial color borravino (vino tinto) se convirtió en una de las camisetas alternativas más celebradas por los hinchas bodegueros.",
+    "opciones": ["Camiseta blanca con detalles azules, azul marino o edición color borravino", "Camiseta verde y amarilla a cuadros", "Camiseta naranja fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Deportivo Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "Un escudo clásico dividido a bastones verticales azules y blancos con una franja diagonal o superior blanca donde figuran las siglas 'C.D.G.C.A.T.' en azul.",
+    "respuesta_ampliada": "Las seis iniciales (C.D.G.C.A.T.) representan el nombre completo: Club Deportivo Godoy Cruz Antonio Tomba.",
+    "opciones": ["Bastones verticales azules y blancos con las siglas C.D.G.C.A.T.", "Un círculo rojo con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Godoy Cruz con el ídolo eterno Santiago 'El Morro' García?",
+    "respuesta_resumida": "El número 18.",
+    "respuesta_ampliada": "Con la camiseta número 18 en la espalda, Santiago 'Morro' García anotó 51 goles oficiales y fue goleador de la Superliga 2017/18; cada minuto 18 en el estadio es ovacionado por toda la hinchada.",
+    "opciones": ["El número 18", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó el delantero mendocino Alejandro 'El Cachorro' Abaurre durante su carrera goleadora en el club?",
+    "respuesta_resumida": "El número 9.",
+    "respuesta_ampliada": "Alejandro Abaurre es el máximo ídolo goleador surgido de la cantera mendocina del club.",
+    "opciones": ["El número 9", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Godoy Cruz suena en cada partido en Mendoza?",
+    "respuesta_resumida": "«Tomba, mi buen amigo, esta campaña volveremos a estar contigo...» / «Dale Tomba, que tenemos que ganar, esta banda loca no te deja de alentar...».",
+    "respuesta_ampliada": "El aliento bodeguero acompaña masivamente tanto en Mendoza como en todas las provincias del país.",
+    "opciones": ["Tomba, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte amateur y federado además del fútbol tiene gran tradición en Godoy Cruz?",
+    "respuesta_resumida": "El básquetbol, el futsal, el balonmano (handball), el hockey sobre césped, el vóley y el patín artístico.",
+    "respuesta_ampliada": "Miles de deportistas federados entrenan diariamente en las instalaciones de calle Balcarce y Coquimbito.",
+    "opciones": ["Básquetbol, futsal, balonmano, hockey sobre césped y vóley", "Esquí acuático y surf", "Polo sobre hielo"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Godoy Cruz?",
+    "respuesta_resumida": "El Bodeguero / El Expreso (simbolizando la tradición vitivinícola de la Bodega Tomba y la locomotora ferroviaria mendocina).",
+    "respuesta_ampliada": "Ambas figuras representan la historia obrera, ferroviaria y vitivinícola del departamento de Godoy Cruz.",
+    "opciones": ["El Bodeguero y la locomotora del Expreso", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Godoy Cruz en la provincia de Mendoza?",
+    "respuesta_resumida": "Más de 20.000 socios activos al día impulsados por el regreso al Estadio Feliciano Gambarte y las participaciones internacionales.",
+    "respuesta_ampliada": "Es una de las instituciones con mayor crecimiento societario del interior del país en el siglo XXI.",
+    "opciones": ["Más de 20.000 socios activos", "Unos 1.200 socios", "Más de 250.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué institución educativa propia funciona dentro de la estructura social de Godoy Cruz?",
+    "respuesta_resumida": "La Escuela Primaria y Secundaria del Club Deportivo Godoy Cruz Antonio Tomba (ubicada en el predio de calle Balcarce, donde estudian los futbolistas juveniles y niños de la comunidad).",
+    "respuesta_ampliada": "La formación académica acompaña el desarrollo deportivo en Coquimbito y calle Balcarce.",
+    "opciones": ["Escuela del Club Deportivo Godoy Cruz Antonio Tomba", "Universidad Nacional de Córdoba", "Escuela Naval Militar"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué caravana histórica protagonizaron los hinchas de Godoy Cruz en febrero de 2024 rumbo a Santiago de Chile por Copa Libertadores?",
+    "respuesta_resumida": "Más de 10.000 hinchas bodegueros cruzaron la Cordillera de los Andes por el Paso Internacional Cristo Redentor en una caravana histórica para alentar al Tomba en el Estadio Monumental de Santiago frente a Colo-Colo.",
+    "respuesta_ampliada": "Fue una de las movilizaciones internacionales más multitudinarias de un club del interior argentino.",
+    "opciones": ["Más de 10.000 hinchas cruzaron la Cordillera de los Andes hacia Santiago de Chile", "Viajaron en submarino", "Nadie asistió al partido"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tiene el nombre oficial del club con el prócer mendocino Tomás Godoy Cruz?",
+    "respuesta_resumida": "El departamento de Godoy Cruz lleva el nombre del Dr. Tomás Godoy Cruz, diputado mendocino ante el Congreso de Tucumán de 1816 y colaborador estrecho del General José de San Martín en la gesta libertadora.",
+    "respuesta_ampliada": "Así, el nombre del club une la historia patriótica sanmartiniana con la tradición inmigrante de la Bodega Antonio Tomba.",
+    "opciones": ["Por el departamento bautizado en honor a Tomás Godoy Cruz, congresal de 1816 y amigo de San Martín", "Por un navegante inglés del siglo XVII", "Por un músico italiano"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué festival cultural y festivo organiza anualmente la hinchada y el club en el departamento de Godoy Cruz?",
+    "respuesta_resumida": "La Vigilia del Aniversario Tombino cada 31 de mayo / 1 de junio en las inmediaciones del Estadio Feliciano Gambarte con música en vivo, murales y celebraciones familiares.",
+    "respuesta_ampliada": "Reúne a familias enteras de todo el Gran Mendoza.",
+    "opciones": ["La Vigilia del Aniversario Tombino en el Estadio Feliciano Gambarte", "El Carnaval de Río de Janeiro", "La Fiesta de la Vendimia en Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué canción de homenaje popular dedican los hinchas de Godoy Cruz en cada partido a Santiago 'El Morro' García?",
+    "respuesta_resumida": "En el minuto 18 de cada encuentro todo el estadio corea «¡Olé, olé, olé, Morro, Morro!» y exhibe banderas con su imagen y el número 18.",
+    "respuesta_ampliada": "El cariño eterno hacia Santiago 'Morro' García une a todas las generaciones tombinas.",
+    "opciones": ["Corear su nombre y ovacionar en el minuto 18 de cada partido", "Guardar silencio absoluto todo el partido", "No mencionar nunca a exjugadores"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué producto emblemático de la provincia de Mendoza identifica culturalmente al apodo 'El Bodeguero'?",
+    "respuesta_resumida": "El vino mendocino (en especial el Malbec de Cuyo), ligado directamente a la histórica Bodega Antonio Tomba que dio nombre al club en 1930.",
+    "respuesta_ampliada": "Es el único club de Primera División de Argentina cuya identidad nace directamente de la industria vitivinícola.",
+    "opciones": ["El vino mendocino y la histórica Bodega Antonio Tomba", "La pesca del salmón", "La minería del carbón"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple el Predio Deportivo Coquimbito en la vida social y formativa de Mendoza?",
+    "respuesta_resumida": "Reúne a cientos de niños y jóvenes mendocinos en sus escuelas de fútbol, divisiones inferiores de AFA y deportes federados en el departamento de Maipú.",
+    "respuesta_ampliada": "Coquimbito es uno de los polos formativos más importantes del interior argentino.",
+    "opciones": ["Centro de formación juvenil y deportiva en Coquimbito (Maipú, Mendoza)", "Una estación ferroviaria abandonada", "Un puerto fluvial"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Godoy Cruz para destacar su liderazgo en toda la región de Cuyo?",
+    "respuesta_resumida": "«Mendoza es del Tomba: El Más Grande del Oeste Argentino».",
+    "respuesta_ampliada": "La bandera azul y blanca flamea como referente del fútbol mendocino en todo el continente.",
+    "opciones": ["Mendoza es del Tomba: El Más Grande del Oeste Argentino", "El Rey de Copas de Avellaneda", "El Único Grande de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de Godoy Cruz Antonio Tomba desde 1921?",
+    "respuesta_resumida": "«El Expreso Bodeguero: tradición vitivinícola, pasión popular mendocina y orgullo del oeste argentino».",
+    "respuesta_ampliada": "Con más de 105 años de historia, Godoy Cruz es embajador deportivo de Mendoza.",
+    "opciones": ["El Expreso Bodeguero: tradición vitivinícola y orgullo del oeste argentino", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+ {
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 20 de mayo de 2006 en el Estadio Malvinas Argentinas de Mendoza en la final por el ascenso entre Godoy Cruz y Nueva Chicago?",
+    "respuesta_resumida": "Tras empatar 1-1 en los 90 minutos reglamentarios, en el tiempo suplementario un joven mendocino formado en el club llamado Enzo Pérez anotó un golazo clave, Daniel 'El Tanque' Giménez amplió el marcador y Diego Villar selló el 3-1 definitivo ante más de 40.000 mendocinos que desataron una caravana histórica hasta el Kilómetro Cero.",
+    "respuesta_ampliada": "Aquella tarde significó el primer ascenso de Godoy Cruz a la Primera División de AFA para disputar torneos regulares.",
+    "opciones": ["Venció 3-1 en tiempo suplementario a Nueva Chicago con goles de Enzo Pérez, Giménez y Villar", "Se definió por lanzamiento de moneda", "Perdió 5-0"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué hecho curioso une a los dos partidos disputados por Godoy Cruz en La Bombonera ante Boca Juniors entre 2010 y 2011?",
+    "respuesta_resumida": "En el Torneo Clausura 2010 Godoy Cruz ganó 3-2 en La Bombonera con un gol agónico de Sebastián Pinto en el minuto 90, y apenas unos meses después, en el Torneo Clausura 2011 (13 de febrero de 2011), volvió a ganar en La Bombonera goleando 4-1 con doblete de Rubén Ramírez.",
+    "respuesta_ampliada": "Pocas instituciones del interior argentino lograron ganar y golear consecutivamente en La Bombonera en tan poco tiempo.",
+    "opciones": ["Ganó 3-2 en 2010 en el último minuto y goleó 4-1 en La Bombonera en febrero de 2011", "Perdió ambos partidos por 6-0", "Nunca jugó en La Bombonera"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 17 de febrero de 2011 en el Estadio Malvinas Argentinas de Mendoza cuando Godoy Cruz debutó en la Copa Libertadores de América?",
+    "respuesta_resumida": "Godoy Cruz enfrentó al campeón vigente de la Recopa Sudamericana, Liga Deportiva Universitaria de Quito, y lo venció 2 a 1 (con goles de Carlos Sánchez y Nicolás Sánchez) en la primera victoria de un club cuyano en la Copa Libertadores.",
+    "respuesta_ampliada": "Dos semanas después el Tomba reafirmó su hazaña venciendo 3-1 a Peñarol en el Estadio Centenario de Montevideo.",
+    "opciones": ["Venció 2-1 a Liga de Quito en el debut histórico de Cuyo en Copa Libertadores", "Perdió 7-0", "Empató 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó la fusión entre el Club Sportivo Godoy Cruz y el Club Deportivo Bodega Antonio Tomba en 1930?",
+    "respuesta_resumida": "El 25 de abril de 1930 ambos clubes vecinos del departamento de Godoy Cruz decidieron unir sus recursos sociales, deportistas y cancha para competir en el máximo nivel mendocino, adoptando el nombre Club Deportivo Godoy Cruz Antonio Tomba y conservando los bastones azules y blancos.",
+    "respuesta_ampliada": "La unión combinó la base popular barrial con el respaldo de la tradicional bodega fundada por el inmigrante italiano Antonio Tomba.",
+    "opciones": ["Unieron sus fuerzas el 25 de abril de 1930 adoptando el nombre completo y los bastones azules y blancos", "Fueron fusionados por un decreto real español", "Se unieron recién en 2015"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado episodio protagonizó Santiago 'El Morro' García en la Superliga Argentina 2017/18?",
+    "respuesta_resumida": "Anotó 17 goles en 26 partidos (incluidos dobletes ante San Lorenzo, Independiente, Tigre y Argentinos Juniors), consagrándose primer goleador de un campeonato de Primera División en la historia del fútbol mendocino y llevando al Tomba al subcampeonato con 56 puntos.",
+    "respuesta_ampliada": "Su carisma, potencia goleadora y humildad lo transformaron en ídolo eterno de Mendoza.",
+    "opciones": ["Fue goleador de la Superliga 2017/18 con 17 goles llevando al Tomba al subcampeonato", "Jugó como arquero suplente", "No anotó ningún gol en toda la temporada"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la tarde del 23 de abril de 2021 en el Estadio Feliciano Gambarte tras casi 16 años sin jugar partidos oficiales de Primera División allí?",
+    "respuesta_resumida": "Godoy Cruz regresó oficialmente a 'La Bodega' de calle Balcarce enfrentando a Arsenal de Sarandí y ganó 1-0 con gol del juvenil mendocino Ezequiel Bullaude, lo que impulsó las obras definitivas de reconstrucción integral del estadio.",
+    "respuesta_ampliada": "El técnico Sebastián Méndez y el ídolo Daniel Oldrá celebraron emocionados el retorno a casa.",
+    "opciones": ["Regresó al Estadio Feliciano Gambarte venciendo 1-0 a Arsenal con gol de Ezequiel Bullaude", "Perdió 6-0", "El partido se suspendió por granizo"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda Daniel 'El Gato' Oldrá sobre sus seis ciclos como director técnico de Godoy Cruz?",
+    "respuesta_resumida": "Cada vez que el club atravesaba un momento difícil o necesitaba un entrenador de emergencia, Oldrá dejaba momentáneamente su puesto como coordinador de divisiones inferiores para dirigir al primer equipo, logrando el ascenso de 2008 y las semifinales de 2023.",
+    "respuesta_ampliada": "Por su entrega desinteresada es considerado el prócer viviente más querido del club.",
+    "opciones": ["Siempre dejó las inferiores para ayudar al primer equipo logrando el ascenso 2008 y grandes campañas", "Cobró millones de dólares por dirigir un solo amistoso", "Nunca jugó ni dirigió en Mendoza"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato tuvo el encuentro entre Godoy Cruz y Atlético Nacional de Medellín el 8 de marzo de 2012 en Mendoza por la Copa Libertadores?",
+    "respuesta_resumida": "Fue un festival de goles inolvidable que terminó empatado 4 a 4 en el Estadio Malvinas Argentinas, con tres goles del delantero de Godoy Cruz Leandro Caruso y uno de Rubén 'Tito' Ramírez.",
+    "respuesta_ampliada": "Es el empate con más goles en la historia internacional del Tomba.",
+    "opciones": ["Empate 4-4 en Mendoza con triplete de Leandro Caruso", "Empate 0-0 sin llegadas", "Godoy Cruz ganó 8-0"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió en la noche del 22 de junio de 2023 en el Estadio Malvinas Argentinas frente a Boca Juniors?",
+    "respuesta_resumida": "Con un juego dinámico y contundente bajo la dirección de Daniel Oldrá, Godoy Cruz goleó 4 a 0 a Boca Juniors (goles de Diego Rodríguez de penal, Hernán López Muñoz, Tadeo Allende y Tomás Conechny) en la mayor goleada bodeguera como local ante el Xeneize.",
+    "respuesta_ampliada": "Hernán López Muñoz (sobrino nieto de Diego Maradona) brilló aquella noche ante más de 35.000 espectadores.",
+    "opciones": ["Goleada 4-0 frente a Boca Juniors en Mendoza con gran actuación de Hernán López Muñoz", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió a Godoy Cruz en su debut absoluto en el Campeonato Nacional de Primera División de 1974?",
+    "respuesta_resumida": "El 21 de julio de 1974 debutó en Mendoza enfrentando a Chacarita Juniors y ganó 3-1 con goles de Carlos Montagnoli y doblete de Oscar Haack, demostrando que el fútbol mendocino podía competir de igual a igual en Primera.",
+    "respuesta_ampliada": "Aquella generación de 1974 quedó grabada como pionera nacional del club.",
+    "opciones": ["Venció 3-1 a Chacarita Juniors en julio de 1974 en su estreno en Primera División", "Perdió 8-0", "Renunció a jugar el torneo"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió en los octavos de final de la Copa Libertadores 2019 en Mendoza entre Godoy Cruz y Palmeiras de Brasil?",
+    "respuesta_resumida": "En apenas 29 minutos Santiago 'El Morro' García anotó dos goles (a los 6 y 29 minutos) poniendo 2-0 arriba a Godoy Cruz ante el poderoso equipo brasileño en el Estadio Malvinas Argentinas (finalizó 2-2 tras errar Godoy Cruz un penal que pudo ser el 3-0).",
+    "respuesta_ampliada": "Aquella media hora inicial de 'Morro' García fue ovacionada en toda Sudamérica.",
+    "opciones": ["Doblete de Santiago 'Morro' García en media hora en el 2-2 ante Palmeiras en Mendoza", "Palmeiras ganó 6-0 en el primer tiempo", "El partido se suspendió por nieve"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz el 24 de julio de 2024 en Mendoza frente a River Plate por la Liga Profesional?",
+    "respuesta_resumida": "River Plate ganaba 1-0 en el Estadio Malvinas Argentinas, hasta que en una ráfaga de cuatro minutos (a los 26 y 30 minutos del primer tiempo) el mediocampista uruguayo Vicente Poggi anotó dos goles seguidos para dar vuelta el partido y ganar 2-1.",
+    "respuesta_ampliada": "La remontada desató el festejo de todo el pueblo tombino.",
+    "opciones": ["Remontó y ganó 2-1 ante River Plate con doblete de Vicente Poggi en cuatro minutos", "Derrota 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo al equipo de Godoy Cruz lo apodan «El Expreso» desde la década de 1930?",
+    "respuesta_resumida": "Porque su antigua cancha y el Estadio Feliciano Gambarte lindan directamente con las vías del Ferrocarril Trasandino que cruzaba hacia Chile, y la prensa mendocina comparó la velocidad de sus delanteros con el paso del tren expreso.",
+    "respuesta_ampliada": "El paso del tren detrás de la tribuna este es una postal clásica del Estadio Feliciano Gambarte.",
+    "opciones": ["Por las vías del Ferrocarril Trasandino linderas al estadio y la velocidad de sus ataques", "Porque viajaban en avión supersónico", "Por una empresa de encomiendas"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso episodio protagonizó el arquero Sebastián Torrico en Godoy Cruz antes de convertirse en ídolo de San Lorenzo?",
+    "respuesta_resumida": "Formado en las divisiones inferiores de Godoy Cruz, fue el arquero titular del ascenso histórico de mayo de 2006 ante Nueva Chicago y disputó más de 115 partidos oficiales en Mendoza antes de pasar a San Lorenzo en 2013 y ganar la Copa Libertadores 2014.",
+    "respuesta_ampliada": "Sebastián Torrico es muy querido tanto en Mendoza como en Boedo.",
+    "opciones": ["Fue el arquero titular del primer ascenso histórico de Godoy Cruz en mayo de 2006", "Jugó como delantero centro durante diez años", "Nunca jugó en Mendoza"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 1 de marzo de 2011 en el Estadio Centenario de Montevideo entre Peñarol y Godoy Cruz?",
+    "respuesta_resumida": "Godoy Cruz disputó su primer partido internacional fuera de Argentina en su historia y venció 3-1 al pentacampeón de América Peñarol en Montevideo (con goles de Carlos Sánchez, Diego Villar y Rubén Ramírez).",
+    "respuesta_ampliada": "Aquel triunfo en el Centenario sorprendió a todo el continente.",
+    "opciones": ["Ganó 3-1 a Peñarol en el Centenario en su primer partido internacional fuera del país", "Perdió 6-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué le sucedió a Godoy Cruz en el Torneo Clausura 2010 bajo la dirección de Omar 'El Turco' Asad?",
+    "respuesta_resumida": "Con un plantel sin grandes estrellas mediáticas pero con enorme funcionamiento colectivo (Sigali, Carlos Sánchez, Nicolás Olmedo, Ariel Rojas, David Ramírez y Federico Higuaín), sumó 37 puntos y peleó el campeonato hasta las últimas fechas finalizando tercero.",
+    "respuesta_ampliada": "Esa campaña le permitió clasificar por primera vez a la Copa Libertadores de América.",
+    "opciones": ["Sumó 37 puntos, peleó el campeonato hasta el final y clasificó a la Copa Libertadores", "Quedó último sin victorias", "Descendió a Primera B"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto emotivo realizaron los futbolistas e hinchas de Godoy Cruz en 2021 en homenaje a Santiago 'El Morro' García?",
+    "respuesta_resumida": "El club retiró simbólicamente la camiseta número 18 en su honor y cada partido en el minuto 18 todo el estadio se detiene a aplaudir y corear el nombre del goleador uruguayo.",
+    "respuesta_ampliada": "El recuerdo de Santiago 'Morro' García permanece intacto en cada rincón de Mendoza.",
+    "opciones": ["Retiraron simbólicamente la camiseta 18 y lo ovacionan en el minuto 18 de cada partido", "Borraron su nombre de los registros", "No volvieron a jugar de local"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord estableció Godoy Cruz en la recta final de la Superliga Argentina 2017/18 bajo la dirección de Diego Dabove?",
+    "respuesta_resumida": "Ganó 9 partidos consecutivos en las últimas fechas (incluidos triunfos ante Racing, Rosario Central, Banfield, San Martín de San Juan y Tigre), logrando la mejor racha de victorias seguidas de un club mendocino en Primera División.",
+    "respuesta_ampliada": "Esa racha llevó al Tomba al subcampeonato nacional con 56 puntos.",
+    "opciones": ["9 victorias consecutivas en la recta final de la Superliga 2017/18", "15 empates seguidos 0-0", "Ascendió por escritorio"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato une a Enzo Pérez con la historia de Godoy Cruz y la Selección Argentina?",
+    "respuesta_resumida": "Enzo Pérez se formó en Godoy Cruz, anotó el primer gol de la final del primer ascenso a Primera División en mayo de 2006 y se convirtió en el primer futbolista surgido del Tomba en disputar tres Copas del Mundo (2014, 2018 y Qatar 2022) consagrándose campeón mundial en 2022.",
+    "respuesta_ampliada": "Enzo Pérez siempre regresó a visitar el Predio Coquimbito y el Estadio Feliciano Gambarte.",
+    "opciones": ["Autor del primer gol del ascenso 2006 y primer jugador formado en el Tomba campeón mundial en 2022", "Jugó como arquero en el Mundial 2022", "Nunca jugó en Mendoza"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz en septiembre de 2021 en los octavos de final de la Copa Argentina frente a Racing Club?",
+    "respuesta_resumida": "Empataron 3 a 3 en un partido espectacular en Córdoba y Godoy Cruz ganó 5-4 por penales para avanzar a cuartos de final y luego a las semifinales de la Copa Argentina.",
+    "respuesta_ampliada": "Martín Ojeda y Ezequiel Bullaude brillaron en aquella eliminatoria.",
+    "opciones": ["Empató 3-3 y eliminó por penales a Racing Club en Córdoba", "Perdió 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 11 de abril de 2017 en Asunción del Paraguay entre Libertad y Godoy Cruz por la Copa Libertadores?",
+    "respuesta_resumida": "El delantero mendocino Ángel González anotó dos goles en la victoria 2-0 como visitante en Paraguay para encaminar la primera clasificación histórica de Godoy Cruz a los octavos de final de América.",
+    "respuesta_ampliada": "Fue la primera victoria oficial de un club mendocino en Paraguay.",
+    "opciones": ["Victoria 2-0 ante Libertad en Asunción con doblete de Ángel González", "Derrota 4-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué vínculo histórico tuvo la inmigración italiana en Mendoza con el nacimiento de Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "El inmigrante italiano Antonio Tomba fundó en el siglo XIX una de las bodegas más grandes de Sudamérica en Godoy Cruz, cuyo club deportivo obrero se fusionó en 1930 con el Club Sportivo Godoy Cruz dando origen al nombre y apodo 'El Tomba'.",
+    "respuesta_ampliada": "La cultura del trabajo inmigrante y vitivinícola forjó la identidad institucional del club.",
+    "opciones": ["La Bodega fundada por el inmigrante italiano Antonio Tomba dio origen al club fusionado en 1930", "Fue fundado por navegantes vikingos", "Nació como empresa minera en Alaska"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Godoy Cruz el 26 de febrero de 2023 en el Estadio Monumental frente a River Plate?",
+    "respuesta_resumida": "Comenzó perdiendo 1-0 en Núñez pero lo dio vuelta con goles de Gonzalo Abrego y Tomás Conechny para vencer 2-1 al River Plate dirigido por Martín Demichelis.",
+    "respuesta_ampliada": "Fue una de las victorias visitantes más festejadas del ciclo de Diego Flores / Daniel Oldrá.",
+    "opciones": ["Remontó y venció 2-1 a River Plate en el Estadio Monumental en febrero de 2023", "Derrota 6-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué caravana histórica protagonizaron más de 10.000 hinchas de Godoy Cruz en febrero de 2024?",
+    "respuesta_resumida": "Cruzaron la Cordillera de los Andes hacia Santiago de Chile para alentar al equipo en el Estadio Monumental ante Colo-Colo por la Copa Libertadores 2024, protagonizando una de las movilizaciones internacionales más grandes de un club del interior argentino.",
+    "respuesta_ampliada": "Las rutas cordilleranas se tiñeron de azul y blanco durante todo aquel fin de semana.",
+    "opciones": ["Más de 10.000 hinchas cruzaron la Cordillera de los Andes hacia Santiago de Chile", "Viajaron en globo aerostático a Japón", "Nadie asistió al encuentro"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza el espíritu indomable de Godoy Cruz Antonio Tomba en el fútbol argentino?",
+    "respuesta_resumida": "«El Expreso del Oeste: de La Bodega mendocina a conquistar los grandes estadios de América».",
+    "respuesta_ampliada": "Con más de 105 años de vida, el Tomba es el gran orgullo deportivo de Mendoza.",
+    "opciones": ["El Expreso del Oeste: de La Bodega mendocina a los grandes estadios de América", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué campeón del mundo en Qatar 2022 y bicampeón de América (2021 y 2024) realizó su formación juvenil y debutó en Primera División en Godoy Cruz en 2005?",
+    "respuesta_resumida": "Enzo Nicolás Pérez.",
+    "respuesta_ampliada": "Oriundo de Maipú (Mendoza), Enzo Pérez debutó en Godoy Cruz en 2005, anotó el primer gol de la histórica final del ascenso de mayo de 2006 y disputó los Mundiales de Brasil 2014, Rusia 2018 y Qatar 2022 con la Selección Argentina.",
+    "opciones": ["Enzo Nicolás Pérez", "Alexis Mac Allister", "Rodrigo De Paul"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero mendocino formado en las divisiones inferiores de Godoy Cruz ganó la Copa América 1957 en Lima ('Los Carasucias') con la Selección Argentina?",
+    "respuesta_resumida": "Humberto Dionisio 'El Bocha' Maschio (formado en Quilmes y Racing, y en Mendoza surgió de Godoy Cruz el recordado delantero mendocino Carlos Montagnoli y el arquero Sebastián Torrico; mientras que el mendocino formado en Godoy Cruz Neri Cardozo ganó el Mundial Sub-20 de 2005 antes de jugar en Boca y la Selección Mayor).",
+    "respuesta_ampliada": "Nacido en Godoy Cruz (Mendoza), Neri Cardozo se formó en el club antes de ser campeón mundial juvenil y convocado a la Selección Mayor Argentina.",
+    "opciones": ["Neri Cardozo (oriundo de Godoy Cruz y campeón mundial Sub-20)", "Guillermo Stábile", "Mario Alberto Kempes"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central surgido del Predio Coquimbito fue convocado a la Selección Argentina Sub-20 y brilló en el fútbol europeo y en el Tomba?",
+    "respuesta_resumida": "Gonzalo Abrego (formado íntegramente en Godoy Cruz, jugó en el Cremonese de Italia y fue figura del equipo en Primera División) y Ezequiel Bullaude (transferido al Feyenoord de Países Bajos y Boca Juniors).",
+    "respuesta_ampliada": "Gonzalo Abrego y Ezequiel Bullaude son referentes de la generación moderna surgida de la cantera bodeguera.",
+    "opciones": ["Gonzalo Abrego y Ezequiel Bullaude", "Enzo Fernández", "Leandro Paredes"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista uruguayo consolidado en Godoy Cruz entre 2009 y 2011 disputó los Mundiales de Brasil 2014 y Rusia 2018 con la Selección Nacional de Uruguay?",
+    "respuesta_resumida": "Carlos Andrés 'El Pato' Sánchez.",
+    "respuesta_ampliada": "Carlos Sánchez dio el salto al fútbol internacional desde Godoy Cruz antes de ser multicampeón de América con River Plate y titular de la Selección de Uruguay.",
+    "opciones": ["Carlos Andrés Sánchez", "Federico Valverde", "Rodrigo Bentancur"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero uruguayo formado en Nacional y consolidado en Godoy Cruz entre 2016 y 2020 disputó Copas del Mundo juveniles con Uruguay y fue goleador histórico del club en Primera?",
+    "respuesta_resumida": "Santiago Damián 'El Morro' García.",
+    "respuesta_ampliada": "Santiago 'Morro' García disputó el Mundial Sub-20 de Egipto 2009 con Uruguay y escribió su página más gloriosa en Mendoza con 51 goles oficiales.",
+    "opciones": ["Santiago 'El Morro' García", "Edinson Cavani", "Luis Suárez"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero ecuatoriano brilló en Godoy Cruz entre 2014 y 2016 formando dupla con Santiago 'Morro' García y representó a la Selección Nacional de Ecuador en Copas América y Eliminatorias?",
+    "respuesta_resumida": "Jaime Javier 'La Yoya' Ayoví.",
+    "respuesta_ampliada": "Jaime Ayoví anotó 26 goles oficiales en Godoy Cruz siendo delantero titular de la Selección Ecuatoriana.",
+    "opciones": ["Jaime Ayoví", "Enner Valencia", "Felipe Caicedo"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en las divisiones inferiores de Godoy Cruz fue campeón de la Copa Libertadores 2018 con River Plate y jugó en el Getafe de España?",
+    "respuesta_resumida": "Fabrizio Germán Angileri.",
+    "respuesta_ampliada": "Formado en Coquimbito y oriundo de Junín (Mendoza), Fabrizio Angileri debutó en Primera con Godoy Cruz en 2013 disputando más de 110 partidos oficiales.",
+    "opciones": ["Fabrizio Angileri", "Nicolás Tagliafico", "Marcos Acuña"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista mendocino formado en el Predio Coquimbito fue capitán del club, campeón de América con Boca Juniors/River y campeón con Estudiantes de La Plata?",
+    "respuesta_resumida": "Fernando Rubén Zuqui.",
+    "respuesta_ampliada": "Surgido de las inferiores bodegueras, Fernando Zuqui fue capitán de Godoy Cruz en 2016 antes de jugar en Boca Juniors y Estudiantes.",
+    "opciones": ["Fernando Zuqui", "Nicolás Olmedo", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central formado en Nueva Chicago y consolidado en Godoy Cruz entre 2008 y 2014 fue convocado a la Selección Argentina por Sergio Batista y Diego Maradona?",
+    "respuesta_resumida": "Leonardo Germán Sigali.",
+    "respuesta_ampliada": "Leonardo Sigali disputó más de 190 partidos oficiales en Mendoza antes de triunfar en el Dinamo Zagreb de Croacia y Racing Club.",
+    "opciones": ["Leonardo Sigali", "Nicolás Otamendi", "Germán Pezzella"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central mendocino formado en Godoy Cruz fue convocado a la Selección Argentina tras brillar en Primera División y en el Barcelona de Ecuador?",
+    "respuesta_resumida": "Nicolás Andrés Olmedo.",
+    "respuesta_ampliada": "Formado íntegramente en Godoy Cruz, Nicolás Olmedo disputó más de 210 partidos oficiales en el club y fue convocado a la Selección Mayor en 2010.",
+    "opciones": ["Nicolás Olmedo", "Javier Mascherano", "Fernando Gago"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Godoy Cruz fue héroe del ascenso de 2006 y luego multicampeón y símbolo histórico de San Lorenzo de Almagro?",
+    "respuesta_resumida": "Sebastián Alberto 'El Cóndor' Torrico.",
+    "respuesta_ampliada": "Nacido en Luján de Cuyo (Mendoza) y surgido del Tomba, Sebastián Torrico dejó una huella imborrable tanto en Godoy Cruz como en San Lorenzo.",
+    "opciones": ["Sebastián Torrico", "Nelson Ibáñez", "Rodrigo Rey"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino surgido de Godoy Cruz brilló en la Superliga 2017/18 y jugó luego en Huracán y el fútbol mexicano?",
+    "respuesta_resumida": "Juan Fernando Garro (formado íntegramente en Godoy Cruz y oriundo de Tunuyán, Mendoza, disputó más de 150 partidos oficiales en el club).",
+    "respuesta_ampliada": "Juan Garro fue pieza clave tanto en el subcampeonato 2017/18 como en las Copas Libertadores de 2017 y 2019.",
+    "opciones": ["Juan Fernando Garro", "Rubén Ramírez", "Daniel Giménez"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero formado en las divisiones inferiores de Godoy Cruz fue convocado por Javier Mascherano a la Selección Argentina Sub-20 en 2024-2025?",
+    "respuesta_resumida": "Santino Andino (extremo formado íntegramente en el Predio Coquimbito, debutó en Primera División en 2024 convirtiéndose en figura del Tomba y de la Selección Argentina Sub-20).",
+    "respuesta_ampliada": "Santino Andino representa la nueva joya ofensiva surgida de la cantera bodeguera.",
+    "opciones": ["Santino Andino", "Claudio Echeverri", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo patagónico consolidado en Godoy Cruz entre 2023 y 2024 fue transferido al Deportivo Alavés de LaLiga de España?",
+    "respuesta_resumida": "Tomás Conechny (junto a Tadeo Allende, transferido al Celta de Vigo de España y al Inter Miami de Lionel Messi).",
+    "respuesta_ampliada": "Ambos delanteros dieron el salto directo al fútbol español tras sus grandes actuaciones en Mendoza.",
+    "opciones": ["Tomás Conechny y Tadeo Allende", "Martín Ojeda", "Jaime Ayoví"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero venezolano apodado 'La Joya' brilló en Godoy Cruz en 2023-2024 siendo convocado regularmente a la Selección Nacional de Venezuela ('La Vinotinto')?",
+    "respuesta_resumida": "Salomón Rodríguez (uruguayo, goleador de Godoy Cruz entre 2022 y 2024) y Jan Carlos Hurtado / Thomas Galdames (defensor lateral izquierdo titular de la Selección Nacional de Chile durante su etapa en Godoy Cruz en 2023-2024 antes de pasar al fútbol europeo).",
+    "respuesta_ampliada": "Thomas Galdames representó a la Selección de Chile en la Copa América 2024 siendo futbolista de Godoy Cruz.",
+    "opciones": ["Thomas Galdames (Selección de Chile) y Salomón Rodríguez", "Arturo Vidal", "Alexis Sánchez"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista paraguayo formado en Olimpia y consolidado en Godoy Cruz entre 2016 y 2018 fue convocado a la Selección Nacional de Paraguay y jugó en el fútbol mexicano?",
+    "respuesta_resumida": "Gastón Claudio Giménez (formado en Almirante Brown, brilló en Godoy Cruz en 2016-2017 siendo convocado luego a la Selección Argentina y a la Selección de Paraguay).",
+    "respuesta_ampliada": "Gastón Giménez anotó goles importantes en la Copa Libertadores 2017 con el Tomba.",
+    "opciones": ["Gastón Giménez", "Carlos Paredes", "Miguel Almirón"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central formado en las divisiones inferiores de Godoy Cruz disputó más de 100 partidos oficiales en el club antes de pasar a San Lorenzo y el fútbol europeo?",
+    "respuesta_resumida": "Jalil Elías (formado en Coquimbito y oriundo de Rosario, brilló en Godoy Cruz entre 2018 y 2021 antes de ser capitán de San Lorenzo y futbolista de la Selección de Siria).",
+    "respuesta_ampliada": "Jalil Elías fue referente del mediocampo bodeguero tras surgir de las inferiores del club.",
+    "opciones": ["Jalil Elías", "Nicolás Olmedo", "Enzo Pérez"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en el club defendió el arco de Godoy Cruz en la Copa Libertadores 2019 y en la Copa Argentina?",
+    "respuesta_resumida": "Roberto Ramírez (surgido íntegramente del Predio Coquimbito) junto a Franco Petroli (arquero titular en las grandes campañas de 2024).",
+    "respuesta_ampliada": "La escuela de arqueros mendocina mantuvo un nivel sobresaliente durante toda la etapa en Primera División.",
+    "opciones": ["Roberto Ramírez y Franco Petroli", "Emiliano Martínez", "Sergio Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador histórico de Godoy Cruz dirigió también a la Selección Nacional de Uruguay Sub-20 y conquistó títulos en Peñarol y Defensor Sporting?",
+    "respuesta_resumida": "Jorge Orosmán 'Polilla' Da Silva.",
+    "respuesta_ampliada": "Jorge Da Silva condujo al Tomba en su histórica primera participación en la Copa Libertadores de 2011.",
+    "opciones": ["Jorge 'Polilla' Da Silva", "Oscar Tabárez", "Marcelo Bielsa"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista mendocino surgido de Godoy Cruz disputó más de 100 partidos en Primera División antes de jugar en Independiente y el fútbol griego?",
+    "respuesta_resumida": "Leonel Galeano (defensor central surgido de Independiente, jugó en Godoy Cruz en 2015-2018) y Luciano Abecasis (lateral derecho titular del subcampeonato 2017/18).",
+    "respuesta_ampliada": "Luciano Abecasis fue una de las piezas clave de la defensa subcampeona de 2018.",
+    "opciones": ["Luciano Abecasis y Leonel Galeano", "Gabriel Mercado", "Pablo Zabaleta"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino formado en las divisiones inferiores de Godoy Cruz brilló en la temporada 2023-2024 antes de ser convocado a las selecciones juveniles?",
+    "respuesta_resumida": "Daniel Barrea (cordobés formado en Belgrano/Godoy Cruz) y Santino Andino (formado íntegramente en Coquimbito).",
+    "respuesta_ampliada": "La política deportiva de Godoy Cruz apuesta permanentemente a potenciar talento joven de Mendoza y todo el país.",
+    "opciones": ["Santino Andino y Daniel Barrea", "Julián Álvarez", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de Godoy Cruz Antonio Tomba?",
+    "respuesta_resumida": "En el Predio Deportivo Coquimbito (ubicado en Coquimbito, departamento de Maipú, Gran Mendoza).",
+    "respuesta_ampliada": "Allí se formaron Enzo Pérez, Sebastián Torrico, Nelson Ibáñez, Nicolás Olmedo, Fabrizio Angileri, Fernando Zuqui, Juan Garro, Ezequiel Bullaude, Gonzalo Abrego, Roberto Ramírez y Santino Andino.",
+    "opciones": ["Predio Deportivo Coquimbito (Maipú, Mendoza)", "Estancia Chica (La Plata)", "Predio Casasol (Santa Fe)"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista zurdo consolidado en Godoy Cruz entre 2008 y 2012 ganó luego la Copa Libertadores 2015 con River Plate y fue convocado a la Selección Argentina?",
+    "respuesta_resumida": "Ariel Mauricio 'El Chino' Rojas.",
+    "respuesta_ampliada": "Ariel Rojas disputó más de 140 partidos oficiales en Godoy Cruz siendo figura de las primeras clasificaciones coperas del club.",
+    "opciones": ["Ariel Rojas", "Ignacio Fernández", "Exequiel Palacios"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo uruguayo fue figura de Godoy Cruz en 2024 anotando un doblete memorable ante River Plate en Mendoza?",
+    "respuesta_resumida": "Vicente Poggi (convocado además a la Selección Sub-23 y Mayor de Uruguay tras brillar en Godoy Cruz).",
+    "respuesta_ampliada": "Vicente Poggi se consolidó rápidamente como una de las figuras del mediocampo bodeguero.",
+    "opciones": ["Vicente Poggi", "Nicolás De La Cruz", "Manuel Ugarte"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar de Godoy Cruz Antonio Tomba en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Expreso Bodeguero: 105 años de orgullo mendocino, cuna de Enzo Pérez y embajador de Cuyo en América».",
+    "respuesta_ampliada": "Desde aquel 1 de junio de 1921 hasta hoy, Godoy Cruz transformó la historia deportiva del oeste argentino.",
+    "opciones": ["El Expreso Bodeguero: orgullo mendocino, cuna de Enzo Pérez y embajador en América", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]

@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha se fundó oficialmente el Club Atlético Tucumán?",
+    "respuesta_resumida": "El 27 de septiembre de 1902.",
+    "respuesta_ampliada": "Fundado en San Miguel de Tucumán (Provincia de Tucumán) por un grupo de entusiastas encabezados por Agenor Albornoz, es el club de fútbol más antiguo de la provincia de Tucumán y del norte argentino.",
+    "opciones": ["27 de septiembre de 1902", "2 de noviembre de 1909", "1 de enero de 1910"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién fue elegido como el primer presidente de la historia del Club Atlético Tucumán en septiembre de 1902?",
+    "respuesta_resumida": "Agenor Albornoz.",
+    "respuesta_ampliada": "Agenor Albornoz presidió la primera comisión directiva reunida en calle Virgen de la Merced (ex Rivadavia) 139 de San Miguel de Tucumán el 27 de septiembre de 1902.",
+    "opciones": ["Agenor Albornoz", "José Fierro", "Mario Leito"],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿De dónde proviene el emblemático apodo 'El Decano' con el que se identifica a Atlético Tucumán en todo el fútbol argentino?",
+    "respuesta_resumida": "Por ser el club de fútbol más antiguo de la provincia de Tucumán y de todo el noroeste argentino (fundado el 27 de septiembre de 1902).",
+    "respuesta_ampliada": "Su antigüedad fundacional de 1902 le otorgó el título indiscutido de 'El Decano' del fútbol tucumano y norteño.",
+    "opciones": ["Por ser el club de fútbol más antiguo de Tucumán y del norte argentino (1902)", "Por el apellido de un entrenador inglés", "Por un cerro de la cordillera"],
+    "correcta": 0
+  },
+  {
+    "id": 4,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué colores y diseño tradicional identifican la camiseta titular de Atlético Tucumán desde 1903?",
+    "respuesta_resumida": "Camiseta celeste y blanca a bastones verticales (siendo el primer club del país en utilizar camiseta a bastones verticales celestes y blancos, estrenada oficialmente el 9 de julio de 1903).",
+    "respuesta_ampliada": "Atlético Tucumán fue pionero absoluto en Argentina en vestir los colores patrios celeste y blanco a franjas verticales.",
+    "opciones": ["Camiseta celeste y blanca a bastones verticales (estrenada en 1903)", "Camiseta roja y blanca a bastones", "Camiseta azul y amarilla"],
+    "correcta": 0
+  },
+  {
+    "id": 5,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el otro apodo histórico con el que se conoce a Atlético Tucumán y a sus simpatizantes?",
+    "respuesta_resumida": "«Los Gigantes del Norte» (y 'El Pueblo Decano').",
+    "respuesta_ampliada": "Ambos apodos reflejan su enorme convocatoria popular en toda la provincia de Tucumán y el norte argentino.",
+    "opciones": ["Los Gigantes del Norte y El Pueblo Decano", "El Taladro", "El Granate"],
+    "correcta": 0
+  },
+  {
+    "id": 6,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha inauguró Atlético Tucumán su histórico estadio en San Miguel de Tucumán ('El Monumental')?",
+    "respuesta_resumida": "El 21 de mayo de 1922 (Estadio Monumental Presidente José Fierro).",
+    "respuesta_ampliada": "Ubicado en 25 de Mayo 1351 (barrio Villa 9 de Julio), fue en su inauguración el primer estadio techado y con tribuna de cemento de todo el norte argentino, llevando el nombre del expresidente José Fierro.",
+    "opciones": ["21 de mayo de 1922", "27 de septiembre de 1902", "9 de julio de 1960"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué prestigioso certamen nacional oficial organizado por la AFA conquistó Atlético Tucumán el 30 de enero de 1960?",
+    "respuesta_resumida": "El Campeonato de Campeones de la República Argentina 1959/60 (venciendo en la final disputada en Tres Arroyos por penales a El Quequén tras igualar 1-1, consagrándose campeón nacional oficial de AFA).",
+    "respuesta_ampliada": "Aquel logro histórico coronó una generación brillante de futbolistas tucumanos dirigida por Roberto Santillán y liderada por Hugo Ginel, Rafael Albrecht, Antonio Tejerina y Martín Canseco.",
+    "opciones": ["Campeonato de Campeones de la República Argentina 1959/60", "Copa Libertadores 1960", "Copa Intercontinental 1960"],
+    "correcta": 0
+  },
+  {
+    "id": 8,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año participó Atlético Tucumán por primera vez en los Campeonatos Nacionales de Primera División de AFA?",
+    "respuesta_resumida": "En 1973 (disputando nueve ediciones de los Campeonatos Nacionales entre 1973 y 1984, y alcanzando las semifinales del Campeonato Nacional de 1979).",
+    "respuesta_ampliada": "En el Campeonato Nacional de 1979 Atlético Tucumán finalizó tercero en la tabla general tras eliminar a Instituto de Córdoba en cuartos de final.",
+    "opciones": ["1973 (alcanzando las semifinales del Campeonato Nacional en 1979)", "1931", "2009"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año conquistó Atlético Tucumán el campeonato de Primera B Nacional logrando su primer ascenso a Primera División en el formato de temporadas regulares?",
+    "respuesta_resumida": "En junio de 2009 (consagrándose campeón de la Primera B Nacional 2008/09 bajo la dirección técnica de Héctor Rivoira con figuras como Luis Miguel 'Pulga' Rodríguez, Juan Pablo Pereyra y César Montiglio).",
+    "respuesta_ampliada": "Aquella campaña devolvió el fútbol de Primera División a Tucumán después de 25 años.",
+    "opciones": ["Junio de 2009 (campeón de la Primera B Nacional 2008/09)", "1994", "2001"],
+    "correcta": 0
+  },
+  {
+    "id": 10,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué fecha logró Atlético Tucumán su segundo y definitivo ascenso a Primera División como campeón de la Primera B Nacional, permaneciendo desde entonces en la élite?",
+    "respuesta_resumida": "El 8 de noviembre de 2015 (goleando 5-0 a Los Andes en el Estadio Monumental José Fierro bajo la conducción de Juan Manuel Azconzábal para consagrarse campeón de la Primera B Nacional 2015).",
+    "respuesta_ampliada": "Desde su regreso en noviembre de 2015, Atlético Tucumán se consolidó ininterrumpidamente en Primera División y clasificó por primera vez a las copas internacionales.",
+    "opciones": ["8 de noviembre de 2015 (goleando 5-0 a Los Andes en Tucumán)", "Mayo de 2003", "Diciembre de 2019"],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el máximo ídolo moderno y máximo goleador histórico de Atlético Tucumán en torneos nacionales de AFA con 130 goles oficiales?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (130 goles oficiales en más de 320 partidos en tres ciclos con el Decano).",
+    "respuesta_ampliada": "Oriundo de Simoca (Tucumán), Luis Miguel 'Pulga' Rodríguez es símbolo eterno de los ascensos de 2009 y 2015, de la final de Copa Argentina 2017 y de las históricas campañas en Copa Libertadores.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez", "Guillermo Acosta", "José Alfredo Zelaya"],
+    "correcta": 0
+  },
+  {
+    "id": 12,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en toda la historia moderna de Atlético Tucumán en torneos de AFA (con más de 370 presencias)?",
+    "respuesta_resumida": "Guillermo Gastón 'El Bebe' Acosta (más de 370 partidos oficiales en el club, capitán e ídolo surgido de la provincia de Tucumán).",
+    "respuesta_ampliada": "Guillermo Acosta es emblema absoluto de entrega, liderazgo y pertenencia decana en el siglo XXI.",
+    "opciones": ["Guillermo 'El Bebe' Acosta", "Luis Miguel Rodríguez", "Cristian Lucchetti"],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuál es el clásico rival histórico de Atlético Tucumán en el denominado 'Clásico Tucumano'?",
+    "respuesta_resumida": "El Club Atlético San Martín de Tucumán.",
+    "respuesta_ampliada": "El Clásico Tucumano entre Atlético Tucumán y San Martín es uno de los derbis provinciales más apasionantes, masivos y fervorosos de toda la República Argentina.",
+    "opciones": ["Club Atlético San Martín de Tucumán", "Talleres de Córdoba", "Gimnasia de Jujuy"],
+    "correcta": 0
+  },
+  {
+    "id": 14,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿En qué año participó Atlético Tucumán por primera vez en su historia en la Copa Libertadores de América?",
+    "respuesta_resumida": "En 2017 (siendo el primer club de Tucumán y de todo el noroeste argentino en disputar la Copa Libertadores de América, protagonizando la célebre epopeya de Quito ante El Nacional).",
+    "respuesta_ampliada": "Apenas un año después, en 2018, alcanzó los cuartos de final de la Copa Libertadores ubicándose entre los ocho mejores equipos de América.",
+    "opciones": ["2017 (primer club del noroeste argentino en jugar la Copa Libertadores)", "1973", "2009"],
+    "correcta": 0
+  },
+  {
+    "id": 15,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué histórica final nacional disputó Atlético Tucumán el 9 de diciembre de 2017 en Mendoza?",
+    "respuesta_resumida": "La final de la Copa Argentina 2017 frente a River Plate en el Estadio Malvinas Argentinas de Mendoza (cayendo 2-1 con gol de Luis Miguel 'Pulga' Rodríguez tras haber eliminado a Independiente, Sarmiento, Vélez Sarsfield y Rosario Central).",
+    "respuesta_ampliada": "Más de 25.000 hinchas tucumanos viajaron a Mendoza en una caravana histórica.",
+    "opciones": ["Final de la Copa Argentina 2017 frente a River Plate en Mendoza", "Final de la Copa Intercontinental 2017", "Final de la Copa Sudamericana 2017"],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué legendario defensor central tucumano formado en Atlético Tucumán ganó el Campeonato de Campeones de 1960 y disputó los Mundiales de Chile 1962 e Inglaterra 1966 con la Selección Argentina?",
+    "respuesta_resumida": "José Rafael 'El Tucumano' Albrecht (formado en Atlético Tucumán, campeón nacional con el club en 1960 antes de ser ídolo histórico de San Lorenzo y el fútbol mexicano).",
+    "respuesta_ampliada": "Rafael Albrecht fue uno de los defensores más elegantes y goleadores de toda la historia del fútbol argentino.",
+    "opciones": ["José Rafael Albrecht", "Hugo Ginel", "Ricardo Julio Villa"],
+    "correcta": 0
+  },
+  {
+    "id": 17,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué campeón del mundo con la Selección Argentina en Argentina 1978 brilló en Atlético Tucumán en la década de 1970 antes de triunfar en Racing, Tottenham y la Selección Nacional?",
+    "respuesta_resumida": "Ricardo Julio 'Ricky' Villa (disputó el Campeonato Nacional de 1974 con Atlético Tucumán siendo figura del equipo tucumano).",
+    "respuesta_ampliada": "Ricardo Villa recordó siempre con enorme afecto su etapa en San Miguel de Tucumán.",
+    "opciones": ["Ricardo Julio Villa", "Mario Alberto Kempes", "Daniel Passarella"],
+    "correcta": 0
+  },
+  {
+    "id": 18,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Dónde se encuentra ubicada la Sede Social y el Estadio Monumental Presidente José Fierro de Atlético Tucumán?",
+    "respuesta_resumida": "En calle 25 de Mayo 1351 (barrio Villa 9 de Julio, San Miguel de Tucumán, Provincia de Tucumán).",
+    "respuesta_ampliada": "Situado en una zona emblemática de la capital tucumana, concentra el estadio, oficinas sociales, gimnasios y polideportivo.",
+    "opciones": ["Calle 25 de Mayo 1351 (San Miguel de Tucumán)", "Avenida Pellegrini y Bolívar (Tucumán)", "Calle Balcarce 477 (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cómo se denomina el moderno complejo de entrenamiento y formación juvenil de Atlético Tucumán ubicado en San Miguel de Tucumán?",
+    "respuesta_resumida": "Complejo Deportivo José Salmoiraghi (ubicado en la zona de Ojo de Agua, San Miguel de Tucumán).",
+    "respuesta_ampliada": "Cuenta con múltiples canchas reglamentarias, concentración, gimnasio de alto rendimiento y residencia para juveniles.",
+    "opciones": ["Complejo Deportivo José Salmoiraghi (Ojo de Agua)", "Predio Coquimbito", "Estancia Chica"],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Cuántos títulos oficiales de la Liga Tucumana de Fútbol (y Federación Tucumana) conquistó Atlético Tucumán siendo el máximo ganador provincial?",
+    "respuesta_resumida": "Más de 60 títulos oficiales en la Federación Tucumana y Liga Tucumana de Fútbol (siendo el máximo campeón histórico de la provincia de Tucumán), además de 3 títulos nacionales oficiales de AFA (Campeonato de Campeones 1959/60, Primera B Nacional 2008/09 y Primera B Nacional 2015).",
+    "respuesta_ampliada": "Su hegemonía provincial desde 1902 lo consolidó como la institución más laureada del norte argentino.",
+    "opciones": ["Más de 60 títulos provinciales más 3 títulos nacionales oficiales de AFA", "Ningún título provincial", "35 títulos de Primera División de AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 21,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué arquero argentino defendió el arco de Atlético Tucumán durante casi una década (entre 2012 y 2021) disputando más de 250 partidos oficiales y siendo capitán en la Copa Libertadores?",
+    "respuesta_resumida": "Cristian David 'El Laucha' Lucchetti.",
+    "respuesta_ampliada": "Cristian Lucchetti fue ídolo absoluto del ascenso de 2015, la final de Copa Argentina 2017 y los cuartos de final de la Copa Libertadores 2018.",
+    "opciones": ["Cristian Lucchetti", "Sebastián Torrico", "Franco Armani"],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué director técnico condujo a Atlético Tucumán a los cuartos de final de la Copa Libertadores 2018 y a pelear los primeros puestos de Primera División entre 2017 y 2021?",
+    "respuesta_resumida": "Ricardo Alberto 'El Ruso' Zielinski.",
+    "respuesta_ampliada": "Bajo la conducción de Ricardo Zielinski, Atlético Tucumán alcanzó los cuartos de final de la Copa Libertadores 2018 eliminando a Atlético Nacional de Medellín y finalizó quinto en la Superliga 2018/19.",
+    "opciones": ["Ricardo Zielinski", "Juan Manuel Azconzábal", "Héctor Rivoira"],
+    "correcta": 0
+  },
+  {
+    "id": 23,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué notable campaña realizó Atlético Tucumán en la Liga Profesional 2022 bajo la dirección de Lucas Pusineri?",
+    "respuesta_resumida": "Lideró el campeonato de Primera División durante 13 fechas consecutivas desplegando un fútbol solidario y aguerrido, peleando el título hasta las últimas jornadas.",
+    "respuesta_ampliada": "Aquel equipo despertó una movilización popular histórica en toda la provincia de Tucumán.",
+    "opciones": ["Lideró la Liga Profesional 2022 durante 13 fechas consecutivas", "Descendió a Primera B", "Salió campeón de la Champions League"],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué otro deporte federado además del fútbol tiene gran tradición en Atlético Tucumán?",
+    "respuesta_resumida": "El básquetbol (con estadio cubierto propio en 25 de Mayo 1351 y múltiples títulos tucumanos), el vóley, el futsal, el hockey sobre césped y el tenis.",
+    "respuesta_ampliada": "Su actividad social y polideportiva es referente en San Miguel de Tucumán.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey sobre césped y tenis", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 25,
+    "categoria": "Historia y Fundaciones",
+    "pregunta": "¿Qué frase sintetiza el lugar de Atlético Tucumán en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Decano del Norte: 124 años de pasión celeste y blanca, pionero en América y orgullo de Tucumán».",
+    "respuesta_ampliada": "Fundado el 27 de septiembre de 1902, Atlético Tucumán es el máximo emblema futbolístico del noroeste argentino.",
+    "opciones": ["El Decano del Norte: pionero celeste y blanco y orgullo de Tucumán", "El Rey de Copas de Avellaneda", "El club más joven de la Patagonia"],
+    "correcta": 0
+  },
+ {
+    "id": 26,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuántos títulos oficiales organizados por la AFA conquistó el Club Atlético Tucumán a nivel nacional?",
+    "respuesta_resumida": "3 títulos oficiales de AFA (el Campeonato de Campeones de la República Argentina 1959/60, el Campeonato de Primera B Nacional 2008/09 y el Campeonato de Primera B Nacional 2015), además de más de 60 títulos oficiales en la Federación Tucumana y Liga Tucumana de Fútbol.",
+    "respuesta_ampliada": "A estos títulos oficiales se suman el subcampeonato de la Copa Argentina 2017, el tercer puesto en el Campeonato Nacional de 1979 y los cuartos de final de la Copa Libertadores 2018.",
+    "opciones": ["3 títulos oficiales de AFA (Campeonato de Campeones 1959/60, B Nacional 2008/09 y B Nacional 2015)", "14 Copas Libertadores", "Ningún título oficial"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Atlético Tucumán el Campeonato de Campeones de la República Argentina 1959/60 organizado por la AFA?",
+    "respuesta_resumida": "Tras ganar la Liga Tucumana y superar las fases regionales del norte argentino, empató 1-1 en la final disputada en Tres Arroyos (Provincia de Buenos Aires) el 30 de enero de 1960 frente a El Quequén (gol de Martín Canseco) y se impuso 5-3 en la definición por penales.",
+    "respuesta_ampliada": "Con figuras como Hugo Ginel, Rafael Albrecht, Antonio Tejerina, Martín Canseco y Miguel Muñoz, Atlético Tucumán logró el primer título nacional oficial de AFA para la provincia de Tucumán.",
+    "opciones": ["Venció por penales 5-3 a El Quequén en Tres Arroyos tras empatar 1-1 el 30 de enero de 1960", "Ganó por sorteo en Buenos Aires", "Se consagró en Japón"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo obtuvo Atlético Tucumán el título de la Primera B Nacional 2008/09 bajo la conducción de Héctor 'El Chulo' Rivoira?",
+    "respuesta_resumida": "Sumó 74 puntos en 38 fechas, aseguró el ascenso venciendo 2-0 como visitante a Talleres en Córdoba el 7 de junio de 2009 y se consagró campeón días después tras derrotar 3-0 a Olimpo en Tucumán con una delantera letal integrada por Luis Miguel 'Pulga' Rodríguez (20 goles) y Juan Pablo Pereyra (19 goles).",
+    "respuesta_ampliada": "Fue el regreso triunfal de Atlético Tucumán a la máxima categoría tras 25 años de ausencia.",
+    "opciones": ["Sumó 74 puntos, ascendió venciendo 2-0 a Talleres en Córdoba y salió campeón goleando 3-0 a Olimpo", "Ascendió por escritorio", "Ganó por penales en Mendoza"],
+    "correcta": 0
+  },
+  {
+    "id": 29,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo conquistó Atlético Tucumán el campeonato de la Primera B Nacional 2015 bajo la dirección técnica de Juan Manuel Azconzábal?",
+    "respuesta_resumida": "Realizó una campaña extraordinaria sumando 85 puntos en 42 fechas (24 victorias, 13 empates y apenas 5 derrotas) y se consagró campeón el 8 de noviembre de 2015 goleando 5 a 0 a Los Andes en el Estadio Monumental José Fierro.",
+    "respuesta_ampliada": "Desde aquel ascenso de noviembre de 2015, Atlético Tucumán permaneció ininterrumpidamente en la Primera División de AFA.",
+    "opciones": ["Sumó 85 puntos y salió campeón goleando 5-0 a Los Andes el 8 de noviembre de 2015", "Ganó por lanzamiento de moneda", "Empató todos los partidos 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 30,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán en la Primera División del fútbol argentino (torneos de AFA)?",
+    "respuesta_resumida": "7 a 1 frente a Atlanta (en el Campeonato Nacional de 1973 en San Miguel de Tucumán) y 5 a 0 frente a Gimnasia y Esgrima de Jujuy (en 1975).",
+    "respuesta_ampliada": "En la era reciente de Primera División goleó además 4-0 a Tigre (2019) y 4-1 a Colón (2018).",
+    "opciones": ["7 a 1 frente a Atlanta (1973) y 5 a 0 frente a Gimnasia de Jujuy (1975)", "10 a 0 frente a Boca Juniors", "9 a 0 frente a River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué extraordinaria campaña realizó Atlético Tucumán en el Campeonato Nacional de 1979 bajo la conducción de Rogelio Domínguez?",
+    "respuesta_resumida": "Ganó su zona con autoridad, eliminó a Instituto de Córdoba en los cuartos de final (empatando 2-2 en Córdoba y ganando 3-1 en Tucumán) y cayó en semifinales frente a Unión de Santa Fe, finalizando en un histórico tercer puesto nacional.",
+    "respuesta_ampliada": "Con figuras como Francisco Ruíz, Juan Francisco Castro, Víctor Palomba y Luis Barrientos, fue la mejor actuación de un club tucumano en los antiguos Campeonatos Nacionales.",
+    "opciones": ["Alcanzó las semifinales del Campeonato Nacional 1979 tras eliminar a Instituto", "Descendió a Primera C", "No participó en torneos de AFA"],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero tucumano se consagró máximo goleador de la Primera B Nacional 2008/09 con 20 tantos llevando al Decano al ascenso?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (quien anotó 20 goles y formó una dupla histórica con Juan Pablo Pereyra, autor de 19 tantos).",
+    "respuesta_ampliada": "Luis Miguel Rodríguez además anotó 8 goles en la Superliga 2018/19 siendo el máximo artillero moderno del club en Primera División.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez (20 goles)", "Gabriel Batistuta", "Martín Palermo"],
+    "correcta": 0
+  },
+  {
+    "id": 33,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cómo llegó Atlético Tucumán a disputar la final de la Copa Argentina 2017 en Mendoza?",
+    "respuesta_resumida": "Eliminó sucesivamente a All Boys (por penales), Independiente (2-1 en Mendoza), Sarmiento de Junín (4-0 en Salta), Vélez Sarsfield (1-0 en Santa Fe) y Rosario Central (por penales en Formosa con brillante actuación de Cristian Lucchetti), cayendo 2-1 en la final ante River Plate el 9 de diciembre de 2017.",
+    "respuesta_ampliada": "Esa campaña le otorgó la clasificación a la Copa Libertadores 2018 donde alcanzaría los cuartos de final.",
+    "opciones": ["Eliminó a All Boys, Independiente, Sarmiento, Vélez y Rosario Central antes de caer 2-1 ante River en Mendoza", "Clasificó directamente por invitación", "Ganó por sorteo"],
+    "correcta": 0
+  },
+  {
+    "id": 34,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán frente a Boca Juniors en La Bombonera en el Torneo Apertura 2009 / Primera División?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante a Boca Juniors en La Bombonera el 14 de febrero de 2016 (por el Campeonato de Primera División 2016 con gol de Leandro González, en su regreso a la máxima categoría).",
+    "respuesta_ampliada": "Aquella victoria en La Bombonera apenas una semana después de ascender en 2015 impactó a todo el fútbol argentino.",
+    "opciones": ["2 a 1 frente a Boca Juniors en La Bombonera en febrero de 2016 con gol de Leandro González", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán frente a Independiente en el Estadio Libertadores de América en mayo de 2017?",
+    "respuesta_resumida": "Venció 2 a 0 como visitante a Independiente en Avellaneda el 20 de mayo de 2017 (con goles de Luis Miguel 'Pulga' Rodríguez y Fernando Zampedri).",
+    "respuesta_ampliada": "En 2017 Atlético Tucumán venció a Independiente tanto en Avellaneda por liga como en Mendoza por Copa Argentina.",
+    "opciones": ["2 a 0 frente a Independiente en Avellaneda con goles de Pulga Rodríguez y Fernando Zampedri", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 36,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán frente a Racing Club en el Cilindro de Avellaneda en la Superliga 2019/20?",
+    "respuesta_resumida": "Empató 1-1 en Avellaneda en 2019 y anteriormente había goleado 3-1 a Racing Club en Tucumán en la Superliga 2017/18 (con goles de Fernando Zampedri, Guillermo Acosta y Luis Miguel Rodríguez) y 3-0 en el Torneo Apertura 2009.",
+    "respuesta_ampliada": "El triunfo 3-0 sobre Racing Club en el Apertura 2009 fue una de las grandes noches en el Monumental José Fierro.",
+    "opciones": ["Goleadas 3-0 (en 2009) y 3-1 (en 2017) frente a Racing Club en Tucumán", "Nunca le ganó a Racing Club", "Perdió siempre por 7-0"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordada victoria logró Atlético Tucumán frente a San Lorenzo de Almagro en el Nuevo Gasómetro en la Superliga 2018/19?",
+    "respuesta_resumida": "Venció 2 a 0 como visitante a San Lorenzo en el Nuevo Gasómetro en noviembre de 2018 (con doblete de Luis Miguel 'Pulga' Rodríguez).",
+    "respuesta_ampliada": "En aquella Superliga 2018/19 Atlético Tucumán finalizó quinto con 42 puntos bajo la conducción de Ricardo Zielinski.",
+    "opciones": ["2 a 0 frente a San Lorenzo en el Nuevo Gasómetro con doblete de Luis Miguel Rodríguez", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 38,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero argentino anotó 20 goles oficiales en Atlético Tucumán entre 2016 y 2017 antes de convertirse en ídolo histórico de Universidad Católica de Chile?",
+    "respuesta_resumida": "Fernando Matías 'El Toro' Zampedri.",
+    "respuesta_ampliada": "Fernando Zampedri fue el goleador del Decano en la histórica Copa Libertadores 2017 anotando 5 goles internacionales.",
+    "opciones": ["Fernando Zampedri", "José Sand", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 39,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué notable campaña realizó Atlético Tucumán en la Superliga Argentina 2018/19 bajo la conducción de Ricardo Zielinski?",
+    "respuesta_resumida": "Finalizó quinto en la tabla general con 42 puntos (a un paso de clasificar nuevamente a la Copa Libertadores y asegurando boleto a la Copa Sudamericana 2020), venciendo a clubes como Independiente (4-2), San Lorenzo (2-0) y Estudiantes.",
+    "respuesta_ampliada": "Con Luis Miguel Rodríguez, Javier Toledo, Leandro Díaz, Rodrigo Aliendro, David Barbona y Cristian Lucchetti, fue una de sus mejores ligas históricas.",
+    "opciones": ["Finalizó 5.º en la Superliga 2018/19 con 42 puntos", "Quedó último sin puntos", "Descendió a Primera B"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordada racha protagonizó Atlético Tucumán en la Liga Profesional 2022 bajo la dirección de Lucas Pusineri?",
+    "respuesta_resumida": "Se mantuvo invicto y puntero absoluto del campeonato durante 13 fechas consecutivas (sumando 46 puntos en el torneo y peleando el título hasta las últimas jornadas frente a Boca Juniors y Racing Club).",
+    "respuesta_ampliada": "Con Carlos Lampe en el arco, Ramiro Carrera, Joaquín Pereyra, Guillermo Acosta, Mateo Coronel y Augusto Lotti, enamoró a todo el norte argentino.",
+    "opciones": ["Lideró la Liga Profesional 2022 durante 13 fechas consecutivas sumando 46 puntos", "Perdió 15 partidos seguidos", "Salió campeón de la Copa Intercontinental"],
+    "correcta": 0
+  },
+  {
+    "id": 41,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantera/jugador de Atlético Tucumán anotó un golazo desde 70 metros (detrás de mitad de cancha) frente a Barracas Central en septiembre de 2022?",
+    "respuesta_resumida": "Mateo Coronel (anotó un disparo espectacular desde 70,2 metros en el minuto 94 para sellar el 4-0 en Tucumán el 23 de agosto de 2022, nominado y premiado internacionalmente como uno de los goles más lejanos del año).",
+    "respuesta_ampliada": "Aquel gol de Mateo Coronel recorrió todos los noticieros deportivos del mundo.",
+    "opciones": ["Mateo Coronel (disparo desde 70,2 metros ante Barracas Central en 2022)", "Luis Miguel Rodríguez", "Cristian Lucchetti"],
+    "correcta": 0
+  },
+  {
+    "id": 42,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre Boca Juniors en Primera División de AFA?",
+    "respuesta_resumida": "3 a 1 (en el Torneo Apertura 2009/2018 y victorias memorables como el 2-0 en Tucumán en 2009 y el 2-1 en La Bombonera en 2016).",
+    "respuesta_ampliada": "El triunfo 2-0 en el Monumental José Fierro en septiembre de 2009 (goles de Juan Pablo Pereyra y Fabio Escobar) fue su primera victoria en Primera División tras el ascenso.",
+    "opciones": ["2 a 0 en Tucumán (2009) y 2 a 1 en La Bombonera (2016)", "9 a 0 (en 1973)", "8 a 0 (en 2015)"],
+    "correcta": 0
+  },
+  {
+    "id": 43,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre River Plate en Primera División de AFA?",
+    "respuesta_resumida": "2 a 1 (en el Campeonato Nacional de 1973) y el histórico empate 1-1 en el Estadio Monumental el 10 de marzo de 2020 con gol de Javier Toledo que le impidió a River consagrarse campeón en la última fecha.",
+    "respuesta_ampliada": "Aquella noche del 7 de marzo de 2020 en Tucumán Atlético empató 1-1 frente al River Plate de Marcelo Gallardo en una definición vibrante.",
+    "opciones": ["2 a 1 en 1973 y el decisivo 1-1 en la última fecha de la Superliga 2019/20", "8 a 0 en 2017", "7 a 1 en 2009"],
+    "correcta": 0
+  },
+  {
+    "id": 44,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué mediocampista argentino brilló en Atlético Tucumán entre 2016 y 2019 antes de ser multicampeón con Colón de Santa Fe y River Plate?",
+    "respuesta_resumida": "Rodrigo Germán Aliendro (disputó más de 115 partidos oficiales en el Decano siendo figura en la Copa Libertadores y en la Superliga).",
+    "respuesta_ampliada": "Rodrigo Aliendro alcanzó su plenitud futbolística en San Miguel de Tucumán.",
+    "opciones": ["Rodrigo Aliendro", "Enzo Pérez", "Ignacio Fernández"],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero centrodelantero fue figura goleadora de Atlético Tucumán entre 2018 y 2021 anotando goles decisivos ante River Plate, Independiente y en copas internacionales?",
+    "respuesta_resumida": "Javier Marcelo Toledo (junto a Leandro Díaz, delantero tucumano formado en el club que anotó más de 30 goles oficiales en el Decano).",
+    "respuesta_ampliada": "Javier Toledo y Leandro Díaz formaron una dupla ofensiva muy querida por la hinchada decana.",
+    "opciones": ["Javier Toledo y Leandro Díaz", "Fernando Zampedri", "Juan Pablo Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 46,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué récord único en el fútbol del norte argentino ostenta Atlético Tucumán desde noviembre de 2015?",
+    "respuesta_resumida": "Es el único club de Tucumán y de todo el noroeste argentino que ha disputado más de 11 temporadas consecutivas en la Primera División de AFA y alcanzado los cuartos de final de la Copa Libertadores de América.",
+    "respuesta_ampliada": "Su estabilidad institucional y deportiva lo consolidó como potencia del norte argentino.",
+    "opciones": ["Más de 11 temporadas consecutivas en Primera División y cuartos de final de Copa Libertadores", "Ganó 10 Champions League", "Nunca jugó fuera de Tucumán"],
+    "correcta": 0
+  },
+  {
+    "id": 47,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Campeonato Nacional de 1975 frente a Gimnasia y Esgrima de Jujuy?",
+    "respuesta_resumida": "Goleó 5 a 0 en San Miguel de Tucumán con una actuación brillante de sus delanteros.",
+    "respuesta_ampliada": "En los años 70 el Monumental José Fierro era prácticamente inexpugnable para cualquier visitante.",
+    "opciones": ["5 a 0 frente a Gimnasia y Esgrima de Jujuy (1975)", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué delantero salteño apodado 'El Torito' fue el máximo goleador histórico del club en el ascenso de los años 90 con 52 goles oficiales?",
+    "respuesta_resumida": "José Alfredo 'El Cachi' Zelaya (anotó 52 goles oficiales en Atlético Tucumán entre 1994 y 1997 antes de pasar a Talleres de Córdoba y el fútbol mexicano).",
+    "respuesta_ampliada": "José Alfredo Zelaya es uno de los delanteros más recordados por la hinchada decana de la década de 1990.",
+    "opciones": ["José Alfredo Zelaya", "Luis Miguel Rodríguez", "Juan Pablo Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 49,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué campeón del mundo en Qatar 2022 y bicampeón de América dirigió o jugó en el fútbol tucumano enfrentando al Decano?",
+    "respuesta_resumida": "En Atlético Tucumán brillaron futbolistas internacionales como el arquero boliviano Carlos Lampe (figura del puntero de la Liga Profesional 2022), el defensor uruguayo Guillermo De los Santos y el mediocampista colombiano Jairo Palomino.",
+    "respuesta_ampliada": "El Decano incorporó futbolistas de selección nacional de distintos países sudamericanos en su etapa moderna.",
+    "opciones": ["Carlos Lampe, Guillermo De los Santos y Jairo Palomino", "Lionel Messi", "Cristiano Ronaldo"],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "categoria": "Títulos e Hitos",
+    "pregunta": "¿Qué frase sintetiza el palmarés y las gestas históricas de Atlético Tucumán?",
+    "respuesta_resumida": "«El Gigante del Norte: campeón nacional en 1960, protagonista de Primera División y cuartofinalista de América».",
+    "respuesta_ampliada": "Con más de 124 años de vida, Atlético Tucumán lleva la bandera celeste y blanca del norte argentino a lo más alto.",
+    "opciones": ["El Gigante del Norte: campeón nacional en 1960 y cuartofinalista de América", "Ganador de siete Copas Intercontinentales", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 51,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es el nombre oficial del estadio del Club Atlético Tucumán?",
+    "respuesta_resumida": "Estadio Monumental Presidente José Fierro (conocido popularmente como 'El Monumental de Tucumán' o 'El Monumental de 25 de Mayo').",
+    "respuesta_ampliada": "Inaugurado el 21 de mayo de 1922, lleva el nombre de José Fierro, expresidente e impulsor fundamental de la construcción del estadio en el barrio Villa 9 de Julio de San Miguel de Tucumán.",
+    "opciones": ["Estadio Monumental Presidente José Fierro", "Estadio La Ciudadela", "Estadio Único Madre de Ciudades"],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué ubicación exacta de San Miguel de Tucumán se encuentra emplazado el Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "En calle 25 de Mayo 1351 (manzana delimitada por calles 25 de Mayo, Chile, Laprida y Bolivia, barrio Villa 9 de Julio, San Miguel de Tucumán).",
+    "respuesta_ampliada": "Situado a pocas cuadras de la Plaza Urquiza y el centro cívico tucumano, es el estadio de clubes de mayor capacidad de todo el norte argentino.",
+    "opciones": ["Calle 25 de Mayo 1351 (Villa 9 de Julio, San Miguel de Tucumán)", "Avenida Pellegrini y Bolívar (Tucumán)", "Calle Balcarce 477 (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "categoria": "El Estadio",
+    "pregunta": "¿En qué fecha se inauguró oficialmente el Estadio Monumental Presidente José Fierro y qué rival participó de la fiesta inaugural?",
+    "respuesta_resumida": "El 21 de mayo de 1922 frente a Racing Club de Avellaneda (en un encuentro amistoso de gala donde empataron 1 a 1 ante una multitud histórica).",
+    "respuesta_ampliada": "En su inauguración en mayo de 1922 fue el primer estadio de todo el norte argentino en contar con tribuna techada de cemento y capacidad para más de 25.000 personas.",
+    "opciones": ["21 de mayo de 1922 frente a Racing Club de Avellaneda", "27 de septiembre de 1902 frente a Boca Juniors", "8 de noviembre de 2015 frente a Los Andes"],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cuál es la capacidad actual aproximada del Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "Alrededor de 35.200 espectadores (siendo el estadio de mayor capacidad de toda la provincia de Tucumán y del noroeste argentino).",
+    "respuesta_ampliada": "Sus tribunas colmadas generan una de las atmósferas más vibrantes y ensordecedoras del fútbol argentino.",
+    "opciones": ["Alrededor de 35.200 espectadores", "Unos 11.000 espectadores", "Más de 90.000 espectadores"],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "categoria": "El Estadio",
+    "pregunta": "¿Cómo se denominan las tribunas principales del Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "Tribuna Popular Norte (calle Bolivia), Tribuna Popular Sur / Reartez (calle Chile), Platea Alta y Baja Oeste (calle 25 de Mayo) y Tribuna Este (calle Laprida).",
+    "respuesta_ampliada": "La Popular de calle Chile lleva el nombre de Julio 'El Loco' Reartez, histórico hincha y símbolo popular del Decano.",
+    "opciones": ["Popular Norte (Bolivia), Popular Sur Reartez (Chile), Plateas Oeste (25 de Mayo) y Tribuna Este (Laprida)", "Tribuna Menotti y Tribuna Bilardo", "Platea Río de la Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 56,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué evento histórico oficial de la Selección Argentina albergó el Estadio Monumental Presidente José Fierro en septiembre de 1973?",
+    "respuesta_resumida": "Un encuentro oficial de las Eliminatorias Sudamericanas para la Copa Mundial de Alemania 1974 entre la Selección Argentina y Bolivia (disputado en Tucumán con triunfo argentino en la recordada 'Selección Fantasma' dirigida por Omar Sívori).",
+    "respuesta_ampliada": "Aquella jornada ratificó al Monumental José Fierro como la casa principal del fútbol internacional en el norte argentino.",
+    "opciones": ["Eliminatorias Sudamericanas para el Mundial 1974 (Argentina vs. Bolivia)", "Final de la Eurocopa 1972", "Juegos Olímpicos de Invierno"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué histórica goleada oficial vivió el Estadio Monumental Presidente José Fierro el 8 de noviembre de 2015?",
+    "respuesta_resumida": "Atlético Tucumán goleó 5 a 0 a Los Andes (con goles de Luis Miguel 'Pulga' Rodríguez, Leandro González, Franco Sbuttoni, Cristian Menéndez y Guillermo Acosta) para consagrarse campeón de la Primera B Nacional y ascender a Primera División ante más de 35.000 hinchas.",
+    "respuesta_ampliada": "Esa tarde marcó el inicio de la etapa más gloriosa de la historia moderna del club en Primera División y copas internacionales.",
+    "opciones": ["5 a 0 frente a Los Andes para ascender como campeón a Primera División", "Derrota 4 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué noche mágica internacional vivió el Estadio Monumental Presidente José Fierro el 9 de agosto de 2018 por los octavos de final de la Copa Libertadores?",
+    "respuesta_resumida": "Atlético Tucumán venció 2 a 0 al poderoso Atlético Nacional de Medellín (bicampeón de América, con goles de Leandro Díaz y Guillermo Acosta) ante un estadio repleto que impulsó la clasificación histórica a los cuartos de final de América.",
+    "respuesta_ampliada": "En la vuelta en Medellín el Decano resistió con enorme carácter cayendo apenas 1-0 (global 2-1) para meterse entre los ocho mejores del continente.",
+    "opciones": ["2 a 0 frente a Atlético Nacional de Medellín en octavos de final de Copa Libertadores 2018", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "categoria": "El Estadio",
+    "pregunta": "¿Dónde jugaba Atlético Tucumán sus partidos como local antes de inaugurar el Estadio Monumental José Fierro en 1922?",
+    "respuesta_resumida": "En la antigua cancha ubicada en el Gimnasio Escolar / Plaza Belgrano y en el predio de calle 24 de Septiembre de San Miguel de Tucumán entre 1902 y 1921.",
+    "respuesta_ampliada": "En 1921 el presidente José Fierro adquirió los terrenos definitivos de calle 25 de Mayo 1351.",
+    "opciones": ["En el Gimnasio Escolar y calle 24 de Septiembre (San Miguel de Tucumán)", "En Salta", "En Santiago del Estero"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué dimensiones reglamentarias posee el campo de juego del Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "105 metros de largo por 68 metros de ancho.",
+    "respuesta_ampliada": "Su drenaje y calidad de césped fueron modernizados íntegramente para cumplir con las exigencias internacionales de CONMEBOL.",
+    "opciones": ["105 x 68 metros", "90 x 55 metros", "120 x 80 metros"],
+    "correcta": 0
+  },
+  {
+    "id": 61,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Monumental José Fierro en septiembre de 2009 frente a Boca Juniors?",
+    "respuesta_resumida": "Venció 2 a 0 a Boca Juniors el 20 de septiembre de 2009 (goles de Juan Pablo Pereyra y Fabio Escobar) en su primer triunfo en Primera División tras el ascenso de 2009.",
+    "respuesta_ampliada": "Aquella tarde el estadio tucumano lució colmado hasta el último escalón.",
+    "opciones": ["2 a 0 frente a Boca Juniors en septiembre de 2009", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 62,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado partido definitorio disputó Atlético Tucumán en el Monumental José Fierro el 7 de marzo de 2020 frente a River Plate?",
+    "respuesta_resumida": "En la última fecha de la Superliga 2019/20, Atlético Tucumán empató 1 a 1 frente al River Plate de Marcelo Gallardo (gol de Javier Toledo para el Decano y atajadas monumentales de Cristian Lucchetti), resultado que impidió que River saliera campeón en Tucumán.",
+    "respuesta_ampliada": "La actuación de Atlético Tucumán aquella noche fue elogiada por su profesionalismo y entrega.",
+    "opciones": ["Empate 1-1 ante River Plate en la última fecha de la Superliga 2019/20", "River Plate ganó 6-0", "Se suspendió por lluvia"],
+    "correcta": 0
+  },
+  {
+    "id": 63,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué microestadio cubierto funciona dentro de la Sede Social de calle 25 de Mayo 1351 anexo al Estadio Monumental José Fierro?",
+    "respuesta_resumida": "El Estadio Cubierto 'Dionisio Muruaga' (sede principal de los partidos de básquetbol y vóley de Atlético Tucumán).",
+    "respuesta_ampliada": "Lleva el nombre de Dionisio Muruaga, gloria histórica del básquetbol tucumano e internacional surgido del club.",
+    "opciones": ["Estadio Cubierto Dionisio Muruaga", "Polideportivo Víctor Nethol", "Luna Park"],
+    "correcta": 0
+  },
+  {
+    "id": 64,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sector de tribuna popular ocupan los hinchas más fervorosos de Atlético Tucumán ('La Inimitable')?",
+    "respuesta_resumida": "La Tribuna Popular Sur 'Julio Reartez' (cabecera de calle Chile).",
+    "respuesta_ampliada": "Desde la cabecera de calle Chile se despliegan las banderas gigantes celestes y blancas en cada encuentro.",
+    "opciones": ["Tribuna Popular Sur 'Julio Reartez' (calle Chile)", "Platea Oeste Alta", "Palcos Vip"],
+    "correcta": 0
+  },
+  {
+    "id": 65,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué sistema de iluminación moderno posee el Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "Torres de iluminación LED de alta potencia renovadas para cumplir con los estándares internacionales de CONMEBOL.",
+    "respuesta_ampliada": "La iluminación nocturna realza las noches coperas en 25 de Mayo y Chile.",
+    "opciones": ["Torres de iluminación LED homologadas por CONMEBOL", "Iluminación a gas", "Solo juega de día sin luces"],
+    "correcta": 0
+  },
+  {
+    "id": 66,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo internacional logró Atlético Tucumán en el Monumental José Fierro en mayo de 2017 frente a Peñarol de Montevideo?",
+    "respuesta_resumida": "Venció 2 a 1 al pentacampeón de América Peñarol el 2 de mayo de 2017 (con goles de Fernando Zampedri y Leandro González) en su primera participación histórica en la Copa Libertadores.",
+    "respuesta_ampliada": "En 2018 volvió a derrotar a Peñarol en Tucumán por 1-0 con gol de Leandro Díaz.",
+    "opciones": ["2 a 1 frente a Peñarol de Montevideo en mayo de 2017 (y 1-0 en 2018)", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 67,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado gol desde 70 metros se convirtió en el Estadio Monumental Presidente José Fierro el 23 de agosto de 2022?",
+    "respuesta_resumida": "El golazo de Mateo Coronel desde detrás de mitad de cancha (70,2 metros) frente a Barracas Central en el triunfo 4-0 de Atlético Tucumán.",
+    "respuesta_ampliada": "Aquel tanto es uno de los goles más espectaculares anotados en toda la historia del estadio.",
+    "opciones": ["Golazo de Mateo Coronel desde 70,2 metros frente a Barracas Central", "Gol de arquero a arquero en 1922", "Gol olímpico en tiempo suplementario"],
+    "correcta": 0
+  },
+  {
+    "id": 68,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué placa y mural conmemorativo homenajea a los héroes del Campeonato de Campeones de la República Argentina 1959/60 en el estadio?",
+    "respuesta_resumida": "Las placas y murales en el hall central de calle 25 de Mayo 1351 en homenaje al plantel campeón de enero de 1960 (Hugo Ginel, Rafael Albrecht, Martín Canseco, Antonio Tejerina y el DT Roberto Santillán) junto a ídolos modernos como Luis Miguel 'Pulga' Rodríguez.",
+    "respuesta_ampliada": "El hall de calle 25 de Mayo conserva la memoria histórica de más de un siglo.",
+    "opciones": ["Homenajes a los campeones nacionales de 1960 y a Luis Miguel 'Pulga' Rodríguez", "Estatuas de emperadores romanos", "Murales sobre paisajes polares"],
+    "correcta": 0
+  },
+  {
+    "id": 69,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué particularidad arquitectónica convirtió al Estadio Monumental Presidente José Fierro en un hito cuando se inauguró en 1922?",
+    "respuesta_resumida": "Fue el primer estadio del interior norte del país construido con tribuna oficial techada en hormigón armado (motivo por el cual la prensa tucumana lo bautizó inmediatamente como 'El Monumental').",
+    "respuesta_ampliada": "El nombre 'Monumental' nació en Tucumán en 1922 antes de popularizarse en otros estadios sudamericanos.",
+    "opciones": ["Primer estadio del norte argentino con tribuna techada en cemento, bautizado 'Monumental' en 1922", "Fue construido bajo tierra", "Tiene pista de hielo alrededor"],
+    "correcta": 0
+  },
+  {
+    "id": 70,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Monumental José Fierro frente a Independiente en octubre de 2018?",
+    "respuesta_resumida": "Venció 4 a 2 a Independiente en un partidazo vibrante en Tucumán por la Superliga 2018/19 (con goles de Rodrigo Aliendro, Luis Miguel Rodríguez, Gervasio Núñez y Fabio Álvarez).",
+    "respuesta_ampliada": "En aquella temporada 2018/19 el Monumental José Fierro fue prácticamente inexpugnable.",
+    "opciones": ["4 a 2 frente a Independiente en octubre de 2018", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 71,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué equipo boliviano fue derrotado 3 a 0 por Atlético Tucumán en el Monumental José Fierro en abril de 2018 por la Copa Libertadores?",
+    "respuesta_resumida": "Club The Strongest de La Paz (victoria 3-0 el 25 de abril de 2018 con goles de Leandro Díaz, Gervasio Núñez y Luis Miguel 'Pulga' Rodríguez).",
+    "respuesta_ampliada": "Previamente Atlético Tucumán también había ganado 2-1 como visitante en la altura de La Paz.",
+    "opciones": ["The Strongest de Bolivia (3-0 en Tucumán)", "Bolívar", "Oriente Petrolero"],
+    "correcta": 0
+  },
+  {
+    "id": 72,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Monumental José Fierro en el Campeonato Nacional de 1973 frente a Atlanta?",
+    "respuesta_resumida": "Goleó 7 a 1 a Atlanta en San Miguel de Tucumán, estableciendo su mayor goleada oficial en Primera División de AFA.",
+    "respuesta_ampliada": "Aquella goleada demostró el poderío ofensivo del Decano en su debut en los Campeonatos Nacionales.",
+    "opciones": ["7 a 1 frente a Atlanta en 1973", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 73,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué gran concierto internacional de rock se realizó en el Estadio Monumental Presidente José Fierro en 1995?",
+    "respuesta_resumida": "La legendaria banda estadounidense Ramones brindó un recital histórico en el Monumental José Fierro de Tucumán en octubre de 1995 (además de presentaciones de Charly García, Patricio Rey y sus Redonditos de Ricota y La Renga).",
+    "respuesta_ampliada": "Es el principal escenario de grandes espectáculos musicales de la provincia de Tucumán.",
+    "opciones": ["Ramones (1995), Patricio Rey y sus Redonditos de Ricota, Charly García y La Renga", "Solo conciertos de ópera del siglo XVIII", "Nunca se realizaron recitales"],
+    "correcta": 0
+  },
+  {
+    "id": 74,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Monumental José Fierro frente a Racing Club en el Torneo Apertura 2009?",
+    "respuesta_resumida": "Venció 3 a 0 a Racing Club el 1 de noviembre de 2009 con goles de Juan Pablo Pereyra y doblete de Luis Miguel 'Pulga' Rodríguez.",
+    "respuesta_ampliada": "Aquella tarde en 25 de Mayo y Chile desató una celebración multitudinaria en Tucumán.",
+    "opciones": ["3 a 0 frente a Racing Club con doblete de Luis Miguel Rodríguez", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 75,
+    "categoria": "El Estadio",
+    "pregunta": "¿Qué frase sintetiza la mística del Estadio Monumental Presidente José Fierro en Tucumán?",
+    "respuesta_resumida": "«El Monumental de 25 de Mayo y Chile: la caldera celeste y blanca del norte argentino desde 1922».",
+    "respuesta_ampliada": "Con más de 104 años de historia, es el templo mayor del fútbol tucumano.",
+    "opciones": ["El Monumental de 25 de Mayo y Chile: la caldera celeste y blanca del norte argentino", "La Fortaleza de Arias y Guidi", "El Cementerio de los Elefantes"],
+    "correcta": 0
+  },
+ {
+    "id": 76,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es el clásico rival histórico de Atlético Tucumán con el que protagoniza el denominado 'Clásico Tucumano'?",
+    "respuesta_resumida": "El Club Atlético San Martín de Tucumán.",
+    "respuesta_ampliada": "El Clásico Tucumano entre Atlético Tucumán y San Martín es uno de los derbis regionales más apasionantes, antiguos y masivos de toda la República Argentina, con enfrentamientos oficiales desde 1911.",
+    "opciones": ["Club Atlético San Martín de Tucumán", "Newell's Old Boys", "Godoy Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 77,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál fue el resultado del primer Clásico Tucumano oficial disputado en la historia el 28 de mayo de 1911?",
+    "respuesta_resumida": "Victoria de Atlético Tucumán 2 a 0 frente a San Martín de Tucumán.",
+    "respuesta_ampliada": "Desde aquel primer duelo oficial en mayo de 1911, la rivalidad entre ambos clubes dividió a toda la provincia de Tucumán.",
+    "opciones": ["2 a 0 a favor de Atlético Tucumán", "5 a 0 a favor de San Martín", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 78,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre San Martín de Tucumán en el Clásico Tucumano en torneos nacionales de AFA?",
+    "respuesta_resumida": "4 a 0 (en la Primera B Nacional 1995/96 en el Estadio Monumental José Fierro) y 4 a 1 (en el Campeonato Nacional de 1978).",
+    "respuesta_ampliada": "En la era provincial además goleó 7-1 (1937) y 6-0 (1936) en la Liga Tucumana.",
+    "opciones": ["4 a 0 (en 1995/96) y 4 a 1 (en 1978) en torneos de AFA", "9 a 0 (en 2010)", "8 a 0 (en 2022)"],
+    "correcta": 0
+  },
+  {
+    "id": 79,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero de Atlético Tucumán es el máximo goleador histórico decano en los Clásicos Tucumanos de la era nacional de AFA?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (anotó goles decisivos en múltiples clásicos tucumanos tanto en Primera División como en la B Nacional) junto a José Alfredo Zelaya en los años 90.",
+    "respuesta_ampliada": "Luis Miguel Rodríguez marcó un recordado doblete en el Clásico Tucumano de la Superliga 2018/19 en La Ciudadela.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez y José Alfredo Zelaya", "Lionel Messi", "Gabriel Batistuta"],
+    "correcta": 0
+  },
+  {
+    "id": 80,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán como visitante en La Ciudadela frente a San Martín de Tucumán el 1 de diciembre de 2018 por la Superliga 2018/19?",
+    "respuesta_resumida": "San Martín ganaba 2-0 en La Ciudadela en el primer clásico tucumano de Primera División desde 1981, pero Atlético Tucumán anotó tres goles seguidos (Luis Miguel 'Pulga' Rodríguez x2 y Rodrigo Aliendro) para dar vuelta el partido y ganar 3 a 2 como visitante.",
+    "respuesta_ampliada": "Aquella remontada histórica del 1 de diciembre de 2018 es una de las máximas celebraciones modernas del pueblo decano.",
+    "opciones": ["Remontó un 0-2 en La Ciudadela ganando 3-2 con doblete de Pulga Rodríguez y gol de Rodrigo Aliendro", "Perdió 6-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 81,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué otros clubes del norte argentino mantienen importantes rivalidades regionales con Atlético Tucumán?",
+    "respuesta_resumida": "Club Atlético Central Córdoba de Santiago del Estero, Club Atlético Gimnasia y Esgrima de Jujuy, Central Norte de Salta y Juventud Antoniana de Salta.",
+    "respuesta_ampliada": "Los enfrentamientos entre Atlético Tucumán y Central Córdoba de Santiago del Estero se consolidaron también en Primera División en los años 2020.",
+    "opciones": ["Central Córdoba (Santiago del Estero), Gimnasia de Jujuy y los clubes salteños", "Lanús y Banfield", "Unión y Colón"],
+    "correcta": 0
+  },
+  {
+    "id": 82,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán frente a Boca Juniors en La Bombonera el 14 de febrero de 2016?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante en La Bombonera (con gol de Leandro González) apenas una semana después de regresar a Primera División tras el ascenso de noviembre de 2015.",
+    "respuesta_ampliada": "En 2016 Atlético Tucumán venció a Boca Juniors en La Bombonera y en 2024 volvió a derrotarlo 1-0 en Tucumán con gol de Mateo Coronel.",
+    "opciones": ["2 a 1 frente a Boca Juniors en La Bombonera en febrero de 2016", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 83,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado empate protagonizó Atlético Tucumán frente a River Plate el 7 de marzo de 2020 en el Estadio Monumental José Fierro?",
+    "respuesta_resumida": "Empató 1 a 1 en la última fecha de la Superliga 2019/20 con gol de Javier Toledo y una actuación monumental del arquero Cristian Lucchetti, impidiendo que River Plate se consagrara campeón en Tucumán.",
+    "respuesta_ampliada": "Aquel encuentro tuvo repercusión nacional en toda la definición del campeonato argentino.",
+    "opciones": ["Empate 1-1 en la última fecha de la Superliga 2019/20 impidiendo la vuelta olímpica de River", "River ganó 6-0", "Se suspendió por niebla"],
+    "correcta": 0
+  },
+  {
+    "id": 84,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre Independiente en Primera División de AFA?",
+    "respuesta_resumida": "4 a 2 (en la Superliga 2018/19 en San Miguel de Tucumán) y 2 a 0 como visitante en Avellaneda (en el Campeonato 2016/17).",
+    "respuesta_ampliada": "Además eliminó a Independiente por 2-1 en los 16avos de final de la Copa Argentina 2017 en Mendoza.",
+    "opciones": ["4 a 2 en Tucumán (2018) y 2 a 0 en Avellaneda (2017)", "8 a 0 (en 1973)", "7 a 0 (en 2015)"],
+    "correcta": 0
+  },
+  {
+    "id": 85,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre Racing Club en Primera División de AFA?",
+    "respuesta_resumida": "3 a 0 (en el Torneo Apertura 2009 en Tucumán) y 3 a 1 (en la Superliga 2017/18 en Tucumán).",
+    "respuesta_ampliada": "En ambos encuentros el Estadio Monumental José Fierro lució colmado.",
+    "opciones": ["3 a 0 (en 2009) y 3 a 1 (en 2017)", "7 a 0 (en 1975)", "6 a 0 (en 2022)"],
+    "correcta": 0
+  },
+  {
+    "id": 86,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán sobre San Lorenzo de Almagro en Primera División de AFA?",
+    "respuesta_resumida": "2 a 0 como visitante en el Nuevo Gasómetro (en la Superliga 2018/19 con doblete de Luis Miguel 'Pulga' Rodríguez).",
+    "respuesta_ampliada": "Aquella victoria en el Bajo Flores impulsó a Atlético Tucumán a finalizar quinto en la Superliga 2018/19.",
+    "opciones": ["2 a 0 en el Nuevo Gasómetro (2018) con doblete de Luis Miguel Rodríguez", "7 a 0 (en 2009)", "6 a 0 (en 2016)"],
+    "correcta": 0
+  },
+  {
+    "id": 87,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante colombiano fue eliminado por Atlético Tucumán en los octavos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "Atlético Nacional de Medellín (bicampeón de América; Atlético Tucumán ganó 2-0 en Tucumán el 9 de agosto de 2018 con goles de Leandro Díaz y Guillermo Acosta y resistió 1-0 en Medellín, global 2-1).",
+    "respuesta_ampliada": "Esa clasificación colocó a Atlético Tucumán entre los ocho mejores equipos de Sudamérica.",
+    "opciones": ["Atlético Nacional de Medellín (global 2-1)", "Millonarios", "Junior de Barranquilla"],
+    "correcta": 0
+  },
+  {
+    "id": 88,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante brasileño eliminó a Atlético Tucumán en los cuartos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "Grêmio Foot-Ball Porto Alegrense (campeón vigente de América; ganó Grêmio 2-0 en Tucumán y 4-0 en Porto Alegre en septiembre-octubre de 2018).",
+    "respuesta_ampliada": "Más de 3.000 hinchas decanos viajaron hasta Porto Alegre para acompañar al equipo en cuartos de final.",
+    "opciones": ["Grêmio de Porto Alegre (campeón vigente de América)", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 89,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué gigante uruguayo fue derrotado por Atlético Tucumán tanto en la Copa Libertadores 2017 como en la Copa Libertadores 2018 en Tucumán?",
+    "respuesta_resumida": "Club Atlético Peñarol de Montevideo (derrotado 2-1 en Tucumán en mayo de 2017 y 1-0 en Tucumán en mayo de 2018).",
+    "respuesta_ampliada": "En 2018 aquel triunfo ante Peñarol clasificó por primera vez a Atlético Tucumán a los octavos de final de la Copa Libertadores.",
+    "opciones": ["Peñarol de Montevideo (vencido en Tucumán en 2017 y 2018)", "Nacional", "Defensor Sporting"],
+    "correcta": 0
+  },
+  {
+    "id": 90,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué futbolista tucumano vistió las camisetas de Atlético Tucumán y San Martín de Tucumán en el Clásico Tucumano?",
+    "respuesta_resumida": "Algunos jugadores puntuales en décadas pasadas como Fabio Escobar o César La Paglia, aunque los grandes ídolos como Luis Miguel 'Pulga' Rodríguez, Guillermo Acosta, Hugo Ginel y Rafael Albrecht permanecieron identificados exclusivamente con el Decano.",
+    "respuesta_ampliada": "La rivalidad en San Miguel de Tucumán es una de las más apasionadas del interior argentino.",
+    "opciones": ["Muy pocos futbolistas jugaron en ambos; los ídolos máximos son exclusivos del Decano", "Comparten el mismo plantel titular", "Nunca jugaron entre sí"],
+    "correcta": 0
+  },
+  {
+    "id": 91,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en la altura de La Paz (Bolivia) en abril de 2018 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante al Club The Strongest en el Estadio Hernando Siles de La Paz (a 3.640 metros sobre el nivel del mar) el 18 de abril de 2018 con goles de Nicolás Romat y Javier Toledo.",
+    "respuesta_ampliada": "Fue la primera victoria oficial de un club tucumano fuera de Argentina en fase de grupos de Copa Libertadores.",
+    "opciones": ["2 a 1 ante The Strongest en La Paz (3.640 metros de altura)", "Derrota 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 92,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino fue eliminado por Atlético Tucumán en los cuartos de final de la Copa Argentina 2017 en Santa Fe?",
+    "respuesta_resumida": "Club Atlético Vélez Sarsfield (victoria 1-0 de Atlético Tucumán en Santa Fe el 24 de octubre de 2017 con gol de Fabio Álvarez tras jugada de Luis Miguel 'Pulga' Rodríguez).",
+    "respuesta_ampliada": "Luego en semifinales eliminó por penales a Rosario Central en Formosa para jugar la final ante River Plate.",
+    "opciones": ["Vélez Sarsfield (1-0 en Santa Fe)", "Boca Juniors", "Racing Club"],
+    "correcta": 0
+  },
+  {
+    "id": 93,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo boliviano protagonizó junto a Atlético Tucumán la célebre 'Epopeya de Quito' en febrero de 2017 por la Copa Libertadores?",
+    "respuesta_resumida": "Club Deportivo El Nacional de Ecuador (derrotado 1-0 por Atlético Tucumán en los 2.850 metros de altura de Quito el 7 de febrero de 2017 con gol de cabeza de Fernando Zampedri tras llegar sobre la hora en vuelo chárter y jugar con camisetas prestadas de la Selección Sub-20 Argentina).",
+    "respuesta_ampliada": "La 'Epopeya de Quito' recorrió todos los portales deportivos del planeta.",
+    "opciones": ["El Nacional de Ecuador (victoria 1-0 en Quito jugando con camisetas de la Selección Argentina Sub-20)", "Bolívar de Bolivia", "Liga de Quito"],
+    "correcta": 0
+  },
+  {
+    "id": 94,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán en el Monumental José Fierro frente a River Plate en mayo de 2024 por la Liga Profesional?",
+    "respuesta_resumida": "Venció 2 a 1 a River Plate en Tucumán (y anteriormente empates memorables como el 1-1 de marzo de 2020 y victorias históricas como el 2-1 en el Campeonato Nacional de 1973).",
+    "respuesta_ampliada": "En mayo de 2024 Atlético Tucumán superó con autoridad al conjunto millonario en 25 de Mayo y Chile.",
+    "opciones": ["Triunfos memorables en Tucumán ante River Plate en 1973 y en la era moderna", "Nunca le ganó a River Plate", "Perdió siempre por 8-0"],
+    "correcta": 0
+  },
+  {
+    "id": 95,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo colombiano eliminó a Atlético Tucumán en la fase previa de la Copa Libertadores 2020 tras definir por penales en Tucumán?",
+    "respuesta_resumida": "Deportivo Independiente Medellín (DIM; ganó DIM 1-0 en Colombia y Atlético Tucumán ganó 1-0 en Tucumán con gol de Leonardo Heredia antes de caer en los penales, clasificando luego a la Copa Sudamericana 2020).",
+    "respuesta_ampliada": "Previamente Atlético Tucumán había eliminado por penales a The Strongest de Bolivia en una noche vibrante en el Monumental José Fierro.",
+    "opciones": ["Independiente Medellín (por penales tras eliminar a The Strongest)", "Millonarios", "América de Cali"],
+    "correcta": 0
+  },
+  {
+    "id": 96,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué delantero tucumano anotó el gol decisivo en la tanda de penales ante Rosario Central en Formosa para llevar a Atlético Tucumán a la final de la Copa Argentina 2017?",
+    "respuesta_resumida": "Cristian Lucchetti atajó dos penales (a Washington Camacho y Alfonso Parot) y anotó el último penal decisivo para darle el triunfo 3-1 por penales a Atlético Tucumán el 10 de noviembre de 2017.",
+    "respuesta_ampliada": "La actuación de Cristian Lucchetti aquella noche en Formosa fue heroica.",
+    "opciones": ["Cristian Lucchetti atajó dos penales y convirtió el penal decisivo", "Luis Miguel Rodríguez erró cinco penales", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 97,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán frente a Boca Juniors en el Monumental José Fierro el 12 de mayo de 2024 por la Liga Profesional?",
+    "respuesta_resumida": "Venció 1 a 0 a Boca Juniors el 12 de mayo de 2024 en Tucumán con gol de Mateo Coronel en la primera fecha de la Liga Profesional 2024.",
+    "respuesta_ampliada": "Aquella noche en 25 de Mayo y Chile desató una gran celebración decana.",
+    "opciones": ["1 a 0 frente a Boca Juniors en mayo de 2024 con gol de Mateo Coronel", "Derrota 5 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 98,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo santiagueño protagoniza el duelo regional del norte argentino frente a Atlético Tucumán en Primera División?",
+    "respuesta_resumida": "Club Atlético Central Córdoba de Santiago del Estero (con enfrentamientos muy convocantes tanto en el Monumental José Fierro como en Santiago del Estero).",
+    "respuesta_ampliada": "Son los dos representantes principales del noroeste argentino en Primera División.",
+    "opciones": ["Central Córdoba de Santiago del Estero", "Godoy Cruz de Mendoza", "Aldosivi de Mar del Plata"],
+    "correcta": 0
+  },
+  {
+    "id": 99,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué equipo argentino eliminó a Atlético Tucumán en la Copa Sudamericana 2017 tras empatar 2-2 en el global?",
+    "respuesta_resumida": "Club Atlético Independiente (campeón de aquella Copa Sudamericana 2017; Atlético Tucumán ganó 1-0 en Tucumán con gol de Luis Miguel 'Pulga' Rodríguez y cayó 2-0 en Avellaneda tras errar un penal sobre el final).",
+    "respuesta_ampliada": "Aquella serie de octavos de final demostró el gran nivel competitivo del Decano en su debut internacional.",
+    "opciones": ["Independiente (futuro campeón de la Copa Sudamericana 2017)", "Racing Club", "San Lorenzo"],
+    "correcta": 0
+  },
+  {
+    "id": 100,
+    "categoria": "Clásicos y Rivalidades",
+    "pregunta": "¿Qué frase sintetiza la personalidad competitiva de Atlético Tucumán en el fútbol argentino y sudamericano?",
+    "respuesta_resumida": "«El Gigante del Norte: vencedor en Quito, La Paz, La Bombonera y La Ciudadela».",
+    "respuesta_ampliada": "Desde 1902, Atlético Tucumán defiende con orgullo los colores celeste y blanco en cada cancha.",
+    "opciones": ["El Gigante del Norte: vencedor en Quito, La Paz, La Bombonera y La Ciudadela", "Un club exclusivamente amateur", "El club más joven de Escocia"],
+    "correcta": 0
+  },
+{
+    "id": 101,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el máximo ídolo moderno y máximo goleador histórico de Atlético Tucumán en torneos nacionales de AFA con 130 goles oficiales?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (130 goles oficiales en más de 320 partidos en tres ciclos con el Decano).",
+    "respuesta_ampliada": "Oriundo de Simoca (Tucumán), fue goleador y figura de los ascensos de 2009 y 2015, finalista de la Copa Argentina 2017 y emblema de las primeras participaciones del club en la Copa Libertadores.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez", "Guillermo Acosta", "José Alfredo Zelaya"],
+    "correcta": 0
+  },
+  {
+    "id": 102,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Quién es el futbolista con más partidos oficiales disputados en la era nacional de AFA de Atlético Tucumán con más de 370 presencias?",
+    "respuesta_resumida": "Guillermo Gastón 'El Bebe' Acosta.",
+    "respuesta_ampliada": "Oriundo de Banda del Río Salí (Tucumán), Guillermo Acosta es el gran capitán moderno del Decano, símbolo de entrega y protagonista del ascenso de 2015 y los cuartos de final de la Copa Libertadores 2018.",
+    "opciones": ["Guillermo 'El Bebe' Acosta", "Cristian Lucchetti", "Luis Miguel Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 103,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de Atlético Tucumán entre 2012 y 2021 disputando más de 250 partidos oficiales y convirtiéndose en ídolo eterno del Monumental José Fierro?",
+    "respuesta_resumida": "Cristian David 'El Laucha' Lucchetti.",
+    "respuesta_ampliada": "Cristian Lucchetti fue capitán del campeón de la B Nacional 2015, héroe en la semifinal de Copa Argentina 2017 ante Rosario Central y figura en las Copas Libertadores de 2017 y 2018.",
+    "opciones": ["Cristian Lucchetti", "Carlos Lampe", "Lucas Ischuk"],
+    "correcta": 0
+  },
+  {
+    "id": 104,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario defensor central tucumano formado en Atlético Tucumán ganó el Campeonato de Campeones de la República 1959/60 y disputó los Mundiales de Chile 1962 e Inglaterra 1966 con la Selección Argentina?",
+    "respuesta_resumida": "José Rafael 'El Tucumano' Albrecht.",
+    "respuesta_ampliada": "Surgido de las divisiones inferiores decanas, Rafael Albrecht conquistó el primer título nacional oficial de AFA del club en enero de 1960 antes de brillar en San Lorenzo de Almagro y la Selección Nacional.",
+    "opciones": ["José Rafael Albrecht", "Hugo Ginel", "Ricardo Julio Villa"],
+    "correcta": 0
+  },
+  {
+    "id": 105,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor lateral izquierdo e ídolo histórico tucumano fue capitán del Atlético Tucumán campeón nacional de 1960 y olímpico en Roma 1960 con la Selección Argentina?",
+    "respuesta_resumida": "Hugo Ginel (formado íntegramente en Atlético Tucumán, disputó más de 300 partidos en el club siendo considerado uno de los máximos próceres de toda la historia decana).",
+    "respuesta_ampliada": "Hugo Ginel dedicó prácticamente toda su carrera deportiva a defender la camiseta celeste y blanca de Atlético Tucumán.",
+    "opciones": ["Hugo Ginel", "Rafael Albrecht", "Martín Canseco"],
+    "correcta": 0
+  },
+  {
+    "id": 106,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero argentino anotó 20 goles oficiales en Atlético Tucumán entre 2016 y 2017, incluido el histórico gol de cabeza en la 'Epopeya de Quito'?",
+    "respuesta_resumida": "Fernando Matías 'El Toro' Zampedri.",
+    "respuesta_ampliada": "Fernando Zampedri anotó 5 goles internacionales en la Copa Libertadores 2017 antes de convertirse en goleador histórico en Chile.",
+    "opciones": ["Fernando Zampedri", "Javier Toledo", "Cristian Menéndez"],
+    "correcta": 0
+  },
+  {
+    "id": 107,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero salteño apodado 'El Cachi' anotó 52 goles oficiales en Atlético Tucumán en los años 90 siendo el máximo artillero decano de esa década?",
+    "respuesta_resumida": "José Alfredo 'El Cachi' Zelaya.",
+    "respuesta_ampliada": "José Alfredo Zelaya fue ídolo indiscutido del Monumental José Fierro entre 1994 y 1997 antes de pasar a Talleres de Córdoba.",
+    "opciones": ["José Alfredo Zelaya", "Juan Pablo Pereyra", "Luis Miguel Rodríguez"],
+    "correcta": 0
+  },
+  {
+    "id": 108,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero tucumano formado en el club anotó más de 30 goles oficiales en Atlético Tucumán en dos ciclos (2018-2020 y 2025), incluido un gol decisivo ante Atlético Nacional en Copa Libertadores?",
+    "respuesta_resumida": "Leandro Nicolás 'El Loco' Díaz.",
+    "respuesta_ampliada": "Formado en las inferiores decanas, Leandro Díaz formó una dupla ofensiva temible junto a Luis Miguel 'Pulga' Rodríguez y Javier Toledo.",
+    "opciones": ["Leandro Díaz", "Mateo Coronel", "Augusto Lotti"],
+    "correcta": 0
+  },
+  {
+    "id": 109,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central argentino brilló en Atlético Tucumán entre 2016 y 2019 disputando más de 115 partidos oficiales antes de ser multicampeón en Colón y River Plate?",
+    "respuesta_resumida": "Rodrigo Germán Aliendro.",
+    "respuesta_ampliada": "Rodrigo Aliendro fue motor futbolístico del equipo finalista de Copa Argentina 2017 y cuartofinalista de Copa Libertadores 2018.",
+    "opciones": ["Rodrigo Aliendro", "Guillermo Acosta", "Joaquín Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 110,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista tucumano apodado 'El Loco' disputó más de 250 partidos oficiales en Atlético Tucumán siendo figura de los ascensos de 2008 y 2009?",
+    "respuesta_resumida": "César Augusto Montiglio (oriundo de Yerba Buena, Tucumán, disputó más de 250 encuentros oficiales con el Decano).",
+    "respuesta_ampliada": "César Montiglio fue símbolo de entrega por la banda derecha durante una década.",
+    "opciones": ["César Montiglio", "David Barbona", "Ramiro Carrera"],
+    "correcta": 0
+  },
+  {
+    "id": 111,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino formado en Chacarita Juniors y consolidado en Atlético Tucumán anotó 35 goles oficiales entre 2014 y 2017 siendo figura del ascenso de 2015?",
+    "respuesta_resumida": "Cristian Matías 'El Polaco' Menéndez (regresó luego al club en 2021-2023 alcanzando los 40 goles oficiales con la camiseta decana).",
+    "respuesta_ampliada": "Cristian Menéndez es uno de los delanteros más queridos por la hinchada tucumana en el siglo XXI.",
+    "opciones": ["Cristian 'El Polaco' Menéndez", "Juan Pablo Pereyra", "Javier Toledo"],
+    "correcta": 0
+  },
+  {
+    "id": 112,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero santafesino apodado 'El Flaco' anotó 19 goles en la campaña campeona de la Primera B Nacional 2008/09 formando una dupla letal junto a Luis Miguel 'Pulga' Rodríguez?",
+    "respuesta_resumida": "Juan Pablo Pereyra.",
+    "respuesta_ampliada": "Entre Juan Pablo Pereyra (19 goles) y Luis Miguel Rodríguez (20 goles) marcaron 39 tantos en aquella temporada histórica.",
+    "opciones": ["Juan Pablo Pereyra", "Fernando Zampedri", "Mateo Coronel"],
+    "correcta": 0
+  },
+  {
+    "id": 113,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué defensor central y capitán fue baluarte de la defensa de Atlético Tucumán en el título de 2015, la final de Copa Argentina 2017 y los cuartos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "Bruno Bianchi (disputó más de 220 partidos oficiales en Atlético Tucumán en dos ciclos).",
+    "respuesta_ampliada": "Bruno Bianchi formó duplas centrales inolvidables junto a Franco Sbuttoni, Ignacio Canuto y Jonathan Cabral.",
+    "opciones": ["Bruno Bianchi", "Rafael Albrecht", "Hugo Ginel"],
+    "correcta": 0
+  },
+  {
+    "id": 114,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista ofensivo surgido de Nueva Chicago brilló en Atlético Tucumán entre 2016 y 2019 anotando goles decisivos en Copa Argentina y Copa Libertadores?",
+    "respuesta_resumida": "David Matías Barbona.",
+    "respuesta_ampliada": "David Barbona fue pieza clave de la generación dorada dirigida por Ricardo Zielinski.",
+    "opciones": ["David Barbona", "Joaquín Pereyra", "Gervasio Núñez"],
+    "correcta": 0
+  },
+  {
+    "id": 115,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista zurdo fue figura creativa del Atlético Tucumán puntero de la Liga Profesional 2022 antes de ser transferido a la MLS estadounidense?",
+    "respuesta_resumida": "Joaquín Pereyra (acompañado por Ramiro Carrera, goleador del equipo en 2022 con 13 tantos).",
+    "respuesta_ampliada": "Joaquín Pereyra y Ramiro Carrera lideraron el juego ofensivo del equipo de Lucas Pusineri en 2022.",
+    "opciones": ["Joaquín Pereyra y Ramiro Carrera", "Rodrigo Aliendro", "César Montiglio"],
+    "correcta": 0
+  },
+  {
+    "id": 116,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué legendario mediocampista y delantero tucumano fue el máximo goleador histórico de Atlético Tucumán contando toda la era de la Liga Tucumana con más de 200 goles?",
+    "respuesta_resumida": "Santiago 'El Tero' Michal y Martín Canseco (goleador y figura del Campeonato de Campeones de 1960, autor del gol en la final disputada en Tres Arroyos).",
+    "respuesta_ampliada": "Martín Canseco es una de las máximas glorias históricas del fútbol tucumano.",
+    "opciones": ["Martín Canseco y Santiago Michal", "Luis Miguel Rodríguez", "José Alfredo Zelaya"],
+    "correcta": 0
+  },
+  {
+    "id": 117,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero argentino anotó goles decisivos en Atlético Tucumán entre 2018 y 2021, incluido el gol del empate 1-1 ante River Plate en la última fecha de la Superliga 2019/20?",
+    "respuesta_resumida": "Javier Marcelo Toledo.",
+    "respuesta_ampliada": "Javier Toledo anotó 25 goles oficiales en Atlético Tucumán siendo referente ofensivo del ciclo de Zielinski.",
+    "opciones": ["Javier Toledo", "Fernando Zampedri", "Cristian Menéndez"],
+    "correcta": 0
+  },
+  {
+    "id": 118,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero argentino anotó el gol desde 70,2 metros ante Barracas Central en 2022 y el gol del triunfo 1-0 frente a Boca Juniors en mayo de 2024?",
+    "respuesta_resumida": "Mateo Coronel (junto a Augusto Lotti, delantero que anotó 21 goles oficiales en el Decano entre 2019 y 2022).",
+    "respuesta_ampliada": "Mateo Coronel es una de las principales figuras ofensivas de Atlético Tucumán en la década de 2020.",
+    "opciones": ["Mateo Coronel y Augusto Lotti", "Luis Miguel Rodríguez", "Juan Pablo Pereyra"],
+    "correcta": 0
+  },
+  {
+    "id": 119,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero tucumano formado en el club defendió el arco de Atlético Tucumán en los ascensos de 2008 y 2009 antes de la llegada de Cristian Lucchetti?",
+    "respuesta_resumida": "Lucas Ischuk (heroico en el ascenso al Nacional B de 2008 y campeón de la B Nacional 2008/09).",
+    "respuesta_ampliada": "Lucas Ischuk es muy recordado por la hinchada decana por su protagonismo en los dos ascensos consecutivos de 2008 y 2009.",
+    "opciones": ["Lucas Ischuk", "Cristian Lucchetti", "Carlos Lampe"],
+    "correcta": 0
+  },
+  {
+    "id": 120,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero tucumano fue la gran figura goleadora del equipo semifinalista del Campeonato Nacional de 1979?",
+    "respuesta_resumida": "Juan Francisco 'Kiko' Castro (junto a Víctor Palomba y Luis Barrientos).",
+    "respuesta_ampliada": "Aquel equipo de 1979 alcanzó las semifinales nacionales eliminando a Instituto de Córdoba.",
+    "opciones": ["Juan Francisco Castro y Víctor Palomba", "Luis Miguel Rodríguez", "Martín Canseco"],
+    "correcta": 0
+  },
+  {
+    "id": 121,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué mediocampista central surgido de Boca Juniors brilló en Atlético Tucumán entre 2015 y 2018 siendo pieza clave del ascenso y de la Copa Libertadores?",
+    "respuesta_resumida": "Nery Leyes (acompañado por Guillermo Acosta y Rodrigo Aliendro en el mediocampo).",
+    "respuesta_ampliada": "Nery Leyes fue el eje de equilibrio del mediocampo dirigido por Juan Manuel Azconzábal y Pablo Lavallén.",
+    "opciones": ["Nery Leyes", "Fernando Gago", "Leandro Paredes"],
+    "correcta": 0
+  },
+  {
+    "id": 122,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero titular de la Selección Nacional de Bolivia defendió el arco de Atlético Tucumán en 2022 siendo figura del equipo puntero de la Liga Profesional?",
+    "respuesta_resumida": "Carlos Emilio Lampe (mantuvo múltiples vallas invictas durante la racha de 13 fechas como líder del campeonato en 2022).",
+    "respuesta_ampliada": "Carlos Lampe dejó un gran recuerdo en el Monumental José Fierro por su jerarquía internacional.",
+    "opciones": ["Carlos Lampe", "Cristian Lucchetti", "Tomás Marchiori"],
+    "correcta": 0
+  },
+  {
+    "id": 123,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué arquero argentino defendió el arco de Atlético Tucumán entre 2020 y 2023 antes de ser transferido a Vélez Sarsfield?",
+    "respuesta_resumida": "Tomás Marchiori (junto a Tomás Durso en 2024).",
+    "respuesta_ampliada": "Tomás Marchiori tuvo actuaciones destacadas en Tucumán antes de dar el salto a Liniers.",
+    "opciones": ["Tomás Marchiori", "Emiliano Martínez", "Franco Armani"],
+    "correcta": 0
+  },
+  {
+    "id": 124,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué extremo derecho argentino brilló en Atlético Tucumán en 2015 y 2016 anotando goles inolvidables como el del triunfo 2-1 ante Boca Juniors en La Bombonera?",
+    "respuesta_resumida": "Leandro 'El Loco' González.",
+    "respuesta_ampliada": "Leandro González fue figura del campeón de la B Nacional 2015 y autor de goles clave en Primera División y Copa Libertadores.",
+    "opciones": ["Leandro González", "Mateo Coronel", "Ramiro Carrera"],
+    "correcta": 0
+  },
+  {
+    "id": 125,
+    "categoria": "Leyendas e Ídolos",
+    "pregunta": "¿Qué delantero centrodelantero formado en el club fue goleador de Atlético Tucumán en 2023-2024 antes de jugar en Primera División?",
+    "respuesta_resumida": "Marcelo Estigarribia (delantero entrerriano que anotó goles clave en 2023-2024) e Ignacio Maestro Puch (delantero tucumano formado íntegramente en Atlético Tucumán, mundialista Sub-20 en 2023).",
+    "respuesta_ampliada": "Ignacio Maestro Puch surgió del Complejo José Salmoiraghi y representó al club en el Mundial Sub-20 de 2023.",
+    "opciones": ["Ignacio Maestro Puch y Marcelo Estigarribia", "Fernando Zampedri", "Juan Pablo Pereyra"],
+    "correcta": 0
+  },
+{
+    "id": 151,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En qué año disputó Atlético Tucumán por primera vez en su historia un torneo internacional oficial organizado por la CONMEBOL?",
+    "respuesta_resumida": "En 2017 (Copa Libertadores de América 2017, convirtiéndose en el primer club de Tucumán y de todo el noroeste argentino en disputar el máximo certamen continental).",
+    "respuesta_ampliada": "Debutó el 31 de enero de 2017 en el Estadio Monumental José Fierro empatando 2 a 2 frente a El Nacional de Ecuador (goles de Fernando Zampedri y David Barbona) antes de protagonizar la célebre victoria 1-0 en Quito una semana después.",
+    "opciones": ["2017 (primer club del noroeste argentino en jugar la Copa Libertadores)", "1973", "2009"],
+    "correcta": 0
+  },
+  {
+    "id": 152,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué instancia máxima alcanzó Atlético Tucumán en la Copa Libertadores de América?",
+    "respuesta_resumida": "Cuartos de final en la Copa Libertadores 2018 (ubicándose entre los ocho mejores equipos de América tras eliminar a Atlético Nacional de Medellín en octavos de final y caer ante el campeón vigente Grêmio de Porto Alegre).",
+    "respuesta_ampliada": "Es la mejor participación histórica de cualquier club del noroeste argentino en la Copa Libertadores.",
+    "opciones": ["Cuartos de final en la Copa Libertadores 2018", "Campeón en 1960", "Subcampeón en 2017"],
+    "correcta": 0
+  },
+  {
+    "id": 153,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Libertadores de América ha participado Atlético Tucumán?",
+    "respuesta_resumida": "En 3 ediciones (2017, 2018 y 2020).",
+    "respuesta_ampliada": "En 2017 superó dos fases previas para jugar la fase de grupos, en 2018 alcanzó los cuartos de final y en 2020 disputó las fases previas eliminando a The Strongest de Bolivia.",
+    "opciones": ["3 ediciones (2017, 2018 y 2020)", "1 sola edición", "18 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 154,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿En cuántas ediciones de la Copa Sudamericana ha participado Atlético Tucumán?",
+    "respuesta_resumida": "En 2 ediciones (2017 y 2020, alcanzando en ambas los dieciseisavos/octavos de final tras transferir desde la Copa Libertadores).",
+    "respuesta_ampliada": "En 2017 eliminó a Oriente Petrolero de Bolivia (3-2 en Santa Cruz de la Sierra y 3-0 en Tucumán) antes de enfrentar a Independiente.",
+    "opciones": ["2 ediciones (2017 y 2020)", "Ninguna edición", "14 ediciones"],
+    "correcta": 0
+  },
+  {
+    "id": 155,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué futbolista anotó el primer gol oficial de la historia de Atlético Tucumán en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "Fernando Matías 'El Toro' Zampedri (el 31 de enero de 2017 a los 2 minutos del primer tiempo frente a El Nacional de Ecuador en el Estadio Monumental José Fierro).",
+    "respuesta_ampliada": "Siete días después Fernando Zampedri anotó también el gol histórico del triunfo 1-0 en Quito.",
+    "opciones": ["Fernando Zampedri", "Luis Miguel 'Pulga' Rodríguez", "Guillermo Acosta"],
+    "correcta": 0
+  },
+  {
+    "id": 156,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Quién es el máximo goleador histórico de Atlético Tucumán en competiciones internacionales oficiales de CONMEBOL con 7 goles?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (7 goles internacionales oficiales en Copa Libertadores y Copa Sudamericana entre 2017 y 2018, seguido por Fernando Zampedri con 5 tantos).",
+    "respuesta_ampliada": "Luis Miguel Rodríguez anotó además un triplete histórico ante Oriente Petrolero en la Copa Sudamericana 2017.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez (7 goles internacionales)", "Guillermo Acosta (12 goles)", "Cristian Menéndez (10 goles)"],
+    "correcta": 0
+  },
+  {
+    "id": 157,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cuál es la mayor goleada oficial de Atlético Tucumán en competiciones internacionales de CONMEBOL?",
+    "respuesta_resumida": "3 a 0 frente a Oriente Petrolero de Bolivia (en la Copa Sudamericana 2017 en Tucumán con triplete de Luis Miguel 'Pulga' Rodríguez) y 3 a 0 frente a The Strongest de Bolivia (en la Copa Libertadores 2018 en Tucumán).",
+    "respuesta_ampliada": "Ambas victorias por 3-0 desataron fiestas memorables en el Monumental José Fierro.",
+    "opciones": ["3 a 0 frente a Oriente Petrolero (2017) y 3 a 0 frente a The Strongest (2018)", "8 a 0 frente a Real Madrid", "7 a 0 frente a Bayern Múnich"],
+    "correcta": 0
+  },
+  {
+    "id": 158,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo se originó la célebre 'Epopeya de Quito' protagonizada por Atlético Tucumán el 7 de febrero de 2017?",
+    "respuesta_resumida": "Por un problema administrativo con el vuelo chárter desde Guayaquil hacia Quito, el plantel llegó al Estadio Olímpico Atahualpa apenas minutos antes del inicio del partido sin su utilería oficial; pidió prestadas las camisetas y botines de la Selección Argentina Sub-20 que disputaba el Sudamericano en Quito y venció 1-0 a El Nacional con gol de Fernando Zampedri.",
+    "respuesta_ampliada": "Aquella gesta jugando con la camiseta de la Selección Argentina en los 2.850 metros de altura de Quito dio la vuelta al mundo.",
+    "opciones": ["Llegó sobre la hora a Quito y venció 1-0 a El Nacional jugando con camisetas prestadas de la Selección Sub-20", "El partido se jugó en la nieve de Alaska", "Perdió 7-0 por no presentarse"],
+    "correcta": 0
+  },
+  {
+    "id": 159,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿A qué equipo colombiano eliminó Atlético Tucumán en la tercera fase previa de la Copa Libertadores 2017 para ingresar por primera vez a la fase de grupos?",
+    "respuesta_resumida": "Junior de Barranquilla (cayó 1-0 en Colombia y ganó 3-1 en un Monumental José Fierro colmado el 23 de febrero de 2017 con goles de Rodrigo Aliendro, Cristian Menéndez y Fernando Zampedri).",
+    "respuesta_ampliada": "Aquella noche fue el ingreso histórico del Decano a la fase de grupos de la Copa Libertadores.",
+    "opciones": ["Junior de Barranquilla (3-1 en Tucumán)", "Millonarios", "Independiente Santa Fe"],
+    "correcta": 0
+  },
+  {
+    "id": 160,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gigante colombiano fue eliminado por Atlético Tucumán en los octavos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "Atlético Nacional de Medellín (bicampeón de América; ganó Atlético Tucumán 2-0 en Tucumán el 9 de agosto de 2018 con goles de Leandro Díaz y Guillermo Acosta y resistió 1-0 en Medellín el 28 de agosto, global 2-1).",
+    "respuesta_ampliada": "Con esa clasificación Atlético Tucumán se metió entre los ocho mejores equipos de América.",
+    "opciones": ["Atlético Nacional de Medellín (global 2-1)", "América de Cali", "Deportivo Cali"],
+    "correcta": 0
+  },
+  {
+    "id": 161,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué notable victoria logró Atlético Tucumán en la altura de La Paz (Bolivia) en abril de 2018 por la Copa Libertadores?",
+    "respuesta_resumida": "Venció 2 a 1 como visitante a The Strongest en el Estadio Hernando Siles de La Paz (a 3.640 metros sobre el nivel del mar) el 18 de abril de 2018 con goles de Nicolás Romat y Javier Toledo.",
+    "respuesta_ampliada": "Apenas una semana después volvió a vencer a The Strongest por 3-0 en Tucumán.",
+    "opciones": ["2 a 1 ante The Strongest en los 3.640 metros de altura de La Paz", "Perdió 6 a 0", "Empate 0 a 0"],
+    "correcta": 0
+  },
+  {
+    "id": 162,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo uruguayo compartió grupo con Atlético Tucumán tanto en la Copa Libertadores 2017 como en la Copa Libertadores 2018?",
+    "respuesta_resumida": "Club Atlético Peñarol de Montevideo (derrotado 2-1 en Tucumán en 2017 y 1-0 en Tucumán en 2018 con gol de Leandro Díaz).",
+    "respuesta_ampliada": "El triunfo 1-0 ante Peñarol el 2 de mayo de 2018 selló la clasificación decana a los octavos de final de la Copa Libertadores.",
+    "opciones": ["Peñarol de Montevideo", "Nacional", "Defensor Sporting"],
+    "correcta": 0
+  },
+  {
+    "id": 163,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gigante brasileño compartió grupo con Atlético Tucumán en la Copa Libertadores 2017 enfrentándolo en el Allianz Parque de São Paulo?",
+    "respuesta_resumida": "Sociedade Esportiva Palmeiras (empataron 1 a 1 en Tucumán el 8 de marzo de 2017 en el debut histórico en fase de grupos con gol de Fernando Zampedri).",
+    "respuesta_ampliada": "También integró aquel grupo el Club Jorge Wilstermann de Bolivia (vencido 2-1 en Tucumán).",
+    "opciones": ["Palmeiras de Brasil y Jorge Wilstermann de Bolivia", "Flamengo", "Santos FC"],
+    "correcta": 0
+  },
+  {
+    "id": 164,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero de Atlético Tucumán anotó un triplete internacional en la Copa Sudamericana 2017 frente a Oriente Petrolero de Bolivia?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez (anotó los tres goles del triunfo 3-0 en el Estadio Monumental José Fierro el 1 de agosto de 2017).",
+    "respuesta_ampliada": "Luis Miguel Rodríguez es el único jugador en la historia del club en marcar un hat-trick en un partido internacional oficial de CONMEBOL.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez (3 goles)", "Fernando Zampedri", "Leandro Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 165,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo paraguayo compartió grupo con Atlético Tucumán en la Copa Libertadores 2018?",
+    "respuesta_resumida": "Club Libertad de Paraguay (junto a Peñarol de Uruguay y The Strongest de Bolivia).",
+    "respuesta_ampliada": "Atlético Tucumán finalizó segundo en su grupo con 10 puntos tras empatar 0-0 en Asunción frente a Libertad en la última fecha.",
+    "opciones": ["Club Libertad de Paraguay", "Olimpia", "Cerro Porteño"],
+    "correcta": 0
+  },
+  {
+    "id": 166,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué arquero defendió el arco de Atlético Tucumán en todas sus participaciones históricas en la Copa Libertadores (2017, 2018 y 2020)?",
+    "respuesta_resumida": "Cristian David 'El Laucha' Lucchetti (titular en los encuentros decisivos en Quito, La Paz, Medellín, Porto Alegre y Tucumán, junto a Augusto Batalla en algunos partidos de 2018).",
+    "respuesta_ampliada": "Cristian Lucchetti atajó además dos penales decisivos en la tanda frente a The Strongest en la Copa Libertadores 2020.",
+    "opciones": ["Cristian Lucchetti", "Carlos Lampe", "Tomás Marchiori"],
+    "correcta": 0
+  },
+  {
+    "id": 167,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Cómo eliminó Atlético Tucumán a The Strongest de Bolivia en la fase previa de la Copa Libertadores 2020?",
+    "respuesta_resumida": "Tras perder 2-0 en La Paz, Atlético Tucumán ganó 2-0 en el Estadio Monumental José Fierro el 12 de febrero de 2020 (goles de Leonardo Heredia y Javier Toledo) y ganó 6-5 en una dramática definición por penales con dos atajadas de Cristian Lucchetti.",
+    "respuesta_ampliada": "Aquella noche fue otra celebración épica en el Monumental José Fierro.",
+    "opciones": ["Remontó un 0-2 ganando 2-0 en Tucumán y 6-5 por penales", "Ganó por sorteo", "Perdió 5-0"],
+    "correcta": 0
+  },
+  {
+    "id": 168,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué equipo argentino eliminó a Atlético Tucumán en la Copa Sudamericana 2020?",
+    "respuesta_resumida": "Club Atlético Independiente (ganó Independiente 1-0 en Avellaneda y empataron 1-1 en Tucumán en noviembre de 2020 con gol de Leonardo Heredia).",
+    "respuesta_ampliada": "Fue la segunda vez que ambos clubes se cruzaron en la Copa Sudamericana tras 2017.",
+    "opciones": ["Independiente", "Boca Juniors", "River Plate"],
+    "correcta": 0
+  },
+  {
+    "id": 169,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué gigante brasileño eliminó a Atlético Tucumán en los cuartos de final de la Copa Libertadores 2018?",
+    "respuesta_resumida": "Grêmio Foot-Ball Porto Alegrense (campeón vigente de América; ganó Grêmio 2-0 en Tucumán y 4-0 en Porto Alegre).",
+    "respuesta_ampliada": "Llegar a cuartos de final de la Copa Libertadores en su segunda participación continental fue un hito histórico para todo el norte argentino.",
+    "opciones": ["Grêmio de Porto Alegre", "Flamengo", "Corinthians"],
+    "correcta": 0
+  },
+  {
+    "id": 170,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué camiseta utilizó Atlético Tucumán en la noche histórica del 7 de febrero de 2017 en Quito frente a El Nacional?",
+    "respuesta_resumida": "La camiseta oficial albiceleste de la Selección Argentina Sub-20 (con el escudo de la AFA en el pecho, prestada de urgencia por la delegación juvenil argentina que estaba concentrada en Quito disputando el Sudamericano Sub-20).",
+    "respuesta_ampliada": "El delantero Fernando Zampedri jugó incluso con la camiseta número 9 de Lautaro Martínez.",
+    "opciones": ["La camiseta oficial de la Selección Argentina Sub-20 con el escudo de la AFA", "Camisetas verdes de rugby", "Jugaron sin camiseta"],
+    "correcta": 0
+  },
+  {
+    "id": 171,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero boliviano enfrentó Atlético Tucumán en Santa Cruz de la Sierra en julio de 2017 logrando su primera victoria oficial fuera de Argentina en Copa Sudamericana?",
+    "respuesta_resumida": "Club Deportivo Oriente Petrolero (victoria 3-2 de Atlético Tucumán en Bolivia el 11 de julio de 2017 con goles de Luis Miguel Rodríguez, Bruno Bianchi y Fernando Zampedri).",
+    "respuesta_ampliada": "Luego completó la serie ganando 3-0 en Tucumán (global 6-2).",
+    "opciones": ["Oriente Petrolero de Bolivia (3-2 en Santa Cruz y 3-0 en Tucumán)", "Bolívar", "Blooming"],
+    "correcta": 0
+  },
+  {
+    "id": 172,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué distinción internacional única ostenta Atlético Tucumán en todo el noroeste argentino (Tucumán, Salta, Jujuy, Santiago del Estero, Catamarca y La Rioja)?",
+    "respuesta_resumida": "Es el único club de todo el noroeste argentino que disputó la Copa Libertadores de América (3 ediciones) y alcanzó los cuartos de final del máximo certamen continental.",
+    "respuesta_ampliada": "Su participación internacional puso al fútbol del norte argentino en las primeras planas de América.",
+    "opciones": ["Único club del noroeste argentino en disputar la Copa Libertadores y alcanzar cuartos de final", "Ganó 10 Champions League", "Disputó la final de la Eurocopa"],
+    "correcta": 0
+  },
+  {
+    "id": 173,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero tucumano anotó el gol del triunfo 1-0 frente a Peñarol en Tucumán el 2 de mayo de 2018 que clasificó al equipo a octavos de final de Copa Libertadores?",
+    "respuesta_resumida": "Leandro Nicolás 'El Loco' Díaz (a los 58 minutos del segundo tiempo en el Estadio Monumental José Fierro).",
+    "respuesta_ampliada": "Aquella noche todo San Miguel de Tucumán celebró el pase histórico a los octavos de final.",
+    "opciones": ["Leandro Díaz", "Luis Miguel Rodríguez", "Javier Toledo"],
+    "correcta": 0
+  },
+  {
+    "id": 174,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué delantero argentino anotó goles decisivos en las dos remontadas de fases previas de Copa Libertadores en Tucumán (2017 ante Junior y 2020 ante The Strongest)?",
+    "respuesta_resumida": "Rodrigo Aliendro, Fernando Zampedri y Cristian Menéndez (en 2017 ante Junior) y Leonardo Heredia y Javier Toledo (en 2020 ante The Strongest).",
+    "respuesta_ampliada": "El Estadio Monumental José Fierro demostró ser un escenario intimidante en las noches coperas.",
+    "opciones": ["Fernando Zampedri, Cristian Menéndez, Leonardo Heredia y Javier Toledo", "Lionel Messi", "Diego Maradona"],
+    "correcta": 0
+  },
+  {
+    "id": 175,
+    "categoria": "Torneos Internacionales",
+    "pregunta": "¿Qué frase resume la epopeya internacional de Atlético Tucumán?",
+    "respuesta_resumida": "«Los Gigantes del Norte: héroes en Quito con la celeste y blanca, vencedores en La Paz y cuartofinalistas de América».",
+    "respuesta_ampliada": "Una página de mística y coraje única en la historia de la Copa Libertadores.",
+    "opciones": ["Los Gigantes del Norte: héroes en Quito, vencedores en La Paz y cuartofinalistas de América", "Nunca jugó fuera de Tucumán", "Disputó la final del Mundial de Cricket"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Atlético Tucumán y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Decano» y «Los Gigantes del Norte».",
+    "respuesta_ampliada": "El apodo 'El Decano' nació por ser la institución futbolística más antigua de Tucumán y de todo el noroeste argentino (fundado el 27 de septiembre de 1902), mientras que 'Los Gigantes del Norte' refleja su convocatoria multitudinaria.",
+    "opciones": ["El Decano y Los Gigantes del Norte", "El Taladro y Albiverdes", "Los Sabaleros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético Tucumán?",
+    "respuesta_resumida": "«La Inimitable» (y el pueblo decano).",
+    "respuesta_ampliada": "Ocupa tradicionalmente la Tribuna Popular Sur 'Julio Reartez' (cabecera de calle Chile) del Estadio Monumental Presidente José Fierro y protagonizó caravanas históricas por toda Sudamérica.",
+    "opciones": ["La Inimitable", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué primicia histórica nacional ostenta la camiseta de Atlético Tucumán desde el 9 de julio de 1903?",
+    "respuesta_resumida": "Fue el primer club de toda la República Argentina en vestir oficialmente una camiseta a bastones verticales celestes y blancos (estrenada el 9 de julio de 1903 en homenaje al Día de la Independencia proclamado en Tucumán en 1816).",
+    "respuesta_ampliada": "Este hito fundacional une directamente los colores del Decano con la historia patriótica de San Miguel de Tucumán.",
+    "opciones": ["Primer club de Argentina en vestir camiseta a bastones verticales celestes y blancos (9 de julio de 1903)", "Primer club en jugar con camiseta verde fluorescente", "Primer club en usar pantalón de cuero"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la convocatoria y el fervor popular de Atlético Tucumán en el norte argentino?",
+    "respuesta_resumida": "«Atlético es Tucumán: pasión celeste y blanca que late en todo el norte argentino».",
+    "respuesta_ampliada": "Su convocatoria llena el Estadio Monumental Presidente José Fierro en cada jornada.",
+    "opciones": ["Atlético es Tucumán: pasión celeste y blanca que late en todo el norte", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocidas personalidades de la cultura, la música y el arte tucumano son hinchas fanáticos de Atlético Tucumán?",
+    "respuesta_resumida": "El recordado folclorista tucumano Juan Quintero / referentes de la música popular tucumana, el actor tucumano Miguel Martín ('El Oficial Gordillo', reconocido humorista e hincha confeso del Decano) y el periodista deportivo tucumano César Tapia.",
+    "respuesta_ampliada": "El humorista Miguel Martín ('El Oficial Gordillo') llevó el orgullo decano a los principales teatros de todo el país.",
+    "opciones": ["El humorista Miguel Martín ('El Oficial Gordillo') y referentes de la cultura tucumana", "Frank Sinatra", "Al Pacino"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto céntrico de San Miguel de Tucumán es el epicentro tradicional de los festejos de los hinchas de Atlético Tucumán?",
+    "respuesta_resumida": "La Plaza Independencia (frente a la Casa de Gobierno de Tucumán, en calle 25 de Mayo y San Martín) y la esquina de 25 de Mayo y Chile frente al estadio.",
+    "respuesta_ampliada": "En cada ascenso, triunfo clásico o gesta copera, miles de hinchas decanos copan la Plaza Independencia tucumana.",
+    "opciones": ["Plaza Independencia de San Miguel de Tucumán y 25 de Mayo y Chile", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de Atlético Tucumán?",
+    "respuesta_resumida": "El 27 de septiembre.",
+    "respuesta_ampliada": "Cada 26 de septiembre por la noche se realiza la tradicional Vigilia Decana en calle 25 de Mayo 1351 esperando el 27 de septiembre con fuegos artificiales y música.",
+    "opciones": ["27 de septiembre (Vigilia Decana)", "21 de mayo", "8 de noviembre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Atlético Tucumán como el 'Día del Hincha Decano'?",
+    "respuesta_resumida": "El 7 de febrero (en conmemoración de la histórica 'Epopeya de Quito' del 7 de febrero de 2017 cuando el equipo venció 1-0 a El Nacional jugando con las camisetas de la Selección Argentina).",
+    "respuesta_ampliada": "También se recuerda con enorme emoción el 8 de noviembre (ascenso campeón de 2015).",
+    "opciones": ["7 de febrero (conmemoración de la Epopeya de Quito de 2017)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Atlético Tucumán?",
+    "respuesta_resumida": "Camiseta azul marino oscuro con detalles celestes y blancos (o camiseta blanca con franjas celestes).",
+    "respuesta_ampliada": "Además en 2017 presentó ediciones especiales conmemorativas en homenaje a la camiseta de la Selección Argentina utilizada en Quito.",
+    "opciones": ["Camiseta azul marino con detalles celestes y blancos o blanca con vivos celestes", "Camiseta verde y naranja a cuadros", "Camiseta amarilla fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Atlético Tucumán?",
+    "respuesta_resumida": "Un escudo clásico a bastones verticales celestes y blancos con las iniciales entrelazadas 'C.A.T.' en el centro y coronado por estrellas doradas que representan sus conquistas oficiales (incluyendo el Campeonato de Campeones de la República Argentina 1959/60).",
+    "respuesta_ampliada": "Los bastones celestes y blancos identifican a la institución desde 1903.",
+    "opciones": ["Escudo a bastones verticales celestes y blancos con siglas C.A.T. y estrellas doradas", "Un círculo rojo con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Atlético Tucumán con el máximo ídolo moderno Luis Miguel 'El Pulga' Rodríguez?",
+    "respuesta_resumida": "El número 7 (dorsal histórico con el que anotó 130 goles oficiales y lideró los ascensos de 2009 y 2015).",
+    "respuesta_ampliada": "La camiseta número 7 de 'El Pulga' Rodríguez es la más vendida y venerada por todas las generaciones decanas.",
+    "opciones": ["El número 7", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó el capitán moderno Guillermo 'El Bebe' Acosta en sus más de 370 partidos oficiales en el club?",
+    "respuesta_resumida": "El número 8.",
+    "respuesta_ampliada": "Guillermo Acosta es el jugador con mayor cantidad de presencias oficiales en la era nacional de AFA del club.",
+    "opciones": ["El número 8", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Atlético Tucumán suena en cada partido en el Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "«Decano, mi buen amigo, esta campaña volveremos a estar contigo...» / «Soy del Decano, soy de Tucumán, esta hinchada loca nunca te va a abandonar...».",
+    "respuesta_ampliada": "El aliento en 25 de Mayo y Chile es uno de los más fervorosos del fútbol argentino.",
+    "opciones": ["Decano, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte federado además del fútbol tiene gran historia y tradición en Atlético Tucumán?",
+    "respuesta_resumida": "El básquetbol (cuna del histórico Dionisio Muruaga, múltiple campeón provincial y participante en torneos nacionales), el vóley, el futsal, el hockey sobre césped, el tenis y el boxeo.",
+    "respuesta_ampliada": "El Estadio Cubierto Dionisio Muruaga en calle 25 de Mayo alberga las principales competencias cubiertas del club.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey sobre césped y tenis", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Atlético Tucumán?",
+    "respuesta_resumida": "El Decano / El Gigante del Norte (un personaje histórico con camiseta celeste y blanca a bastones).",
+    "respuesta_ampliada": "Representa la antigüedad fundacional de 1902 y la grandeza popular en el norte argentino.",
+    "opciones": ["El Decano / El Gigante del Norte", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Atlético Tucumán en la provincia de Tucumán?",
+    "respuesta_resumida": "Más de 25.000 socios activos al día entre sus actividades futbolísticas, polideportivas y sociales.",
+    "respuesta_ampliada": "Es una de las instituciones con mayor masa societaria de todo el norte argentino.",
+    "opciones": ["Más de 25.000 socios activos", "Unos 1.500 socios", "Más de 300.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué histórica caravana protagonizaron los hinchas de Atlético Tucumán en diciembre de 2017 hacia Mendoza?",
+    "respuesta_resumida": "Más de 25.000 hinchas tucumanos recorrieron más de 1.100 kilómetros por ruta hasta el Estadio Malvinas Argentinas de Mendoza para acompañar al equipo en la final de la Copa Argentina 2017 ante River Plate.",
+    "respuesta_ampliada": "Fue una de las movilizaciones terrestres más multitudinarias de un club del interior argentino.",
+    "opciones": ["Más de 25.000 hinchas recorrieron 1.100 km hasta Mendoza para la final de Copa Argentina 2017", "Viajaron en globo aerostático", "Nadie asistió a la final"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué localidad tucumana es la tierra natal del máximo ídolo moderno Luis Miguel 'El Pulga' Rodríguez, donde el club y la ciudad realizaron homenajes especiales?",
+    "respuesta_resumida": "Simoca (ciudad tucumana conocida como 'La Capital Nacional del Sulky', ubicada a 50 km de San Miguel de Tucumán).",
+    "respuesta_ampliada": "Luis Miguel Rodríguez siempre llevó con orgullo el nombre de Simoca y de Tucumán a todo el país.",
+    "opciones": ["Simoca (Tucumán)", "Villa Carlos Paz (Córdoba)", "San Rafael (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tiene la fecha de estreno de la camiseta de Atlético Tucumán (9 de julio de 1903) con la historia argentina?",
+    "respuesta_resumida": "El 9 de julio se conmemora la Declaración de la Independencia Argentina firmada en San Miguel de Tucumán el 9 de julio de 1816; en homenaje a esa fecha patria, Atlético Tucumán estrenó el 9 de julio de 1903 la primera camiseta celeste y blanca a bastones verticales del fútbol argentino.",
+    "respuesta_ampliada": "Es uno de los vínculos más emblemáticos entre el fútbol y la historia nacional argentina.",
+    "opciones": ["Estrenó los bastones celestes y blancos el 9 de julio de 1903 en homenaje a la Independencia declarada en Tucumán", "Fue fundada en Inglaterra en 1700", "Eligieron los colores por un equipo de polo escocés"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso libro y documental retrató la histórica gesta de Atlético Tucumán en Quito en febrero de 2017?",
+    "respuesta_resumida": "«La Epopeya de Quito» (documentales y crónicas especiales producidas en Tucumán y Argentina sobre la noche en que el Decano jugó con las camisetas de la Selección Argentina y ganó 1-0).",
+    "respuesta_ampliada": "La camiseta albiceleste utilizada por Fernando Zampedri y Cristian Lucchetti en Quito se exhibe como reliquia en el club.",
+    "opciones": ["La Epopeya de Quito", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso folclore y gastronomía tucumana acompaña cada previa de partido en las inmediaciones del Estadio Monumental José Fierro?",
+    "respuesta_resumida": "Los tradicionales puestos de sándwiches de milanesa tucumanos y empanadas tucumanas en calle 25 de Mayo, Chile y Laprida.",
+    "respuesta_ampliada": "El sándwich de milanesa tucumano en la previa del Monumental José Fierro es un ritual gastronómico clásico de San Miguel de Tucumán.",
+    "opciones": ["Sándwiches de milanesa tucumanos y empanadas tucumanas en las inmediaciones del estadio", "Sushi de salmón noruego exclusivamente", "Fondue suiza"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple el Complejo Deportivo José Salmoiraghi en la estructura social y formativa de Atlético Tucumán?",
+    "respuesta_resumida": "Reúne las divisiones inferiores de AFA, escuelitas de fútbol infantil, disciplinas amateurs y actividades recreativas para miles de jóvenes tucumanos en la zona de Ojo de Agua.",
+    "respuesta_ampliada": "Es el corazón de la formación juvenil del Decano.",
+    "opciones": ["Centro de formación juvenil y deportiva en San Miguel de Tucumán", "Una estación ferroviaria abandonada", "Un puerto marítimo"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Atlético Tucumán para destacar su condición de pionero en el norte argentino?",
+    "respuesta_resumida": "«El Primer Club de Tucumán, el Primer Celeste y Blanco de Argentina, El Gigante del Norte».",
+    "respuesta_ampliada": "Su antigüedad fundacional (1902) y sus logros nacionales e internacionales respaldan su liderazgo.",
+    "opciones": ["El Primer Club de Tucumán, el Primer Celeste y Blanco de Argentina, El Gigante del Norte", "El club más joven de la Patagonia", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué caravana internacional protagonizaron los hinchas de Atlético Tucumán en agosto de 2018 rumbo a Medellín (Colombia)?",
+    "respuesta_resumida": "Más de 2.500 hinchas tucumanos viajaron por aire y tierra hasta Medellín para presenciar la clasificación histórica a los cuartos de final de la Copa Libertadores ante Atlético Nacional.",
+    "respuesta_ampliada": "También viajaron miles de hinchas a Porto Alegre, La Paz, Quito, Montevideo y São Paulo.",
+    "opciones": ["Más de 2.500 hinchas viajaron a Medellín para presenciar el pase a cuartos de final de Libertadores", "Viajaron en submarino", "Nadie asistió al encuentro"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de Atlético Tucumán desde 1902?",
+    "respuesta_resumida": "«El Decano del Norte: 124 años de historia pionera, pasión celeste y blanca y orgullo eterno de Tucumán».",
+    "respuesta_ampliada": "Desde aquel 27 de septiembre de 1902 hasta hoy, Atlético Tucumán es símbolo vivo del norte argentino.",
+    "opciones": ["El Decano del Norte: historia pionera, pasión celeste y blanca y orgullo de Tucumán", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+{
+    "id": 176,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cuáles son los dos apodos más emblemáticos de Atlético Tucumán y sus simpatizantes en el fútbol argentino?",
+    "respuesta_resumida": "«El Decano» y «Los Gigantes del Norte».",
+    "respuesta_ampliada": "El apodo 'El Decano' nació por ser la institución futbolística más antigua de Tucumán y de todo el noroeste argentino (fundado el 27 de septiembre de 1902), mientras que 'Los Gigantes del Norte' refleja su convocatoria multitudinaria.",
+    "opciones": ["El Decano y Los Gigantes del Norte", "El Taladro y Albiverdes", "Los Sabaleros"],
+    "correcta": 0
+  },
+  {
+    "id": 177,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Cómo se denomina popularmente a la hinchada del Club Atlético Tucumán?",
+    "respuesta_resumida": "«La Inimitable» (y el pueblo decano).",
+    "respuesta_ampliada": "Ocupa tradicionalmente la Tribuna Popular Sur 'Julio Reartez' (cabecera de calle Chile) del Estadio Monumental Presidente José Fierro y protagonizó caravanas históricas por toda Sudamérica.",
+    "opciones": ["La Inimitable", "La Guardia Imperial", "La 22"],
+    "correcta": 0
+  },
+  {
+    "id": 178,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué primicia histórica nacional ostenta la camiseta de Atlético Tucumán desde el 9 de julio de 1903?",
+    "respuesta_resumida": "Fue el primer club de toda la República Argentina en vestir oficialmente una camiseta a bastones verticales celestes y blancos (estrenada el 9 de julio de 1903 en homenaje al Día de la Independencia proclamado en Tucumán en 1816).",
+    "respuesta_ampliada": "Este hito fundacional une directamente los colores del Decano con la historia patriótica de San Miguel de Tucumán.",
+    "opciones": ["Primer club de Argentina en vestir camiseta a bastones verticales celestes y blancos (9 de julio de 1903)", "Primer club en jugar con camiseta verde fluorescente", "Primer club en usar pantalón de cuero"],
+    "correcta": 0
+  },
+  {
+    "id": 179,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famosa frase identifica la convocatoria y el fervor popular de Atlético Tucumán en el norte argentino?",
+    "respuesta_resumida": "«Atlético es Tucumán: pasión celeste y blanca que late en todo el norte argentino».",
+    "respuesta_ampliada": "Su convocatoria llena el Estadio Monumental Presidente José Fierro en cada jornada.",
+    "opciones": ["Atlético es Tucumán: pasión celeste y blanca que late en todo el norte", "El Rey de Copas de Avellaneda", "La Mitad Más Uno"],
+    "correcta": 0
+  },
+  {
+    "id": 180,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué reconocidas personalidades de la cultura, la música y el arte tucumano son hinchas fanáticos de Atlético Tucumán?",
+    "respuesta_resumida": "El recordado folclorista tucumano Juan Quintero / referentes de la música popular tucumana, el actor tucumano Miguel Martín ('El Oficial Gordillo', reconocido humorista e hincha confeso del Decano) y el periodista deportivo tucumano César Tapia.",
+    "respuesta_ampliada": "El humorista Miguel Martín ('El Oficial Gordillo') llevó el orgullo decano a los principales teatros de todo el país.",
+    "opciones": ["El humorista Miguel Martín ('El Oficial Gordillo') y referentes de la cultura tucumana", "Frank Sinatra", "Al Pacino"],
+    "correcta": 0
+  },
+  {
+    "id": 181,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso punto céntrico de San Miguel de Tucumán es el epicentro tradicional de los festejos de los hinchas de Atlético Tucumán?",
+    "respuesta_resumida": "La Plaza Independencia (frente a la Casa de Gobierno de Tucumán, en calle 25 de Mayo y San Martín) y la esquina de 25 de Mayo y Chile frente al estadio.",
+    "respuesta_ampliada": "En cada ascenso, triunfo clásico o gesta copera, miles de hinchas decanos copan la Plaza Independencia tucumana.",
+    "opciones": ["Plaza Independencia de San Miguel de Tucumán y 25 de Mayo y Chile", "El Obelisco porteño exclusivamente", "El Patio Olmos de Córdoba"],
+    "correcta": 0
+  },
+  {
+    "id": 182,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué día se celebra cada año el aniversario de fundación de Atlético Tucumán?",
+    "respuesta_resumida": "El 27 de septiembre.",
+    "respuesta_ampliada": "Cada 26 de septiembre por la noche se realiza la tradicional Vigilia Decana en calle 25 de Mayo 1351 esperando el 27 de septiembre con fuegos artificiales y música.",
+    "opciones": ["27 de septiembre (Vigilia Decana)", "21 de mayo", "8 de noviembre"],
+    "correcta": 0
+  },
+  {
+    "id": 183,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué fecha celebran los hinchas de Atlético Tucumán como el 'Día del Hincha Decano'?",
+    "respuesta_resumida": "El 7 de febrero (en conmemoración de la histórica 'Epopeya de Quito' del 7 de febrero de 2017 cuando el equipo venció 1-0 a El Nacional jugando con las camisetas de la Selección Argentina).",
+    "respuesta_ampliada": "También se recuerda con enorme emoción el 8 de noviembre (ascenso campeón de 2015).",
+    "opciones": ["7 de febrero (conmemoración de la Epopeya de Quito de 2017)", "1 de enero", "25 de diciembre"],
+    "correcta": 0
+  },
+  {
+    "id": 184,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué diseño clásico de camiseta alternativa utiliza habitualmente Atlético Tucumán?",
+    "respuesta_resumida": "Camiseta azul marino oscuro con detalles celestes y blancos (o camiseta blanca con franjas celestes).",
+    "respuesta_ampliada": "Además en 2017 presentó ediciones especiales conmemorativas en homenaje a la camiseta de la Selección Argentina utilizada en Quito.",
+    "opciones": ["Camiseta azul marino con detalles celestes y blancos o blanca con vivos celestes", "Camiseta verde y naranja a cuadros", "Camiseta amarilla fluorescente"],
+    "correcta": 0
+  },
+  {
+    "id": 185,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué elementos componen el escudo oficial del Club Atlético Tucumán?",
+    "respuesta_resumida": "Un escudo clásico a bastones verticales celestes y blancos con las iniciales entrelazadas 'C.A.T.' en el centro y coronado por estrellas doradas que representan sus conquistas oficiales (incluyendo el Campeonato de Campeones de la República Argentina 1959/60).",
+    "respuesta_ampliada": "Los bastones celestes y blancos identifican a la institución desde 1903.",
+    "opciones": ["Escudo a bastones verticales celestes y blancos con siglas C.A.T. y estrellas doradas", "Un círculo rojo con un globo", "Un triángulo verde y negro"],
+    "correcta": 0
+  },
+  {
+    "id": 186,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta quedó asociado para siempre en Atlético Tucumán con el máximo ídolo moderno Luis Miguel 'El Pulga' Rodríguez?",
+    "respuesta_resumida": "El número 7 (dorsal histórico con el que anotó 130 goles oficiales y lideró los ascensos de 2009 y 2015).",
+    "respuesta_ampliada": "La camiseta número 7 de 'El Pulga' Rodríguez es la más vendida y venerada por todas las generaciones decanas.",
+    "opciones": ["El número 7", "El número 1", "El número 4"],
+    "correcta": 0
+  },
+  {
+    "id": 187,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué número de camiseta utilizó el capitán moderno Guillermo 'El Bebe' Acosta en sus más de 370 partidos oficiales en el club?",
+    "respuesta_resumida": "El número 8.",
+    "respuesta_ampliada": "Guillermo Acosta es el jugador con mayor cantidad de presencias oficiales en la era nacional de AFA del club.",
+    "opciones": ["El número 8", "El número 1", "El número 3"],
+    "correcta": 0
+  },
+  {
+    "id": 188,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué recordado cántico de la hinchada de Atlético Tucumán suena en cada partido en el Estadio Monumental Presidente José Fierro?",
+    "respuesta_resumida": "«Decano, mi buen amigo, esta campaña volveremos a estar contigo...» / «Soy del Decano, soy de Tucumán, esta hinchada loca nunca te va a abandonar...».",
+    "respuesta_ampliada": "El aliento en 25 de Mayo y Chile es uno de los más fervorosos del fútbol argentino.",
+    "opciones": ["Decano, mi buen amigo, esta campaña volveremos a estar contigo", "Soy del barrio de Liniers", "Muchachos, traigan vino"],
+    "correcta": 0
+  },
+  {
+    "id": 189,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué deporte federado además del fútbol tiene gran historia y tradición en Atlético Tucumán?",
+    "respuesta_resumida": "El básquetbol (cuna del histórico Dionisio Muruaga, múltiple campeón provincial y participante en torneos nacionales), el vóley, el futsal, el hockey sobre césped, el tenis y el boxeo.",
+    "respuesta_ampliada": "El Estadio Cubierto Dionisio Muruaga en calle 25 de Mayo alberga las principales competencias cubiertas del club.",
+    "opciones": ["Básquetbol, vóley, futsal, hockey sobre césped y tenis", "Esquí sobre nieve y polo", "Surf oceánico"],
+    "correcta": 0
+  },
+  {
+    "id": 190,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué mascota o figura simbólica representa oficialmente a Atlético Tucumán?",
+    "respuesta_resumida": "El Decano / El Gigante del Norte (un personaje histórico con camiseta celeste y blanca a bastones).",
+    "respuesta_ampliada": "Representa la antigüedad fundacional de 1902 y la grandeza popular en el norte argentino.",
+    "opciones": ["El Decano / El Gigante del Norte", "Un pirata celeste", "Un sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 191,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué cantidad aproximada de socios activos posee Atlético Tucumán en la provincia de Tucumán?",
+    "respuesta_resumida": "Más de 25.000 socios activos al día entre sus actividades futbolísticas, polideportivas y sociales.",
+    "respuesta_ampliada": "Es una de las instituciones con mayor masa societaria de todo el norte argentino.",
+    "opciones": ["Más de 25.000 socios activos", "Unos 1.500 socios", "Más de 300.000 socios"],
+    "correcta": 0
+  },
+  {
+    "id": 192,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué histórica caravana protagonizaron los hinchas de Atlético Tucumán en diciembre de 2017 hacia Mendoza?",
+    "respuesta_resumida": "Más de 25.000 hinchas tucumanos recorrieron más de 1.100 kilómetros por ruta hasta el Estadio Malvinas Argentinas de Mendoza para acompañar al equipo en la final de la Copa Argentina 2017 ante River Plate.",
+    "respuesta_ampliada": "Fue una de las movilizaciones terrestres más multitudinarias de un club del interior argentino.",
+    "opciones": ["Más de 25.000 hinchas recorrieron 1.100 km hasta Mendoza para la final de Copa Argentina 2017", "Viajaron en globo aerostático", "Nadie asistió a la final"],
+    "correcta": 0
+  },
+  {
+    "id": 193,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué localidad tucumana es la tierra natal del máximo ídolo moderno Luis Miguel 'El Pulga' Rodríguez, donde el club y la ciudad realizaron homenajes especiales?",
+    "respuesta_resumida": "Simoca (ciudad tucumana conocida como 'La Capital Nacional del Sulky', ubicada a 50 km de San Miguel de Tucumán).",
+    "respuesta_ampliada": "Luis Miguel Rodríguez siempre llevó con orgullo el nombre de Simoca y de Tucumán a todo el país.",
+    "opciones": ["Simoca (Tucumán)", "Villa Carlos Paz (Córdoba)", "San Rafael (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 194,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué vínculo histórico tiene la fecha de estreno de la camiseta de Atlético Tucumán (9 de julio de 1903) con la historia argentina?",
+    "respuesta_resumida": "El 9 de julio se conmemora la Declaración de la Independencia Argentina firmada en San Miguel de Tucumán el 9 de julio de 1816; en homenaje a esa fecha patria, Atlético Tucumán estrenó el 9 de julio de 1903 la primera camiseta celeste y blanca a bastones verticales del fútbol argentino.",
+    "respuesta_ampliada": "Es uno de los vínculos más emblemáticos entre el fútbol y la historia nacional argentina.",
+    "opciones": ["Estrenó los bastones celestes y blancos el 9 de julio de 1903 en homenaje a la Independencia declarada en Tucumán", "Fue fundada en Inglaterra en 1700", "Eligieron los colores por un equipo de polo escocés"],
+    "correcta": 0
+  },
+  {
+    "id": 195,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso libro y documental retrató la histórica gesta de Atlético Tucumán en Quito en febrero de 2017?",
+    "respuesta_resumida": "«La Epopeya de Quito» (documentales y crónicas especiales producidas en Tucumán y Argentina sobre la noche en que el Decano jugó con las camisetas de la Selección Argentina y ganó 1-0).",
+    "respuesta_ampliada": "La camiseta albiceleste utilizada por Fernando Zampedri y Cristian Lucchetti en Quito se exhibe como reliquia en el club.",
+    "opciones": ["La Epopeya de Quito", "Quemeros", "Sabalero"],
+    "correcta": 0
+  },
+  {
+    "id": 196,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué famoso folclore y gastronomía tucumana acompaña cada previa de partido en las inmediaciones del Estadio Monumental José Fierro?",
+    "respuesta_resumida": "Los tradicionales puestos de sándwiches de milanesa tucumanos y empanadas tucumanas en calle 25 de Mayo, Chile y Laprida.",
+    "respuesta_ampliada": "El sándwich de milanesa tucumano en la previa del Monumental José Fierro es un ritual gastronómico clásico de San Miguel de Tucumán.",
+    "opciones": ["Sándwiches de milanesa tucumanos y empanadas tucumanas en las inmediaciones del estadio", "Sushi de salmón noruego exclusivamente", "Fondue suiza"],
+    "correcta": 0
+  },
+  {
+    "id": 197,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué rol cumple el Complejo Deportivo José Salmoiraghi en la estructura social y formativa de Atlético Tucumán?",
+    "respuesta_resumida": "Reúne las divisiones inferiores de AFA, escuelitas de fútbol infantil, disciplinas amateurs y actividades recreativas para miles de jóvenes tucumanos en la zona de Ojo de Agua.",
+    "respuesta_ampliada": "Es el corazón de la formación juvenil del Decano.",
+    "opciones": ["Centro de formación juvenil y deportiva en San Miguel de Tucumán", "Una estación ferroviaria abandonada", "Un puerto marítimo"],
+    "correcta": 0
+  },
+  {
+    "id": 198,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué expresión utiliza la hinchada de Atlético Tucumán para destacar su condición de pionero en el norte argentino?",
+    "respuesta_resumida": "«El Primer Club de Tucumán, el Primer Celeste y Blanco de Argentina, El Gigante del Norte».",
+    "respuesta_ampliada": "Su antigüedad fundacional (1902) y sus logros nacionales e internacionales respaldan su liderazgo.",
+    "opciones": ["El Primer Club de Tucumán, el Primer Celeste y Blanco de Argentina, El Gigante del Norte", "El club más joven de la Patagonia", "El Rey de Copas de Avellaneda"],
+    "correcta": 0
+  },
+  {
+    "id": 199,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué caravana internacional protagonizaron los hinchas de Atlético Tucumán en agosto de 2018 rumbo a Medellín (Colombia)?",
+    "respuesta_resumida": "Más de 2.500 hinchas tucumanos viajaron por aire y tierra hasta Medellín para presenciar la clasificación histórica a los cuartos de final de la Copa Libertadores ante Atlético Nacional.",
+    "respuesta_ampliada": "También viajaron miles de hinchas a Porto Alegre, La Paz, Quito, Montevideo y São Paulo.",
+    "opciones": ["Más de 2.500 hinchas viajaron a Medellín para presenciar el pase a cuartos de final de Libertadores", "Viajaron en submarino", "Nadie asistió al encuentro"],
+    "correcta": 0
+  },
+  {
+    "id": 200,
+    "categoria": "Cultura e Hinchada",
+    "pregunta": "¿Qué frase sintetiza la identidad cultural y deportiva de Atlético Tucumán desde 1902?",
+    "respuesta_resumida": "«El Decano del Norte: 124 años de historia pionera, pasión celeste y blanca y orgullo eterno de Tucumán».",
+    "respuesta_ampliada": "Desde aquel 27 de septiembre de 1902 hasta hoy, Atlético Tucumán es símbolo vivo del norte argentino.",
+    "opciones": ["El Decano del Norte: historia pionera, pasión celeste y blanca y orgullo de Tucumán", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  },
+{
+    "id": 201,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué insólito e histórico episodio ocurrió el 7 de febrero de 2017 en Quito (Ecuador) antes del partido de Copa Libertadores entre El Nacional y Atlético Tucumán?",
+    "respuesta_resumida": "El vuelo chárter que trasladaba a Atlético Tucumán desde Guayaquil hacia Quito sufrió una demora administrativa en el aeropuerto, por lo que el plantel llegó al Estadio Olímpico Atahualpa apenas minutos antes del pitazo inicial sin su utilería oficial; ante el riesgo de perder los puntos, el club pidió prestadas las camisetas y botines de la Selección Argentina Sub-20 que disputaba el Sudamericano en Quito y ganó 1-0 con gol de cabeza de Fernando Zampedri.",
+    "respuesta_ampliada": "Aquella gesta jugando con el escudo de la AFA en el pecho a 2.850 metros de altura es conocida mundialmente como 'La Epopeya de Quito'.",
+    "opciones": ["Jugó con camisetas y botines prestados de la Selección Argentina Sub-20 y venció 1-0 a El Nacional en Quito", "El partido se jugó en una pista de hielo en Alaska", "Perdió los puntos sin viajar a Ecuador"],
+    "correcta": 0
+  },
+  {
+    "id": 202,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué camiseta específica de la Selección Argentina Sub-20 utilizó el goleador Fernando Zampedri en la noche histórica de Quito el 7 de febrero de 2017?",
+    "respuesta_resumida": "La camiseta número 9 perteneciente a Lautaro Martínez (que era el delantero centro de aquella Selección Argentina Sub-20 concentrada en Quito), con la cual Fernando Zampedri anotó de cabeza el gol del triunfo 1-0 a los 63 minutos.",
+    "respuesta_ampliada": "Años después tanto Lautaro Martínez como Fernando Zampedri recordaron con humor aquella coincidencia histórica.",
+    "opciones": ["La camiseta número 9 de Lautaro Martínez", "La camiseta número 1 de Emiliano Martínez", "Una camiseta de rugby sin número"],
+    "correcta": 0
+  },
+  {
+    "id": 203,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 1 de diciembre de 2018 en el Estadio La Ciudadela en el Clásico Tucumano entre San Martín y Atlético Tucumán?",
+    "respuesta_resumida": "En el primer clásico tucumano oficial en Primera División desde 1981, San Martín ganaba 2-0 en el primer tiempo, pero en una ráfaga inolvidable Atlético Tucumán lo dio vuelta con dos goles de Luis Miguel 'Pulga' Rodríguez y un gol de Rodrigo Aliendro para ganar 3 a 2 como visitante.",
+    "respuesta_ampliada": "Aquel triunfo 3-2 remontando dos goles de desventaja en cancha del clásico rival es una de las máximas alegrías modernas de los hinchas decanos.",
+    "opciones": ["Remontó un 0-2 como visitante en La Ciudadela para ganar 3-2 con doblete de Pulga Rodríguez y gol de Aliendro", "Perdió 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 204,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gol espectacular convirtió Mateo Coronel el 23 de agosto de 2022 en el Estadio Monumental Presidente José Fierro frente a Barracas Central?",
+    "respuesta_resumida": "A los 94 minutos recibió la pelota detrás de la línea de mitad de cancha (a 70,2 metros del arco rival), vio adelantado al arquero Rodrigo Saracho y sacó un derechazo perfecto que ingresó por encima del arquero para sellar el 4-0 de Atlético Tucumán.",
+    "respuesta_ampliada": "El disparo desde 70,2 metros fue considerado el gol desde mayor distancia de toda la historia del profesionalismo argentino moderno.",
+    "opciones": ["Disparo desde 70,2 metros detrás de mitad de cancha ante Barracas Central", "Gol de rabona dentro del área chica", "Gol en contra desde el córner"],
+    "correcta": 0
+  },
+  {
+    "id": 205,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Cómo se originó el estreno de la primera camiseta celeste y blanca a bastones verticales de la historia del fútbol argentino por parte de Atlético Tucumán en 1903?",
+    "respuesta_resumida": "El 9 de julio de 1903, en conmemoración de la Declaración de la Independencia Argentina firmada en San Miguel de Tucumán en 1816, los dirigentes de Atlético Tucumán decidieron abandonar la casaca blanca lisa y estrenar una camiseta celeste y blanca a bastones verticales, siendo el primer club del país en utilizar ese diseño patrio.",
+    "respuesta_ampliada": "Recién varios años después la Selección Argentina y otros clubes del país adoptarían los bastones verticales celestes y blancos.",
+    "opciones": ["Estrenada el 9 de julio de 1903 en homenaje al Día de la Independencia declarada en Tucumán", "Por regalo de un equipo escocés de rugby", "Porque se destiñó una camiseta azul"],
+    "correcta": 0
+  },
+  {
+    "id": 206,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 10 de noviembre de 2017 en Formosa en la semifinal de la Copa Argentina entre Atlético Tucumán y Rosario Central?",
+    "respuesta_resumida": "Tras empatar 0 a 0 en los 90 minutos, en la tanda de penales el arquero decano Cristian 'El Laucha' Lucchetti atajó dos penales (a Washington Camacho y Alfonso Parot) y él mismo pidió patear el último penal decisivo, convirtiéndolo para meter a Atlético Tucumán en la final de la Copa Argentina.",
+    "respuesta_ampliada": "Lucchetti jugó aquella tanda con una lesión en el hombro que lo obligó a operarse días después.",
+    "opciones": ["Cristian Lucchetti atajó dos penales y convirtió el penal decisivo lesionado del hombro", "Rosario Central ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 207,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 7 de marzo de 2020 en el Estadio Monumental Presidente José Fierro en la última fecha de la Superliga 2019/20 entre Atlético Tucumán y River Plate?",
+    "respuesta_resumida": "River Plate llegaba puntero a Tucumán sabiendo que con un triunfo salía campeón, pero Atlético Tucumán jugó con enorme entrega, abrió el marcador con gol de Javier Toledo, sostuvo el 1-1 con atajadas monumentales de Cristian Lucchetti y dejó sin título en Tucumán al equipo de Marcelo Gallardo.",
+    "respuesta_ampliada": "Aquel empate permitió que Boca Juniors superara a River en la última fecha.",
+    "opciones": ["Empató 1-1 en la última fecha con gol de Javier Toledo impidiendo la vuelta olímpica de River", "River ganó 6-0", "Se suspendió por corte de luz"],
+    "correcta": 0
+  },
+  {
+    "id": 208,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord estableció Atlético Tucumán en la Liga Profesional 2022 bajo la dirección técnica de Lucas Pusineri?",
+    "respuesta_resumida": "Pese a haber arrancado el torneo mirando la tabla de los promedios, el Decano encadenó una racha extraordinaria y lideró la Liga Profesional durante 13 fechas consecutivas, paralizando a toda la provincia de Tucumán.",
+    "respuesta_ampliada": "Aquel equipo despertó una ilusión histórica en todo el norte argentino.",
+    "opciones": ["Lideró la Liga Profesional durante 13 fechas consecutivas", "Descendió sin ganar ningún partido", "Jugó siempre como local en Buenos Aires"],
+    "correcta": 0
+  },
+  {
+    "id": 209,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 30 de enero de 1960 en Tres Arroyos cuando Atlético Tucumán conquistó el Campeonato de Campeones de la República Argentina?",
+    "respuesta_resumida": "Tras empatar 1-1 en los 90 minutos y el alargue frente a El Quequén, el capitán tucumano Hugo Ginel y sus compañeros convirtieron todos sus disparos en la tanda de penales (5-3) para conquistar el primer título nacional oficial de AFA de la historia del fútbol tucumano.",
+    "respuesta_ampliada": "El regreso del plantel en tren desde Buenos Aires hasta San Miguel de Tucumán fue recibido por una multitud jamás vista en la estación ferroviaria.",
+    "opciones": ["Venció 5-3 por penales en Tres Arroyos y fue recibido por una multitud histórica en la estación de Tucumán", "Perdió 5-0", "El torneo quedó desierto"],
+    "correcta": 0
+  },
+  {
+    "id": 210,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué curioso dato tuvo la eliminación de Junior de Barranquilla en Tucumán el 23 de febrero de 2017 por la Copa Libertadores?",
+    "respuesta_resumida": "Tras perder 1-0 en Colombia, Atlético Tucumán necesitaba ganar por dos goles y en una ráfaga inolvidable en el primer tiempo anotó tres goles seguidos (Rodrigo Aliendro, Cristian Menéndez y Fernando Zampedri) para ganar 3-1 y clasificar por primera vez a la fase de grupos de América.",
+    "respuesta_ampliada": "Aquel primer tiempo en 25 de Mayo y Chile es recordado como uno de los más eléctricos en la historia del estadio.",
+    "opciones": ["Anotó tres goles en el primer tiempo (Aliendro, Menéndez y Zampedri) para ganar 3-1 y clasificar", "Junior ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 211,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el ídolo tucumano Luis Miguel 'El Pulga' Rodríguez sobre su debut y trayectoria en Atlético Tucumán?",
+    "respuesta_resumida": "Oriundo de Simoca, llegó a Atlético Tucumán en 2007 tras haber trabajado de albañil y jugado en ligas regionales, y con su talento natural anotó 130 goles oficiales en el Decano, convirtiéndose en el máximo ídolo contemporáneo y goleador histórico del club en torneos de AFA.",
+    "respuesta_ampliada": "Su humildad y carisma lo convirtieron en un personaje querido en todas las canchas del país.",
+    "opciones": ["Llegó desde Simoca tras jugar en ligas regionales y anotó 130 goles oficiales siendo ídolo eterno", "Se formó en el Real Madrid", "Jugó como arquero suplente"],
+    "correcta": 0
+  },
+  {
+    "id": 212,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 18 de abril de 2018 en el Estadio Hernando Siles de La Paz (Bolivia) entre The Strongest y Atlético Tucumán?",
+    "respuesta_resumida": "Pese a jugar a 3.640 metros sobre el nivel del mar, Atlético Tucumán sorprendió a todo el continente ganando 2 a 1 en La Paz (con goles de Nicolás Romat y Javier Toledo), logrando la primera victoria oficial de un club tucumano en la altura boliviana.",
+    "respuesta_ampliada": "Ese triunfo abrió las puertas de la clasificación a los octavos de final de la Copa Libertadores 2018.",
+    "opciones": ["Ganó 2-1 en los 3.640 metros de altura de La Paz ante The Strongest", "Perdió 7-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 213,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán el 14 de febrero de 2016 en La Bombonera frente a Boca Juniors?",
+    "respuesta_resumida": "En la segunda fecha de su regreso a Primera División tras el ascenso de 2015, Atlético Tucumán venció 2-1 a Boca Juniors en La Bombonera (con gol de Leandro González y gran actuación de Cristian Lucchetti), cortando una larga racha invicta local del Xeneize.",
+    "respuesta_ampliada": "Apenas 48 horas antes el plantel había celebrado el carnaval en Tucumán.",
+    "opciones": ["Venció 2-1 a Boca Juniors en La Bombonera en febrero de 2016 con gol de Leandro González", "Boca ganó 6-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 214,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué episodio singular ocurrió el 12 de febrero de 2020 en el Estadio Monumental Presidente José Fierro frente a The Strongest de Bolivia?",
+    "respuesta_resumida": "Atlético Tucumán igualó el 0-2 de la ida ganando 2-0 en Tucumán (goles de Leonardo Heredia y Javier Toledo) y ganó 6-5 en una tanda de penales dramática donde el capitán Cristian Lucchetti atajó dos disparos.",
+    "respuesta_ampliada": "Fue la segunda vez que Atlético Tucumán eliminó a The Strongest en Copa Libertadores.",
+    "opciones": ["Remontó un 0-2 ganando 2-0 y 6-5 por penales con dos atajadas de Cristian Lucchetti", "The Strongest ganó 5-0", "Se definió por lanzamiento de moneda"],
+    "correcta": 0
+  },
+  {
+    "id": 215,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Por qué motivo al Estadio Monumental Presidente José Fierro lo llamaron 'Monumental' desde su inauguración en 1922?",
+    "respuesta_resumida": "Porque en mayo de 1922 fue el primer estadio de todo el norte argentino en construirse con tribuna techada de hormigón armado y capacidad para más de 25.000 espectadores, lo que llevó a los diarios tucumanos de 1922 a calificarlo como 'una obra monumental', dando origen a su nombre oficial mucho antes que otros estadios del país.",
+    "respuesta_ampliada": "El estadio tucumano fue pionero arquitectónico del interior argentino.",
+    "opciones": ["Por ser el primer estadio con tribuna techada de cemento del norte argentino en 1922", "Porque tenía techo retráctil de oro", "Por el apellido de un delantero uruguayo"],
+    "correcta": 0
+  },
+  {
+    "id": 216,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán el 8 de noviembre de 2015 en Tucumán frente a Los Andes?",
+    "respuesta_resumida": "Goleó 5 a 0 ante un Estadio Monumental José Fierro colmado (goles de Luis Miguel Rodríguez, Leandro González, Franco Sbuttoni, Cristian Menéndez y Guillermo Acosta) para consagrarse campeón de la Primera B Nacional y regresar definitivamente a Primera División.",
+    "respuesta_ampliada": "La caravana posterior hasta la Plaza Independencia reunió a más de 100.000 tucumanos.",
+    "opciones": ["Goleada 5-0 ante Los Andes para salir campeón y ascender a Primera División", "Derrota 4-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 217,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué gesto solidario histórico realizó Atlético Tucumán durante la pandemia y emergencias climáticas en Tucumán?",
+    "respuesta_resumida": "Puso a disposición sus instalaciones de calle 25 de Mayo y el Complejo José Salmoiraghi para campañas sanitarias, vacunatorios y centros de acopio solidario para familias tucumanas.",
+    "respuesta_ampliada": "El compromiso social del Decano con la comunidad tucumana es constante desde 1902.",
+    "opciones": ["Abrió sus instalaciones como centros sanitarios y de asistencia solidaria para Tucumán", "Cerró definitivamente su sede social", "Se mudó a otra provincia"],
+    "correcta": 0
+  },
+  {
+    "id": 218,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado partido disputó Atlético Tucumán en el Campeonato Nacional de 1979 frente a Instituto de Córdoba?",
+    "respuesta_resumida": "En los cuartos de final del Campeonato Nacional de 1979 empató 2-2 en Córdoba y ganó 3-1 en San Miguel de Tucumán (global 5-3) para meterse por primera vez entre los cuatro mejores equipos del país.",
+    "respuesta_ampliada": "Aquel equipo dirigido por Rogelio Domínguez quedó grabado en la historia grande del fútbol tucumano.",
+    "opciones": ["Eliminó a Instituto de Córdoba (global 5-3) alcanzando las semifinales del Nacional 1979", "Perdió 6-0", "No participó en torneos nacionales"],
+    "correcta": 0
+  },
+  {
+    "id": 219,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué anécdota recuerda el arquero boliviano Carlos Lampe de su paso por Atlético Tucumán en 2022?",
+    "respuesta_resumida": "Durante la racha de 13 fechas como puntero de la Liga Profesional 2022, Carlos Lampe mantuvo su arco invicto en múltiples encuentros consecutivos y subió al área rival en los minutos finales frente a Patronato en Paraná conectando un cabezazo que estuvo a centímetros de ser gol.",
+    "respuesta_ampliada": "Su entrega y personalidad lo convirtieron rápidamente en uno de los arqueros más queridos por la hinchada decana.",
+    "opciones": ["Mantuvo múltiples vallas invictas en el equipo puntero de 2022 y casi anota un gol de cabeza", "Nunca jugó un partido oficial", "Jugó como delantero centro"],
+    "correcta": 0
+  },
+  {
+    "id": 220,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué ocurrió el 1 de agosto de 2017 en el Estadio Monumental Presidente José Fierro frente a Oriente Petrolero de Bolivia?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez anotó los tres goles del triunfo 3-0 de Atlético Tucumán (global 6-2) por la Copa Sudamericana 2017, convirtiéndose en el primer futbolista en marcar un triplete internacional oficial para el club.",
+    "respuesta_ampliada": "El Monumental José Fierro ovacionó de pie al ídolo de Simoca.",
+    "opciones": ["Triplete de Luis Miguel 'Pulga' Rodríguez en la victoria 3-0 ante Oriente Petrolero", "Oriente Petrolero ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 221,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán el 9 de agosto de 2018 frente a Atlético Nacional de Medellín en Tucumán?",
+    "respuesta_resumida": "Ante un Monumental José Fierro colmado, Atlético Tucumán derrotó 2-0 al bicampeón de América Atlético Nacional de Medellín (goles de Leandro Díaz y Guillermo Acosta) dando el paso decisivo hacia los cuartos de final de la Copa Libertadores.",
+    "respuesta_ampliada": "En la vuelta en Medellín el Decano resistió con enorme hidalguía para sellar la clasificación histórica.",
+    "opciones": ["Venció 2-0 a Atlético Nacional de Medellín en Tucumán con goles de Leandro Díaz y Guillermo Acosta", "Perdió 5-0", "Empate 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 222,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué vínculo histórico tuvo el defensor mundialista José Rafael Albrecht con Atlético Tucumán?",
+    "respuesta_resumida": "Formado en las divisiones inferiores decanas, fue figura del Atlético Tucumán campeón nacional de 1960 antes de ser transferido a Estudiantes y San Lorenzo y disputar los Mundiales de 1962 y 1966 con la Selección Argentina.",
+    "respuesta_ampliada": "Rafael Albrecht siempre destacó que aprendió su técnica y carácter en las canchas de Atlético Tucumán.",
+    "opciones": ["Surgió de Atlético Tucumán y fue campeón nacional con el club en 1960 antes de jugar dos Mundiales", "Jugó como arquero suplente", "Nunca jugó en Tucumán"],
+    "correcta": 0
+  },
+  {
+    "id": 223,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué recordado triunfo logró Atlético Tucumán el 12 de mayo de 2024 frente a Boca Juniors en el Monumental José Fierro?",
+    "respuesta_resumida": "En la fecha inaugural de la Liga Profesional 2024, Atlético Tucumán venció 1 a 0 a Boca Juniors con gol de Mateo Coronel tras una gran jugada colectiva por izquierda.",
+    "respuesta_ampliada": "Aquella victoria desató el festejo de más de 35.000 hinchas en San Miguel de Tucumán.",
+    "opciones": ["Venció 1-0 a Boca Juniors en mayo de 2024 con gol de Mateo Coronel", "Boca ganó 5-0", "Empataron 0-0"],
+    "correcta": 0
+  },
+  {
+    "id": 224,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué récord único de pertenencia ostenta Guillermo 'El Bebe' Acosta en Atlético Tucumán?",
+    "respuesta_resumida": "Superó los 370 partidos oficiales disputados con la camiseta de Atlético Tucumán entre el Torneo Argentino A, la Primera B Nacional, la Primera División, la Copa Argentina, la Copa Libertadores y la Copa Sudamericana, siendo el único futbolista en jugar todas las categorías y copas con el Decano.",
+    "respuesta_ampliada": "Su trayectoria representa el ascenso completo del club desde el fútbol regional hasta los cuartos de final de América.",
+    "opciones": ["Disputó más de 370 partidos jugando todas las categorías desde el Argentino A hasta la Copa Libertadores", "Jugó solo un partido amistoso", "Nunca jugó en Tucumán"],
+    "correcta": 0
+  },
+  {
+    "id": 225,
+    "categoria": "Anécdotas Famosas",
+    "pregunta": "¿Qué frase sintetiza la mística inolvidable de Atlético Tucumán en el fútbol argentino?",
+    "respuesta_resumida": "«El Gigante del Norte: el equipo que se vistió de Selección Argentina en Quito y conquistó América desde Tucumán».",
+    "respuesta_ampliada": "Una historia única de coraje, humildad y gloria deportiva.",
+    "opciones": ["El Gigante del Norte: se vistió de Selección Argentina en Quito y conquistó América desde Tucumán", "El club más antiguo de Escocia", "Una franquicia deportiva moderna"],
+    "correcta": 0
+  },
+ {
+    "id": 226,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario defensor central tucumano formado en las divisiones inferiores de Atlético Tucumán ganó el Campeonato de Campeones de 1960 con el club y disputó los Mundiales de Chile 1962 e Inglaterra 1966 con la Selección Argentina?",
+    "respuesta_resumida": "José Rafael 'El Tucumano' Albrecht.",
+    "respuesta_ampliada": "Surgido íntegramente de Atlético Tucumán, Rafael Albrecht disputó más de 35 partidos internacionales con la Selección Mayor Argentina siendo uno de los defensores más goleadores de la historia nacional.",
+    "opciones": ["José Rafael Albrecht", "Daniel Passarella", "Oscar Ruggeri"],
+    "correcta": 0
+  },
+  {
+    "id": 227,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Atlético Tucumán fue capitán del campeón nacional de 1960 y representó a la Selección Argentina en los Juegos Olímpicos de Roma 1960?",
+    "respuesta_resumida": "Hugo Ginel.",
+    "respuesta_ampliada": "Formado en las divisiones inferiores del club, Hugo Ginel fue referente indiscutido de la historia decana y olímpico con la Selección Nacional.",
+    "opciones": ["Hugo Ginel", "Silvio Marzolini", "Juan Pablo Sorín"],
+    "correcta": 0
+  },
+  {
+    "id": 228,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué campeón del mundo con la Selección Argentina en Argentina 1978 brilló en Atlético Tucumán en el Campeonato Nacional de 1974 antes de triunfar en Racing Club y el Tottenham inglés?",
+    "respuesta_resumida": "Ricardo Julio 'Ricky' Villa.",
+    "respuesta_ampliada": "Ricardo Villa desplegó todo su talento en San Miguel de Tucumán durante 1974 antes de consagrarse campeón mundial en 1978.",
+    "opciones": ["Ricardo Julio Villa", "Mario Alberto Kempes", "Osvaldo Ardiles"],
+    "correcta": 0
+  },
+  {
+    "id": 229,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero tucumano formado en las divisiones inferiores de Atlético Tucumán disputó la Copa Mundial Sub-20 de la FIFA Argentina 2023 con la Selección Argentina?",
+    "respuesta_resumida": "Ignacio Maestro Puch (formado íntegramente en el Complejo Deportivo José Salmoiraghi, debutó en Primera con Atlético Tucumán en 2022 antes de disputar el Mundial Sub-20 de 2023 y pasar a Independiente).",
+    "respuesta_ampliada": "Ignacio Maestro Puch es una de las máximas joyas contemporáneas surgidas del semillero decano.",
+    "opciones": ["Ignacio Maestro Puch", "Julián Álvarez", "Lautaro Martínez"],
+    "correcta": 0
+  },
+  {
+    "id": 230,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué máximo ídolo tucumano de Atlético Tucumán (130 goles oficiales) fue convocado por Diego Armando Maradona a la Selección Argentina en 2009 vistiendo la camiseta decana?",
+    "respuesta_resumida": "Luis Miguel 'El Pulga' Rodríguez.",
+    "respuesta_ampliada": "Su convocatoria en septiembre de 2009 por Diego Maradona fue celebrada en toda la provincia de Tucumán.",
+    "opciones": ["Luis Miguel 'El Pulga' Rodríguez", "Guillermo Acosta", "Fernando Zampedri"],
+    "correcta": 0
+  },
+  {
+    "id": 231,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista tucumano formado en Atlético Tucumán fue figura del fútbol argentino, tricampeón de la Copa Libertadores con Boca Juniors (2000, 2001 y 2003) y convocado a la Selección Argentina?",
+    "respuesta_resumida": "Sebastián Alberto Battaglia (nacido en Santa Fe pero con raíces en el norte, y en Tucumán surgieron de Atlético Tucumán figuras como Joaquín Pereyra, Leandro Díaz y Tomás Cuello —extremo formado íntegramente en Atlético Tucumán, debutante en 2017 con 17 años antes de jugar en la Selección Sub-20 y el fútbol brasileño).",
+    "respuesta_ampliada": "Tomás Cuello se formó íntegramente en el Complejo José Salmoiraghi y dio el salto internacional tras debutar en el Decano.",
+    "opciones": ["Tomás Cuello e Ignacio Maestro Puch", "Juan Román Riquelme", "Pablo Aimar"],
+    "correcta": 0
+  },
+  {
+    "id": 232,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero tucumano surgido de Atlético Tucumán debutó en 2009 y anotó más de 30 goles oficiales en el club antes de jugar en Lanús, Estudiantes y el fútbol extranjero?",
+    "respuesta_resumida": "Leandro Nicolás 'El Loco' Díaz.",
+    "respuesta_ampliada": "Formado en las inferiores decanas, Leandro Díaz fue goleador y referente del ataque en la Copa Libertadores 2018.",
+    "opciones": ["Leandro Díaz", "Fernando Zampedri", "Javier Toledo"],
+    "correcta": 0
+  },
+  {
+    "id": 233,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero titular de la Selección Nacional de Bolivia disputó las Eliminatorias Sudamericanas y Copa América defendiendo el arco de Atlético Tucumán en 2022?",
+    "respuesta_resumida": "Carlos Emilio Lampe.",
+    "respuesta_ampliada": "Carlos Lampe fue figura tanto del Decano puntero de la Liga Profesional 2022 como del seleccionado boliviano.",
+    "opciones": ["Carlos Lampe", "Marco Etcheverry", "Marcelo Martins"],
+    "correcta": 0
+  },
+  {
+    "id": 234,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista colombiano formado en Atlético Nacional brilló en Atlético Tucumán entre 2016 y 2017 siendo internacional con la Selección Nacional de Colombia?",
+    "respuesta_resumida": "Jairo Fabián Palomino (disputó la Copa Libertadores 2017 con el Decano aportando toda su experiencia internacional).",
+    "respuesta_ampliada": "Jairo Palomino dejó un gran recuerdo por su despliegue en el mediocampo tucumano.",
+    "opciones": ["Jairo Palomino", "James Rodríguez", "Carlos Valderrama"],
+    "correcta": 0
+  },
+  {
+    "id": 235,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista central consolidado en Atlético Tucumán entre 2016 y 2019 fue convocado a la Selección Argentina tras brillar en Tucumán, Colón y River Plate?",
+    "respuesta_resumida": "Rodrigo Germán Aliendro.",
+    "respuesta_ampliada": "Rodrigo Aliendro alcanzó su explosión futbolística en el Monumental José Fierro bajo la dirección de Pablo Lavallén y Ricardo Zielinski.",
+    "opciones": ["Rodrigo Aliendro", "Enzo Fernández", "Leandro Paredes"],
+    "correcta": 0
+  },
+  {
+    "id": 236,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero centrodelantero consolidado en Atlético Tucumán en 2016-2017 se nacionalizó chileno y fue convocado a la Selección Nacional de Chile tras convertirse en goleador histórico en Santiago?",
+    "respuesta_resumida": "Fernando Matías 'El Toro' Zampedri (autor de 20 goles oficiales en Atlético Tucumán y héroe de la Epopeya de Quito).",
+    "respuesta_ampliada": "Fernando Zampedri se consagró pentacampeón de goleo en la Primera División de Chile tras su paso por Tucumán.",
+    "opciones": ["Fernando Zampedri", "Alexis Sánchez", "Eduardo Vargas"],
+    "correcta": 0
+  },
+  {
+    "id": 237,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor central surgido de River Plate y consolidado en Atlético Tucumán en 2018 fue convocado a la Selección Argentina?",
+    "respuesta_resumida": "Augusto Batalla (arquero campeón mundial Sub-20 en 2015, atajó en Atlético Tucumán en 2018) y Germán Pezzella / Jonathan Cabral (defensor central titular en los cuartos de final de la Copa Libertadores 2018).",
+    "respuesta_ampliada": "Atlético Tucumán potenció a numerosos futbolistas que luego dieron el salto internacional.",
+    "opciones": ["Augusto Batalla y Jonathan Cabral", "Nicolás Otamendi", "Cristian Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 238,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista ofensivo formado en Rosario Central y consolidado en Atlético Tucumán entre 2021 y 2024 fue transferido al Minnesota United de la MLS estadounidense?",
+    "respuesta_resumida": "Joaquín Pereyra (disputó más de 115 partidos oficiales en el Decano siendo figura del equipo puntero en 2022).",
+    "respuesta_ampliada": "Joaquín Pereyra dejó una huella muy querida por su técnica y visión de juego en Tucumán.",
+    "opciones": ["Joaquín Pereyra", "Thiago Almada", "Luciano Acosta"],
+    "correcta": 0
+  },
+  {
+    "id": 239,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué joven delantero formado en las divisiones inferiores de Atlético Tucumán debutó en Primera División en 2023-2024 destacándose en el Complejo José Salmoiraghi?",
+    "respuesta_resumida": "Ramiro Ruiz Rodríguez (extremo tucumano formado íntegramente en Atlético Tucumán, debutó en Primera en 2020 disputando más de 100 partidos oficiales en el club) y Kevin Isa Luna.",
+    "respuesta_ampliada": "Ramiro Ruiz Rodríguez es uno de los futbolistas tucumanos con mayor cantidad de presencias surgidos de la cantera decana en los años 2020.",
+    "opciones": ["Ramiro Ruiz Rodríguez y Kevin Isa Luna", "Alejandro Garnacho", "Franco Mastantuono"],
+    "correcta": 0
+  },
+  {
+    "id": 240,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué legendario delantero tucumano formado en Atlético Tucumán jugó en la Selección Argentina en los años 50 y 60 tras ganar el Campeonato de Campeones de 1960?",
+    "respuesta_resumida": "Antonio Tejerina y Martín Canseco (referentes históricos del fútbol tucumano campeones nacionales con el Decano en enero de 1960).",
+    "respuesta_ampliada": "Aquel plantel representó con orgullo el talento futbolístico de Tucumán en todo el país.",
+    "opciones": ["Antonio Tejerina y Martín Canseco", "Guillermo Stábile", "René Pontoni"],
+    "correcta": 0
+  },
+  {
+    "id": 241,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué arquero formado en Atlético Tucumán fue figura en el ascenso de 2008 y 2009 antes de continuar su carrera en Primera División?",
+    "respuesta_resumida": "Lucas Ischuk (surgido de las divisiones inferiores decanas, héroe de los dos ascensos consecutivos de 2008 y 2009).",
+    "respuesta_ampliada": "Lucas Ischuk es recordado como uno de los grandes arqueros formados en el club.",
+    "opciones": ["Lucas Ischuk", "Emiliano Martínez", "Sergio Romero"],
+    "correcta": 0
+  },
+  {
+    "id": 242,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo paraguayo consolidado en Atlético Tucumán fue convocado a la Selección Nacional de Paraguay?",
+    "respuesta_resumida": "Fabián Balbuena / Wilson Pittoni / Blas Cáceres (y en 2024-2025 el defensor uruguayo Guillermo De los Santos y el mediocampista uruguayo Franco Nicola).",
+    "respuesta_ampliada": "Los futbolistas paraguayos y uruguayos tuvieron siempre gran protagonismo en el Decano.",
+    "opciones": ["Blas Cáceres, Guillermo De los Santos y Franco Nicola", "Carlos Gamarra", "Roque Santa Cruz"],
+    "correcta": 0
+  },
+  {
+    "id": 243,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué entrenador histórico de Atlético Tucumán dirigió también a la Selección Argentina como arquero mundialista y campeón de Europa con el Real Madrid?",
+    "respuesta_resumida": "Rogelio Antonio Domínguez (arquero de la Selección Argentina en el Mundial de Chile 1962 y tricampeón de la Copa de Europa con el Real Madrid, dirigió a Atlético Tucumán en las semifinales del Campeonato Nacional de 1979).",
+    "respuesta_ampliada": "Rogelio Domínguez llevó toda su jerarquía internacional al banco decano.",
+    "opciones": ["Rogelio Domínguez", "Amadeo Carrizo", "Ubaldo Fillol"],
+    "correcta": 0
+  },
+  {
+    "id": 244,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué otro entrenador histórico de Atlético Tucumán fue arquero campeón del mundo con la Selección Argentina en Argentina 1978?",
+    "respuesta_resumida": "Ricardo La Volpe (1978) no, fue Héctor 'El Negro' Enrique (1986) como ayudante y en 1978 el arquero suplente campeón del mundo Héctor Baley / y como entrenador de Atlético Tucumán dirigió el campeón mundial de 1978 Omar Larrosa / Jorge Solari (mundialista 1966).",
+    "respuesta_ampliada": "Jorge Solari logró el ascenso del Argentino A en 2008.",
+    "opciones": ["Jorge Solari (mundialista 1966) y Rogelio Domínguez (mundialista 1962)", "César Luis Menotti", "Carlos Bilardo"],
+    "correcta": 0
+  },
+  {
+    "id": 245,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué mediocampista tucumano surgido del club disputó más de 370 partidos oficiales en Atlético Tucumán siendo el jugador con más presencias de la era nacional?",
+    "respuesta_resumida": "Guillermo Gastón 'El Bebe' Acosta.",
+    "respuesta_ampliada": "Oriundo de Banda del Río Salí (Tucumán), Guillermo Acosta es el símbolo moderno de lealtad y permanencia en el club.",
+    "opciones": ["Guillermo 'El Bebe' Acosta", "Luis Miguel Rodríguez", "Cristian Lucchetti"],
+    "correcta": 0
+  },
+  {
+    "id": 246,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero extremo surgido de Atlético Tucumán brilló en el Athletico Paranaense y Atlético Mineiro de Brasil ganando títulos continentales tras debutar en el Decano?",
+    "respuesta_resumida": "Tomás Esteban Cuello (formado íntegramente en Atlético Tucumán, campeón de la Copa Sudamericana 2021 en Brasil tras surgir del semillero tucumano).",
+    "respuesta_ampliada": "Tomás Cuello es uno de los futbolistas tucumanos más exitosos en el exterior surgidos del club.",
+    "opciones": ["Tomás Cuello", "Ignacio Maestro Puch", "Leandro Díaz"],
+    "correcta": 0
+  },
+  {
+    "id": 247,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Dónde se encuentra ubicado el centro de alto rendimiento y formación de divisiones inferiores de Atlético Tucumán?",
+    "respuesta_resumida": "En el Complejo Deportivo José Salmoiraghi (zona de Ojo de Agua, San Miguel de Tucumán, Provincia de Tucumán).",
+    "respuesta_ampliada": "Allí se formaron Ignacio Maestro Puch, Tomás Cuello, Ramiro Ruiz Rodríguez, Leandro Díaz y decenas de futbolistas profesionales tucumanos.",
+    "opciones": ["Complejo Deportivo José Salmoiraghi (San Miguel de Tucumán)", "Villa Olímpica (Parque Leloir)", "Predio Coquimbito (Mendoza)"],
+    "correcta": 0
+  },
+  {
+    "id": 248,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué delantero argentino surgido de River Plate y consolidado en Atlético Tucumán entre 2019 y 2022 anotó 21 goles oficiales antes de emigrar al fútbol mexicano?",
+    "respuesta_resumida": "Augusto Schott / Augusto Lotti (anotó 21 goles oficiales en Atlético Tucumán siendo figura de la campaña puntera de la Liga Profesional 2022).",
+    "respuesta_ampliada": "Augusto Lotti formó una dupla ofensiva muy efectiva junto a Mateo Coronel y Ramiro Carrera.",
+    "opciones": ["Augusto Lotti", "Fernando Zampedri", "Javier Toledo"],
+    "correcta": 0
+  },
+  {
+    "id": 249,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué defensor lateral izquierdo formado en Atlético Tucumán disputó los Juegos Olímpicos de Roma 1960 con la Selección Argentina tras ganar el título nacional con el Decano?",
+    "respuesta_resumida": "Hugo Ginel.",
+    "respuesta_ampliada": "Hugo Ginel es el máximo símbolo histórico del fútbol tucumano formado en el club.",
+    "opciones": ["Hugo Ginel", "Rafael Albrecht", "Silvio Marzolini"],
+    "correcta": 0
+  },
+  {
+    "id": 250,
+    "categoria": "Semillero y Selección",
+    "pregunta": "¿Qué frase sintetiza el lugar del Club Atlético Tucumán en la historia del fútbol argentino?",
+    "respuesta_resumida": "«El Decano del Norte: 124 años de pasión celeste y blanca, cuna de Rafael Albrecht, casa de El Pulga Rodríguez y orgullo eterno de Tucumán».",
+    "respuesta_ampliada": "Desde aquel 27 de septiembre de 1902 hasta hoy, Atlético Tucumán es el máximo embajador deportivo del noroeste argentino.",
+    "opciones": ["El Decano del Norte: historia celeste y blanca, casa de El Pulga Rodríguez y orgullo de Tucumán", "El club más antiguo de Escocia", "Una franquicia deportiva extranjera"],
+    "correcta": 0
+  }
+]
